@@ -1,0 +1,268 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Role {
+  SUPER_ADMIN
+  EDITOR
+  SEO_MANAGER
+}
+
+enum PostType {
+  ARTICLE
+  MOLECULE_GUIDE
+  REGULATORY_FAQ
+}
+
+enum PostStatus {
+  DRAFT
+  PUBLISHED
+}
+
+enum LeadType {
+  FRANCHISE
+  PRICE_LIST
+  WHATSAPP
+  CONTACT
+}
+
+enum LeadStatus {
+  NEW
+  CONTACTED
+  CLOSED
+}
+
+enum Availability {
+  AVAILABLE
+  LIMITED
+  TAKEN
+}
+
+enum PublishMode {
+  DRAFT
+  AUTO_PUBLISH
+}
+
+enum QueueStatus {
+  QUEUED
+  PROCESSING
+  DONE
+  FAILED
+}
+
+model User {
+  id           String   @id @default(cuid())
+  email        String   @unique
+  passwordHash String
+  role         Role     @default(EDITOR)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+model Division {
+  id          String    @id @default(cuid())
+  slug        String    @unique
+  name        String
+  description String    @default("")
+  icon        String    @default("pill")
+  sortOrder   Int       @default(0)
+  products    Product[]
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+}
+
+model DosageForm {
+  id        String    @id @default(cuid())
+  slug      String    @unique
+  name      String
+  products  Product[]
+  createdAt DateTime  @default(now())
+  updatedAt DateTime  @updatedAt
+}
+
+model Product {
+  id              String     @id @default(cuid())
+  slug            String     @unique
+  name            String
+  composition     String
+  packing         String     @default("")
+  mrp             Float      @default(0)
+  indications     String     @default("")
+  whoGmpNotes     String     @default("")
+  imageUrl        String     @default("")
+  metaTitle       String     @default("")
+  metaDescription String     @default("")
+  published       Boolean    @default(true)
+  divisionId      String
+  dosageFormId    String
+  division        Division   @relation(fields: [divisionId], references: [id])
+  dosageForm      DosageForm @relation(fields: [dosageFormId], references: [id])
+  molecules       Molecule[]
+  createdAt       DateTime   @default(now())
+  updatedAt       DateTime   @updatedAt
+
+  @@index([divisionId])
+  @@index([dosageFormId])
+}
+
+model Molecule {
+  id               String    @id @default(cuid())
+  slug             String    @unique
+  name             String
+  letter           String
+  description      String    @default("")
+  therapeuticClass String    @default("")
+  faq              Json      @default("[]")
+  products         Product[]
+  posts            Post[]
+  createdAt        DateTime  @default(now())
+  updatedAt        DateTime  @updatedAt
+
+  @@index([letter])
+}
+
+model State {
+  id        String     @id @default(cuid())
+  slug      String     @unique
+  name      String
+  intro     String     @default("")
+  districts District[]
+  createdAt DateTime   @default(now())
+  updatedAt DateTime   @updatedAt
+}
+
+model District {
+  id           String       @id @default(cuid())
+  slug         String
+  name         String
+  intro        String       @default("")
+  availability Availability @default(AVAILABLE)
+  faq          Json         @default("[]")
+  stateId      String
+  state        State        @relation(fields: [stateId], references: [id], onDelete: Cascade)
+  cities       City[]
+  createdAt    DateTime     @default(now())
+  updatedAt    DateTime     @updatedAt
+
+  @@unique([stateId, slug])
+}
+
+model City {
+  id         String   @id @default(cuid())
+  slug       String
+  name       String
+  districtId String
+  district   District @relation(fields: [districtId], references: [id], onDelete: Cascade)
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+
+  @@unique([districtId, slug])
+}
+
+model Post {
+  id              String     @id @default(cuid())
+  slug            String     @unique
+  title           String
+  excerpt         String     @default("")
+  type            PostType   @default(ARTICLE)
+  status          PostStatus @default(DRAFT)
+  keyword         String     @default("")
+  answerSummary   String     @default("")
+  bodyMarkdown    String     @default("")
+  faq             Json       @default("[]")
+  metaTitle       String     @default("")
+  metaDescription String     @default("")
+  canonicalUrl    String     @default("")
+  ogImage         String     @default("")
+  jsonLd          Json       @default("[]")
+  readingMinutes  Int        @default(1)
+  publishedAt     DateTime?
+  moleculeId      String?
+  molecule        Molecule?  @relation(fields: [moleculeId], references: [id], onDelete: SetNull)
+  createdAt       DateTime   @default(now())
+  updatedAt       DateTime   @updatedAt
+
+  @@index([status, publishedAt])
+}
+
+model Lead {
+  id          String     @id @default(cuid())
+  type        LeadType
+  name        String
+  phone       String
+  email       String?
+  company     String?
+  state       String?
+  district    String?
+  message     String?
+  productSlug String?
+  sourcePath  String?
+  status      LeadStatus @default(NEW)
+  notified    Boolean    @default(false)
+  createdAt   DateTime   @default(now())
+  updatedAt   DateTime   @updatedAt
+
+  @@index([createdAt])
+}
+
+model Redirect {
+  id        String   @id @default(cuid())
+  from      String   @unique
+  to        String
+  status    Int      @default(301)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model SeoSetting {
+  id        String   @id @default("default")
+  robotsTxt String?
+  llmsTxt   String?
+  updatedAt DateTime @updatedAt
+}
+
+model AiSettings {
+  id                   String      @id @default("default")
+  apiKeyEnc            String?
+  apiKeyLast4          String?
+  model                String      @default("claude-sonnet-4-5")
+  tone                 String      @default("Professional, factual, B2B pharma-franchise friendly")
+  complianceDisclaimer String      @default("For trade and informational purposes only. Not medical advice. Consult a registered medical practitioner before use.")
+  guardrails           String      @default("Never make disease cure claims. Never invent regulatory approvals. No patient testimonials. Keep claims within approved indications.")
+  publishMode          PublishMode @default(DRAFT)
+  cron                 String      @default("0 */6 * * *")
+  enabled              Boolean     @default(false)
+  updatedAt            DateTime    @updatedAt
+}
+
+model ContentQueue {
+  id          String      @id @default(cuid())
+  keyword     String
+  type        PostType    @default(ARTICLE)
+  mode        PublishMode @default(DRAFT)
+  status      QueueStatus @default(QUEUED)
+  postId      String?
+  error       String?
+  scheduledAt DateTime    @default(now())
+  createdAt   DateTime    @default(now())
+  updatedAt   DateTime    @updatedAt
+
+  @@index([status, scheduledAt])
+}
+
+model CrawlerHit {
+  id        String   @id @default(cuid())
+  bot       String
+  userAgent String
+  path      String
+  status    Int?
+  createdAt DateTime @default(now())
+
+  @@index([bot])
+  @@index([createdAt])
+}

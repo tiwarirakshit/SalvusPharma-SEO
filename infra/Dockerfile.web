@@ -1,0 +1,24 @@
+# Build context: repo root  (docker build -f infra/Dockerfile.web .)
+# Assumes apps/web/next.config.* sets `output: 'standalone'` (and outputFileTracingRoot to the repo root).
+FROM node:22-bookworm-slim AS build
+WORKDIR /repo
+COPY package.json package-lock.json* ./
+COPY apps/web/package.json apps/web/package.json
+RUN mkdir -p apps/api && echo '{"name":"@salvus/api","version":"0.0.0","private":true}' > apps/api/package.json
+RUN npm install --workspace apps/web --include-workspace-root --no-audit --no-fund
+COPY apps/web apps/web
+ARG NEXT_PUBLIC_API_URL=http://localhost:4000/api/v1
+ARG NEXT_PUBLIC_SITE_URL=https://salvuspharma.com
+ARG NEXT_PUBLIC_WHATSAPP=919999999999
+ENV NEXT_PUBLIC_API_URL=$NEXT_PUBLIC_API_URL NEXT_PUBLIC_SITE_URL=$NEXT_PUBLIC_SITE_URL NEXT_PUBLIC_WHATSAPP=$NEXT_PUBLIC_WHATSAPP
+ENV API_URL=http://api:4000/api/v1 NEXT_TELEMETRY_DISABLED=1
+RUN npm -w apps/web run build
+
+FROM node:22-bookworm-slim AS runtime
+WORKDIR /repo
+ENV NODE_ENV=production PORT=3000 HOSTNAME=0.0.0.0 NEXT_TELEMETRY_DISABLED=1
+COPY --from=build /repo/apps/web/.next/standalone ./
+COPY --from=build /repo/apps/web/.next/static ./apps/web/.next/static
+COPY --from=build /repo/apps/web/public ./apps/web/public
+EXPOSE 3000
+CMD ["node", "apps/web/server.js"]

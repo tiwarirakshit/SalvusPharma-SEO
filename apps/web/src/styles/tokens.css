@@ -1,0 +1,132 @@
+/* Salvus Pharma design tokens: "Clinical Aurora" (docs/design-research.md).
+   Light is the default on :root; dark applies via [data-theme=dark] (set pre-paint by layout.tsx),
+   via prefers-color-scheme when no data-theme is set (JS off), and via .theme-dark on any subtree (hero, CTA band, footer).
+   AA contrast verified by `npm -w apps/web run contrast` (scripts/contrast.mjs reads the :root and .theme-dark blocks). */
+:root {
+  color-scheme: light;
+  --bg: #f7faf9;
+  --surface: #ffffff;
+  --surface-2: #eef4f2;
+  --glass: rgb(255 255 255 / 0.72);
+  --border: #d9e5e1;
+  --ink: #0b1f1b;
+  --ink-2: #2e443e;
+  --muted: #4a5f59;
+  --primary: #034739;
+  --primary-hover: #02352b;
+  --primary-ink: #ffffff;
+  --primary-soft: #e0efe9;
+  --accent: #0b6b57;
+  --accent-soft: #dcf3ea;
+  --link: #0b6b57;
+  --violet: #5b4bff;
+  --warn: #8a5a00;
+  --warn-soft: #fdf0d2;
+  --danger: #b42318;
+  --success: #067647;
+  --ring: #5b4bff;
+  --hair: rgb(3 71 57 / 0.1);
+  --shadow-sm: 0 1px 2px rgb(3 71 57 / 0.06);
+  --shadow-md: 0 1px 2px rgb(3 71 57 / 0.06), 0 12px 32px -8px rgb(3 71 57 / 0.14);
+  --shadow-lg: 0 24px 56px -16px rgb(3 71 57 / 0.3);
+  --lime: #bbfd6a;
+  --lime-ink: #0b1f1b;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --d-1: 150ms;
+  --d-2: 300ms;
+  --d-3: 600ms;
+  --d-4: 900ms;
+  --section-y: clamp(4rem, 8vw, 8rem);
+  --noise: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #04100d;
+  --surface: #0a1a16;
+  --surface-2: #10261f;
+  --glass: rgb(10 26 22 / 0.72);
+  --border: #1e3a31;
+  --ink: #eaf5f1;
+  --ink-2: #c3d6cf;
+  --muted: #9db5ad;
+  --primary: #bbfd6a;
+  --primary-hover: #d3ff9b;
+  --primary-ink: #04100d;
+  --primary-soft: #14301f;
+  --accent: #7ee0b8;
+  --accent-soft: #0e2f26;
+  --link: #7ee0b8;
+  --violet: #a79bff;
+  --warn: #f2c14e;
+  --warn-soft: #3a2c0a;
+  --danger: #ff8a7a;
+  --success: #6ce9a6;
+  --ring: #bbfd6a;
+  --hair: rgb(187 253 106 / 0.1);
+  --shadow-sm: 0 1px 2px rgb(0 0 0 / 0.4);
+  --shadow-md: 0 1px 2px rgb(0 0 0 / 0.4), 0 12px 32px -8px rgb(0 0 0 / 0.6);
+  --shadow-lg: 0 24px 56px -16px rgb(187 253 106 / 0.16);
+}
+@media (prefers-color-scheme: dark) {
+:root:not([data-theme]) {
+    color-scheme: dark;
+    --bg: #04100d;
+    --surface: #0a1a16;
+    --surface-2: #10261f;
+    --glass: rgb(10 26 22 / 0.72);
+    --border: #1e3a31;
+    --ink: #eaf5f1;
+    --ink-2: #c3d6cf;
+    --muted: #9db5ad;
+    --primary: #bbfd6a;
+    --primary-hover: #d3ff9b;
+    --primary-ink: #04100d;
+    --primary-soft: #14301f;
+    --accent: #7ee0b8;
+    --accent-soft: #0e2f26;
+    --link: #7ee0b8;
+    --violet: #a79bff;
+    --warn: #f2c14e;
+    --warn-soft: #3a2c0a;
+    --danger: #ff8a7a;
+    --success: #6ce9a6;
+    --ring: #bbfd6a;
+    --hair: rgb(187 253 106 / 0.1);
+    --shadow-sm: 0 1px 2px rgb(0 0 0 / 0.4);
+    --shadow-md: 0 1px 2px rgb(0 0 0 / 0.4), 0 12px 32px -8px rgb(0 0 0 / 0.6);
+    --shadow-lg: 0 24px 56px -16px rgb(187 253 106 / 0.16);
+  }
+}
+.theme-dark {
+  color-scheme: dark;
+  --bg: #04100d;
+  --surface: #0a1a16;
+  --surface-2: #10261f;
+  --glass: rgb(10 26 22 / 0.72);
+  --border: #1e3a31;
+  --ink: #eaf5f1;
+  --ink-2: #c3d6cf;
+  --muted: #9db5ad;
+  --primary: #bbfd6a;
+  --primary-hover: #d3ff9b;
+  --primary-ink: #04100d;
+  --primary-soft: #14301f;
+  --accent: #7ee0b8;
+  --accent-soft: #0e2f26;
+  --link: #7ee0b8;
+  --violet: #a79bff;
+  --warn: #f2c14e;
+  --warn-soft: #3a2c0a;
+  --danger: #ff8a7a;
+  --success: #6ce9a6;
+  --ring: #bbfd6a;
+  --hair: rgb(187 253 106 / 0.1);
+  --shadow-sm: 0 1px 2px rgb(0 0 0 / 0.4);
+  --shadow-md: 0 1px 2px rgb(0 0 0 / 0.4), 0 12px 32px -8px rgb(0 0 0 / 0.6);
+  --shadow-lg: 0 24px 56px -16px rgb(187 253 106 / 0.16);
+  color: var(--ink);
+}
