@@ -1,0 +1,120 @@
+{
+  "slug": "ebastine",
+  "name": "Ebastine",
+  "therapeuticClass": "Second-generation antihistamine",
+  "category": "antihistamines-anti-allergics",
+  "aliases": [],
+  "metaTitle": "Ebastine: Uses, Side Effects, Forms",
+  "metaDescription": "Ebastine is a long-acting antihistamine for allergic rhinitis and urticaria. Heart rhythm cautions, interactions and available forms.",
+  "regulatoryNote": "Ebastine is not approved by the US FDA. It is licensed in several European countries and marketed in India.",
+  "description": "Ebastine is a second-generation antihistamine used for allergic rhinitis, with or without eye symptoms, and for hives (urticaria). It causes less sleepiness than older antihistamines and lasts about a day. People with certain heart rhythm problems need care. Use it as advised by a registered medical practitioner.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Ebastine is converted in the liver to carebastine, which blocks H1 histamine receptors. This stops histamine from causing sneezing, itching, runny nose and wheals. Little reaches the brain, which limits drowsiness.",
+  "uses": [
+    "Seasonal and perennial allergic rhinitis, with or without allergic conjunctivitis",
+    "Chronic idiopathic urticaria"
+  ],
+  "sideEffects": {
+    "common": [
+      "Headache",
+      "Dry mouth",
+      "Sleepiness",
+      "Throat dryness"
+    ],
+    "serious": [
+      "QT interval prolongation in susceptible people",
+      "Palpitations",
+      "Severe allergic reaction",
+      "Liver enzyme rise"
+    ]
+  },
+  "precautions": [
+    "Care in long QT syndrome or low potassium",
+    "Ketoconazole, itraconazole, erythromycin and clarithromycin raise levels",
+    "Severe liver impairment needs caution",
+    "Rifampicin may lower effect",
+    "Stop before allergy skin tests as advised",
+    "Pregnancy and breastfeeding only on medical advice",
+    "Not a treatment for anaphylaxis"
+  ],
+  "forms": "Marketed in India as tablets of 10 mg and 20 mg, mouth-dissolving tablets, and syrup, plus combinations with montelukast.",
+  "storage": "Store at room temperature, keeping dispersible tablets in their pack until use.",
+  "tradeNote": "Sold in the anti-allergy segment with ENT specialists, dermatologists and physicians as prescribers. Demand is seasonal; watch syrup expiry and check combination approvals.",
+  "faq": [
+    {
+      "q": "Does ebastine make you sleepy?",
+      "a": "Less often than older antihistamines, but some people do feel drowsy. Check how you react before driving."
+    },
+    {
+      "q": "How is it different from cetirizine?",
+      "a": "Both block H1 receptors. They differ in metabolism and interaction profile, so a doctor picks based on your history."
+    },
+    {
+      "q": "Can I take it with an antifungal tablet?",
+      "a": "Tell your doctor first, because some antifungals raise ebastine levels and may affect heart rhythm."
+    },
+    {
+      "q": "Is it approved in the US?",
+      "a": "No. It is used in parts of Europe, India and other markets."
+    },
+    {
+      "q": "Can it treat a severe allergic reaction?",
+      "a": "No. Swelling of the throat or breathing difficulty needs emergency care."
+    }
+  ],
+  "hi": {
+    "name": "एबास्टीन",
+    "title": "एबास्टीन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "एबास्टीन लंबे असर वाली antihistamine है, जो allergic rhinitis और पित्ती में दी जाती है। धड़कन की कुछ बीमारियों में सावधानी जरूरी है।",
+    "uses": [
+      "मौसमी और सालभर की allergic rhinitis, आंखों की allergy के साथ या बिना",
+      "पुरानी पित्ती (chronic idiopathic urticaria)"
+    ],
+    "howItWorks": "यह histamine के असर को रोकती है।",
+    "sideEffects": [
+      "सिरदर्द",
+      "मुंह सूखना",
+      "हल्की नींद",
+      "गंभीर: धड़कन की अनियमितता"
+    ],
+    "precautions": [
+      "QT या low potassium में सावधानी",
+      "ketoconazole या erythromycin बताएं",
+      "liver रोग बताएं",
+      "anaphylaxis का इलाज नहीं",
+      "गर्भावस्था या स्तनपान में लेने से पहले डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "क्या नींद आती है?",
+        "a": "कम, पर कुछ लोगों को।"
+      },
+      {
+        "q": "cetirizine से फर्क?",
+        "a": "दोनों antihistamine हैं, डॉक्टर चुनें।"
+      },
+      {
+        "q": "antifungal के साथ?",
+        "a": "पहले डॉक्टर से पूछें।"
+      },
+      {
+        "q": "US में approved है?",
+        "a": "नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "HPRA: Ebastine (Kestine) SmPC",
+      "url": "https://assets.hpra.ie/products/Human/23386/LicenseSPC_PA0968-002-001_01022008020033.pdf"
+    },
+    {
+      "title": "Swedish MPA: Ebastine orodispersible tablet SmPC",
+      "url": "https://docetp.mpa.se/LMF/Ebastine%20Sandoz%20orodispersible%20tablet%20ENG%20SmPC_09001bee807a05f3.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs Rules, 1945, compiled up to July 2024 (Schedules G and H)",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/drug_rules/Drugs%20Rules%201945_2024%2009.pdf"
+    }
+  ]
+}

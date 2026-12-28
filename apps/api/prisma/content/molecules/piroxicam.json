@@ -1,0 +1,130 @@
+{
+  "slug": "piroxicam",
+  "name": "Piroxicam",
+  "therapeuticClass": "NSAID (oxicam)",
+  "category": "analgesics-nsaids",
+  "aliases": [
+    "Piroxicam beta-cyclodextrin"
+  ],
+  "metaTitle": "Piroxicam: Uses, Side Effects, Restrictions",
+  "metaDescription": "Piroxicam for osteoarthritis and rheumatoid arthritis: long half-life, stomach, skin and heart warnings, and why it is not first choice.",
+  "description": "Piroxicam is a long-acting non-steroidal anti-inflammatory drug (NSAID) used for osteoarthritis and rheumatoid arthritis. It has a higher risk of stomach and serious skin reactions than several other NSAIDs, so European regulators removed it from acute pain use in 2007 and advise it should not be the first choice.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Piroxicam blocks cyclo-oxygenase enzymes and so lowers prostaglandins that cause pain and swelling. The same prostaglandins protect the stomach and support kidney blood flow. It stays in the body for about two days, so effects and side effects build up.",
+  "uses": [
+    "Symptoms of osteoarthritis",
+    "Symptoms of rheumatoid arthritis",
+    "Symptoms of ankylosing spondylitis (European labelling)",
+    "Localised joint and soft tissue pain with topical gel"
+  ],
+  "sideEffects": {
+    "common": [
+      "Indigestion",
+      "Nausea",
+      "Abdominal pain",
+      "Constipation or diarrhoea",
+      "Dizziness",
+      "Swelling"
+    ],
+    "serious": [
+      "Stomach bleeding, ulcer or perforation",
+      "Heart attack and stroke",
+      "Kidney injury",
+      "Stevens-Johnson syndrome and other severe skin reactions",
+      "Liver injury",
+      "Asthma attack in aspirin-sensitive people"
+    ]
+  },
+  "precautions": [
+    "Contraindicated around heart bypass surgery",
+    "Not for people with aspirin or NSAID allergy, past ulcer bleeding or perforation",
+    "Avoid in advanced kidney disease and severe heart failure",
+    "Avoid from about 20 weeks of pregnancy unless a specialist advises; earlier use, including gel, only on advice",
+    "Interacts with blood thinners, lithium, methotrexate and blood pressure medicines",
+    "Never combine with another NSAID",
+    "It passes into breast milk in small amounts; use while breastfeeding only on a doctor's advice"
+  ],
+  "forms": "Commonly marketed in India as 20 mg capsules and dispersible tablets, injection and topical gel.",
+  "storage": "Store as printed on the pack, protected from moisture and light, out of the reach of children.",
+  "tradeNote": "An older anti-inflammatory with narrowing use. Physicians and orthopaedic doctors prescribe it. Supply tablets and injections only on prescription, and do not position it for fever or routine body pain.",
+  "faq": [
+    {
+      "q": "Why is piroxicam not used for ordinary pain?",
+      "a": "Its risk of stomach and skin reactions outweighed benefit for short-term pain in the European review, so those uses were removed there."
+    },
+    {
+      "q": "What makes it different from ibuprofen?",
+      "a": "It lasts much longer in the body and carries higher gastrointestinal and skin risk."
+    },
+    {
+      "q": "Can I take it with another painkiller?",
+      "a": "Not with another NSAID or aspirin for pain. Ask your doctor about paracetamol."
+    },
+    {
+      "q": "What skin changes are urgent?",
+      "a": "Rash with blisters, peeling or sores in the mouth or eyes. Stop the medicine and seek care at once."
+    },
+    {
+      "q": "Is the gel safer than capsules?",
+      "a": "Much less drug enters the blood from gel, but irritation and allergy can still occur."
+    }
+  ],
+  "hi": {
+    "name": "पाइरोक्सिकैम",
+    "title": "पाइरोक्सिकैम के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "पाइरोक्सिकैम लंबे असर वाली NSAID दर्द-सूजन की दवा है, जो गठिया में दी जाती है। पेट और त्वचा के गंभीर जोखिम के कारण यह पहली पसंद नहीं है।",
+    "uses": [
+      "osteoarthritis के लक्षण",
+      "rheumatoid arthritis के लक्षण",
+      "ankylosing spondylitis (यूरोपीय label)",
+      "जेल से जोड़ और मांसपेशी का स्थानीय दर्द"
+    ],
+    "howItWorks": "यह सूजन और दर्द पैदा करने वाले prostaglandin घटाती है।",
+    "sideEffects": [
+      "अपच",
+      "पेट दर्द",
+      "सूजन",
+      "गंभीर: पेट में रक्तस्राव, heart attack या stroke",
+      "त्वचा पर छाले"
+    ],
+    "precautions": [
+      "अल्सर, NSAID एलर्जी या heart bypass सर्जरी के आसपास न लें",
+      "किडनी या दिल रोग बताएं",
+      "गर्भावस्था के लगभग 20 हफ्ते बाद विशेषज्ञ के बिना न लें; पहले भी, gel समेत, सलाह पर ही",
+      "दूसरा painkiller साथ न लें",
+      "यह थोड़ी मात्रा में मां के दूध में जाता है; स्तनपान में सलाह पर ही लें"
+    ],
+    "faq": [
+      {
+        "q": "क्या बुखार में ले सकते हैं?",
+        "a": "इसे इस काम के लिए नहीं लेना चाहिए।"
+      },
+      {
+        "q": "काला मल आए तो?",
+        "a": "तुरंत अस्पताल जाएं।"
+      },
+      {
+        "q": "क्या अन्य दर्द की दवा साथ लें?",
+        "a": "डॉक्टर से पूछे बिना नहीं।"
+      },
+      {
+        "q": "क्या जेल सुरक्षित है?",
+        "a": "खतरा कम है, पर एलर्जी हो सकती है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Piroxicam capsules prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f1123fe1-b79c-430b-8548-08cd6e518482"
+    },
+    {
+      "title": "EMA: recommendation to restrict use of piroxicam",
+      "url": "https://www.ema.europa.eu/en/news/european-medicines-agency-recommends-restricted-use-piroxicam"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

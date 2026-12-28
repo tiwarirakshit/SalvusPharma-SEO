@@ -1,0 +1,124 @@
+{
+  "slug": "brimonidine-timolol",
+  "name": "Brimonidine + Timolol",
+  "therapeuticClass": "Antiglaucoma combination",
+  "category": "ophthalmology",
+  "aliases": [],
+  "metaTitle": "Brimonidine + Timolol Eye Drops: Uses, Cautions",
+  "metaDescription": "Brimonidine with timolol eye drops lower glaucoma pressure. See what each adds, asthma and heart contraindications and side effects.",
+  "regulatoryNote": "The CDSCO approved FDC list includes brimonidine tartrate with timolol ophthalmic solution. We did not find it in the prohibited lists checked in December 2026. Check the current CDSCO list.",
+  "description": "Brimonidine with timolol is an eye drop combining an alpha-2 agonist and a beta blocker to lower eye pressure in glaucoma or ocular hypertension not controlled by one drug. Timolol can be absorbed into the body, so it is unsafe in asthma and some heart conditions. It is not for children under 2.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Brimonidine reduces the fluid the eye makes and increases uveoscleral outflow. Timolol reduces fluid production by blocking beta receptors. Using both in one bottle lowers pressure through complementary actions and means fewer drops each day than two bottles.",
+  "uses": [
+    "Raised eye pressure in glaucoma or ocular hypertension when one medicine is not enough"
+  ],
+  "sideEffects": {
+    "common": [
+      "Eye redness or itching",
+      "Burning or stinging",
+      "Allergic conjunctivitis",
+      "Dry mouth",
+      "Drowsiness or tiredness"
+    ],
+    "serious": [
+      "Severe bronchospasm",
+      "Slow heart rate, heart block or heart failure",
+      "Fainting or low blood pressure",
+      "Serious eye allergy"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in asthma or severe COPD",
+    "Contraindicated in sinus bradycardia, AV block, overt heart failure or cardiogenic shock",
+    "Contraindicated below 2 years of age",
+    "Avoid with MAO inhibitors; tell the doctor about oral beta blockers, calcium blockers or antidepressants",
+    "Can mask low blood sugar and overactive thyroid",
+    "Remove soft lenses before use and wait before reinserting; press the inner corner of the eye if advised",
+    "Pregnancy: use only on your doctor's advice. Breastfeeding: not recommended, as the drops can reach the baby and may cause serious effects such as drowsiness or breathing pauses"
+  ],
+  "forms": "Commonly marketed in India as eye drops of brimonidine tartrate 0.2% with timolol 0.5%.",
+  "storage": "Keep the bottle closed, away from light and heat, and discard as per the label after opening.",
+  "tradeNote": "This is a second-line glaucoma product used by ophthalmologists. It is a CDSCO-approved combination. Repeat demand is steady; dispense on prescription, and alert buyers that asthma and heart block are contraindications.",
+  "faq": [
+    {
+      "q": "Why combine brimonidine and timolol?",
+      "a": "They lower pressure in different ways, so together they do more than either alone and reduce the number of bottles."
+    },
+    {
+      "q": "Can asthma patients use these drops?",
+      "a": "No. Timolol can reach the lungs through the eye and cause severe breathing trouble."
+    },
+    {
+      "q": "Why am I feeling sleepy after eye drops?",
+      "a": "Brimonidine can cause drowsiness and dry mouth, and this can matter for driving."
+    },
+    {
+      "q": "Can the drops be used in young children?",
+      "a": "They are contraindicated below 2 years. Older children need specialist judgement."
+    },
+    {
+      "q": "What should I tell my doctor before starting?",
+      "a": "Mention asthma, lung disease, slow pulse, heart disease, diabetes, thyroid problems and all tablets you take."
+    }
+  ],
+  "hi": {
+    "name": "ब्रिमोनिडिन और टिमोलोल",
+    "title": "ब्रिमोनिडिन-टिमोलोल आई ड्रॉप के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह दो दवाओं वाली आई ड्रॉप है जो glaucoma में आंख का दबाव घटाती है, जब एक दवा काफी न हो। अस्थमा और कुछ हृदय रोगों में वर्जित है।",
+    "uses": [
+      "glaucoma या ocular hypertension में बढ़ा दबाव, जब एक दवा काफी न हो"
+    ],
+    "howItWorks": "दोनों दवाएं आंख में द्रव बनना घटाती हैं; ब्रिमोनिडिन उसकी निकासी भी बढ़ाती है।",
+    "sideEffects": [
+      "आंख लाल होना",
+      "जलन",
+      "मुंह सूखना",
+      "नींद आना",
+      "गंभीर: सांस फूलना, धड़कन धीमी"
+    ],
+    "precautions": [
+      "अस्थमा, गंभीर COPD, heart block या धीमी नाड़ी में न लें",
+      "2 साल से कम बच्चों में वर्जित",
+      "दिल की बीमारी बताएं",
+      "लेंस निकालकर डालें",
+      "गर्भावस्था: केवल डॉक्टर की सलाह पर डालें। स्तनपान: इसकी सलाह नहीं दी जाती, क्योंकि दवा बच्चे तक पहुंचकर सुस्ती या सांस रुकने जैसे गंभीर असर कर सकती है"
+    ],
+    "faq": [
+      {
+        "q": "दो दवाएं एक साथ क्यों?",
+        "a": "दोनों अलग तरीके से दबाव घटाती हैं।"
+      },
+      {
+        "q": "क्या अस्थमा वाले ले सकते हैं?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "क्या नींद आ सकती है?",
+        "a": "हां, हो सकता है।"
+      },
+      {
+        "q": "क्या BP की गोली के साथ चल सकती है?",
+        "a": "डॉक्टर को सभी दवाएं बताएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Combigan (brimonidine tartrate and timolol maleate) ophthalmic solution prescribing information or drug label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=feaf1480-a4b8-4486-992a-96be3a596243"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Brimonidine Ophthalmic",
+      "url": "https://medlineplus.gov/druginfo/meds/a601232.html"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to December 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/01.07.2021%20Approved%20FDC%20list%20till%2031st%20Dec%202019.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules H and H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

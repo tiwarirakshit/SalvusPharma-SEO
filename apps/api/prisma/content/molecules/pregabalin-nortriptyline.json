@@ -1,0 +1,137 @@
+{
+  "slug": "pregabalin-nortriptyline",
+  "name": "Pregabalin + Nortriptyline",
+  "therapeuticClass": "Antineuropathic with tricyclic antidepressant",
+  "category": "neurology-neuropathic-pain",
+  "aliases": [
+    "Nortriptyline and pregabalin"
+  ],
+  "metaTitle": "Pregabalin + Nortriptyline: Uses, Safety",
+  "metaDescription": "Pregabalin with nortriptyline for neuropathic pain: what each adds, Schedule H1 status, heart, sedation and suicide risk warnings.",
+  "regulatoryNote": "CDSCO's 2022 approval list includes nortriptyline 10 mg + pregabalin 50 mg, as an additional strength, for neuropathic pain. We did not find the combination in the prohibited lists checked in December 2026. It contains pregabalin, a Schedule H1 drug since G.S.R. 377(E) of 13 May 2026 took effect. Verify approval of other strengths.",
+  "description": "Pregabalin with nortriptyline combines two nerve pain medicines that work differently. Indian doctors use it for neuropathic pain that one medicine has not controlled, often with poor sleep. The pair adds sedation, and nortriptyline carries heart rhythm and suicide risk warnings. Pregabalin is in Schedule H1.",
+  "schedule": "Schedule H1 (prescription only, separate sales register)",
+  "mechanism": "Pregabalin reduces release of excitatory messengers by binding calcium channel subunits. Nortriptyline, a tricyclic antidepressant, blocks reuptake of noradrenaline and serotonin, which strengthens the body's own pain-damping pathways. Its pain use is separate from, and at different doses to, its depression label.",
+  "uses": [
+    "Neuropathic pain in adults, such as diabetic peripheral neuropathy"
+  ],
+  "sideEffects": {
+    "common": [
+      "Sleepiness",
+      "Dizziness",
+      "Dry mouth",
+      "Constipation",
+      "Weight gain",
+      "Swelling"
+    ],
+    "serious": [
+      "Irregular heartbeat or heart block",
+      "Suicidal thoughts",
+      "Urinary retention",
+      "Angle-closure glaucoma",
+      "Breathing depression with sedatives",
+      "Serotonin syndrome",
+      "Angioedema"
+    ]
+  },
+  "precautions": [
+    "Not with or within 14 days of MAO inhibitors, soon after a heart attack or with significant rhythm disorders",
+    "Care in glaucoma, enlarged prostate and seizures",
+    "Avoid alcohol and sedatives",
+    "Watch mood, especially in young adults",
+    "Kidney disease needs dose review",
+    "Taper, do not stop suddenly",
+    "Safety in pregnancy is not established, so take it only if the doctor decides the benefit justifies the risk",
+    "Pregabalin passes into breast milk and safety of nortriptyline is not established, so ask the doctor before breastfeeding on it"
+  ],
+  "forms": "Commonly marketed in India as tablets of pregabalin 75 mg with nortriptyline 10 mg, sometimes with methylcobalamin in separate formulations.",
+  "storage": "Keep in the pack, below the label temperature, away from moisture and out of the reach of children.",
+  "tradeNote": "A prescription neurology combination under Schedule H1 because of pregabalin. Enter every sale in the H1 register, keep prescriptions traceable, and check that the exact composition and strength are approved before stocking.",
+  "faq": [
+    {
+      "q": "Why combine pregabalin with nortriptyline?",
+      "a": "They act on different pain pathways, so a doctor may use both when one is not enough. Side effects also add up."
+    },
+    {
+      "q": "Is nortriptyline here treating depression?",
+      "a": "In this combination it is used mainly for nerve pain. Do not rely on it to treat depression."
+    },
+    {
+      "q": "Who should not take it?",
+      "a": "People with recent heart attack, serious rhythm problems, or on MAO inhibitors should not. Tell the doctor about glaucoma or urine trouble."
+    },
+    {
+      "q": "Is it a Schedule H1 medicine?",
+      "a": "Yes, because it contains pregabalin, moved to Schedule H1 in 2026."
+    },
+    {
+      "q": "Why is it usually taken at night?",
+      "a": "Both can cause drowsiness. Follow your prescription for timing."
+    }
+  ],
+  "hi": {
+    "name": "प्रीगैबालिन + नॉर्ट्रिप्टिलीन",
+    "title": "प्रीगैबालिन + नॉर्ट्रिप्टिलीन के उपयोग और सावधानियां",
+    "description": "यह नसों के दर्द की दो दवाओं का संयोजन है: प्रीगैबालिन और नॉर्ट्रिप्टिलीन। एक दवा से दर्द न घटे तो डॉक्टर देते हैं। नींद और दिल पर असर से सावधान रहें।",
+    "uses": [
+      "वयस्कों में नसों का दर्द, जैसे डायबिटिक neuropathy"
+    ],
+    "howItWorks": "प्रीगैबालिन दर्द संकेत घटाती है और नॉर्ट्रिप्टिलीन दर्द दबाने वाले रास्ते मजबूत करती है।",
+    "sideEffects": [
+      "नींद",
+      "मुंह सूखना",
+      "कब्ज",
+      "चक्कर",
+      "गंभीर: धड़कन की गड़बड़ी",
+      "आत्महत्या के विचार"
+    ],
+    "precautions": [
+      "हाल के heart attack में न लें",
+      "MAO inhibitor के साथ न लें; अचानक बंद न करें",
+      "शराब से बचें",
+      "glaucoma या prostate बताएं",
+      "गर्भावस्था में सुरक्षा सिद्ध नहीं है; डॉक्टर फायदा जोखिम से ज्यादा माने तभी लें",
+      "Pregabalin मां के दूध में जाती है और nortriptyline की सुरक्षा सिद्ध नहीं है; स्तनपान से पहले डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "दो दवाएं क्यों?",
+        "a": "दर्द के दो अलग रास्तों पर असर के लिए।"
+      },
+      {
+        "q": "क्या दिल के मरीज ले सकते हैं?",
+        "a": "डॉक्टर की जांच के बिना नहीं।"
+      },
+      {
+        "q": "क्या यह H1 दवा है?",
+        "a": "हां, प्रीगैबालिन के कारण।"
+      },
+      {
+        "q": "मन उदास हो या बुरे विचार आएं?",
+        "a": "तुरंत डॉक्टर से बात करें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Pregabalin capsules prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8ac0689e-47a3-44d7-bf98-a919c302726d"
+    },
+    {
+      "title": "DailyMed: Nortriptyline hydrochloride capsules prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=60763e7a-d22c-47d5-a260-f64bd4a4f654"
+    },
+    {
+      "title": "All India Radio News: Pregabalin included under Schedule H1",
+      "url": "https://newsonair.gov.in/union-health-ministry-notifies-inclusion-of-drug-pregabalin-under-schedule-h1-of-drugs-rules/"
+    },
+    {
+      "title": "The Statesman: Pregabalin brought under Schedule H1",
+      "url": "https://www.thestatesman.com/india/union-health-ministry-brings-pregabalin-drug-under-schedule-h1-to-prevent-misuse-1503596924.html"
+    },
+    {
+      "title": "CDSCO: FDCs approved by DCG(I), January to August 2022",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/fdc01.01.2022%20to%2025.08.2022.pdf"
+    }
+  ]
+}

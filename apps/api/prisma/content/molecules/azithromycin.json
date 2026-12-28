@@ -1,0 +1,122 @@
+{
+  "slug": "azithromycin",
+  "description": "Azithromycin is a macrolide antibiotic used to treat certain bacterial infections, commonly of the chest, throat, sinuses, ears and skin, and some sexually transmitted infections. It does not work against colds, flu or other viruses. It is taken only on a doctor's prescription.",
+  "schedule": "Schedule H (prescription only, covered under the 'Antibiotics' entry)",
+  "mechanism": "Azithromycin attaches to the bacterial ribosome and stops bacteria from making the proteins they need to grow. It stays in body tissues for a long time, so courses are often short. Bacteria can become resistant when it is used without need.",
+  "uses": [
+    "Susceptible bacterial respiratory infections",
+    "Ear, sinus and throat infections",
+    "Skin and soft tissue infections",
+    "Certain sexually transmitted infections",
+    "Treatment and prevention of Mycobacterium avium complex in people with weak immunity"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Vomiting",
+      "Diarrhoea",
+      "Stomach pain",
+      "Headache"
+    ],
+    "serious": [
+      "Dangerous heart rhythm changes (QT prolongation), with palpitations or fainting",
+      "Severe allergic or skin reactions with blisters or swelling",
+      "Liver injury with jaundice",
+      "Severe watery or bloody diarrhoea, even weeks later",
+      "Worsening muscle weakness in myasthenia gravis"
+    ]
+  },
+  "precautions": [
+    "Tell the doctor about QT prolongation, irregular or slow heartbeat, heart failure or low potassium or magnesium",
+    "Not for people who had jaundice or liver problems with earlier azithromycin, or allergy to macrolides",
+    "Caution in liver or kidney disease and myasthenia gravis",
+    "Tell the doctor about other medicines, especially heart rhythm medicines; separate from aluminium or magnesium antacids as the pharmacist advises",
+    "In infants, report vomiting or irritability with feeds",
+    "Pregnancy: available data have not shown a clear risk, but take it only on a doctor's advice",
+    "Breastfeeding: it passes into breast milk; use on a doctor's advice and watch the baby for diarrhoea, vomiting or rash"
+  ],
+  "forms": "Commonly seen as 100 mg, 250 mg and 500 mg tablets, oral suspension and injection for hospital use.",
+  "storage": "Store as directed on the label; follow the discard date for reconstituted suspension.",
+  "tradeNote": "Azithromycin is a fast-moving anti-infective prescribed by physicians, paediatricians, ENT specialists and pulmonologists. As a Schedule H drug, the pack carries the Rx warning and retail sale needs a registered medical practitioner's prescription; keep purchase and sale records with batch numbers as your drug licence requires.",
+  "faq": [
+    {
+      "q": "What is azithromycin used for?",
+      "a": "It treats certain bacterial infections of the respiratory tract, ear, skin and genital tract. A doctor should confirm that an antibiotic is needed and that this one suits the infection."
+    },
+    {
+      "q": "Can azithromycin be used for viral fever or cold?",
+      "a": "No. It has no action against viruses. Using it for a cold or viral fever adds side effects and antibiotic resistance without benefit."
+    },
+    {
+      "q": "Why is azithromycin given for only a few days?",
+      "a": "It stays in the tissues for a long time after each dose. The right duration depends on the infection, so follow the prescription and do not repeat an old course."
+    },
+    {
+      "q": "Can azithromycin affect the heart?",
+      "a": "It can prolong the QT interval and rarely cause a dangerous rhythm. People with heart rhythm problems or low potassium must tell the doctor. Fainting or a racing heart needs urgent care."
+    },
+    {
+      "q": "Can I take antacids with azithromycin?",
+      "a": "Antacids with aluminium or magnesium can lower absorption. Ask your pharmacist how much time to keep between the two."
+    }
+  ],
+  "hi": {
+    "name": "एज़िथ्रोमाइसिन",
+    "title": "एज़िथ्रोमाइसिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "एज़िथ्रोमाइसिन मैक्रोलाइड वर्ग की एंटीबायोटिक है, जो कुछ बैक्टीरियल इन्फेक्शन में दी जाती है। सर्दी, फ्लू या वायरल बुखार पर यह काम नहीं करती। इसे केवल डॉक्टर की सलाह पर ही लें।",
+    "uses": [
+      "सांस की नली और फेफड़ों का बैक्टीरियल इन्फेक्शन",
+      "कान, साइनस और गले का इन्फेक्शन",
+      "त्वचा का इन्फेक्शन",
+      "कुछ यौन संचारित इन्फेक्शन"
+    ],
+    "howItWorks": "यह बैक्टीरिया को प्रोटीन बनाने से रोकती है, जिससे वे बढ़ नहीं पाते।",
+    "sideEffects": [
+      "मितली, उल्टी, दस्त",
+      "पेट दर्द, सिर दर्द",
+      "गंभीर: धड़कन अनियमित होना या बेहोशी",
+      "गंभीर: एलर्जी, त्वचा पर छाले, पीलिया"
+    ],
+    "precautions": [
+      "QT बढ़ने, धड़कन अनियमित या धीमी होने, हार्ट फेल्योर या potassium/magnesium की कमी के बारे में डॉक्टर को बताएं",
+      "पहले azithromycin से पीलिया या लिवर की दिक्कत हुई हो, या macrolide से एलर्जी हो तो न लें",
+      "लिवर या किडनी की बीमारी और myasthenia gravis में सावधानी रखें",
+      "दूसरी दवाएं, खासकर धड़कन की दवाएं, डॉक्टर को बताएं; aluminium या magnesium वाले antacid से फार्मासिस्ट के बताए अनुसार अंतर रखें",
+      "छोटे शिशु को दूध पीते समय उल्टी या चिड़चिड़ापन हो तो डॉक्टर को बताएं",
+      "गर्भावस्था: मौजूद आंकड़ों में कोई साफ खतरा नहीं दिखा है, फिर भी डॉक्टर की सलाह पर ही लें",
+      "स्तनपान: दवा दूध में जाती है; डॉक्टर की सलाह पर लें और बच्चे में दस्त, उल्टी या चकत्ते पर नजर रखें"
+    ],
+    "faq": [
+      {
+        "q": "एज़िथ्रोमाइसिन किस काम आती है?",
+        "a": "कुछ बैक्टीरियल इन्फेक्शन जैसे छाती, गले, कान और त्वचा के इन्फेक्शन में। डॉक्टर तय करते हैं कि जरूरत है या नहीं।"
+      },
+      {
+        "q": "क्या वायरल बुखार में ले सकते हैं?",
+        "a": "नहीं। यह वायरस पर असर नहीं करती।"
+      },
+      {
+        "q": "क्या इससे दिल पर असर हो सकता है?",
+        "a": "कुछ लोगों में धड़कन का ताल बिगड़ सकता है। दिल की बीमारी हो तो पहले बताएं।"
+      },
+      {
+        "q": "पुराना पर्चा दिखाकर दोबारा ले सकते हैं?",
+        "a": "नहीं। हर बार डॉक्टर से जांच कराएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "MedlinePlus Drug Information: Azithromycin",
+      "url": "https://medlineplus.gov/druginfo/meds/a697037.html"
+    },
+    {
+      "title": "NHS medicines guide: Azithromycin",
+      "url": "https://www.nhs.uk/medicines/azithromycin/"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act 1940 and Rules 1945 (Schedules H and H1, Rules 65 and 97)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

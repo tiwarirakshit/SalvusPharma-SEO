@@ -1,0 +1,124 @@
+{
+  "slug": "liquid-paraffin-milk-of-magnesia-sodium-picosulphate",
+  "name": "Liquid Paraffin + Milk of Magnesia + Sodium Picosulphate",
+  "therapeuticClass": "Combination laxative",
+  "category": "gastroenterology-antacids",
+  "aliases": [
+    "liquid paraffin magnesium hydroxide sodium picosulfate emulsion"
+  ],
+  "metaTitle": "Liquid Paraffin Laxative Combination: Uses",
+  "metaDescription": "A three-part laxative emulsion of liquid paraffin, milk of magnesia and sodium picosulphate: what each does, who must avoid it and safety checks.",
+  "regulatoryNote": "CDSCO's approved list shows this three-ingredient laxative (January 2009) for symptomatic treatment of constipation in adults. It was not on the prohibited lists checked in December 2026. We did not find US or EU approval. Confirm the product's strength and licence before stocking.",
+  "description": "This emulsion combines three laxatives: liquid paraffin to lubricate, milk of magnesia to draw water into the bowel and sodium picosulphate to stimulate it. It is used for short-term relief of constipation. It is unsuitable for long-term use, young children, many older people and people with kidney disease.",
+  "schedule": "",
+  "mechanism": "Liquid paraffin coats and softens stool. Magnesium hydroxide holds water in the intestine. Sodium picosulphate is activated by colon bacteria and increases muscle contractions, usually producing a motion after several hours. Together they act harder than one mild laxative, with more side effects.",
+  "uses": [
+    "Short-term relief of constipation in adults"
+  ],
+  "sideEffects": {
+    "common": [
+      "Abdominal cramps",
+      "Diarrhoea",
+      "Nausea",
+      "Oily leakage from the anus",
+      "Thirst"
+    ],
+    "serious": [
+      "Lipid pneumonia if paraffin is inhaled",
+      "Magnesium build-up in kidney disease",
+      "Dehydration and low potassium or sodium",
+      "Reduced absorption of fat-soluble vitamins with long use"
+    ]
+  },
+  "precautions": [
+    "Do not use in bowel obstruction, appendicitis or unexplained abdominal pain",
+    "Avoid in kidney impairment",
+    "Avoid in young children and in people with swallowing difficulty or who lie flat soon after",
+    "Do not use for long periods",
+    "Diuretics and digoxin raise the risk from low potassium",
+    "Separate from other medicines, and get tests for rectal bleeding or a lasting change in bowel habit",
+    "Pregnancy and breastfeeding: do not take this combination unless your doctor advises; a different laxative may be preferred"
+  ],
+  "forms": "Commonly marketed in India as a flavoured oral emulsion or suspension in bottles.",
+  "storage": "Shake before use, keep tightly capped and do not freeze the emulsion.",
+  "tradeNote": "A general practice, surgical and gynaecology laxative line. Bottles need upright, cool storage. Confirm the licence and composition and do not market it for weight loss or routine cleansing.",
+  "faq": [
+    {
+      "q": "What is this combination used for?",
+      "a": "For occasional or short-term constipation when a doctor feels a lubricant, an osmotic and a stimulant are all needed."
+    },
+    {
+      "q": "Why should it not be used every day?",
+      "a": "Long use can disturb salts, reduce vitamin absorption and hide a cause of constipation."
+    },
+    {
+      "q": "Why is it risky to take just before lying down?",
+      "a": "Paraffin can be inhaled into the lungs and cause lipid pneumonia, especially in frail people or children."
+    },
+    {
+      "q": "Can kidney patients take it?",
+      "a": "They should avoid it unless a doctor says otherwise, because magnesium can accumulate."
+    },
+    {
+      "q": "How soon does it act?",
+      "a": "Usually within several hours to overnight, but it varies between people."
+    }
+  ],
+  "hi": {
+    "name": "लिक्विड पैराफिन + मिल्क ऑफ मैग्नीशिया + सोडियम पिकोसल्फेट",
+    "title": "लिक्विड पैराफिन + मिल्क ऑफ मैग्नीशिया + सोडियम पिकोसल्फेट के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह तीन laxative का मिश्रण है, जो कम समय की कब्ज में दिया जाता है। लंबे समय तक, छोटे बच्चों और गुर्दे के रोगियों में इससे बचना चाहिए।",
+    "uses": [
+      "वयस्कों में कब्ज से कम समय की राहत"
+    ],
+    "howItWorks": "एक मल चिकना करता है, एक पानी खींचता है और एक आंत की गति बढ़ाता है।",
+    "sideEffects": [
+      "मरोड़",
+      "दस्त",
+      "तेल रिसना",
+      "गंभीर: फेफड़े में तेल जाना"
+    ],
+    "precautions": [
+      "पेट दर्द या रुकावट में न लें",
+      "गुर्दा रोग में न लें",
+      "लेटने से ठीक पहले न लें",
+      "लंबे समय तक न लें",
+      "गर्भावस्था और स्तनपान: डॉक्टर की सलाह के बिना यह मिश्रण न लें; कोई दूसरा जुलाब बेहतर हो सकता है"
+    ],
+    "faq": [
+      {
+        "q": "रोज ले सकते हैं?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "बच्चों को दें?",
+        "a": "डॉक्टर के बिना नहीं।"
+      },
+      {
+        "q": "गुर्दा रोग में?",
+        "a": "आमतौर पर बचें।"
+      },
+      {
+        "q": "असर कब होता है?",
+        "a": "कुछ घंटों से रात भर में।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: Consolidated list of drugs prohibited under Section 26A",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/Updated%20Banned%20Drugs%20List.pdf"
+    },
+    {
+      "title": "DailyMed: Sodium picosulfate, magnesium oxide and citric acid (Clenpiq)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e95fff66-4ec0-4001-a727-33e66a5ec7d5"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to June 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalNewDrugs/dciApprovedfdc.pdf"
+    }
+  ],
+  "components": [
+    "sodium-picosulphate"
+  ]
+}

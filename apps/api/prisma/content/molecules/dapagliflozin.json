@@ -1,0 +1,120 @@
+{
+  "slug": "dapagliflozin",
+  "name": "Dapagliflozin",
+  "therapeuticClass": "SGLT2 inhibitor",
+  "category": "antidiabetics",
+  "aliases": [],
+  "metaTitle": "Dapagliflozin: Uses, Side Effects, Forms",
+  "metaDescription": "Dapagliflozin for type 2 diabetes, heart failure and chronic kidney disease: labelled uses, ketoacidosis and genital infection cautions.",
+  "description": "Dapagliflozin is an SGLT2 inhibitor that makes the kidneys pass excess glucose into urine. It is used in adults with type 2 diabetes to improve blood sugar, and in people with heart failure or chronic kidney disease to lower the risk of worsening. It is not for type 1 diabetes, where it can cause ketoacidosis.",
+  "schedule": "",
+  "mechanism": "It blocks the SGLT2 transporter in the proximal kidney tubule, so glucose and some sodium leave in urine. The sugar-lowering effect fades as kidney function falls, while heart and kidney benefits can persist.",
+  "uses": [
+    "Glycaemic control in type 2 diabetes with diet and exercise",
+    "Heart failure to reduce cardiovascular death and hospitalisation",
+    "Chronic kidney disease to slow decline",
+    "Reducing heart failure hospitalisation in type 2 diabetes with high cardiovascular risk"
+  ],
+  "sideEffects": {
+    "common": [
+      "Genital yeast infections",
+      "Urinary tract infection",
+      "Passing more urine",
+      "Thirst"
+    ],
+    "serious": [
+      "Ketoacidosis, even with near normal sugar",
+      "Dehydration and low blood pressure",
+      "Serious urinary infection",
+      "Necrotising infection of the genital area (Fournier gangrene)",
+      "Allergic reaction"
+    ]
+  },
+  "precautions": [
+    "Not for type 1 diabetes",
+    "Pause before major surgery or prolonged fasting on doctor advice",
+    "Low sugar risk rises with insulin or sulfonylureas",
+    "Elderly people and those on diuretics may dehydrate",
+    "Kidney function decides whether it helps blood sugar",
+    "Pregnancy: not recommended in the second and third trimesters; tell the doctor early, as treatment usually needs changing",
+    "Breastfeeding: not recommended"
+  ],
+  "forms": "Commonly marketed in India as 5 mg and 10 mg tablets, and in many combinations.",
+  "storage": "Store at room temperature in a dry place.",
+  "tradeNote": "A large and competitive diabetes, cardiology and nephrology line. Demand is chronic and prescribed by diabetologists, cardiologists and physicians; keep plain and combination strengths clearly separated.",
+  "faq": [
+    {
+      "q": "Is dapagliflozin only for diabetes?",
+      "a": "No. Labelling also covers heart failure and chronic kidney disease in adults, with or without diabetes in many cases."
+    },
+    {
+      "q": "Why do genital infections occur?",
+      "a": "Sugar in the urine feeds yeast. Good hygiene helps, and symptoms should be treated early."
+    },
+    {
+      "q": "What is the warning about ketoacidosis?",
+      "a": "Vomiting, abdominal pain, deep breathing or unusual tiredness need urgent testing for ketones, even if sugar looks normal."
+    },
+    {
+      "q": "Does it cause weight loss?",
+      "a": "Some weight loss can occur because calories leave in urine, but it is not a slimming drug."
+    },
+    {
+      "q": "Should I stop it when ill or fasting?",
+      "a": "Ask your doctor for a sick-day plan; temporary stopping is often advised."
+    }
+  ],
+  "hi": {
+    "name": "डापाग्लिफ्लोज़िन",
+    "title": "डापाग्लिफ्लोज़िन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "डापाग्लिफ्लोज़िन पेशाब से अतिरिक्त sugar निकालने वाली SGLT2 दवा है, जो type 2 diabetes, heart failure और kidney रोग में दी जाती है।",
+    "uses": [
+      "type 2 diabetes में आहार और व्यायाम के साथ sugar नियंत्रण",
+      "heart failure",
+      "chronic kidney disease",
+      "ज़्यादा हृदय जोखिम वाली type 2 diabetes में heart failure की भर्ती घटाना"
+    ],
+    "howItWorks": "यह kidney में sugar को वापस सोखने से रोकती है।",
+    "sideEffects": [
+      "जननांग में fungal संक्रमण",
+      "पेशाब अधिक",
+      "प्यास",
+      "गंभीर: ketoacidosis, पानी की कमी"
+    ],
+    "precautions": [
+      "type 1 diabetes में नहीं",
+      "operation या लंबे उपवास से पहले पूछें",
+      "सफ़ाई रखें",
+      "गर्भावस्था: दूसरी और तीसरी तिमाही में न लें; गर्भ का पता चलते ही डॉक्टर को बताएं",
+      "स्तनपान: इस दौरान न लें"
+    ],
+    "faq": [
+      {
+        "q": "क्या सिर्फ़ diabetes में?",
+        "a": "नहीं, heart और kidney रोग में भी।"
+      },
+      {
+        "q": "संक्रमण क्यों?",
+        "a": "पेशाब में sugar से yeast बढ़ता है।"
+      },
+      {
+        "q": "बीमार होने पर?",
+        "a": "डॉक्टर से sick-day सलाह लें।"
+      },
+      {
+        "q": "क्या वज़न घटाने की दवा है?",
+        "a": "नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Dapagliflozin tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5901de5c-fce4-4813-a8a5-141d1dba6b42"
+    },
+    {
+      "title": "MedlinePlus: Dapagliflozin",
+      "url": "https://medlineplus.gov/druginfo/meds/a614015.html"
+    }
+  ]
+}

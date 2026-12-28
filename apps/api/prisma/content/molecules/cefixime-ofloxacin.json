@@ -1,0 +1,138 @@
+{
+  "slug": "cefixime-ofloxacin",
+  "name": "Cefixime + Ofloxacin",
+  "therapeuticClass": "Cephalosporin and fluoroquinolone combination",
+  "category": "antibacterials-antibiotics",
+  "aliases": [],
+  "metaTitle": "Cefixime + Ofloxacin: Uses, Risks, Status",
+  "metaDescription": "Cefixime with ofloxacin for typhoid and urinary infection: fluoroquinolone warnings, Indian approval status and Schedule H1 duty.",
+  "components": [
+    "cefixime",
+    "ofloxacin"
+  ],
+  "regulatoryNote": "CDSCO's approved FDC list shows cefixime + ofloxacin tablets for typhoid and UTI in adults (26 April 2010; SR 31 August 2010). We did not find the two-ingredient product in the prohibited lists checked in December 2026. Cefixime with levofloxacin, azithromycin or ornidazole is prohibited; those are different products. Check the current CDSCO list.",
+  "description": "Cefixime with ofloxacin joins a cephalosporin and a fluoroquinolone. CDSCO's FDC list shows approval for typhoid fever and urinary tract infections in adults. Ofloxacin, like other fluoroquinolones, can cause serious tendon, nerve and mental effects, so it is not for minor infections.",
+  "schedule": "Schedule H1 (prescription only, separate sale register)",
+  "mechanism": "Cefixime blocks cell wall synthesis. Ofloxacin blocks the bacterial enzymes DNA gyrase and topoisomerase IV. The two act on different targets, which is the reason given for combining them in enteric fever and urinary infection.",
+  "uses": [
+    "Typhoid (enteric) fever in adults",
+    "Urinary tract infections in adults"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Diarrhoea",
+      "Headache",
+      "Dizziness",
+      "Trouble sleeping"
+    ],
+    "serious": [
+      "Tendon inflammation or rupture",
+      "Nerve damage (tingling, numbness)",
+      "Mental and mood effects, seizures",
+      "Abnormal heart rhythm (QT)",
+      "Severe allergy and C. difficile colitis",
+      "Low or high blood sugar"
+    ]
+  },
+  "precautions": [
+    "Fluoroquinolone safety warnings apply: tendon, nerve, brain effects and worsening myasthenia gravis",
+    "Higher tendon risk over 60, with steroids or transplant",
+    "Contraindicated in cephalosporin or quinolone allergy; approved text is for adults, so children need a specialist decision",
+    "Antacids, iron, zinc and calcium reduce ofloxacin absorption",
+    "Kidney impairment needs dose change",
+    "Stop and call a doctor at tendon pain or tingling",
+    "Avoid in pregnancy unless a specialist decides it is needed",
+    "Ofloxacin passes into breast milk; do not take it while breastfeeding unless the doctor decides, and may pause feeding"
+  ],
+  "forms": "Commonly marketed in India as cefixime 200 mg with ofloxacin 200 mg tablets; lower strengths and SR versions exist.",
+  "storage": "Store dry at room temperature, protected from light.",
+  "tradeNote": "This is a Schedule H1 antibiotic with the separate register duty. Physicians prescribe it. Antibiotic stewardship concerns apply, so do not promote it for routine fever, and never confuse it with the prohibited cefixime + levofloxacin combination.",
+  "faq": [
+    {
+      "q": "Is cefixime with ofloxacin banned in India?",
+      "a": "The two-ingredient product appears in CDSCO's approved FDC list (26 April 2010). Cefixime with levofloxacin, azithromycin or ornidazole is prohibited. Check the current list."
+    },
+    {
+      "q": "Why should fluoroquinolones be used carefully?",
+      "a": "They can cause disabling and sometimes lasting tendon, nerve and mental effects."
+    },
+    {
+      "q": "Can children take it?",
+      "a": "The approval is for adults. A specialist must judge any other use."
+    },
+    {
+      "q": "Can I take antacids with it?",
+      "a": "Antacids, iron and calcium can reduce ofloxacin absorption. Ask about the gap needed."
+    },
+    {
+      "q": "Does every fever need this?",
+      "a": "No. Typhoid needs testing, and many fevers are viral or parasitic."
+    }
+  ],
+  "hi": {
+    "name": "सेफिक्साइम और ओफ्लोक्सासिन",
+    "title": "सेफिक्साइम-ओफ्लोक्सासिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह दो एंटीबायोटिक का संयोजन है, जिसे वयस्कों के टाइफाइड और पेशाब संक्रमण के लिए मंजूरी है। ओफ्लोक्सासिन से नस, टेंडन और मन पर गंभीर असर हो सकता है।",
+    "uses": [
+      "वयस्कों का टाइफाइड",
+      "वयस्कों का पेशाब संक्रमण"
+    ],
+    "howItWorks": "एक दवा कोशिका-दीवार और दूसरी बैक्टीरिया के DNA एंजाइम पर काम करती है।",
+    "sideEffects": [
+      "मितली",
+      "दस्त",
+      "सिरदर्द",
+      "नींद न आना",
+      "गंभीर: टेंडन टूटना, झुनझुनी, दौरे"
+    ],
+    "precautions": [
+      "टेंडन दर्द पर तुरंत रोकें",
+      "60 से ऊपर और स्टेरॉयड के साथ अधिक खतरा",
+      "cephalosporin या quinolone एलर्जी में न लें; बच्चों में विशेषज्ञ के बिना न लें",
+      "antacid और iron से अंतर रखें",
+      "गर्भावस्था में न लें, जब तक विशेषज्ञ जरूरी न माने",
+      "Ofloxacin मां के दूध में जाती है; डॉक्टर के तय किए बिना स्तनपान के दौरान न लें, डॉक्टर स्तनपान रोकने को कह सकते हैं"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह प्रतिबंधित है?",
+        "a": "दो-दवा रूप CDSCO की मंजूर सूची में है, पर नई सूची जांचें।"
+      },
+      {
+        "q": "क्या हर बुखार में लें?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "झुनझुनी हो तो?",
+        "a": "तुरंत डॉक्टर को बताएं।"
+      },
+      {
+        "q": "क्या पर्ची जरूरी है?",
+        "a": "हां, Schedule H1।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to December 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/01.07.2021%20Approved%20FDC%20list%20till%2031st%20Dec%202019.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs prohibited under Section 26A (consolidated list)",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/Updated%20Banned%20Drugs%20List.pdf"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Cefixime",
+      "url": "https://medlineplus.gov/druginfo/meds/a690007.html"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Ofloxacin",
+      "url": "https://medlineplus.gov/druginfo/meds/a691005.html"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules H and H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

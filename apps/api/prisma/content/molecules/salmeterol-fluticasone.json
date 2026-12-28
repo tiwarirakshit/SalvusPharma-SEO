@@ -1,0 +1,126 @@
+{
+  "slug": "salmeterol-fluticasone",
+  "name": "Salmeterol + Fluticasone",
+  "therapeuticClass": "Long acting beta agonist + inhaled corticosteroid",
+  "category": "respiratory-cold-cough",
+  "aliases": [
+    "Fluticasone + Salmeterol",
+    "Salmeterol xinafoate and fluticasone propionate"
+  ],
+  "metaTitle": "Salmeterol + Fluticasone Inhaler: Uses",
+  "metaDescription": "Salmeterol with fluticasone propionate is a maintenance inhaler for asthma and COPD, not a rescue inhaler. Uses, side effects and cautions.",
+  "description": "Salmeterol with fluticasone propionate is a maintenance inhaler that pairs a long acting bronchodilator with an inhaled steroid. It is used regularly for asthma that needs both, and for COPD in selected patients to improve breathing and reduce flare-ups. It does not relieve a sudden attack, which needs a quick-relief inhaler.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Fluticasone is a corticosteroid that calms airway inflammation and swelling over days and weeks. Salmeterol stimulates beta-2 receptors and keeps airway muscle relaxed for about twelve hours. Using salmeterol without a steroid in asthma is unsafe, which is why the two are combined.",
+  "uses": [
+    "Regular maintenance treatment of asthma in patients needing both medicines",
+    "Maintenance treatment of airflow obstruction in COPD",
+    "Reducing COPD exacerbations in patients with a history of them"
+  ],
+  "sideEffects": {
+    "common": [
+      "Hoarseness",
+      "Oral thrush",
+      "Sore throat",
+      "Headache",
+      "Cough"
+    ],
+    "serious": [
+      "Pneumonia, especially in COPD",
+      "Paradoxical bronchospasm",
+      "Adrenal suppression with high doses",
+      "Fast or irregular heartbeat",
+      "Low bone density, cataract or glaucoma"
+    ]
+  },
+  "precautions": [
+    "Not for acute bronchospasm or status asthmaticus; dry powder forms contain lactose and are contraindicated in severe milk protein allergy",
+    "Rinse the mouth with water and spit after each use",
+    "Do not add another long acting beta agonist",
+    "Strong CYP3A4 inhibitors such as ritonavir raise steroid levels",
+    "Caution with heart disease, diabetes, thyroid excess and seizures",
+    "Watch growth in children and do not stop abruptly without advice",
+    "Pregnancy and breastfeeding: data are limited; do not stop the inhaler on your own, and let the doctor weigh the need"
+  ],
+  "forms": "Commonly marketed in India as metered dose inhalers, dry powder inhalers and rotacaps in several fluticasone strengths with salmeterol.",
+  "storage": "Store below the temperature printed on the pack, away from moisture, sunlight and heat. Do not puncture or burn pressurised canisters.",
+  "tradeNote": "Inhalers form a chronic respiratory segment prescribed by chest physicians, physicians and paediatricians. Device type matters to patients, so avoid swapping devices at the counter, store below the labelled temperature and keep pressurised canisters away from heat.",
+  "faq": [
+    {
+      "q": "Can this inhaler stop an asthma attack?",
+      "a": "No. It is for regular prevention. Use the quick-relief inhaler your doctor gave for sudden symptoms and seek emergency help if it fails."
+    },
+    {
+      "q": "Why rinse the mouth after use?",
+      "a": "Steroid left in the mouth can cause thrush and hoarseness. Rinsing and spitting lowers that risk."
+    },
+    {
+      "q": "Can I stop when breathing feels normal?",
+      "a": "Do not stop without advice. Good control usually reflects the medicine working."
+    },
+    {
+      "q": "Is it the same in COPD and asthma?",
+      "a": "The ingredients are the same, but strengths approved for COPD are narrower. Follow your prescription."
+    },
+    {
+      "q": "Does it affect children growth?",
+      "a": "Inhaled steroids can slow growth slightly. Doctors use the lowest effective strength and monitor height."
+    }
+  ],
+  "hi": {
+    "name": "साल्मेटेरोल + फ्लूटिकासोन",
+    "title": "साल्मेटेरोल + फ्लूटिकासोन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह अस्थमा और COPD का नियमित इनहेलर है, जिसमें लंबे असर वाली सांस खोलने वाली दवा और steroid है। अचानक दौरे के लिए नहीं।",
+    "uses": [
+      "अस्थमा का नियमित इलाज",
+      "COPD में सांस सुधारना",
+      "COPD के दौरे घटाना"
+    ],
+    "howItWorks": "steroid सूजन घटाती है और salmeterol नली को खुला रखती है।",
+    "sideEffects": [
+      "आवाज़ बैठना",
+      "मुंह में फंगस",
+      "गले में खराश",
+      "गंभीर: निमोनिया"
+    ],
+    "precautions": [
+      "अचानक दौरे में rescue inhaler लें",
+      "हर बार बाद में कुल्ला करें",
+      "दिल की बीमारी या शुगर हो तो बताएं",
+      "खुद से बंद न करें",
+      "गर्भावस्था और स्तनपान: जानकारी सीमित है; inhaler खुद से बंद न करें, डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह दौरा रोक सकता है?",
+        "a": "नहीं, इसके लिए rescue inhaler है।"
+      },
+      {
+        "q": "कुल्ला क्यों करें?",
+        "a": "मुंह में फंगस और आवाज़ बैठने से बचने के लिए।"
+      },
+      {
+        "q": "आराम होने पर बंद करें?",
+        "a": "डॉक्टर से पूछे बिना नहीं।"
+      },
+      {
+        "q": "बच्चों में?",
+        "a": "डॉक्टर की निगरानी में।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Fluticasone propionate and salmeterol Diskus prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ccf98c0a-fc40-4e08-bdf2-145fe4537db5"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Salmeterol Oral Inhalation",
+      "url": "https://medlineplus.gov/druginfo/meds/a695001.html"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules H and H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

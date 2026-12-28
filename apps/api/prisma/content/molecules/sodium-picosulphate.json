@@ -1,0 +1,115 @@
+{
+  "slug": "sodium-picosulphate",
+  "name": "Sodium Picosulphate",
+  "therapeuticClass": "Stimulant laxative",
+  "category": "gastroenterology-antacids",
+  "aliases": [
+    "Sodium picosulfate"
+  ],
+  "metaTitle": "Sodium Picosulphate: Uses, Side Effects",
+  "metaDescription": "Sodium picosulphate is a stimulant laxative for short term constipation. How fast it works, who should avoid it and dehydration risks.",
+  "description": "Sodium picosulphate is a stimulant laxative used for short term relief of constipation, and in some combination preparations to clear the bowel before procedures. It usually acts overnight. It is not meant for daily long term use without medical advice, and it should not be used when bowel obstruction is possible.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "The medicine passes unchanged to the large intestine, where gut bacteria convert it into its active form. That stimulates the bowel lining and muscle, increases movement and draws water into the colon. This is why it takes several hours to act.",
+  "uses": [
+    "Short term relief of occasional constipation",
+    "Bowel cleansing before procedures, in specific combination preparations"
+  ],
+  "sideEffects": {
+    "common": [
+      "Abdominal cramps",
+      "Diarrhoea",
+      "Nausea",
+      "Dizziness"
+    ],
+    "serious": [
+      "Dehydration and salt imbalance",
+      "Fainting",
+      "Severe allergic reaction",
+      "Kidney strain with bowel preparation products"
+    ]
+  },
+  "precautions": [
+    "Not for intestinal obstruction, acute abdominal conditions such as appendicitis, or severe dehydration",
+    "Do not use long term without advice",
+    "Diuretics and steroids raise low potassium risk",
+    "Antibiotics may reduce the effect",
+    "Drink enough fluid",
+    "Avoid in pregnancy, especially the first trimester, and breastfeeding unless a doctor advises"
+  ],
+  "forms": "Commonly marketed in India as 5 mg per 5 ml or 10 mg per 10 ml syrup, drops and tablets, often also in mixtures with liquid paraffin or magnesium hydroxide.",
+  "storage": "Store as directed on the pack, usually below 30°C, protected from moisture and light, and out of the reach of children.",
+  "tradeNote": "A common counter request, prescribed by physicians, surgeons, gastroenterologists and paediatricians. It is listed in Schedule H, so supply against a prescription and discourage repeat unsupervised purchases.",
+  "faq": [
+    {
+      "q": "How long does sodium picosulphate take to work?",
+      "a": "Usually about six to twelve hours, so it is often taken at night."
+    },
+    {
+      "q": "Can I take it every day?",
+      "a": "Not without medical advice. Ongoing constipation needs a cause to be found."
+    },
+    {
+      "q": "Is cramping normal?",
+      "a": "Mild cramps can occur. Severe or persistent pain with vomiting needs urgent assessment."
+    },
+    {
+      "q": "Can children use it?",
+      "a": "Only at ages and strengths on the label and on a doctor advice."
+    },
+    {
+      "q": "What if I get very watery stools?",
+      "a": "Stop and drink fluids. Seek care if you feel faint, very thirsty or pass little urine."
+    }
+  ],
+  "hi": {
+    "name": "सोडियम पिकोसल्फेट",
+    "title": "सोडियम पिकोसल्फेट के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "सोडियम पिकोसल्फेट कब्ज में थोड़े समय के लिए दी जाने वाली laxative है, जो कई घंटे बाद असर करती है।",
+    "uses": [
+      "कभी-कभार होने वाली कब्ज",
+      "जांच से पहले आंत साफ करना (खास उत्पाद)"
+    ],
+    "howItWorks": "बड़ी आंत में सक्रिय होकर आंत की गति बढ़ाती है।",
+    "sideEffects": [
+      "पेट में मरोड़",
+      "दस्त",
+      "जी मिचलाना",
+      "गंभीर: पानी और नमक की कमी"
+    ],
+    "precautions": [
+      "आंत में रुकावट या तेज़ पेट दर्द में न लें",
+      "लंबे समय तक खुद न लें",
+      "पानी पिएं",
+      "गर्भावस्था (खासकर पहली तिमाही) और स्तनपान में डॉक्टर की सलाह के बिना न लें"
+    ],
+    "faq": [
+      {
+        "q": "असर कब होता है?",
+        "a": "लगभग 6 से 12 घंटे में।"
+      },
+      {
+        "q": "रोज़ ले सकते हैं?",
+        "a": "डॉक्टर की सलाह के बिना नहीं।"
+      },
+      {
+        "q": "मरोड़ हो तो?",
+        "a": "तेज़ या लगातार दर्द पर डॉक्टर को दिखाएं।"
+      },
+      {
+        "q": "बच्चों को?",
+        "a": "केवल डॉक्टर की सलाह पर।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "EMC: Dulcolax Adult Pico Liquid summary of product characteristics",
+      "url": "https://www.medicines.org.uk/emc/product/11634/smpc"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules H and H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

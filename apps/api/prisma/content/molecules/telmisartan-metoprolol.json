@@ -1,0 +1,132 @@
+{
+  "slug": "telmisartan-metoprolol",
+  "name": "Telmisartan + Metoprolol",
+  "therapeuticClass": "ARB and beta blocker",
+  "category": "cardiovascular-hypertension",
+  "aliases": [
+    "Telmisartan Metoprolol Succinate"
+  ],
+  "metaTitle": "Telmisartan + Metoprolol: Uses and Precautions",
+  "metaDescription": "Telmisartan and metoprolol together for blood pressure with a heart reason for a beta blocker: side effects, who should avoid it and pregnancy risk.",
+  "components": [
+    "telmisartan",
+    "metoprolol-succinate"
+  ],
+  "regulatoryNote": "Approved in India: the CDSCO approved fixed-dose combination list includes extended-release metoprolol succinate with telmisartan for essential hypertension. Approval applies to specific salts and strengths, so check the current CDSCO list for the exact product.",
+  "description": "Telmisartan + metoprolol combines a blood pressure drug that blocks angiotensin with a beta blocker that slows the heart. Doctors use it for people with high blood pressure who also have a reason for a beta blocker, such as angina or a fast heart rate. It is not safe in pregnancy and needs a prescription.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Telmisartan relaxes blood vessels by blocking angiotensin II. Metoprolol mainly blocks beta-1 receptors in the heart, lowering heart rate and the force of contraction, which reduces the heart muscle demand for oxygen. In Indian products metoprolol is usually the succinate or another extended-release form, so it acts across the day.",
+  "uses": [
+    "Essential hypertension where one drug is not enough",
+    "High blood pressure with stable angina in people who need both drugs"
+  ],
+  "sideEffects": {
+    "common": [
+      "Tiredness",
+      "Dizziness",
+      "Slow pulse",
+      "Cold hands and feet",
+      "Diarrhoea"
+    ],
+    "serious": [
+      "Very slow heart rate or heart block",
+      "Worsening heart failure",
+      "Severe low blood pressure",
+      "Wheeze in people with airway disease",
+      "Kidney impairment and high potassium",
+      "Harm to the unborn baby"
+    ]
+  },
+  "precautions": [
+    "Boxed warnings: fetal toxicity (telmisartan) and do not stop a beta blocker suddenly (metoprolol), as angina or heart attack can follow",
+    "Not for marked bradycardia, second or third degree heart block without a pacemaker, sick sinus syndrome or cardiogenic shock",
+    "Beta blockers can hide the warning signs of low blood sugar",
+    "Caution with verapamil, diltiazem, digoxin and clonidine",
+    "Some antidepressants raise metoprolol levels",
+    "Monitor kidney function and potassium",
+    "Can harm the unborn baby: do not take in pregnancy, and contact the doctor at once if pregnancy is detected",
+    "Breastfeeding is not recommended during treatment"
+  ],
+  "forms": "Commonly marketed in India as tablets or bilayer tablets with telmisartan 40 mg and extended-release metoprolol 25 mg or 50 mg.",
+  "storage": "Store below the temperature stated on the carton and do not split bilayer tablets in advance.",
+  "tradeNote": "Sold into cardiac and physician practice as a once-daily chronic line. Stock continuity matters because sudden interruption of the beta blocker is risky; keep prescription sale records.",
+  "faq": [
+    {
+      "q": "Who is given telmisartan with metoprolol?",
+      "a": "Usually adults whose blood pressure needs two medicines and who also have a heart reason for a beta blocker, such as angina. A doctor makes that judgement."
+    },
+    {
+      "q": "Can I stop it if my pulse is slow?",
+      "a": "Do not stop on your own. Sudden withdrawal of metoprolol can trigger chest pain or a heart attack. Call your doctor, who can adjust or taper."
+    },
+    {
+      "q": "Is it suitable for someone with asthma?",
+      "a": "Beta blockers need caution in airway disease, even the heart-selective ones. Tell your doctor about asthma or COPD before starting."
+    },
+    {
+      "q": "Does it affect diabetes?",
+      "a": "It can mask symptoms such as a racing heart during low blood sugar. Check sugar as advised."
+    },
+    {
+      "q": "How is it different from telmisartan alone?",
+      "a": "The added metoprolol slows the heart and lowers its workload. It also brings its own cautions, so it is not an upgrade for everyone."
+    }
+  ],
+  "hi": {
+    "name": "टेल्मिसार्टन + मेटोप्रोलोल",
+    "title": "टेल्मिसार्टन + मेटोप्रोलोल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह ब्लड प्रेशर की दवा टेल्मिसार्टन और दिल की धड़कन धीमी करने वाली beta blocker मेटोप्रोलोल का मेल है, जो अक्सर BP के साथ angina होने पर दिया जाता है। गर्भावस्था में न लें। डॉक्टर के पर्चे पर ही लें।",
+    "uses": [
+      "हाई BP जिसमें एक दवा काफी न हो",
+      "BP के साथ stable angina, जब दोनों दवाओं की जरूरत हो"
+    ],
+    "howItWorks": "टेल्मिसार्टन नसें ढीली करती है और मेटोप्रोलोल दिल की रफ्तार और मेहनत घटाती है।",
+    "sideEffects": [
+      "थकान",
+      "चक्कर",
+      "धीमी नाड़ी",
+      "हाथ-पैर ठंडे",
+      "गंभीर: बेहोशी, सांस में घरघराहट"
+    ],
+    "precautions": [
+      "अचानक बंद न करें",
+      "हार्ट ब्लॉक या बहुत धीमी धड़कन में न लें",
+      "अस्थमा हो तो बताएं",
+      "शुगर के मरीज सतर्क रहें",
+      "गर्भस्थ शिशु को नुकसान हो सकता है: गर्भावस्था में न लें; गर्भ पता चलते ही डॉक्टर से मिलें",
+      "इलाज के दौरान स्तनपान की सलाह नहीं दी जाती"
+    ],
+    "faq": [
+      {
+        "q": "क्या इसे अचानक बंद कर सकते हैं?",
+        "a": "नहीं, इससे सीने में दर्द या हार्ट अटैक का खतरा हो सकता है।"
+      },
+      {
+        "q": "धड़कन धीमी लगे तो क्या करें?",
+        "a": "तुरंत डॉक्टर से बात करें।"
+      },
+      {
+        "q": "क्या अस्थमा में ले सकते हैं?",
+        "a": "डॉक्टर को अस्थमा के बारे में जरूर बताएं।"
+      },
+      {
+        "q": "क्या इससे थकान होती है?",
+        "a": "हो सकती है, खासकर शुरुआत में।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Telmisartan and hydrochlorothiazide tablets (telmisartan warnings)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=681dfb5c-fc5c-427e-81f6-4b4e934978a2"
+    },
+    {
+      "title": "DailyMed: Metoprolol succinate extended-release tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ff3eaf6a-5697-4ad9-98c4-86925e6da257"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/01.07.2021%20Approved%20FDC%20list%20till%2031st%20Dec%202019.pdf"
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+ "slug": "levetiracetam",
+ "name": "Levetiracetam",
+ "therapeuticClass": "Antiepileptic",
+ "category": "neurology-neuropathic-pain",
+ "aliases": [
+  "levetiracetam injection",
+  "LEV"
+ ],
+ "metaTitle": "Levetiracetam: Uses, Side Effects, Forms",
+ "metaDescription": "Levetiracetam is a widely used antiseizure medicine for focal, myoclonic and tonic-clonic seizures. Behaviour effects, kidney dosing and cautions.",
+ "description": "Levetiracetam is an antiseizure medicine used for partial-onset seizures, and as add-on therapy for myoclonic and primary generalised tonic-clonic seizures. It has few drug interactions, but it can cause irritability, aggression or low mood, and its dose depends on kidney function.",
+ "schedule": "",
+ "mechanism": "Levetiracetam binds synaptic vesicle protein SV2A in nerve endings and modifies the release of neurotransmitters. This reduces the synchronised firing that produces seizures. It is mostly removed unchanged or after simple hydrolysis by the kidney, not by liver enzymes.",
+ "uses": [
+  "Partial-onset seizures from infancy onward",
+  "Add-on for myoclonic seizures in juvenile myoclonic epilepsy",
+  "Add-on for primary generalised tonic-clonic seizures",
+  "Intravenous use when oral treatment is temporarily not possible"
+ ],
+ "sideEffects": {
+  "common": [
+   "Sleepiness",
+   "Weakness",
+   "Dizziness",
+   "Irritability",
+   "Common cold-like symptoms"
+  ],
+  "serious": [
+   "Psychosis, aggression or suicidal thoughts",
+   "Anaphylaxis or angioedema",
+   "Severe skin reactions",
+   "Low blood counts",
+   "Loss of coordination"
+  ]
+ },
+ "precautions": [
+  "Contraindicated in hypersensitivity",
+  "Reduce dose in kidney impairment and after dialysis as directed",
+  "Do not stop suddenly",
+  "Monitor behaviour, especially in children",
+  "Sedatives and alcohol add to drowsiness",
+  "Blood pressure may rise in very young children",
+  "Pregnancy: do not stop it on your own; the neurologist plans treatment and may check levels, which fall in pregnancy",
+  "Breastfeeding: it passes into milk; breastfeed only after the doctor weighs it, and watch the baby for sleepiness"
+ ],
+ "forms": "Commonly marketed in India as 250 mg, 500 mg, 750 mg and 1000 mg tablets, extended-release tablets, syrup and injection.",
+ "storage": "Store at room temperature; wipe and close the syrup bottle after use.",
+ "tradeNote": "One of the larger neurology lines, prescribed by neurologists, physicians, neurosurgeons and paediatricians. Steady supply matters because abrupt stoppage risks seizures. Keep all release types distinct.",
+ "faq": [
+  {
+   "q": "What is levetiracetam used for?",
+   "a": "For controlling focal seizures and, as an added medicine, certain generalised seizures."
+  },
+  {
+   "q": "Can levetiracetam change mood?",
+   "a": "Yes. Irritability, anger or depression can occur. Contact the doctor early, urgently if there are thoughts of self-harm."
+  },
+  {
+   "q": "Does it affect the liver?",
+   "a": "It is not mainly broken down by liver enzymes, so interactions are few. Kidney function matters more."
+  },
+  {
+   "q": "Can it be taken during pregnancy?",
+   "a": "It is often considered, but the neurologist must plan it, because blood levels change during pregnancy."
+  },
+  {
+   "q": "Can I stop after a seizure-free year?",
+   "a": "Only your neurologist can decide, with a gradual taper."
+  }
+ ],
+ "hi": {
+  "name": "लेवेटिरासेटम",
+  "title": "लेवेटिरासेटम के उपयोग, साइड इफेक्ट और सावधानियां",
+  "description": "लेवेटिरासेटम मिर्गी के दौरे रोकने की आम दवा है। इससे चिड़चिड़ापन या मूड बदलाव हो सकता है और गुर्दे के अनुसार खुराक तय होती है।",
+  "uses": [
+   "focal seizures",
+   "juvenile myoclonic epilepsy में myoclonic दौरे",
+   "generalised tonic-clonic दौरे",
+   "मुंह से न ले पाने पर injection"
+  ],
+  "howItWorks": "यह नसों के SV2A protein से जुड़कर असामान्य संकेत घटाती है।",
+  "sideEffects": [
+   "नींद",
+   "कमजोरी",
+   "चिड़चिड़ापन",
+   "गंभीर: आत्महत्या के विचार, तेज एलर्जी"
+  ],
+  "precautions": [
+   "अचानक बंद न करें",
+   "गुर्दा रोग बताएं",
+   "बच्चों के व्यवहार पर ध्यान दें",
+   "गर्भावस्था: खुद बंद न करें; neurologist इलाज तय करें, गर्भ में दवा का स्तर घट सकता है",
+   "स्तनपान: दवा दूध में जाती है; डॉक्टर की सलाह पर ही कराएं और बच्चे की सुस्ती पर नजर रखें"
+  ],
+  "faq": [
+   {
+    "q": "क्या इससे गुस्सा आता है?",
+    "a": "कुछ लोगों में हां।"
+   },
+   {
+    "q": "liver पर असर?",
+    "a": "गुर्दे की भूमिका ज्यादा है।"
+   },
+   {
+    "q": "दौरे बंद हों तो दवा छोड़ें?",
+    "a": "केवल डॉक्टर तय करें।"
+   },
+   {
+    "q": "क्या गर्भावस्था में ले सकते हैं?",
+    "a": "neurologist की निगरानी में।"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "title": "DailyMed: Levetiracetam tablets prescribing information",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=01aef7f7-6092-4e39-8451-dc02d8db9254"
+  },
+  {
+   "title": "MedlinePlus: Levetiracetam",
+   "url": "https://medlineplus.gov/druginfo/meds/a699059.html"
+  }
+ ]
+}

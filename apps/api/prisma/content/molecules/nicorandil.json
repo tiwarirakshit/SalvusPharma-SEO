@@ -1,0 +1,123 @@
+{
+  "slug": "nicorandil",
+  "name": "Nicorandil",
+  "therapeuticClass": "Potassium channel opener with nitrate action",
+  "category": "cardiovascular-hypertension",
+  "aliases": [
+    "Nicorandil tablets",
+    "निकोरैंडिल"
+  ],
+  "metaTitle": "Nicorandil: Angina Uses and Ulcer Warning",
+  "metaDescription": "Nicorandil relaxes blood vessels to prevent angina. Read the ulcer warning, contraindications, interactions and tablet forms.",
+  "description": "Nicorandil is a medicine for angina, the chest pain caused by reduced blood flow to the heart. In the United Kingdom it is a second-line option when other medicines are unsuitable or insufficient. It can cause serious ulcers and needs a registered medical practitioner’s prescription.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Nicorandil opens ATP-sensitive potassium channels, widening arteries, and also releases nitric oxide like a nitrate, widening veins. This lowers the work of the heart and improves coronary blood flow.",
+  "uses": [
+    "Prevention and long-term treatment of stable angina, as second-line therapy when beta-blockers or calcium channel blockers are unsuitable or inadequate"
+  ],
+  "sideEffects": {
+    "common": [
+      "Headache, especially at the start",
+      "Flushing",
+      "Dizziness",
+      "Nausea",
+      "Weakness"
+    ],
+    "serious": [
+      "Ulcers of mouth, gut, anus, skin or eye",
+      "Gut perforation or bleeding",
+      "Severe low blood pressure",
+      "High potassium",
+      "Angioedema"
+    ]
+  },
+  "precautions": [
+    "Contraindicated with sildenafil, tadalafil, vardenafil or riociguat",
+    "Avoid in shock, severe low pressure and left ventricular failure with low filling pressure",
+    "Ulcers may not heal until the drug is stopped",
+    "Care with steroids, NSAIDs and aspirin, and in diverticular disease (perforation and bleeding risk)",
+    "Pregnancy: better avoided as a precaution. Breastfeeding: not recommended",
+    "Stopping should be supervised by a cardiologist",
+    "Not a treatment for a sudden angina attack"
+  ],
+  "forms": "Marketed in India as tablets, commonly 5 mg and 10 mg.",
+  "storage": "Store as directed on the pack, usually below 25 to 30 degrees C, dry and away from light, out of the reach of children.",
+  "tradeNote": "Nicorandil is a cardiac segment product used by cardiologists and physicians. It is moisture sensitive, so keep tablets in the original strip until use, supply against prescription and record batch and expiry.",
+  "faq": [
+    {
+      "q": "What is nicorandil used for?",
+      "a": "To prevent and treat stable angina over the long term, often when other medicines are not enough."
+    },
+    {
+      "q": "Why can nicorandil cause ulcers?",
+      "a": "Ulcers of the mouth, gut, skin and eyes have been reported, sometimes years after starting. The usual remedy is stopping the drug under medical supervision."
+    },
+    {
+      "q": "Can I take it with sildenafil?",
+      "a": "No. The combination can cause a dangerous fall in blood pressure. Tell the doctor about any erectile dysfunction medicine."
+    },
+    {
+      "q": "Does it relieve sudden chest pain?",
+      "a": "It is for prevention. Sudden or unrelieved chest pain is an emergency."
+    },
+    {
+      "q": "Why do headaches occur at first?",
+      "a": "It widens blood vessels. Headaches often lessen as treatment continues."
+    }
+  ],
+  "hi": {
+    "name": "निकोरैंडिल",
+    "title": "निकोरैंडिल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "निकोरैंडिल एंजाइना (दिल से जुड़े सीने के दर्द) की रोकथाम की दवा है। इससे गंभीर अल्सर हो सकते हैं; डॉक्टर की निगरानी में लें।",
+    "uses": [
+      "स्थिर एंजाइना की रोकथाम, जब पहली पसंद की दवाएं काफी या उपयुक्त न हों"
+    ],
+    "howItWorks": "यह रक्त वाहिकाओं को फैलाकर दिल का बोझ घटाती है।",
+    "sideEffects": [
+      "सिरदर्द, चेहरे पर गर्मी",
+      "चक्कर, मितली",
+      "मुंह या आंत के अल्सर (गंभीर)",
+      "BP बहुत गिरना"
+    ],
+    "precautions": [
+      "sildenafil जैसी दवा के साथ बिल्कुल न लें",
+      "घाव या अल्सर हो तो डॉक्टर को बताएं",
+      "अचानक चर्चा के बिना बंद न करें",
+      "तेज सीने के दर्द में अस्पताल जाएं",
+      "गर्भावस्था में सावधानी के तौर पर न लेना बेहतर है",
+      "स्तनपान के दौरान लेने की सलाह नहीं है"
+    ],
+    "faq": [
+      {
+        "q": "निकोरैंडिल किस काम आती है?",
+        "a": "एंजाइना की रोकथाम में।"
+      },
+      {
+        "q": "मुंह में बार-बार छाले हों तो?",
+        "a": "डॉक्टर को बताएं, दवा से हो सकते हैं।"
+      },
+      {
+        "q": "क्या sildenafil साथ लें?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "क्या अचानक दर्द में काम करती है?",
+        "a": "नहीं, आपात इलाज लें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "MHRA Drug Safety Update: Nicorandil now second-line treatment for angina",
+      "url": "https://www.gov.uk/drug-safety-update/nicorandil-ikorel-now-second-line-treatment-for-angina-risk-of-ulcer-complications"
+    },
+    {
+      "title": "emc: Nicorandil tablets SmPC",
+      "url": "https://www.medicines.org.uk/emc/product/653/smpc"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

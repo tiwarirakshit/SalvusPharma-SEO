@@ -1,0 +1,128 @@
+{
+  "slug": "sulfasalazine",
+  "name": "Sulfasalazine",
+  "therapeuticClass": "Aminosalicylate and DMARD",
+  "category": "immunology-rheumatology",
+  "aliases": [
+    "Salazosulfapyridine",
+    "Salicylazosulfapyridine"
+  ],
+  "metaTitle": "Sulfasalazine: Uses, Side Effects, Tests",
+  "metaDescription": "Sulfasalazine treats ulcerative colitis and rheumatoid arthritis. Sulfa allergy, blood and liver monitoring, fertility and folate notes.",
+  "description": "Sulfasalazine is a combination of a salicylate and a sulfa compound used for ulcerative colitis, rheumatoid arthritis and polyarticular juvenile arthritis. It calms inflammation and works slowly. Regular blood, liver and kidney tests are needed, and people with sulfa or salicylate allergy should not take it.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Gut bacteria split sulfasalazine into 5-aminosalicylic acid, which acts on the inflamed bowel, and sulfapyridine, which is absorbed and accounts for much of the effect in joints and many side effects. It damps down several inflammatory signals. Benefit appears over weeks rather than hours.",
+  "uses": [
+    "Mild to moderate ulcerative colitis and add-on in severe disease",
+    "Keeping ulcerative colitis in remission",
+    "Rheumatoid arthritis not adequately controlled by anti-inflammatory drugs",
+    "Polyarticular juvenile rheumatoid arthritis"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea and poor appetite",
+      "Headache",
+      "Stomach upset",
+      "Reversible low sperm count",
+      "Orange-yellow urine or skin"
+    ],
+    "serious": [
+      "Agranulocytosis and other blood disorders",
+      "Severe skin reactions",
+      "Liver or kidney injury",
+      "Hypersensitivity pneumonitis",
+      "Serious infections"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in intestinal or urinary obstruction, porphyria and sulfonamide or salicylate allergy",
+    "Monitor blood counts, liver and kidney tests, especially in the first months",
+    "Folate absorption falls, so supplements may be advised",
+    "G6PD deficiency raises haemolysis risk",
+    "Drink enough fluid",
+    "Report sore throat, fever, pallor or jaundice immediately",
+    "Pregnancy: use only if clearly needed, with folate as advised. Breastfeeding: it passes into milk, so ask first and report bloody stools or diarrhoea in the baby"
+  ],
+  "forms": "Commonly marketed in India as 500 mg and 1 g tablets, including delayed release forms.",
+  "storage": "Store as directed on the pack, usually below 30°C, protected from moisture and light, and out of the reach of children.",
+  "tradeNote": "A chronic rheumatology and gastroenterology product with long refills. It is listed in Schedule H as salicyl-azo-sulphapyridine, so keep sale records and stock delayed release separately from plain tablets.",
+  "faq": [
+    {
+      "q": "What is sulfasalazine used for?",
+      "a": "Ulcerative colitis and some forms of inflammatory arthritis, under specialist or physician supervision."
+    },
+    {
+      "q": "How long before it helps arthritis?",
+      "a": "It is slow acting and often takes several weeks to a few months."
+    },
+    {
+      "q": "Why is my urine orange?",
+      "a": "The drug colours urine and sometimes skin. It can also stain some contact lenses."
+    },
+    {
+      "q": "Does it affect male fertility?",
+      "a": "It can lower sperm count, which usually recovers after stopping. Tell your doctor if you plan a family."
+    },
+    {
+      "q": "Which tests are needed?",
+      "a": "Blood counts, liver enzymes and kidney function at set intervals."
+    }
+  ],
+  "hi": {
+    "name": "सल्फासालाज़ीन",
+    "title": "सल्फासालाज़ीन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "सल्फासालाज़ीन ulcerative colitis और गठिया (rheumatoid arthritis) में सूजन घटाने वाली दवा है। नियमित खून की जांच ज़रूरी है।",
+    "uses": [
+      "ulcerative colitis",
+      "rheumatoid arthritis",
+      "बच्चों का कुछ प्रकार का गठिया"
+    ],
+    "howItWorks": "आंत में टूटकर यह सूजन के संकेत दबाती है।",
+    "sideEffects": [
+      "जी मिचलाना",
+      "सिरदर्द",
+      "पेशाब नारंगी",
+      "गंभीर: खून की कोशिकाएं घटना",
+      "तेज़ त्वचा रिएक्शन"
+    ],
+    "precautions": [
+      "sulfa या aspirin जैसी दवा से एलर्जी, porphyria या आंत/पेशाब की रुकावट हो तो न लें",
+      "खून और लिवर जांच कराएं",
+      "बुखार या गले में खराश पर तुरंत बताएं",
+      "पानी पिएं",
+      "गर्भावस्था: बहुत जरूरी होने पर ही, सलाह के अनुसार folate के साथ। स्तनपान: दवा दूध में जाती है, इसलिए पहले पूछें और बच्चे को दस्त या खूनी मल हो तो बताएं"
+    ],
+    "faq": [
+      {
+        "q": "किस काम की है?",
+        "a": "आंत और जोड़ों की सूजन में।"
+      },
+      {
+        "q": "असर कब?",
+        "a": "कई हफ्ते लग सकते हैं।"
+      },
+      {
+        "q": "पेशाब नारंगी क्यों?",
+        "a": "दवा के रंग से।"
+      },
+      {
+        "q": "प्रजनन पर असर?",
+        "a": "शुक्राणु घट सकते हैं, आम तौर पर बंद करने पर ठीक होते हैं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Sulfasalazine tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3254432e-87a4-4af0-afd1-d9e6f1b0efd4"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Sulfasalazine",
+      "url": "https://medlineplus.gov/druginfo/meds/a682204.html"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules H and H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

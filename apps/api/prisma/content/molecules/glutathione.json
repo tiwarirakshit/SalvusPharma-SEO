@@ -1,0 +1,118 @@
+{
+  "slug": "glutathione",
+  "name": "Glutathione",
+  "therapeuticClass": "Antioxidant",
+  "category": "vitamins-minerals-nutraceuticals",
+  "aliases": [
+    "L-glutathione",
+    "reduced glutathione"
+  ],
+  "metaTitle": "Glutathione: Uses, Evidence and Safety",
+  "metaDescription": "Glutathione is an antioxidant sold as tablets and injections. Skin lightening claims are weakly supported and injections carry risks.",
+  "description": "Glutathione is a small antioxidant made by the body from three amino acids. It is sold as oral supplements and, in some places, as injections. Evidence for skin lightening or general wellness is limited, and injections for skin lightening are not an approved use and carry serious risks. Ask a doctor first.",
+  "schedule": "",
+  "mechanism": "Inside cells glutathione helps neutralise reactive molecules and join harmful substances for removal. Taking it by mouth does not reliably raise tissue levels, since much is broken down during digestion. It can shift pigment production in laboratory studies. Such findings do not prove benefit in people.",
+  "uses": [
+    "Oral antioxidant supplementation, with limited clinical evidence"
+  ],
+  "sideEffects": {
+    "common": [
+      "Bloating",
+      "Loose stools",
+      "Rash",
+      "Headache"
+    ],
+    "serious": [
+      "Anaphylaxis with injections",
+      "Infection or toxin reaction from unsterile or non-pharmaceutical grade drips",
+      "Possible liver, kidney or nerve harm reported by regulators with injectable misuse",
+      "Asthma symptoms with inhaled forms"
+    ]
+  },
+  "precautions": [
+    "Do not take injections for skin lightening",
+    "CDSCO has said injectable products are not cosmetics",
+    "Non-sterile supplement powder must never be injected",
+    "Tell the doctor during chemotherapy, as antioxidants may matter",
+    "Pregnancy and breastfeeding: safety is not established, so do not take it without a doctor's advice",
+    "People with asthma need caution"
+  ],
+  "forms": "Sold in India as oral tablets, effervescent and mouth-dissolving forms, and injection vials.",
+  "storage": "Keep tablets tightly closed away from moisture; vials follow the manufacturer label.",
+  "tradeNote": "Demand is often cosmetic. A distributor should not promote fairness claims, should supply injections only to licensed medical users and should confirm whether each item is licensed as a drug or food product.",
+  "faq": [
+    {
+      "q": "Does glutathione whiten skin?",
+      "a": "Some small studies show modest, temporary changes, but the evidence is weak. No major regulator has approved it for this."
+    },
+    {
+      "q": "Are glutathione drips safe?",
+      "a": "Regulators have reported adverse events. India's CDSCO has stated that injectable products cannot be used as cosmetics."
+    },
+    {
+      "q": "Is oral glutathione absorbed?",
+      "a": "Absorption is limited and variable, because the gut breaks much of it down."
+    },
+    {
+      "q": "Can I take it with other supplements?",
+      "a": "Tell your doctor about everything you take, especially during any medical treatment."
+    },
+    {
+      "q": "Does it detoxify the liver?",
+      "a": "Body glutathione matters for detoxification, but that does not prove a supplement treats liver disease."
+    }
+  ],
+  "hi": {
+    "name": "ग्लूटाथियोन",
+    "title": "ग्लूटाथियोन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "ग्लूटाथियोन शरीर में बनने वाला antioxidant है। गोरा करने के दावे का प्रमाण कमजोर है और इसके लिए injection मंजूर उपयोग नहीं है; इसके गंभीर जोखिम हैं।",
+    "uses": [
+      "मुंह से लिया जाने वाला antioxidant supplement, जिसका प्रमाण सीमित है"
+    ],
+    "howItWorks": "यह कोशिकाओं में हानिकारक अणुओं को निष्क्रिय करने में मदद करता है।",
+    "sideEffects": [
+      "पेट फूलना",
+      "पतला मल",
+      "चकत्ते",
+      "गंभीर: injection से एलर्जी या संक्रमण"
+    ],
+    "precautions": [
+      "गोरेपन के लिए injection न लें",
+      "supplement powder कभी inject न करें",
+      "गर्भावस्था और स्तनपान: सुरक्षा साबित नहीं है, डॉक्टर की सलाह के बिना न लें",
+      "दमा बताएं"
+    ],
+    "faq": [
+      {
+        "q": "क्या इससे रंग साफ होता है?",
+        "a": "पक्का प्रमाण नहीं है।"
+      },
+      {
+        "q": "drip सुरक्षित है?",
+        "a": "cosmetic उपयोग के लिए नहीं।"
+      },
+      {
+        "q": "क्या यह liver का इलाज है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "कौन सलाह दे?",
+        "a": "registered डॉक्टर।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "FDA: supplement-grade glutathione should not be used for injectables",
+      "url": "https://www.fda.gov/drugs/human-drug-compounding/fda-reminds-compounders-not-use-dietary-supplement-grade-glutathione-injectables"
+    },
+    {
+      "title": "Philippines FDA advisory on injectable glutathione",
+      "url": "https://www.fda.gov.ph/?p=2129"
+    },
+    {
+      "title": "Medical Dialogues: CDSCO advisory on injectable cosmetic procedures",
+      "url": "https://medicaldialogues.in/news/industry/pharma/cdsco/beauty-through-syringes-no-longer-cosmetic-glutathione-drips-injectable-aesthetic-procedures-under-cdsco-lens-171408"
+    }
+  ]
+}

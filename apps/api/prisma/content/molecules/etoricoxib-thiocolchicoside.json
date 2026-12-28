@@ -1,0 +1,134 @@
+{
+  "slug": "etoricoxib-thiocolchicoside",
+  "name": "Etoricoxib + Thiocolchicoside",
+  "therapeuticClass": "COX-2 inhibitor with muscle relaxant",
+  "category": "orthopedics",
+  "aliases": [
+    "thiocolchicoside with etoricoxib"
+  ],
+  "metaTitle": "Etoricoxib + Thiocolchicoside: Uses, Risks",
+  "metaDescription": "Etoricoxib with thiocolchicoside is used briefly for painful muscle spasm. Know who must avoid it and why the course is kept short.",
+  "components": [
+    "etoricoxib",
+    "thiocolchicoside"
+  ],
+  "regulatoryNote": "CDSCO's approved list shows etoricoxib 60 mg with thiocolchicoside 4 mg (November 2008) and 8 mg (2009) for acute inflammatory musculoskeletal disorders with painful spasm in adults. The pair was not on the prohibited lists we checked in December 2026. Confirm any other strength with CDSCO.",
+  "description": "Etoricoxib with thiocolchicoside joins a COX-2 selective painkiller and a muscle relaxant. Doctors prescribe it briefly for acute musculoskeletal pain with spasm. It is unsuitable in heart disease, uncontrolled blood pressure, pregnancy, breastfeeding and children. Do not extend or repeat the course without a registered medical practitioner's advice.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "The etoricoxib part reduces inflammatory prostaglandins through COX-2. The thiocolchicoside part calms spinal and muscle reflex activity through GABA-A and glycine receptors. Each has its own restriction: vascular risk for the first and possible chromosome effects for the second. Combining them does not cancel either risk.",
+  "uses": [
+    "Short-term treatment of acute inflammatory musculoskeletal pain with painful muscle spasm in adults, such as acute low back or neck pain"
+  ],
+  "sideEffects": {
+    "common": [
+      "Drowsiness",
+      "Stomach upset",
+      "Ankle swelling",
+      "Headache",
+      "Diarrhoea"
+    ],
+    "serious": [
+      "Rise in blood pressure, heart attack or stroke",
+      "Heart failure",
+      "Stomach bleeding",
+      "Liver injury",
+      "Convulsions",
+      "Anaphylaxis"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in pregnancy, breastfeeding and in women who may conceive without contraception",
+    "Keep within the 7 day limit set in Europe for oral thiocolchicoside",
+    "Not in heart disease, stroke or blood pressure persistently above 140/90 mmHg",
+    "Not below 16 years",
+    "Avoid with seizure disorders",
+    "Do not add another NSAID"
+  ],
+  "forms": "Commonly marketed in India as tablets with etoricoxib 60 mg and thiocolchicoside 4 mg or 8 mg.",
+  "storage": "Room temperature storage in a dry place is usual; follow the carton.",
+  "tradeNote": "A fast moving orthopaedic line in many price lists, but a short-course one. Sell only on prescription and keep sales records; heart and pregnancy warnings should stay visible in product literature.",
+  "faq": [
+    {
+      "q": "When would a doctor choose this over etoricoxib alone?",
+      "a": "When muscle spasm adds to the pain, for example a stiff acute backache. Without spasm the second ingredient adds risk without clear benefit."
+    },
+    {
+      "q": "Who should not take this tablet?",
+      "a": "People with heart disease, stroke, uncontrolled blood pressure, active ulcer, seizures, pregnant or breastfeeding women and children under 16."
+    },
+    {
+      "q": "Can it be taken with my blood pressure medicine?",
+      "a": "Tell the doctor first. Etoricoxib can push blood pressure up and weaken the effect of some medicines, with added kidney strain."
+    },
+    {
+      "q": "Is drowsiness expected?",
+      "a": "Some people feel sleepy. Be careful with driving or machinery until you know your response."
+    },
+    {
+      "q": "What if pain continues after the course?",
+      "a": "Do not restart it on your own. Persistent pain, numbness, weakness or fever with backache needs examination."
+    }
+  ],
+  "hi": {
+    "name": "एटोरिकॉक्सिब + थायोकोलचिकोसाइड",
+    "title": "एटोरिकॉक्सिब + थायोकोलचिकोसाइड के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "दर्द और मांसपेशी की ऐंठन की यह मिश्रित दवा थोड़े दिनों के लिए दी जाती है। दिल के रोग, अनियंत्रित BP और गर्भावस्था में न लें।",
+    "uses": [
+      "वयस्कों में मांसपेशी की ऐंठन और सूजन वाला अचानक दर्द, जैसे कमर या गर्दन दर्द, थोड़े दिनों के लिए"
+    ],
+    "howItWorks": "एक हिस्सा सूजन घटाता है, दूसरा मांसपेशी का तनाव।",
+    "sideEffects": [
+      "नींद",
+      "पेट खराब",
+      "टखनों में सूजन",
+      "गंभीर: सीने में दर्द, दौरा"
+    ],
+    "precautions": [
+      "गर्भावस्था-स्तनपान में न लें",
+      "7 दिन से अधिक नहीं",
+      "दिल के रोग, stroke या अनियंत्रित BP में न लें",
+      "साथ में दूसरी दर्द दवा न लें",
+      "मिर्गी में और 16 साल से कम उम्र में न लें"
+    ],
+    "faq": [
+      {
+        "q": "क्या इसे शुगर या BP के मरीज ले सकते हैं?",
+        "a": "पहले डॉक्टर को पूरी बीमारी बताएं।"
+      },
+      {
+        "q": "क्या बच्चे ले सकते हैं?",
+        "a": "16 साल से कम में नहीं।"
+      },
+      {
+        "q": "दर्द बना रहे तो?",
+        "a": "खुद से दोबारा शुरू न करें।"
+      },
+      {
+        "q": "क्या नींद आती है?",
+        "a": "हो सकता है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "emc: Etoricoxib film-coated tablets, Summary of Product Characteristics",
+      "url": "https://www.medicines.org.uk/emc/product/100657/smpc"
+    },
+    {
+      "title": "EMA: restrictions on thiocolchicoside by mouth or injection",
+      "url": "https://www.ema.europa.eu/de/news/european-medicines-agency-recommends-restricting-use-thiocolchicoside-mouth-or-injection"
+    },
+    {
+      "title": "CDSCO: 156 fixed dose combinations prohibited, August 2024",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/List%20of%20Prohibited%20FDC%20drugs_%20156%20FDCs_%20dated%2002.08.2024.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to June 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalNewDrugs/dciApprovedfdc.pdf"
+    }
+  ]
+}

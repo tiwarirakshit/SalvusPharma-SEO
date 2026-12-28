@@ -2,6 +2,8 @@ import { Injectable } from '@nestjs/common';
 import { PrismaService } from '../core/prisma.service';
 import { CacheService } from '../core/cache.service';
 import { env } from '../core/env';
+import { TOPICS } from '../core/topics';
+import { MANUFACTURING_FORMS } from '../core/manufacturing-forms';
 
 export const SITEMAP_NAMES = ['products', 'molecules', 'locations', 'blogs', 'pages'] as const;
 export type SitemapName = (typeof SITEMAP_NAMES)[number];
@@ -10,6 +12,9 @@ export const STATIC_PAGES = [
   '/',
   '/products',
   '/molecules',
+  '/divisions',
+  '/therapeutics',
+  '/dosage-forms',
   '/pcd-pharma-franchise',
   '/third-party-manufacturing',
   '/blog',
@@ -18,6 +23,10 @@ export const STATIC_PAGES = [
   '/certifications',
   '/contact',
   '/sitemap',
+  '/glossary',
+  '/tools/ptr-pts-calculator',
+  '/hi',
+  ...MANUFACTURING_FORMS.map((s) => `/third-party-manufacturing/${s}`),
 ];
 
 const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -45,29 +54,40 @@ export class SeoService {
   async entries(name: SitemapName): Promise<Entry[]> {
     switch (name) {
       case 'products': {
-        const [divs, prods] = await Promise.all([
+        const [divs, prods, cats, forms] = await Promise.all([
           this.prisma.division.findMany({ select: { slug: true, updatedAt: true } }),
           this.prisma.product.findMany({ where: { published: true }, select: { slug: true, updatedAt: true } }),
+          this.prisma.therapeuticCategory.findMany({ select: { slug: true, updatedAt: true } }),
+          this.prisma.dosageForm.findMany({ select: { slug: true, updatedAt: true } }),
         ]);
         return [
           ...divs.map((d) => ({ path: `/divisions/${d.slug}`, lastmod: d.updatedAt })),
+          ...cats.map((c) => ({ path: `/therapeutics/${c.slug}`, lastmod: c.updatedAt })),
+          ...forms.map((f) => ({ path: `/dosage-forms/${f.slug}`, lastmod: f.updatedAt })),
           ...prods.map((p) => ({ path: `/products/${p.slug}`, lastmod: p.updatedAt })),
         ];
       }
       case 'molecules': {
-        const ms = await this.prisma.molecule.findMany({ select: { slug: true, updatedAt: true } });
-        return ms.map((m) => ({ path: `/molecules/${m.slug}`, lastmod: m.updatedAt }));
+        const ms = await this.prisma.molecule.findMany({ select: { slug: true, updatedAt: true, monograph: true } });
+        return ms.flatMap((m) => [
+          { path: `/molecules/${m.slug}`, lastmod: m.updatedAt },
+          ...((m.monograph as { hi?: unknown } | null)?.hi ? [{ path: `/hi/molecules/${m.slug}`, lastmod: m.updatedAt }] : []),
+        ]);
       }
       case 'locations': {
-        const states = await this.prisma.state.findMany({ include: { districts: true } });
+        const states = await this.prisma.state.findMany({ include: { districts: { include: { cities: true } } } });
         return states.flatMap((s) => [
           { path: `/pcd-pharma-franchise/${s.slug}`, lastmod: s.updatedAt },
-          ...s.districts.map((d) => ({ path: `/pcd-pharma-franchise/${s.slug}/${d.slug}`, lastmod: d.updatedAt })),
+          ...s.districts.flatMap((d) => [
+            { path: `/pcd-pharma-franchise/${s.slug}/${d.slug}`, lastmod: d.updatedAt },
+            ...d.cities.map((c) => ({ path: `/pcd-pharma-franchise/${s.slug}/${d.slug}/${c.slug}`, lastmod: c.updatedAt })),
+          ]),
         ]);
       }
       case 'blogs': {
-        const ps = await this.prisma.post.findMany({ where: { status: 'PUBLISHED' }, select: { slug: true, updatedAt: true } });
-        return ps.map((p) => ({ path: `/blog/${p.slug}`, lastmod: p.updatedAt }));
+        const ps = await this.prisma.post.findMany({ where: { status: 'PUBLISHED' }, select: { slug: true, updatedAt: true, topic: true } });
+        const hubs = TOPICS.filter((t) => ps.some((p) => p.topic === t.slug)).map((t) => ({ path: `/blog/topic/${t.slug}` }));
+        return [...hubs, ...ps.map((p) => ({ path: `/blog/${p.slug}`, lastmod: p.updatedAt }))];
       }
       case 'pages':
         return STATIC_PAGES.map((path) => ({ path }));
@@ -141,11 +161,12 @@ export class SeoService {
   }
 
   private async buildLlms(full: boolean): Promise<string> {
+    const [cats, forms] = await Promise.all([this.prisma.therapeuticCategory.findMany({ orderBy: { sortOrder: 'asc' } }), this.prisma.dosageForm.findMany({ orderBy: { name: 'asc' } })]);
     const [divisions, products, molecules, states, posts] = await Promise.all([
       this.prisma.division.findMany({ orderBy: { sortOrder: 'asc' } }),
       this.prisma.product.findMany({ where: { published: true }, include: { division: true, dosageForm: true }, orderBy: { name: 'asc' } }),
-      this.prisma.molecule.findMany({ orderBy: { name: 'asc' } }),
-      this.prisma.state.findMany({ include: { districts: true }, orderBy: { name: 'asc' } }),
+      this.prisma.molecule.findMany({ orderBy: { name: 'asc' }, include: { therapeuticCategory: true } }),
+      this.prisma.state.findMany({ include: { districts: { orderBy: { name: 'asc' }, include: { cities: { orderBy: { name: 'asc' } } } } }, orderBy: { name: 'asc' } }),
       this.prisma.post.findMany({ where: { status: 'PUBLISHED' }, orderBy: { publishedAt: 'desc' } }),
     ]);
     const L: string[] = [];
@@ -153,18 +174,34 @@ export class SeoService {
     L.push('> Salvus Pharma is an Indian WHO-GMP certified pharmaceutical manufacturer offering PCD pharma franchise, third-party manufacturing and a wide generic medicine catalogue (tablets, capsules, syrups, injections, topicals).', '');
     L.push(`Website: ${env.siteUrl}`, '');
     L.push('## Core pages');
-    for (const [t, p] of [['Products', '/products'], ['Molecules A-Z', '/molecules'], ['PCD Pharma Franchise', '/pcd-pharma-franchise'], ['Third-party manufacturing', '/third-party-manufacturing'], ['Regulatory', '/regulatory'], ['Contact', '/contact']]) {
+    for (const [t, p] of [['Products', '/products'], ['Molecules A-Z', '/molecules'], ['PCD Pharma Franchise', '/pcd-pharma-franchise'], ['Third-party manufacturing', '/third-party-manufacturing'], ['Regulatory', '/regulatory'], ['Pharma glossary', '/glossary'], ['PTR and PTS calculator', '/tools/ptr-pts-calculator'], ['Hindi guides and medicine information', '/hi'], ['Contact', '/contact']]) {
       L.push(`- [${t}](${this.abs(p)})`);
     }
     L.push('', '## Divisions');
     for (const d of divisions) L.push(`- [${d.name}](${this.abs('/divisions/' + d.slug)}): ${d.description}`);
-    L.push('', '## Blog and guides');
-    for (const p of posts) L.push(`- [${p.title}](${this.abs('/blog/' + p.slug)}): ${p.excerpt}`);
+    L.push('', '## Therapeutic categories (usage)');
+    for (const c of cats) L.push(`- [${c.name}](${this.abs('/therapeutics/' + c.slug)})${c.aliases.length ? ` (also: ${c.aliases.join(', ')})` : ''}`);
+    L.push('', '## Dosage forms');
+    for (const f of forms) L.push(`- [${f.name}](${this.abs('/dosage-forms/' + f.slug)})${f.aliases.length ? ` (also: ${f.aliases.join(', ')})` : ''}`);
+    L.push('', '## How the site is linked');
+    L.push('Every product links to its molecule(s), dosage form, division, therapeutic category and every franchise state. Every molecule, division, category and dosage form links to its products and to each other.');
+    L.push(`- State and district hubs: ${this.abs('/pcd-pharma-franchise/{state}[/{district}]')}. State abbreviations and old city names (MP, UP, Vizag, Bangalore) 308-redirect to the canonical state/district URL.`);
+    const line = (p: (typeof posts)[number]) => `- [${p.title}](${this.abs('/blog/' + p.slug)}): ${p.excerpt}`;
+    for (const t of TOPICS) {
+      const inTopic = posts.filter((p) => p.topic === t.slug);
+      if (inTopic.length) L.push('', `## ${t.name}`, `Hub: ${this.abs('/blog/topic/' + t.slug)}`, ...inTopic.map(line));
+    }
+    const other = posts.filter((p) => !TOPICS.some((t) => t.slug === p.topic));
+    if (other.length) L.push('', '## Other guides', ...other.map(line));
+    L.push('', 'Every guide is also available as Markdown: add .md to its URL.');
     if (!full) {
       L.push('', '## Molecules');
       for (const m of molecules) L.push(`- [${m.name}](${this.abs('/molecules/' + m.slug)})`);
       L.push('', '## PCD franchise locations');
-      for (const s of states) L.push(`- [${s.name}](${this.abs('/pcd-pharma-franchise/' + s.slug)}): ${s.districts.length} districts`);
+      for (const s of states) {
+        L.push(`- [${s.name}](${this.abs('/pcd-pharma-franchise/' + s.slug)}) (${[s.abbr, ...s.aliases].filter(Boolean).join(', ')}): ${s.districts.length} districts`);
+        L.push(`  - Districts: ${s.districts.map((d) => `[${d.name}](${this.abs('/pcd-pharma-franchise/' + s.slug + '/' + d.slug)})${d.cities.length ? ` (cities: ${d.cities.map((c) => `[${c.name}](${this.abs('/pcd-pharma-franchise/' + s.slug + '/' + d.slug + '/' + c.slug)})`).join(', ')})` : ''}`).join(', ')}`);
+      }
       L.push('', `Full content: ${this.abs('/llms-full.txt')}`, '');
       return L.join('\n');
     }
@@ -174,7 +211,7 @@ export class SeoService {
     }
     L.push('## Molecules (full)');
     for (const m of molecules) {
-      L.push(`### ${m.name}`, `URL: ${this.abs('/molecules/' + m.slug)}`, `Class: ${m.therapeuticClass}`, m.description, '');
+      L.push(`### ${m.name}`, `URL: ${this.abs('/molecules/' + m.slug)}`, `Class: ${m.therapeuticClass}`, ...(m.therapeuticCategory ? [`Category: ${m.therapeuticCategory.name} (${this.abs('/therapeutics/' + m.therapeuticCategory.slug)})`] : []), ...(m.aliases.length ? [`Also known as: ${m.aliases.join(', ')}`] : []), m.description, '');
     }
     L.push('## Locations (full)');
     for (const s of states) {

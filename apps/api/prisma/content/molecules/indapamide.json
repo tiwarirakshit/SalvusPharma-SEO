@@ -1,0 +1,124 @@
+{
+  "slug": "indapamide",
+  "name": "Indapamide",
+  "therapeuticClass": "Thiazide-like diuretic",
+  "category": "cardiovascular-hypertension",
+  "aliases": [
+    "indapamide SR"
+  ],
+  "metaTitle": "Indapamide: Uses, Side Effects, Forms",
+  "metaDescription": "Indapamide is a thiazide-like water pill for high blood pressure. Uses, low sodium and potassium risk, interactions, forms and precautions.",
+  "description": "Indapamide is a thiazide-like diuretic used to treat high blood pressure, alone or with other medicines. In some labelling it is also used for fluid retention in heart failure. It can lower sodium and potassium, so periodic blood tests matter, especially in older people.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Indapamide reduces sodium reabsorption in the early distal tubule of the kidney, so more salt and water leave in urine. Over weeks it also relaxes blood vessel walls, which accounts for much of its blood pressure lowering at low doses.",
+  "uses": [
+    "Hypertension, alone or with other blood pressure medicines",
+    "Salt and fluid retention in heart failure, where the label includes it"
+  ],
+  "sideEffects": {
+    "common": [
+      "Headache",
+      "Dizziness",
+      "Tiredness or weakness",
+      "Muscle cramps",
+      "Frequent urination"
+    ],
+    "serious": [
+      "Severe low sodium with confusion",
+      "Low potassium causing rhythm problems",
+      "Gout or raised uric acid",
+      "Severe allergic skin reaction",
+      "Sudden eye pain or vision loss"
+    ]
+  },
+  "precautions": [
+    "Contraindicated with no urine output and sulfonamide-derived drug allergy",
+    "Lithium levels can rise to toxic levels",
+    "Low potassium increases digoxin and QT-related risk",
+    "Check electrolytes, kidney function, sugar and uric acid",
+    "Vomiting, diarrhoea and heat increase dehydration risk",
+    "Not a routine medicine for pregnancy swelling; use in pregnancy only if clearly needed",
+    "Do not breastfeed while taking it"
+  ],
+  "forms": "Commonly marketed in India as 1.5 mg sustained-release and 2.5 mg tablets, and in combinations with other antihypertensives.",
+  "storage": "Store blister packs at room temperature, protected from moisture.",
+  "tradeNote": "A chronic-therapy cardiovascular line with monthly refills, prescribed by physicians, cardiologists and nephrologists. Keep the sustained-release and plain strengths clearly separated on shelves and record prescription sales.",
+  "faq": [
+    {
+      "q": "What is indapamide used for?",
+      "a": "Mainly high blood pressure, on its own or with other medicines. Some labels include fluid retention from heart failure."
+    },
+    {
+      "q": "Does indapamide make you urinate more?",
+      "a": "It can, mostly at the start. The diuretic effect at low doses is mild compared with loop diuretics."
+    },
+    {
+      "q": "Which blood tests are needed?",
+      "a": "Sodium, potassium, kidney function and often sugar and uric acid, as your doctor schedules."
+    },
+    {
+      "q": "Can I take it if I have a sulfa allergy?",
+      "a": "Tell your doctor. Labelling lists hypersensitivity to sulfonamide-derived drugs as a contraindication."
+    },
+    {
+      "q": "Why should older people be careful?",
+      "a": "Low sodium is more likely in older adults and can cause confusion or falls. New symptoms need a quick blood check."
+    }
+  ],
+  "hi": {
+    "name": "इंडापामाइड",
+    "title": "इंडापामाइड के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "इंडापामाइड पेशाब बढ़ाने वाली thiazide जैसी दवा है, जो high blood pressure में दी जाती है। इससे sodium और potassium घट सकते हैं, इसलिए जांच जरूरी है।",
+    "uses": [
+      "high blood pressure, अकेले या दूसरी दवाओं के साथ",
+      "heart failure में शरीर की सूजन, जहां label में हो"
+    ],
+    "howItWorks": "यह गुर्दे से नमक और पानी निकालती है और नसों को ढीला करती है।",
+    "sideEffects": [
+      "सिरदर्द",
+      "चक्कर",
+      "ऐंठन",
+      "गंभीर: sodium बहुत घटना, आंख में अचानक दर्द"
+    ],
+    "precautions": [
+      "sulfonamide वाली दवा से एलर्जी हो या पेशाब न बनता हो तो न लें",
+      "lithium लेते हों तो बताएं",
+      "उल्टी-दस्त में डॉक्टर से पूछें",
+      "blood test कराएं",
+      "गर्भावस्था की सूजन की आम दवा नहीं; गर्भावस्था में साफ जरूरत हो तभी",
+      "इसे लेते समय स्तनपान न कराएं"
+    ],
+    "faq": [
+      {
+        "q": "यह किस काम आती है?",
+        "a": "BP घटाने में।"
+      },
+      {
+        "q": "क्या इससे कमजोरी आ सकती है?",
+        "a": "हां, sodium या potassium घटने पर। जांच कराएं।"
+      },
+      {
+        "q": "क्या रात में ले सकते हैं?",
+        "a": "पेशाब की वजह से अक्सर सुबह की सलाह दी जाती है, डॉक्टर के अनुसार लें।"
+      },
+      {
+        "q": "कौन सी जांच चाहिए?",
+        "a": "sodium, potassium, creatinine, शुगर और uric acid।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Indapamide tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0687ed93-4761-4f9c-887d-95309c03f60e"
+    },
+    {
+      "title": "MedlinePlus: Indapamide",
+      "url": "https://medlineplus.gov/druginfo/meds/a684062.html"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

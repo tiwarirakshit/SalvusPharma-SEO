@@ -1,0 +1,132 @@
+{
+  "slug": "duloxetine",
+  "name": "Duloxetine",
+  "therapeuticClass": "SNRI antidepressant and pain modulator",
+  "category": "neurology-neuropathic-pain",
+  "aliases": [
+    "Duloxetine hydrochloride"
+  ],
+  "metaTitle": "Duloxetine: Uses, Side Effects, Forms",
+  "metaDescription": "Duloxetine is an SNRI for depression, anxiety, diabetic nerve pain, fibromyalgia and chronic muscle pain. Warnings, interactions and forms.",
+  "description": "Duloxetine is a serotonin and noradrenaline reuptake inhibitor used for major depression, generalised anxiety, diabetic peripheral nerve pain, fibromyalgia and chronic musculoskeletal pain. It carries a boxed warning on suicidal thoughts in young people. It must be taken only as prescribed by a registered medical practitioner and not stopped suddenly.",
+  "schedule": "",
+  "mechanism": "By blocking reuptake of serotonin and noradrenaline, duloxetine strengthens their activity in the brain and spinal cord. In pain conditions this boosts the body's descending pain-dampening pathways, independent of any effect on mood.",
+  "uses": [
+    "Major depressive disorder",
+    "Generalised anxiety disorder",
+    "Diabetic peripheral neuropathic pain",
+    "Fibromyalgia",
+    "Chronic musculoskeletal pain"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Dry mouth",
+      "Sleepiness",
+      "Constipation",
+      "Reduced appetite",
+      "Sweating",
+      "Fatigue"
+    ],
+    "serious": [
+      "Suicidal thinking",
+      "Liver injury",
+      "Serotonin syndrome",
+      "Severe skin reactions",
+      "Low sodium",
+      "Fainting from blood pressure fall",
+      "Bleeding risk"
+    ]
+  },
+  "precautions": [
+    "Not with MAO inhibitors or within the washout period",
+    "Avoid in chronic liver disease, heavy alcohol use and severe kidney impairment",
+    "Fluvoxamine and ciprofloxacin raise levels greatly",
+    "Can raise blood pressure; monitor it",
+    "Taper on stopping",
+    "Uncontrolled narrow-angle glaucoma is a concern",
+    "Pregnancy: doctor must weigh risks; late-pregnancy use can cause problems in the newborn",
+    "Passes into breast milk; if breastfeeding with advice, watch the baby for sleepiness, poor feeding and poor weight gain"
+  ],
+  "forms": "Marketed in India as delayed-release capsules or tablets, usually 20 mg, 30 mg and 60 mg, and in combinations with methylcobalamin.",
+  "storage": "Store at room temperature; do not open or crush enteric-coated units.",
+  "tradeNote": "Sold across psychiatry, neurology, diabetology and pain practice. Supply on prescription, verify combination products separately, and keep records.",
+  "faq": [
+    {
+      "q": "Why is an antidepressant given for diabetic nerve pain?",
+      "a": "Duloxetine calms pain signalling in the spinal cord, which works whether or not the person is depressed."
+    },
+    {
+      "q": "Can duloxetine harm the liver?",
+      "a": "Yes, rarely seriously. It should be avoided with liver disease or heavy drinking; report jaundice or dark urine."
+    },
+    {
+      "q": "Can I open the capsule?",
+      "a": "No. The coating protects the medicine from stomach acid. Swallow it whole."
+    },
+    {
+      "q": "What happens if I stop abruptly?",
+      "a": "Dizziness, nausea, headache and unusual sensations can occur. Ask for a tapering plan."
+    },
+    {
+      "q": "Which medicines clash with it?",
+      "a": "MAO inhibitors, tramadol, triptans, some antibiotics, fluvoxamine and blood thinners need checking."
+    }
+  ],
+  "hi": {
+    "name": "डुलोक्सेटिन",
+    "title": "डुलोक्सेटिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "डुलोक्सेटिन SNRI दवा है, जो depression, anxiety, diabetes की नस के दर्द, fibromyalgia और पुराने मांसपेशी दर्द में दी जाती है। अचानक बंद न करें; डॉक्टर की निगरानी जरूरी है।",
+    "uses": [
+      "major depression",
+      "generalised anxiety",
+      "diabetes से नस का दर्द",
+      "fibromyalgia",
+      "पुराना मांसपेशी-जोड़ दर्द"
+    ],
+    "howItWorks": "यह serotonin और noradrenaline बढ़ाकर दर्द के संकेत भी दबाती है।",
+    "sideEffects": [
+      "मितली",
+      "मुंह सूखना",
+      "नींद",
+      "कब्ज",
+      "गंभीर: आत्महत्या के विचार, liver को नुकसान"
+    ],
+    "precautions": [
+      "MAO inhibitor के साथ न लें",
+      "liver रोग, गुर्दे की गंभीर बीमारी या ज्यादा शराब में न लें",
+      "BP जांचें",
+      "capsule न खोलें",
+      "गर्भावस्था में डॉक्टर जोखिम तौलें; आखिरी महीनों में लेने से नवजात को दिक्कत हो सकती है",
+      "यह मां के दूध में जाता है; स्तनपान में सलाह लें और शिशु की सुस्ती, कम दूध पीना व वजन देखें"
+    ],
+    "faq": [
+      {
+        "q": "नस के दर्द में क्यों?",
+        "a": "दर्द के संकेत घटाती है।"
+      },
+      {
+        "q": "क्या liver पर असर?",
+        "a": "कभी-कभी गंभीर।"
+      },
+      {
+        "q": "अचानक बंद करें?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "किन दवाओं से टकराव?",
+        "a": "tramadol, triptan, MAO inhibitor आदि।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Duloxetine delayed-release capsules prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=19afed24-39ad-daf1-e063-6394a90ad737"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Duloxetine",
+      "url": "https://medlineplus.gov/druginfo/meds/a604030.html"
+    }
+  ]
+}

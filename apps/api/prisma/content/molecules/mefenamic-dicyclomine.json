@@ -1,0 +1,133 @@
+{
+  "slug": "mefenamic-dicyclomine",
+  "name": "Mefenamic Acid + Dicyclomine",
+  "therapeuticClass": "NSAID and antispasmodic combination",
+  "category": "analgesics-nsaids",
+  "aliases": [
+    "Dicyclomine and mefenamic acid",
+    "मेफेनामिक डाइसाइक्लोमीन"
+  ],
+  "metaTitle": "Mefenamic Acid + Dicyclomine: Uses, Safety",
+  "metaDescription": "Mefenamic acid with dicyclomine for period and cramp pain: how it works, who must avoid it, side effects and the Indian regulatory position.",
+  "regulatoryNote": "The CDSCO prohibition lists checked in December 2026 did not name the plain Mefenamic Acid + Dicyclomine combination, and it was not seen in the DCG(I) approval list up to June 2019 either. Readers must confirm approval and current status with CDSCO or the manufacturer’s licence. Several other dicyclomine combinations are prohibited, including some notified on 2 August 2024.",
+  "description": "Mefenamic acid plus dicyclomine is a fixed dose combination used for cramping pain, mainly period pain and some spasmodic abdominal pain. One part reduces prostaglandin-driven pain and the other relaxes smooth muscle. We could not confirm its approval in the CDSCO list we checked. It should be taken only as prescribed by a registered medical practitioner.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Mefenamic acid lowers prostaglandins, which drive uterine cramps and inflammation. Dicyclomine is an anticholinergic antispasmodic that relaxes smooth muscle in the gut and elsewhere. The doctor may choose the pair when spasm and prostaglandin pain occur together.",
+  "uses": [
+    "Primary dysmenorrhoea (period pain) with cramping",
+    "Spasmodic abdominal pain, after a doctor has assessed the cause"
+  ],
+  "sideEffects": {
+    "common": [
+      "Dry mouth",
+      "Dizziness",
+      "Blurred vision",
+      "Nausea or stomach upset",
+      "Drowsiness"
+    ],
+    "serious": [
+      "Stomach bleeding",
+      "Kidney injury",
+      "Confusion or fast heartbeat",
+      "Urine retention",
+      "Heart attack or stroke risk with NSAIDs"
+    ]
+  },
+  "precautions": [
+    "Dicyclomine is contraindicated in infants under 6 months",
+    "Avoid in glaucoma, bowel obstruction, severe ulcerative colitis and myasthenia gravis",
+    "Avoid in ulcer disease, severe kidney, liver or heart disease",
+    "Not for breastfeeding mothers (dicyclomine labelling)",
+    "Avoid NSAIDs from about 20 weeks of pregnancy unless advised",
+    "Heat illness risk in hot weather with anticholinergics",
+    "Short-term use only"
+  ],
+  "forms": "Marketed in India as tablets, typically with mefenamic acid 250 mg and dicyclomine 10 mg. For any liquid form, check the label for strength and age limits.",
+  "storage": "Store as directed on the pack, usually below 25 to 30 degrees C, dry and away from light, out of the reach of children.",
+  "tradeNote": "This pair is an everyday pain and antispasmodic product for gynaecologists and general physicians. Supply against a prescription, especially for paediatric liquid forms, and keep purchase and sale records.",
+  "faq": [
+    {
+      "q": "What is mefenamic acid and dicyclomine used for?",
+      "a": "Mainly menstrual cramps and other spasm-type abdominal pain, after a doctor has considered the cause. Severe or new abdominal pain needs examination first."
+    },
+    {
+      "q": "Is this combination banned in India?",
+      "a": "The CDSCO prohibition lists checked for this page did not name the two-drug pair. Other dicyclomine combinations are prohibited, so verify the exact composition on the label against the current list."
+    },
+    {
+      "q": "Can it be given to babies for colic?",
+      "a": "No. Dicyclomine is contraindicated in infants under 6 months because serious breathing and nervous system reactions have been reported. Never give it to a baby without a doctor."
+    },
+    {
+      "q": "Why does it cause dry mouth?",
+      "a": "Dicyclomine blocks acetylcholine, which reduces saliva and can also blur vision or slow urine flow."
+    },
+    {
+      "q": "Can I take another painkiller with it?",
+      "a": "Avoid other NSAIDs such as ibuprofen or diclofenac unless your doctor advises, because side effects add up."
+    }
+  ],
+  "hi": {
+    "name": "मेफेनामिक एसिड + डाइसाइक्लोमीन",
+    "title": "मेफेनामिक एसिड + डाइसाइक्लोमीन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह मासिक धर्म की ऐंठन और पेट के मरोड़ में दी जाने वाली संयुक्त दवा है। जांची गई CDSCO सूची में इसकी मंज़ूरी की पुष्टि नहीं हुई। डॉक्टर के पर्चे पर ही लें।",
+    "uses": [
+      "मासिक धर्म का दर्द",
+      "पेट की मरोड़"
+    ],
+    "howItWorks": "एक दवा दर्द पैदा करने वाले रसायन घटाती है, दूसरी ऐंठन ढीली करती है।",
+    "sideEffects": [
+      "मुंह सूखना",
+      "चक्कर",
+      "धुंधला दिखना",
+      "पेट में जलन",
+      "पेट में रक्तस्राव (गंभीर)"
+    ],
+    "precautions": [
+      "6 महीने से छोटे बच्चे को न दें",
+      "ग्लूकोमा, अल्सर या आंत की रुकावट में न लें",
+      "स्तनपान के दौरान न लें",
+      "गर्भावस्था में डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "यह दवा किस काम आती है?",
+        "a": "मासिक धर्म की ऐंठन और पेट के मरोड़ में।"
+      },
+      {
+        "q": "क्या बच्चे के पेट दर्द में दें?",
+        "a": "डॉक्टर के बिना नहीं; 6 महीने से कम में बिल्कुल नहीं।"
+      },
+      {
+        "q": "क्या यह प्रतिबंधित है?",
+        "a": "जांची गई CDSCO प्रतिबंध सूचियों में यह दो-दवा वाला जोड़ नहीं मिला, पर मंज़ूरी सूची में भी नहीं दिखा; ताज़ा स्थिति जांचें।"
+      },
+      {
+        "q": "क्या नींद आ सकती है?",
+        "a": "हां, कुछ लोगों में चक्कर या नींद आ सकती है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Dicyclomine prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a5864c57-d73c-45c6-8985-7a041c84ccad"
+    },
+    {
+      "title": "DailyMed: Mefenamic acid prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d15733a9-d5fd-4d5f-86ce-e7ed8c706c7f"
+    },
+    {
+      "title": "CDSCO: List of drugs prohibited for manufacture and sale",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadAlertsFiles/banneddrugs.pdf"
+    },
+    {
+      "title": "CDSCO: Prohibited FDC drugs, 156 FDCs dated 02.08.2024",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/List%20of%20Prohibited%20FDC%20drugs_%20156%20FDCs_%20dated%2002.08.2024.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

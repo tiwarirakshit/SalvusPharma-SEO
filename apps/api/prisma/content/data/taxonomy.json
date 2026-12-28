@@ -1,0 +1,852 @@
+{
+  "categories": {
+    "analgesics-nsaids": {
+      "description": "Analgesics and NSAIDs are medicines used to relieve pain, fever and inflammation. The category covers paracetamol, NSAIDs such as ibuprofen, diclofenac and aceclofenac, selective COX-2 inhibitors, opioid analgesics such as tramadol, and topical pain relief. General physicians, orthopaedicians and surgeons commonly prescribe them. Check each pack's schedule and storage label.",
+      "metaTitle": "Analgesics and NSAIDs: Range and Trade Guide",
+      "metaDescription": "What analgesics and NSAIDs cover, main sub-classes, common prescribers, and the schedule and storage checks a pharma distributor should make.",
+      "faq": [
+        {
+          "q": "What are NSAIDs?",
+          "a": "NSAIDs are non-steroidal anti-inflammatory drugs. They reduce pain, inflammation and fever. Examples include ibuprofen, diclofenac and naproxen. Use them as prescribed by a registered medical practitioner."
+        },
+        {
+          "q": "Are pain medicines prescription only?",
+          "a": "Many are. Several NSAIDs are Schedule H, and tramadol is in Schedule H1. Some paracetamol products are sold more freely. Check the label of each product."
+        },
+        {
+          "q": "Who prescribes analgesics?",
+          "a": "General physicians, orthopaedicians, surgeons, gynaecologists, dentists and paediatricians prescribe them, each for their own patient group."
+        },
+        {
+          "q": "What should a distributor check?",
+          "a": "Check the schedule symbol, batch and expiry, manufacturer details and label storage condition. Maintain the separate H1 register wherever a retail supply falls under Schedule H1."
+        }
+      ]
+    },
+    "antibacterials-antibiotics": {
+      "description": "Antibacterials, often called antibiotics, treat infections caused by bacteria and do not work against viruses. Main groups include penicillins, cephalosporins, macrolides, fluoroquinolones, tetracyclines, aminoglycosides and carbapenems. Physicians and specialists prescribe them. Distributors should check Schedule H or H1 status, since many newer antibiotics need an H1 register, plus label storage conditions.",
+      "metaTitle": "Antibiotics Range: Classes and Trade Checks",
+      "metaDescription": "Antibacterial classes such as cephalosporins, macrolides and fluoroquinolones, who prescribes them, and Schedule H1 and storage checks for trade.",
+      "faq": [
+        {
+          "q": "Are antibiotics sold without prescription?",
+          "a": "No. Antibacterials are prescription medicines in India and many are listed in Schedule H or H1. Supply them only against a valid prescription."
+        },
+        {
+          "q": "Which antibiotics are in Schedule H1?",
+          "a": "Schedule H1 includes several third and fourth generation cephalosporins, some fluoroquinolones, carbapenems and anti-TB drugs. Confirm the current list from the official notification."
+        },
+        {
+          "q": "Do antibiotics need special storage?",
+          "a": "It depends on the product. Some injections and reconstituted suspensions have specific temperature or time limits. Follow the label and keep records where temperature control is needed."
+        },
+        {
+          "q": "Do antibiotics work for a common cold?",
+          "a": "No. Antibacterials act on bacteria, not viruses. A registered medical practitioner decides whether an antibiotic is needed."
+        }
+      ]
+    },
+    "antifungals": {
+      "description": "Antifungals treat infections caused by fungi and yeasts, such as ringworm, candidiasis and fungal nail infections. The category includes azoles such as fluconazole and itraconazole, allylamines such as terbinafine, and topical creams, powders, lotions and vaginal preparations. Dermatologists, gynaecologists and general physicians prescribe them. Check schedule status, strength and storage instructions on each pack.",
+      "metaTitle": "Antifungals: Azoles, Terbinafine and Topicals",
+      "metaDescription": "What the antifungal category covers, oral and topical sub-classes, who prescribes them, and what distributors should check before stocking.",
+      "faq": [
+        {
+          "q": "What are the main antifungal classes?",
+          "a": "Common classes are azoles, allylamines, polyenes and echinocandins. Retail trade mostly handles azoles and terbinafine in oral and topical forms."
+        },
+        {
+          "q": "Are antifungal creams prescription items?",
+          "a": "Status differs by ingredient and combination. Check the label symbol and warning box. Creams that also contain a steroid are prescription products and need care."
+        },
+        {
+          "q": "Who prescribes antifungals?",
+          "a": "Dermatologists, gynaecologists, general physicians and paediatricians are the common prescribers."
+        },
+        {
+          "q": "What should a distributor verify?",
+          "a": "Verify composition and strength, any steroid or antibacterial in a combination, batch, expiry, label storage and whether a fixed dose combination is permitted."
+        }
+      ]
+    },
+    "anthelmintics": {
+      "description": "Anthelmintics are medicines that treat infections caused by parasitic worms, such as roundworms, hookworms, pinworms and tapeworms. Albendazole, mebendazole, ivermectin and praziquantel are common examples, supplied as tablets or suspensions. General physicians and paediatricians prescribe them, and government deworming programmes also use some. Distributors should check the schedule, pack strength and storage label.",
+      "metaTitle": "Anthelmintics: Deworming Medicine Range",
+      "metaDescription": "Which worm infections anthelmintics treat, common molecules and forms, who prescribes them, and what a distributor should check on each pack.",
+      "faq": [
+        {
+          "q": "What is an anthelmintic?",
+          "a": "It is a medicine that acts against parasitic worms. It is also called a deworming medicine. It should be taken as prescribed by a registered medical practitioner."
+        },
+        {
+          "q": "Which molecules are common?",
+          "a": "Albendazole, mebendazole, ivermectin, praziquantel and pyrantel are widely known examples. Their uses differ, so follow the approved label."
+        },
+        {
+          "q": "In which forms are they supplied?",
+          "a": "Mainly chewable or plain tablets and oral suspensions. Some combinations of two molecules are also marketed."
+        },
+        {
+          "q": "What should a chemist check?",
+          "a": "Check composition, strength, the Rx symbol and warning, expiry, and government supply marks. Stock marked for government programmes must not be sold."
+        }
+      ]
+    },
+    "antihistamines-anti-allergics": {
+      "description": "Antihistamines and anti-allergic medicines relieve allergy symptoms such as sneezing, runny nose, itching and hives. The group includes older sedating antihistamines, newer options such as cetirizine, levocetirizine and fexofenadine, and montelukast combinations. ENT specialists, physicians, dermatologists and paediatricians prescribe them. Check the schedule, drowsiness warnings and storage details on each label.",
+      "metaTitle": "Antihistamines and Anti-Allergic Medicines",
+      "metaDescription": "Sedating and newer antihistamines, montelukast combinations, common prescribers, and the label and schedule checks pharma distributors need.",
+      "faq": [
+        {
+          "q": "What is the difference between older and newer antihistamines?",
+          "a": "Older ones more often cause drowsiness. Newer ones usually cause less, though some people still feel sleepy. The prescriber chooses the medicine."
+        },
+        {
+          "q": "Is montelukast an antihistamine?",
+          "a": "No. It is a leukotriene receptor antagonist. It is often combined with an antihistamine such as levocetirizine for allergic conditions."
+        },
+        {
+          "q": "Who prescribes these medicines?",
+          "a": "General physicians, ENT specialists, chest physicians, dermatologists and paediatricians prescribe them."
+        },
+        {
+          "q": "What should a distributor check?",
+          "a": "Check composition and strength, age warnings on syrups, the Rx symbol where present, label storage and expiry."
+        }
+      ]
+    },
+    "respiratory-cold-cough": {
+      "description": "Respiratory, cold and cough medicines cover cough syrups, expectorants, decongestants, bronchodilators, inhaled corticosteroids and combinations for asthma and COPD. Chest physicians, paediatricians, ENT specialists and general physicians prescribe them. Distributors should check whether a cough syrup contains codeine (Schedule H1), verify the certificate of analysis, and follow label warnings on children and storage.",
+      "metaTitle": "Respiratory, Cold and Cough Medicine Range",
+      "metaDescription": "Cough syrups, bronchodilators and inhaled medicines: sub-classes, prescribers, codeine scheduling and quality checks for pharma distributors.",
+      "faq": [
+        {
+          "q": "Are all cough syrups the same?",
+          "a": "No. Some suppress cough, some loosen mucus, and some open the airways. Choice depends on the cause, decided by a registered medical practitioner."
+        },
+        {
+          "q": "Which cough medicines are tightly controlled?",
+          "a": "Codeine containing preparations are in Schedule H1 and need separate register entries. They also attract narcotics law conditions."
+        },
+        {
+          "q": "What quality check matters for syrups?",
+          "a": "Ask for the batch certificate of analysis, including testing of solvents for diethylene glycol and ethylene glycol contamination."
+        },
+        {
+          "q": "Can cough syrup be given to young children?",
+          "a": "Only when a registered medical practitioner advises it. Follow the age warnings on the label and current government advisories."
+        }
+      ]
+    },
+    "gastroenterology-antacids": {
+      "description": "Gastroenterology medicines treat acidity, ulcers, reflux, nausea, constipation and diarrhoea. They include antacids, proton pump inhibitors such as pantoprazole, H2 blockers, antiemetics, laxatives, antispasmodics, enzymes and probiotics. General physicians and gastroenterologists are frequent prescribers. A distributor should check schedule status, whether an item is a drug or food supplement, and storage needs.",
+      "metaTitle": "Gastro and Antacid Medicines: Trade Guide",
+      "metaDescription": "PPIs, antacids, antiemetics, laxatives and probiotics: what gastroenterology covers, who prescribes, and what distributors should check.",
+      "faq": [
+        {
+          "q": "What is a PPI?",
+          "a": "A proton pump inhibitor reduces acid production in the stomach. Pantoprazole, rabeprazole and omeprazole are examples."
+        },
+        {
+          "q": "Are antacids and PPIs the same?",
+          "a": "No. Antacids neutralise acid already present. PPIs and H2 blockers reduce how much acid is made."
+        },
+        {
+          "q": "Are probiotics medicines?",
+          "a": "Some are licensed as drugs and others are food supplements under food law. Check the licence details on the label."
+        },
+        {
+          "q": "What should a distributor check?",
+          "a": "Check the Rx symbol, moisture protection for enteric coated products, any cold storage need for probiotics, batch and expiry."
+        }
+      ]
+    },
+    "cardiovascular-hypertension": {
+      "description": "Cardiovascular medicines manage high blood pressure, angina, heart failure, high cholesterol and clot risk. The category includes ACE inhibitors, ARBs, calcium channel blockers, beta blockers, diuretics, statins and antiplatelets. Cardiologists and physicians prescribe them, usually for long term use. Distributors should check Schedule H status, DPCO ceiling prices and supply continuity, since patients depend on repeats.",
+      "metaTitle": "Cardiac and Hypertension Medicine Range",
+      "metaDescription": "ARBs, ACE inhibitors, statins, beta blockers and antiplatelets: coverage, prescribers, price control and supply checks for distributors.",
+      "faq": [
+        {
+          "q": "Which drug classes treat high blood pressure?",
+          "a": "Common classes are ACE inhibitors, angiotensin receptor blockers, calcium channel blockers, beta blockers and diuretics. A doctor selects them for each patient."
+        },
+        {
+          "q": "Are heart medicines price controlled?",
+          "a": "Several are scheduled formulations with ceiling prices under DPCO 2013. Check current NPPA notifications for the exact strength and form."
+        },
+        {
+          "q": "Who prescribes them?",
+          "a": "Cardiologists, physicians, nephrologists and general practitioners are the usual prescribers."
+        },
+        {
+          "q": "Why does supply continuity matter?",
+          "a": "These are often long term medicines. A stock gap can push a patient to switch brands, so plan reorder levels and check expiry."
+        }
+      ]
+    },
+    "antidiabetics": {
+      "description": "Antidiabetic medicines help control blood glucose in diabetes. They include metformin, sulfonylureas, DPP-4 inhibitors, SGLT2 inhibitors, alpha glucosidase inhibitors, thiazolidinediones, insulin and GLP-1 based injections. Physicians, diabetologists and endocrinologists prescribe them. Distributors should check Schedule H status, ceiling prices where applicable, and cold chain handling for insulin and other injectables.",
+      "metaTitle": "Antidiabetic Medicines: Oral and Injectable",
+      "metaDescription": "Metformin, DPP-4 and SGLT2 inhibitors, insulin and more: what antidiabetics cover, who prescribes, and cold chain and price checks.",
+      "faq": [
+        {
+          "q": "What are the main antidiabetic groups?",
+          "a": "Oral groups include biguanides, sulfonylureas, DPP-4 inhibitors and SGLT2 inhibitors. Injectables include insulin and GLP-1 based medicines."
+        },
+        {
+          "q": "Does insulin need a cold chain?",
+          "a": "Yes, unopened insulin is generally stored at 2 to 8 degrees Celsius. Do not freeze it. Follow the specific product label."
+        },
+        {
+          "q": "Who prescribes antidiabetics?",
+          "a": "Diabetologists, endocrinologists, physicians and general practitioners prescribe them."
+        },
+        {
+          "q": "What should a distributor verify?",
+          "a": "Verify strength and combination, Rx symbol, cold chain records for injectables, ceiling price for scheduled items, and expiry."
+        }
+      ]
+    },
+    "neurology-neuropathic-pain": {
+      "description": "Neurology and neuropathic pain medicines cover nerve pain, epilepsy, migraine, vertigo and related conditions. Examples include pregabalin, gabapentin, amitriptyline, antiepileptics, betahistine and nerve vitamins such as methylcobalamin. Neurologists, physicians, orthopaedicians and diabetologists prescribe them. Distributors must check scheduling carefully: pregabalin is now in Schedule H1, as are several sedatives.",
+      "metaTitle": "Neurology and Neuropathic Pain Range",
+      "metaDescription": "Nerve pain, epilepsy and vertigo medicines: sub-classes, prescribers, pregabalin Schedule H1 status and record checks for distributors.",
+      "faq": [
+        {
+          "q": "What is neuropathic pain?",
+          "a": "It is pain caused by damage or disease affecting nerves, often felt as burning or tingling. A doctor diagnoses and treats it."
+        },
+        {
+          "q": "Is pregabalin in Schedule H1?",
+          "a": "Yes. It was added to Schedule H1 in 2026. Retail supply needs a prescription and an entry in the H1 register."
+        },
+        {
+          "q": "Who prescribes these medicines?",
+          "a": "Neurologists, physicians, orthopaedicians, diabetologists and pain specialists are common prescribers."
+        },
+        {
+          "q": "What should a distributor check?",
+          "a": "Check the current schedule of every molecule, the label warning box, buyer licence details, and keep batch-wise sales records."
+        }
+      ]
+    },
+    "dermatology": {
+      "description": "Dermatology covers medicines and care products for skin, hair and nails, including topical antifungals, antibacterials, corticosteroids, acne treatments, anti-scabies lotions, emollients and sunscreens. Dermatologists and general physicians prescribe the medicinal items. Distributors should separate drugs from cosmetics by their licence, check Schedule H steroid products, and protect creams and gels from heat.",
+      "metaTitle": "Dermatology Range: Creams, Lotions and Care",
+      "metaDescription": "Topical antifungals, steroids, acne and scabies products: what dermatology covers, who prescribes, and drug versus cosmetic checks.",
+      "faq": [
+        {
+          "q": "What does a dermatology range include?",
+          "a": "It can include creams, ointments, gels, lotions, soaps, shampoos and oral medicines for skin, hair and nail conditions."
+        },
+        {
+          "q": "Are steroid creams prescription only?",
+          "a": "Potent topical corticosteroids and their combinations are prescription products. Check the Rx symbol and warning on the pack."
+        },
+        {
+          "q": "Is a medicated soap a drug or cosmetic?",
+          "a": "It depends on ingredients, claims and licence. Read the manufacturing licence details on the label before classifying it."
+        },
+        {
+          "q": "How should creams be stored?",
+          "a": "Follow the label. In general keep them closed, away from heat and direct sunlight. Excess heat can separate or soften the base."
+        }
+      ]
+    },
+    "gynaecology": {
+      "description": "Gynaecology medicines support women's reproductive and maternal health. The category covers haematinics, calcium and folic acid, hormonal preparations, ovulation and menstrual disorder treatments, antiemetics, vaginal anti-infectives and uterine medicines. Gynaecologists and obstetricians are the main prescribers. Distributors should check Schedule H status, cold storage for some injections, and special legal restrictions on certain products.",
+      "metaTitle": "Gynaecology Medicines: Range and Checks",
+      "metaDescription": "Haematinics, hormones, vaginal anti-infectives and more: the gynaecology category, prescribers, cold storage and legal checks for trade.",
+      "faq": [
+        {
+          "q": "What does the gynaecology category include?",
+          "a": "It includes iron and calcium supplements, hormone medicines, menstrual disorder treatments, vaginal preparations and obstetric medicines."
+        },
+        {
+          "q": "Are there restricted products?",
+          "a": "Yes. Medical termination of pregnancy drugs and some obstetric injections carry special conditions. Confirm the current rules before stocking."
+        },
+        {
+          "q": "Do any need cold storage?",
+          "a": "Some injections and vaginal capsules may. Follow the label and keep temperature records where required."
+        },
+        {
+          "q": "Who prescribes these medicines?",
+          "a": "Gynaecologists, obstetricians and other registered medical practitioners, depending on the product."
+        }
+      ]
+    },
+    "pediatrics": {
+      "description": "Paediatric medicines are formulations made for infants and children, such as syrups, dry syrups, suspensions and oral drops. They cover fever, infections, cough and allergy, digestion and nutrition. Paediatricians and general physicians prescribe them according to age and weight. Distributors should check measuring devices, age warnings, reconstitution instructions, solvent testing for syrups and the schedule.",
+      "metaTitle": "Paediatric Range: Syrups, Drops and More",
+      "metaDescription": "Paediatric syrups, dry syrups and drops: what the range covers, who prescribes, and the quality and label checks distributors should make.",
+      "faq": [
+        {
+          "q": "How is a paediatric formulation different?",
+          "a": "Its strength, form and measuring device suit children. The prescriber decides the quantity based on the child's age and weight."
+        },
+        {
+          "q": "What should be checked in syrups?",
+          "a": "Check the certificate of analysis, including diethylene glycol and ethylene glycol testing, along with expiry and intact seals."
+        },
+        {
+          "q": "What is a dry syrup?",
+          "a": "It is a powder that is mixed with water before use. The label states how long the mixed liquid may be kept."
+        },
+        {
+          "q": "Who prescribes paediatric medicines?",
+          "a": "Paediatricians and general physicians are the main prescribers."
+        }
+      ]
+    },
+    "orthopedics": {
+      "description": "Orthopaedic medicines support the treatment of bone, joint and muscle conditions. The category includes NSAIDs, muscle relaxants, calcium and vitamin D, bisphosphonates, joint supplements, topical pain gels and sprays. Orthopaedicians, physicians and surgeons prescribe them. Distributors should check which items are Schedule H drugs, which are food supplements under FSSAI, and label storage conditions.",
+      "metaTitle": "Orthopaedic Range: Bone, Joint and Muscle",
+      "metaDescription": "Pain relievers, muscle relaxants, calcium and joint products: the orthopaedic category, prescribers, and drug versus supplement checks.",
+      "faq": [
+        {
+          "q": "What products fall under orthopaedics?",
+          "a": "Pain and anti-inflammatory medicines, muscle relaxants, calcium, vitamin D, bone density medicines, joint supplements and topical preparations."
+        },
+        {
+          "q": "Are all calcium products drugs?",
+          "a": "No. Some are licensed drugs and some are food supplements under FSSAI. The licence number on the label tells you which."
+        },
+        {
+          "q": "Who prescribes them?",
+          "a": "Orthopaedicians, physicians, surgeons and rheumatologists are common prescribers."
+        },
+        {
+          "q": "What should a distributor check?",
+          "a": "Check the Rx symbol, the drug or FSSAI licence details, batch and expiry, and moisture protection for effervescent or powder packs."
+        }
+      ]
+    },
+    "vitamins-minerals-nutraceuticals": {
+      "description": "Vitamins, minerals and nutraceuticals help meet nutritional needs or treat diagnosed deficiencies. The category spans multivitamins, B complex, vitamin D, calcium, iron, zinc, protein powders and antioxidant blends. Physicians across specialities recommend them. Distributors should check whether each pack is a licensed drug or an FSSAI regulated food, and verify claims, storage and expiry.",
+      "metaTitle": "Vitamins, Minerals and Nutraceuticals Guide",
+      "metaDescription": "Multivitamins, iron, calcium and nutraceuticals: what the category covers, drug versus FSSAI food status, and distributor checks.",
+      "faq": [
+        {
+          "q": "What is a nutraceutical?",
+          "a": "It is a commonly used term for food based products with nutritional or health ingredients. In India many are regulated as food under FSSAI rules."
+        },
+        {
+          "q": "Do I need an FSSAI licence to sell supplements?",
+          "a": "Selling food products needs FSSAI registration or licence according to business size. A drug licence does not replace it."
+        },
+        {
+          "q": "Can a supplement claim to cure disease?",
+          "a": "No. Food supplements must not claim to treat or cure diseases. Check labels and promotional material."
+        },
+        {
+          "q": "How should they be stored?",
+          "a": "Keep them cool, dry and closed, as the label says. Softgels and powders are sensitive to heat and moisture."
+        }
+      ]
+    },
+    "psychiatry": {
+      "description": "Psychiatry covers medicines for depression, anxiety, bipolar disorder, schizophrenia and related conditions. The main classes are SSRIs, SNRIs, tricyclic antidepressants, antipsychotics and mood stabilisers. They are started, adjusted and stopped only under a doctor's supervision.",
+      "metaTitle": "Psychiatry Medicines: Classes, Molecules and Uses",
+      "metaDescription": "Psychiatry medicines by class: antidepressants, antipsychotics and mood stabilisers, with molecule pages on uses, side effects and precautions.",
+      "faq": [
+        {
+          "q": "What medicines come under psychiatry?",
+          "a": "Antidepressants such as SSRIs, SNRIs and tricyclics, antipsychotics, mood stabilisers and medicines for anxiety. Some antiepileptic medicines, such as divalproex and lamotrigine, are also used in bipolar disorder."
+        },
+        {
+          "q": "Are psychiatry medicines prescription only?",
+          "a": "Most are prescription medicines. The schedule is printed on the label, and a chemist must dispense them only against a valid prescription."
+        },
+        {
+          "q": "Can a psychiatric medicine be stopped suddenly?",
+          "a": "No. Stopping suddenly can cause withdrawal symptoms or a relapse. Any change in dose, or stopping the medicine, should be planned with the prescribing doctor."
+        }
+      ]
+    },
+    "ophthalmology": {
+      "description": "Ophthalmology covers medicines applied to the eye: lubricants for dry eye, anti-infective drops, anti-allergic drops, steroid drops and drops that lower eye pressure in glaucoma. Eye drops are sterile products, so storage and the discard date after opening matter.",
+      "metaTitle": "Eye Care Medicines: Drops, Classes and Uses",
+      "metaDescription": "Eye care medicines by class: lubricant, antibiotic, anti-allergic, steroid and glaucoma eye drops, with uses, precautions and storage information.",
+      "faq": [
+        {
+          "q": "What are the main types of eye drops?",
+          "a": "Lubricants for dry eye, antibiotic drops for bacterial infection, anti-allergic drops, steroid drops for inflammation, and glaucoma drops that lower the pressure inside the eye."
+        },
+        {
+          "q": "How long can eye drops be used after opening?",
+          "a": "Follow the label of the product. Many multi-dose drops are discarded about four weeks after opening, but preservative-free packs and some products have different limits."
+        },
+        {
+          "q": "Can steroid eye drops be used without a doctor?",
+          "a": "No. Steroid drops can raise eye pressure and worsen some infections, so they need a prescription and follow-up."
+        }
+      ]
+    },
+    "urology-nephrology": {
+      "description": "Urology and nephrology covers medicines for enlarged prostate, overactive bladder, urinary infection, erectile dysfunction and the complications of chronic kidney disease. Classes include alpha blockers, 5-alpha reductase inhibitors, antimuscarinics and phosphate binders.",
+      "metaTitle": "Urology and Nephrology Medicines: Classes and Uses",
+      "metaDescription": "Urology and nephrology medicines by class: prostate, overactive bladder, urinary infection and kidney disease, with uses and precautions for each.",
+      "faq": [
+        {
+          "q": "Which medicines are used for an enlarged prostate?",
+          "a": "Alpha blockers such as tamsulosin, silodosin and alfuzosin relax the muscle around the urethra. 5-alpha reductase inhibitors such as dutasteride reduce prostate size over months. A doctor decides which is suitable."
+        },
+        {
+          "q": "Are urology medicines prescription only?",
+          "a": "Most are prescription medicines. The schedule is printed on the label, and a chemist must dispense them only against a valid prescription."
+        },
+        {
+          "q": "What are phosphate binders?",
+          "a": "They are medicines, such as sevelamer carbonate, that bind phosphate from food in the gut. Doctors use them to control high blood phosphate in chronic kidney disease."
+        }
+      ]
+    },
+    "oncology": {
+      "description": "Oncology covers medicines used to treat cancer, including targeted kinase inhibitors, hormonal agents and chemotherapy, together with some supportive-care medicines. They are used under specialist supervision, and many need special handling, storage and disposal.",
+      "metaTitle": "Oncology Medicines: Classes, Molecules and Handling",
+      "metaDescription": "Oncology medicines by class: targeted therapy, hormonal agents and supportive care, with uses, serious side effects and handling information.",
+      "faq": [
+        {
+          "q": "Who can prescribe oncology medicines?",
+          "a": "They are used under the supervision of a doctor experienced in cancer treatment, because the choice depends on tumour type, tests and earlier treatment."
+        },
+        {
+          "q": "What is targeted therapy?",
+          "a": "It is treatment that acts on a specific change in cancer cells. Kinase inhibitors such as afatinib and alectinib are examples, and a test is usually needed first to confirm that the change is present."
+        },
+        {
+          "q": "Do oncology medicines need special handling?",
+          "a": "Many do. Broken or crushed tablets and spilled injections can expose handlers, and some products need cold storage. Follow the product label and the hospital's procedure for cytotoxic medicines."
+        }
+      ]
+    },
+    "immunology-rheumatology": {
+      "description": "Immunology and rheumatology covers medicines that reduce inflammation or immune activity in conditions such as rheumatoid arthritis, lupus, gout and organ transplant. Classes include corticosteroids, disease-modifying drugs, JAK inhibitors and uric-acid lowering medicines.",
+      "metaTitle": "Immunology and Rheumatology Medicines by Class",
+      "metaDescription": "Immunology and rheumatology medicines by class: corticosteroids, DMARDs, JAK inhibitors and gout medicines, with uses and safety monitoring.",
+      "faq": [
+        {
+          "q": "What are DMARDs?",
+          "a": "Disease-modifying antirheumatic drugs, such as methotrexate, leflunomide and hydroxychloroquine, slow the disease process in rheumatoid arthritis. They take weeks to work and need regular monitoring."
+        },
+        {
+          "q": "Why do these medicines need blood tests?",
+          "a": "Many can affect blood counts, the liver or the kidneys, or raise infection risk. The doctor uses regular tests to find problems early."
+        },
+        {
+          "q": "Can steroid tablets be stopped suddenly?",
+          "a": "Not after longer use. The body may have reduced its own steroid production, so the dose is usually lowered step by step under a doctor's supervision."
+        }
+      ]
+    },
+    "antivirals-antimalarials": {
+      "description": "This group covers medicines for viral infections such as herpes, influenza and hepatitis B, and medicines for malaria. Each one acts only on specific organisms, so the diagnosis decides the medicine. They do not treat bacterial infections.",
+      "metaTitle": "Antiviral and Antimalarial Medicines: Classes, Uses",
+      "metaDescription": "Antiviral and antimalarial medicines by class: herpes, influenza, hepatitis B and malaria treatment, with uses, side effects and precautions.",
+      "faq": [
+        {
+          "q": "Do antivirals work against bacteria?",
+          "a": "No. Antivirals act on viruses only, and each one covers specific viruses. Bacterial infections need an antibiotic chosen by a doctor."
+        },
+        {
+          "q": "Can hepatitis B medicines be stopped once the patient feels well?",
+          "a": "No. Stopping medicines such as entecavir or tenofovir without medical advice can cause a severe flare of hepatitis."
+        },
+        {
+          "q": "Is artesunate used alone for malaria?",
+          "a": "Injectable artesunate is used for severe malaria and is followed by a full course of oral combination treatment. Artemisinin medicines should not be used alone as complete treatment."
+        }
+      ]
+    },
+    "endocrinology-hormones": {
+      "description": "Endocrinology covers medicines for hormone-related conditions, such as thyroid disease, high prolactin, calcium and bone disorders and some pituitary conditions. Diabetes medicines are listed separately. Treatment is guided by blood tests.",
+      "metaTitle": "Endocrinology and Hormone Medicines by Class",
+      "metaDescription": "Endocrinology and hormone medicines: thyroid, prolactin and calcium-regulating drugs, with uses, side effects, precautions and monitoring notes.",
+      "faq": [
+        {
+          "q": "Which medicines are used for an overactive thyroid?",
+          "a": "Antithyroid medicines such as carbimazole reduce thyroid hormone production. Doctors monitor thyroid tests and warn patients to report fever or sore throat at once, because white cells can fall."
+        },
+        {
+          "q": "Where are diabetes medicines listed?",
+          "a": "Diabetes medicines have their own category, Antidiabetics, because the range is large."
+        },
+        {
+          "q": "Are hormone medicines prescription only?",
+          "a": "Most are prescription medicines. The schedule is printed on the label, and a chemist must dispense them only against a valid prescription."
+        }
+      ]
+    }
+  },
+  "dosageForms": {
+    "tablet": {
+      "description": "A tablet is a solid oral dose made by compressing medicine with excipients. Types include film coated, enteric coated, sustained release, dispersible, chewable and mouth dissolving tablets. Doctors of all specialities prescribe them. Distributors should check the schedule of the ingredient, strip or blister integrity, packing type such as Alu-Alu, and label storage conditions.",
+      "metaTitle": "Tablet Dosage Form: Types and Trade Checks",
+      "metaDescription": "Tablet types from film coated to dispersible, packaging choices, who prescribes them and what distributors should check before stocking.",
+      "faq": [
+        {
+          "q": "What are the common tablet types?",
+          "a": "Uncoated, film coated, enteric coated, sustained release, dispersible, chewable and mouth dissolving tablets are common."
+        },
+        {
+          "q": "What is the difference between blister and Alu-Alu?",
+          "a": "Alu-Alu uses aluminium on both sides and gives stronger protection from moisture and light than a standard clear blister."
+        },
+        {
+          "q": "Can every tablet be split or crushed?",
+          "a": "No. Modified release and enteric coated tablets should not be crushed unless the label or prescriber allows it."
+        },
+        {
+          "q": "What should a distributor check?",
+          "a": "Check composition, schedule symbol, batch, expiry, damaged cavities and the storage statement."
+        }
+      ]
+    },
+    "capsule": {
+      "description": "A capsule is a solid oral dose in which powder, pellets or granules are enclosed in a shell, usually of gelatin or a plant based material. It is used for antibiotics, proton pump inhibitors, vitamins and others. Physicians and specialists prescribe them. Check the schedule, shell condition, moisture protective packing and storage instructions.",
+      "metaTitle": "Capsule Dosage Form: Uses and Trade Checks",
+      "metaDescription": "What capsules are, hard and modified release types, common therapy areas, and shell, packing and schedule checks for pharma distributors.",
+      "faq": [
+        {
+          "q": "What is the difference between capsule and tablet?",
+          "a": "A tablet is compressed material. A capsule encloses the contents in a shell."
+        },
+        {
+          "q": "What are pellet capsules?",
+          "a": "They contain small coated beads that release the medicine at a set place or rate. Do not crush them unless the label allows."
+        },
+        {
+          "q": "Are vegetarian capsules available?",
+          "a": "Some products use plant based shells such as HPMC. The label or manufacturer can confirm the shell type."
+        },
+        {
+          "q": "What storage problems occur?",
+          "a": "Heat and humidity can make shells soft, sticky or brittle. Keep stock dry and within the labelled temperature."
+        }
+      ]
+    },
+    "syrup": {
+      "description": "A syrup is a liquid oral preparation, usually sweetened, that carries medicine in solution. It is common for cough and cold, fever, vitamins, liver and digestive products, especially for children and older patients. Physicians and paediatricians prescribe them. Distributors should check solvent testing in the certificate of analysis, alcohol content, seals, leakage, schedule and storage.",
+      "metaTitle": "Syrup Dosage Form: Quality and Trade Checks",
+      "metaDescription": "Oral syrups: where they are used, who prescribes them, and the testing, alcohol content, leakage and schedule checks distributors need.",
+      "faq": [
+        {
+          "q": "What should a syrup certificate of analysis show?",
+          "a": "It should show identity, assay, pH and microbial results for the batch, and testing for diethylene glycol and ethylene glycol contamination."
+        },
+        {
+          "q": "Why does alcohol content matter?",
+          "a": "Oral products above 12 percent alcohol in packs over 30 ml have been notified for Schedule H1, with effect about six months after July 2026."
+        },
+        {
+          "q": "Is a syrup the same as a suspension?",
+          "a": "No. In a syrup the medicine is dissolved. In a suspension undissolved particles must be shaken before use."
+        },
+        {
+          "q": "How should syrups be stored?",
+          "a": "Store upright, closed and as labelled. Check for leakage, crystals, colour change or swollen bottles."
+        }
+      ]
+    },
+    "injection": {
+      "description": "Injections are sterile preparations given into a vein, muscle, under the skin or by other routes. They come as ampoules, vials, prefilled syringes and powders for reconstitution. Hospitals, surgeons and physicians are the main users. Distributors need the correct wholesale licence, such as Form 21B for Schedule C drugs, cold chain control and careful handling.",
+      "metaTitle": "Injectable Dosage Form: Licence and Handling",
+      "metaDescription": "Ampoules, vials and prefilled syringes: who uses injections, the Form 21B licence, cold chain handling and checks for pharma distributors.",
+      "faq": [
+        {
+          "q": "Which licence is needed to wholesale injections?",
+          "a": "Injections falling in Schedule C or C(1) need a Form 21B wholesale licence, along with Form 20B for other drugs."
+        },
+        {
+          "q": "Do all injections need refrigeration?",
+          "a": "No. Some need 2 to 8 degrees Celsius and others room temperature. Follow each label."
+        },
+        {
+          "q": "What should be inspected on receipt?",
+          "a": "Check cracks, seals, particles, discoloration, batch, expiry and whether cold chain was maintained in transit."
+        },
+        {
+          "q": "Who can give an injection?",
+          "a": "A registered medical practitioner or trained staff acting as prescribed. Patients should not self inject unless trained and advised."
+        }
+      ]
+    },
+    "cream-ointment": {
+      "description": "Creams and ointments are semi-solid preparations applied to the skin. Creams are water containing emulsions that spread easily, while ointments are greasier and stay longer. They carry antifungals, antibacterials, corticosteroids and emollients. Dermatologists and physicians prescribe them. Distributors should check steroid content, external use marking, tube integrity and protection from heat.",
+      "metaTitle": "Creams and Ointments: Differences and Checks",
+      "metaDescription": "How creams differ from ointments, what they carry, who prescribes them, and steroid, tube and heat checks for pharma distributors.",
+      "faq": [
+        {
+          "q": "How is a cream different from an ointment?",
+          "a": "A cream contains water and feels lighter. An ointment is mostly greasy base and forms a longer lasting layer."
+        },
+        {
+          "q": "Are these prescription products?",
+          "a": "Many are, particularly steroid and antibacterial creams. Check the Rx symbol and warning box."
+        },
+        {
+          "q": "What labelling should be present?",
+          "a": "External medicines carry a For External Use Only marking, with batch, expiry, composition and manufacturer details."
+        },
+        {
+          "q": "How should tubes be stored?",
+          "a": "Keep away from heat and sunlight, as labelled, and avoid crushing cartons under heavy stacks."
+        }
+      ]
+    },
+    "dry-syrup": {
+      "description": "A dry syrup is a powder or granules that are mixed with water just before use to form a liquid. It suits medicines that are unstable in water, especially paediatric antibiotics. Paediatricians and physicians prescribe them. Distributors should check the schedule, fill line and measuring device, moisture protection, and the after mixing use period on the label.",
+      "metaTitle": "Dry Syrup: Reconstitution and Trade Checks",
+      "metaDescription": "Why some medicines come as dry syrup, common paediatric antibiotic use, and the moisture, label and schedule checks distributors need.",
+      "faq": [
+        {
+          "q": "Why is a medicine supplied as dry syrup?",
+          "a": "Some medicines break down in water over time. Keeping them dry gives a longer shelf life."
+        },
+        {
+          "q": "How long does the mixed liquid last?",
+          "a": "It differs by product. Follow the period and storage temperature printed on the label and discard the rest."
+        },
+        {
+          "q": "Are antibiotic dry syrups prescription only?",
+          "a": "Yes. Antibacterials are prescription medicines, and some fall under Schedule H1 with register entries."
+        },
+        {
+          "q": "What should be checked on receipt?",
+          "a": "Check seal, caking or lumps, batch, expiry, and that the measuring cup or water vial is included where stated."
+        }
+      ]
+    },
+    "softgel-capsule": {
+      "description": "A softgel capsule is a sealed one piece soft shell filled with a liquid or semi-solid. It is used for vitamin D, vitamin E, omega 3, calcitriol and some medicines. Physicians across specialities prescribe or recommend them. Distributors should check drug or FSSAI status, sticking or leakage, and protection from heat and humidity.",
+      "metaTitle": "Softgel Capsules: Uses and Storage Checks",
+      "metaDescription": "What softgel capsules are, common vitamin and medicine uses, drug versus food status, and heat and leakage checks for distributors.",
+      "faq": [
+        {
+          "q": "Why use a softgel?",
+          "a": "It can hold oils and poorly water soluble ingredients in liquid form with a sealed shell."
+        },
+        {
+          "q": "Is the shell vegetarian?",
+          "a": "Many softgels use gelatin from animal sources. Some use plant based shells. Check the label and required symbol."
+        },
+        {
+          "q": "Are softgels medicines or supplements?",
+          "a": "Either is possible. The drug licence or FSSAI licence on the label shows the category."
+        },
+        {
+          "q": "What storage problems happen?",
+          "a": "Heat and humidity cause softening, sticking and leakage. Store as labelled and avoid hot transport."
+        }
+      ]
+    },
+    "eye-drops": {
+      "description": "Eye drops are sterile liquid preparations put into the eye. They include antibacterial, anti-allergic, lubricant, anti-inflammatory and glaucoma products. Ophthalmologists and physicians prescribe them. Distributors should check sterility seals, schedule, storage temperature, since some need refrigeration, and the period for which a bottle may be used after opening.",
+      "metaTitle": "Eye Drops: Types, Storage and Trade Checks",
+      "metaDescription": "Ophthalmic drop categories, who prescribes them, sterility and cold storage checks, and after opening limits distributors should know.",
+      "faq": [
+        {
+          "q": "Why must eye drops be sterile?",
+          "a": "The eye is delicate, and contaminated drops can cause serious infection. Never supply a bottle with a broken seal."
+        },
+        {
+          "q": "How long can an opened bottle be used?",
+          "a": "Follow the label or leaflet. Many multi-dose bottles state a limited period after opening."
+        },
+        {
+          "q": "Are antibiotic eye drops prescription items?",
+          "a": "Yes. Ophthalmic antibiotic and steroid preparations are prescription medicines. Check the label symbol."
+        },
+        {
+          "q": "Do eye drops need a fridge?",
+          "a": "Some do. Others are kept at room temperature. Follow the individual product label."
+        }
+      ]
+    },
+    "ear-drops": {
+      "description": "Ear drops are liquid preparations placed in the ear canal for wax softening, infection, pain or inflammation. Ingredients may include antibacterials, antifungals, corticosteroids, local anaesthetics or wax softening agents. ENT specialists and general physicians prescribe them. Distributors should check the schedule, dropper and seal, external use labelling, expiry and storage instructions.",
+      "metaTitle": "Ear Drops: Categories and Trade Checks",
+      "metaDescription": "Wax softening, antibacterial and antifungal ear drops: who prescribes them and what a pharma distributor should check before stocking.",
+      "faq": [
+        {
+          "q": "What are ear drops used for?",
+          "a": "They are used for wax, ear canal infection, pain or inflammation, depending on ingredients and a doctor's assessment."
+        },
+        {
+          "q": "Can ear drops be used in the eye?",
+          "a": "No. Do not use ear drops in the eye. Ear preparations are not necessarily suitable for eyes."
+        },
+        {
+          "q": "Are they prescription medicines?",
+          "a": "Those with antibiotics or steroids are. Check the Rx symbol and warning on the label."
+        },
+        {
+          "q": "What should a chemist check?",
+          "a": "Check composition, intact seal, dropper, batch, expiry and storage statement."
+        }
+      ]
+    },
+    "oral-drops": {
+      "description": "Oral drops are concentrated liquid medicines measured with a calibrated dropper, mainly for infants and young children. Common examples cover vitamin D3, multivitamins, iron, fever and colic products. Paediatricians are the main prescribers. Distributors should check the dropper calibration, strength per millilitre, seal, schedule or FSSAI status, and storage conditions.",
+      "metaTitle": "Oral Drops for Infants: Trade Checklist",
+      "metaDescription": "Concentrated paediatric oral drops: common uses, dropper and strength checks, drug versus supplement status and storage for distributors.",
+      "faq": [
+        {
+          "q": "How are oral drops different from syrup?",
+          "a": "Drops are more concentrated and measured in very small volumes with a calibrated dropper."
+        },
+        {
+          "q": "Why is strength important?",
+          "a": "Different brands may have different amounts per millilitre. The prescriber's instruction must match the product strength."
+        },
+        {
+          "q": "Who prescribes oral drops?",
+          "a": "Paediatricians and general physicians mainly prescribe them."
+        },
+        {
+          "q": "What should be checked?",
+          "a": "Check that the correct dropper is packed, the seal is intact, and the label shows strength, batch and expiry."
+        }
+      ]
+    },
+    "gel": {
+      "description": "A gel is a semi-solid preparation in a clear or translucent thickened base. It may be for skin, mouth, or vaginal use, carrying pain relievers, acne agents, antifungals, antiseptics or anaesthetics. Physicians, orthopaedicians, dermatologists and dentists prescribe them. Distributors should check the route of use, schedule, tube integrity and storage.",
+      "metaTitle": "Gel Dosage Form: Uses and Trade Checks",
+      "metaDescription": "Topical, oral and vaginal gels: common ingredients, who prescribes them, and route, schedule and storage checks for pharma distributors.",
+      "faq": [
+        {
+          "q": "How is a gel different from a cream?",
+          "a": "A gel is usually water based, non greasy and clearer. A cream is an emulsion and looks opaque."
+        },
+        {
+          "q": "Are all gels for skin use?",
+          "a": "No. Some are made for the mouth or vagina. Always check the stated route on the label."
+        },
+        {
+          "q": "Are pain gels prescription items?",
+          "a": "It depends on the ingredients. Check the label for the Rx symbol and warnings."
+        },
+        {
+          "q": "How should gels be stored?",
+          "a": "Keep caps closed to prevent drying and protect from heat, following the label."
+        }
+      ]
+    },
+    "lotion": {
+      "description": "A lotion is a thin liquid preparation for external application, useful over large or hairy areas. It is used for moisturising, itching, scabies, lice, fungal infections and acne. Dermatologists and general physicians prescribe the medicated ones. Distributors should check drug or cosmetic licence status, external use marking, shake well directions, leakage and storage.",
+      "metaTitle": "Lotion Dosage Form: Medicated and Care",
+      "metaDescription": "Medicated and cosmetic lotions: common uses, prescribers, and licence, labelling and leakage checks distributors should make.",
+      "faq": [
+        {
+          "q": "When is a lotion preferred?",
+          "a": "It spreads easily on large or hairy areas. The prescriber decides which form suits the condition."
+        },
+        {
+          "q": "Is every lotion a medicine?",
+          "a": "No. Many moisturising lotions are cosmetics. The manufacturing licence on the label shows the category."
+        },
+        {
+          "q": "What marking should a medicated lotion carry?",
+          "a": "External liquid medicines carry For External Use Only, plus composition, batch and expiry."
+        },
+        {
+          "q": "How should it be stored?",
+          "a": "Keep the cap tight and follow the label temperature. Check for leakage and separation."
+        }
+      ]
+    },
+    "suspension": {
+      "description": "A suspension is a liquid containing fine undissolved medicine particles spread evenly, so it must be shaken before use. It is common for antacids, anthelmintics, fever medicines and paediatric antibiotics. Paediatricians and physicians prescribe them. Distributors should check schedule, caking that does not redisperse, seals, expiry, storage temperature and any after mixing limit.",
+      "metaTitle": "Suspension Dosage Form: Trade Checks",
+      "metaDescription": "Why suspensions need shaking, common therapy uses, who prescribes them and the caking, storage and schedule checks for distributors.",
+      "faq": [
+        {
+          "q": "Why must a suspension be shaken?",
+          "a": "Particles settle on standing. Shaking spreads them so that each measured quantity is uniform."
+        },
+        {
+          "q": "Is a suspension the same as a syrup?",
+          "a": "No. A syrup holds dissolved medicine, while a suspension holds fine particles."
+        },
+        {
+          "q": "Should suspensions be frozen or refrigerated?",
+          "a": "Follow the label. Do not freeze unless the label says so, as freezing can damage the product."
+        },
+        {
+          "q": "What is a sign of a problem?",
+          "a": "Hard caking that will not mix, unusual smell, colour change or leakage. Do not supply such bottles."
+        }
+      ]
+    },
+    "sachet-powder": {
+      "description": "Sachet powders are single dose or measured powders and granules packed to be mixed with water or food. They include oral rehydration salts, probiotics, fibre laxatives, protein and vitamin or mineral supplements. Physicians and paediatricians prescribe or advise them. Distributors should check drug or FSSAI licence status, moisture damage, seals, storage and expiry.",
+      "metaTitle": "Sachet and Powder Products: Trade Checks",
+      "metaDescription": "ORS, probiotics, laxative and supplement sachets: coverage, prescribers, and licence, moisture and seal checks for pharma distributors.",
+      "faq": [
+        {
+          "q": "What products come as sachets?",
+          "a": "ORS, probiotics, fibre, protein powders and vitamin or mineral granules are common examples."
+        },
+        {
+          "q": "Are sachets drugs or food?",
+          "a": "Both exist. ORS and some others may be licensed drugs, while many supplements are FSSAI regulated foods."
+        },
+        {
+          "q": "How should ORS be mixed?",
+          "a": "Follow the pack instructions exactly and use the stated quantity of clean water. Seek medical advice for serious illness."
+        },
+        {
+          "q": "What should a distributor check?",
+          "a": "Check hardness or clumping, pinholes, batch, expiry and dry storage."
+        }
+      ]
+    },
+    "soap-bar": {
+      "description": "A soap bar in pharma trade is a cleansing bar for skin that may carry antifungal, antibacterial, anti-scabies or moisturising ingredients. Dermatologists and physicians often advise them alongside treatment. Distributors should check whether the bar is licensed as a drug or cosmetic, its ingredient list, wrapper condition, expiry, and storage away from moisture and heat.",
+      "metaTitle": "Medicated Soap Bars: Drug or Cosmetic",
+      "metaDescription": "Medicated and care soap bars: common ingredients, who advises them, licence category and storage checks for pharma distributors.",
+      "faq": [
+        {
+          "q": "Is medicated soap a medicine?",
+          "a": "It may be licensed as a drug or as a cosmetic depending on ingredients and claims. Check the label licence details."
+        },
+        {
+          "q": "Who recommends medicated soaps?",
+          "a": "Dermatologists and general physicians commonly advise them as part of skin care or treatment."
+        },
+        {
+          "q": "Does a soap replace prescribed medicine?",
+          "a": "No. It supports cleansing. Infections need assessment and treatment as prescribed by a registered medical practitioner."
+        },
+        {
+          "q": "How should bars be stored?",
+          "a": "Keep cartons dry and away from heat, so wrappers and bars do not soften or crack."
+        }
+      ]
+    },
+    "inhaler-respule": {
+      "description": "Inhalers and respules deliver medicine to the lungs. They include metered dose inhalers, dry powder inhalers with capsules, and respules used in a nebuliser, carrying bronchodilators and corticosteroids for asthma and COPD. Chest physicians, paediatricians and physicians prescribe them. Distributors should check Schedule H status, canister safety, heat protection, device compatibility and expiry.",
+      "metaTitle": "Inhalers and Respules: Types and Checks",
+      "metaDescription": "Metered dose, dry powder and nebuliser products: who prescribes them, plus heat, device and schedule checks for pharma distributors.",
+      "faq": [
+        {
+          "q": "What is a respule?",
+          "a": "It is a small single use vial of liquid medicine used in a nebuliser machine. It is not for injection."
+        },
+        {
+          "q": "What is the difference between MDI and DPI?",
+          "a": "A metered dose inhaler sprays using a propellant. A dry powder inhaler releases powder when the patient breathes in."
+        },
+        {
+          "q": "Why keep inhaler canisters away from heat?",
+          "a": "They are pressurised and may burst if exposed to high heat or punctured."
+        },
+        {
+          "q": "What should be checked before supply?",
+          "a": "Check prescription, strength, matching device, seal, batch and expiry."
+        }
+      ]
+    }
+  }
+}

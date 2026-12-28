@@ -2,6 +2,9 @@ import { PrismaClient } from '@prisma/client';
 import * as bcrypt from 'bcryptjs';
 import { DIVISIONS, DOSAGE_FORMS, MOLECULES, PRODUCTS, STATES } from './seed-data';
 import { POSTS } from './seed-posts';
+import { DISTRICT_ALIASES, EXTRA_DISTRICTS, STATE_META } from './seed-geo';
+import { seedTaxonomy } from './seed-taxonomy';
+import { seedContent } from './seed-content';
 import { buildPostJsonLd } from '../src/core/jsonld.util';
 import { readingMinutes, slugify } from '../src/core/markdown.util';
 import { env } from '../src/core/env';
@@ -130,19 +133,33 @@ async function main() {
     await prisma.product.upsert({ where: { slug }, update: { ...data, molecules }, create: { ...data, molecules: { connect: molecules.set } } });
   }
 
-  // Locations
-  for (const st of STATES) {
+  // Locations (curated STATES + EXTRA_DISTRICTS merge; all states/UTs covered)
+  const parseDistricts = (csv: string) => csv.split(/,\s*(?![^()]*\))/).map((x) => x.trim()).filter(Boolean).map((raw) => {
+    const m = raw.match(/^(.*?)\s*\((.*)\)$/);
+    return { name: m ? m[1].trim() : raw, extraAlias: m ? [m[2].trim()] : [] };
+  });
+  const merged = STATES.map((s) => ({ ...s, districts: s.districts.map((d) => ({ ...d, extraAlias: [] as string[] })) }));
+  for (const [stName, csv] of Object.entries(EXTRA_DISTRICTS)) {
+    let st = merged.find((x) => x.name === stName);
+    if (!st) { st = { name: stName, districts: [] }; merged.push(st); }
+    for (const d of parseDistricts(csv)) {
+      if (!st.districts.some((x) => slugify(x.name) === slugify(d.name))) st.districts.push({ name: d.name, cities: [d.name], extraAlias: d.extraAlias });
+    }
+  }
+  for (const st of merged) {
     const slug = slugify(st.name);
     const intro = stateIntro(st.name, st.districts.map((d) => d.name));
-    const state = await prisma.state.upsert({ where: { slug }, update: { name: st.name, intro }, create: { slug, name: st.name, intro } });
+    const meta = STATE_META[st.name] ?? { abbr: '', aliases: [] };
+    const sdata = { name: st.name, intro, abbr: meta.abbr, aliases: meta.aliases };
+    const state = await prisma.state.upsert({ where: { slug }, update: sdata, create: { slug, ...sdata } });
     for (const [i, d] of st.districts.entries()) {
       const dslug = slugify(d.name);
       const availability = AVAIL[(hash(st.name + d.name) + i) % AVAIL.length];
       const copy = districtCopy(st.name, d.name, d.cities, availability);
       const dist = await prisma.district.upsert({
         where: { stateId_slug: { stateId: state.id, slug: dslug } },
-        update: { name: d.name, intro: copy.intro, faq: copy.faq, availability },
-        create: { stateId: state.id, slug: dslug, name: d.name, intro: copy.intro, faq: copy.faq, availability },
+        update: { name: d.name, intro: copy.intro, faq: copy.faq, availability, aliases: [...(DISTRICT_ALIASES[d.name] ?? []), ...d.extraAlias] },
+        create: { stateId: state.id, slug: dslug, name: d.name, intro: copy.intro, faq: copy.faq, availability, aliases: [...(DISTRICT_ALIASES[d.name] ?? []), ...d.extraAlias] },
       });
       for (const c of d.cities) {
         const cslug = slugify(c);
@@ -150,6 +167,8 @@ async function main() {
       }
     }
   }
+
+  await seedTaxonomy(prisma);
 
   // Posts
   for (const p of POSTS) {
@@ -188,6 +207,9 @@ async function main() {
     };
     await prisma.post.upsert({ where: { slug: p.slug }, update: base, create: base });
   }
+
+  // Editorial guides, molecule monographs and category copy (prisma/content)
+  await seedContent(prisma, true);
 
   // A couple of starter redirects
   for (const r of [{ from: '/pcd-franchise', to: '/pcd-pharma-franchise', status: 301 }, { from: '/contact-us', to: '/contact', status: 301 }]) {

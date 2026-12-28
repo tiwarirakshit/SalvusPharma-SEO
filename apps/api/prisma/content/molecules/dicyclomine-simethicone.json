@@ -1,0 +1,126 @@
+{
+  "slug": "dicyclomine-simethicone",
+  "name": "Dicyclomine + Simethicone",
+  "therapeuticClass": "Antispasmodic and antiflatulent combination",
+  "category": "gastroenterology-antacids",
+  "aliases": [
+    "Dicycloverine + Simeticone",
+    "Dicyclomine + Dimethicone"
+  ],
+  "metaTitle": "Dicyclomine + Simethicone: Uses, Age Limits",
+  "metaDescription": "Dicyclomine with simethicone for gas and cramps. Why it must not be given to babies under 6 months, side effects, and Indian FDC status.",
+  "regulatoryNote": "CDSCO's 2020 list of combinations considered for continued marketing includes dicyclomine 10 mg with simethicone 40 mg oral liquid. Three-drug versions such as dicyclomine + paracetamol + simethicone or dimethylpolysiloxane are prohibited (2019). Dicyclomine is contraindicated in infants under 6 months, so infant drops need particular care. Confirm other strengths and forms.",
+  "description": "Dicyclomine with simethicone combines an antispasmodic with an anti-gas agent for cramping and bloating. It must not be given to infants under 6 months, even though drops for infant colic are widely asked for. Use it only as prescribed by a registered medical practitioner, after other causes of abdominal pain have been considered.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Dicyclomine relaxes gut muscle by blocking acetylcholine. Simethicone lowers the surface tension of gas bubbles so they join and pass out more easily; it stays in the gut and is not absorbed. The first addresses spasm, the second the trapped gas.",
+  "uses": [
+    "Abdominal cramps with gas and bloating, including in functional bowel disorders"
+  ],
+  "sideEffects": {
+    "common": [
+      "Dry mouth",
+      "Flushing",
+      "Drowsiness",
+      "Constipation",
+      "Irritability in children"
+    ],
+    "serious": [
+      "Breathing difficulty, seizures or collapse reported in young infants",
+      "Fever from reduced sweating",
+      "Urine retention",
+      "Confusion",
+      "Severe allergic reaction"
+    ]
+  },
+  "precautions": [
+    "Never give to babies under 6 months",
+    "Avoid in glaucoma, gut obstruction, reflux disease made worse by relaxation, and myasthenia gravis",
+    "Care in prostate enlargement and heart disease",
+    "Keep the child cool, as overheating can occur",
+    "Measure liquid doses only with the supplied dropper or cup",
+    "Pregnancy: use only if clearly needed, on a doctor's advice. Do not use while breastfeeding; the US label contraindicates dicyclomine as it passes into milk"
+  ],
+  "forms": "Available in India as tablets, syrup and oral drops; strengths differ widely between products, so read the label.",
+  "storage": "Store bottles tightly closed at the labelled temperature, and note the discard date after opening.",
+  "tradeNote": "Prescribed by paediatricians and general practitioners for gas and cramp. Liquid products need checking of age warnings on labels and carton, and stock should be rotated because opened or damaged bottles cannot be returned to shelf.",
+  "faq": [
+    {
+      "q": "Can colic drops with dicyclomine be given to a newborn?",
+      "a": "No. Dicyclomine is contraindicated below 6 months because of serious reactions reported in young infants. See a paediatrician for a crying baby."
+    },
+    {
+      "q": "What does simethicone add?",
+      "a": "It breaks up gas bubbles in the gut. It does not relax muscle and has very little effect outside the intestine."
+    },
+    {
+      "q": "Is this combination good for acidity?",
+      "a": "No. It targets cramp and gas, not acid. Heartburn needs a different medicine and assessment."
+    },
+    {
+      "q": "Can it cause constipation?",
+      "a": "Yes, because dicyclomine slows bowel movement. Report severe constipation or a swollen abdomen."
+    },
+    {
+      "q": "Is it the same as a simethicone-only drop?",
+      "a": "No. Plain simethicone has no anticholinergic action. Check the label so the two are not confused."
+    }
+  ],
+  "hi": {
+    "name": "डाइसाइक्लोमीन + सिमेथिकोन",
+    "title": "डाइसाइक्लोमीन + सिमेथिकोन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह ऐंठन घटाने और गैस निकालने वाली दवाओं का संयोजन है। 6 महीने से छोटे बच्चे को कभी न दें, colic की drops के नाम पर भी नहीं। डॉक्टर की सलाह पर ही लें।",
+    "uses": [
+      "गैस और पेट फूलने के साथ ऐंठन, functional bowel की तकलीफ सहित"
+    ],
+    "howItWorks": "डाइसाइक्लोमीन आंत की मांसपेशी ढीली करती है, सिमेथिकोन गैस के बुलबुले तोड़ता है।",
+    "sideEffects": [
+      "मुंह सूखना",
+      "चेहरा लाल होना",
+      "नींद आना",
+      "गंभीर: शिशु में सांस की दिक्कत या दौरे"
+    ],
+    "precautions": [
+      "6 महीने से छोटे को न दें",
+      "glaucoma, myasthenia gravis या आंत की रुकावट में न लें",
+      "गर्मी से बचाएं",
+      "सही dropper से ही नापें",
+      "गर्भावस्था: बहुत जरूरी होने पर ही, डॉक्टर की सलाह से। स्तनपान के दौरान न लें; dicyclomine दूध में जाती है और अमेरिकी लेबल इसे वर्जित बताता है"
+    ],
+    "faq": [
+      {
+        "q": "क्या नवजात को colic drops दें?",
+        "a": "डाइसाइक्लोमीन वाली नहीं।"
+      },
+      {
+        "q": "सिमेथिकोन क्या करता है?",
+        "a": "गैस निकलने में मदद करता है।"
+      },
+      {
+        "q": "क्या यह acidity में काम आती है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "क्या कब्ज हो सकता है?",
+        "a": "हां।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "EMC: Dicycloverine oral solution SmPC",
+      "url": "https://www.medicines.org.uk/emc/product/8946/smpc"
+    },
+    {
+      "title": "DailyMed: Dicyclomine hydrochloride tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=051bfee3-06cf-309a-e063-6394a90a0bb3"
+    },
+    {
+      "title": "CDSCO: Updated list of banned drugs and prohibited combinations",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/Updated%20Banned%20Drugs%20List.pdf"
+    },
+    {
+      "title": "CDSCO: FDCs considered for continued marketing under the 18 month policy decision",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadPublic_NoticesFiles/fdcfinalclist28jan20.pdf"
+    }
+  ]
+}

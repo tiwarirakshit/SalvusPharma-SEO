@@ -1,0 +1,126 @@
+{
+  "slug": "naproxen",
+  "description": "Naproxen is a non-steroidal anti-inflammatory drug (NSAID) used for arthritis, gout attacks, bursitis, tendinitis, period pain and other painful conditions. Like other NSAIDs it can cause stomach bleeding, kidney injury, heart attack and stroke. It should be used only as advised by a registered medical practitioner.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Naproxen blocks the COX-1 and COX-2 enzymes and reduces prostaglandin production. Fewer prostaglandins means less pain, fever and inflammation. Because some prostaglandins protect the stomach lining and help the kidneys, this action also explains its gastric and kidney risks. Its effect lasts longer than that of ibuprofen.",
+  "uses": [
+    "Osteoarthritis, rheumatoid arthritis and ankylosing spondylitis",
+    "Juvenile arthritis",
+    "Acute gout",
+    "Tendinitis and bursitis",
+    "Painful periods and other mild to moderate pain"
+  ],
+  "sideEffects": {
+    "common": [
+      "Heartburn, indigestion or stomach pain",
+      "Nausea",
+      "Constipation or gas",
+      "Headache",
+      "Dizziness or drowsiness",
+      "Ringing in the ears"
+    ],
+    "serious": [
+      "Stomach or intestinal bleeding, ulcer or perforation",
+      "Heart attack or stroke",
+      "Kidney injury",
+      "Severe allergic or skin reaction",
+      "Liver injury",
+      "Fluid retention and worsening heart failure"
+    ]
+  },
+  "precautions": [
+    "NSAID boxed warning: increased risk of heart attack, stroke and serious gastrointestinal bleeding",
+    "Contraindicated around heart bypass (CABG) surgery and after aspirin or NSAID induced asthma, hives or allergy",
+    "Caution in ulcer history, kidney, liver or heart disease, hypertension and older age",
+    "Bleeding risk rises with anticoagulants, aspirin, steroids, SSRIs and alcohol; do not combine with other NSAIDs",
+    "Pregnancy: avoid from around 20 weeks unless specifically advised, avoid at about 30 weeks and later, and ask a doctor before use at any stage",
+    "May temporarily affect fertility in women",
+    "Breastfeeding: small amounts pass into breast milk; use only on a doctor's advice"
+  ],
+  "forms": "Commonly marketed in India as 250 mg and 500 mg tablets, and in combinations such as naproxen with domperidone.",
+  "storage": "Store as directed on the pack, usually at room temperature, away from moisture, heat and direct light, and out of the reach of children.",
+  "tradeNote": "Naproxen is part of the pain and anti-inflammatory segment, including migraine combinations. Usual prescribers include orthopaedicians, rheumatologists, physicians and gynaecologists. It is a Schedule H medicine, so supply only against a valid prescription and keep the purchase and sale records that your drug licence requires.",
+  "faq": [
+    {
+      "q": "What is naproxen used for?",
+      "a": "Naproxen is used for arthritis, gout attacks, tendinitis, bursitis, period pain and other mild to moderate pain. Your doctor decides whether an NSAID is safe for your stomach, kidneys and heart."
+    },
+    {
+      "q": "Is naproxen stronger than ibuprofen?",
+      "a": "They are both NSAIDs with similar effects. Naproxen lasts longer, so it is usually taken less often. Which one suits you depends on your health and other medicines, not on strength alone."
+    },
+    {
+      "q": "Can naproxen cause stomach bleeding?",
+      "a": "Yes, sometimes without any warning. Risk is higher with age, past ulcer, long use, alcohol, steroids or blood thinners. Black stools or vomiting blood need emergency care."
+    },
+    {
+      "q": "Can I take naproxen with blood pressure medicine?",
+      "a": "Ask your doctor first. NSAIDs can raise blood pressure, reduce the effect of some blood pressure medicines and harm the kidneys when combined with them."
+    },
+    {
+      "q": "Can naproxen be taken during periods?",
+      "a": "It is used for painful periods. Still get medical advice, especially if pain is severe, new or with heavy bleeding, or if you could be pregnant."
+    }
+  ],
+  "hi": {
+    "name": "नेप्रोक्सन",
+    "title": "नेप्रोक्सन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "नेप्रोक्सन एक NSAID दर्द और सूजन की दवा है, जो गठिया, gout और पीरियड दर्द जैसी स्थितियों में दी जाती है। इसे डॉक्टर की सलाह पर ही लें।",
+    "uses": [
+      "गठिया और ankylosing spondylitis",
+      "बच्चों का juvenile arthritis",
+      "gout का अटैक",
+      "tendinitis और bursitis",
+      "पीरियड का दर्द और हल्का से मध्यम दर्द"
+    ],
+    "howItWorks": "यह prostaglandins का बनना घटाती है, जिससे दर्द और सूजन कम होती है।",
+    "sideEffects": [
+      "पेट में जलन",
+      "मतली",
+      "कब्ज",
+      "चक्कर",
+      "गंभीर: काला मल, सीने में दर्द, पेशाब कम होना"
+    ],
+    "precautions": [
+      "NSAID बॉक्स्ड चेतावनी: हार्ट अटैक, स्ट्रोक और पेट-आंत की गंभीर ब्लीडिंग का खतरा",
+      "बाईपास सर्जरी (CABG) के आसपास और aspirin या NSAID से अस्थमा, पित्ती या एलर्जी हुई हो तो न लें",
+      "अल्सर का इतिहास, किडनी, लिवर या दिल की बीमारी, हाई BP और बुढ़ापे में सावधानी रखें",
+      "खून पतला करने वाली दवा, aspirin, स्टेरॉयड, SSRI और शराब से ब्लीडिंग का खतरा बढ़ता है; दूसरी NSAID साथ न लें",
+      "गर्भावस्था: लगभग 20 हफ्ते से खास सलाह बिना न लें, लगभग 30 हफ्ते और उसके बाद न लें, और किसी भी चरण में लेने से पहले डॉक्टर से पूछें",
+      "महिलाओं में प्रजनन क्षमता पर अस्थायी असर हो सकता है",
+      "स्तनपान: थोड़ी मात्रा दूध में जाती है; डॉक्टर की सलाह पर ही लें"
+    ],
+    "faq": [
+      {
+        "q": "नेप्रोक्सन किस काम आती है?",
+        "a": "गठिया, gout और दर्द में। डॉक्टर की सलाह पर ही लें।"
+      },
+      {
+        "q": "क्या नेप्रोक्सन से पेट में खून आ सकता है?",
+        "a": "हां। काला मल या खून की उल्टी हो तो तुरंत अस्पताल जाएं।"
+      },
+      {
+        "q": "क्या BP की दवा के साथ ले सकते हैं?",
+        "a": "पहले डॉक्टर से पूछें, BP बढ़ सकता है और किडनी पर असर हो सकता है।"
+      },
+      {
+        "q": "क्या पीरियड दर्द में ले सकते हैं?",
+        "a": "डॉक्टर की सलाह से। गर्भ की संभावना हो तो पहले बताएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Naproxen tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=000155a8-709c-44e5-a75f-cd890f3a7caf"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Naproxen",
+      "url": "https://medlineplus.gov/druginfo/meds/a681029.html"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "slug": "doxofylline",
+  "name": "Doxofylline",
+  "therapeuticClass": "Methylxanthine bronchodilator",
+  "category": "respiratory-cold-cough",
+  "aliases": [
+    "Doxophylline"
+  ],
+  "metaTitle": "Doxofylline: Uses, Side Effects, Forms",
+  "metaDescription": "Doxofylline is a methylxanthine bronchodilator used in asthma and COPD. It is not FDA approved. Side effects, cautions and forms.",
+  "regulatoryNote": "Doxofylline is not approved by the US FDA. It is approved and marketed in India and several other countries; confirm the approval of each strength with CDSCO.",
+  "description": "Doxofylline is a methylxanthine bronchodilator used to relax narrowed airways in asthma and chronic obstructive pulmonary disease (COPD). It is related to theophylline and is marketed in India, though not approved by the US FDA. It is not a rescue inhaler and should be used only as prescribed by a registered medical practitioner.",
+  "schedule": "",
+  "mechanism": "It relaxes airway smooth muscle, mainly by inhibiting phosphodiesterase enzymes, and has some anti-inflammatory effect. Compared with theophylline it binds adenosine receptors much less, which may mean fewer stimulant and heart effects.",
+  "uses": [
+    "Bronchial asthma, as add-on maintenance therapy",
+    "Chronic obstructive pulmonary disease (COPD) and other lung disease with airway spasm"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Vomiting",
+      "Stomach pain",
+      "Headache",
+      "Insomnia",
+      "Irritability",
+      "Palpitations"
+    ],
+    "serious": [
+      "Abnormal heart rhythm",
+      "Seizures with excess dose",
+      "Marked low blood pressure",
+      "Severe allergic reaction"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in acute heart attack and low blood pressure according to regional labelling",
+    "Care in heart disease, high blood pressure, hyperthyroidism, peptic ulcer and liver disease",
+    "Do not combine with theophylline or other xanthines",
+    "Large amounts of tea or coffee add to stimulant effects",
+    "Some antibiotics and other drugs may change levels",
+    "Not for sudden breathlessness",
+    "Pregnancy: only if a doctor finds it clearly needed; human experience is limited",
+    "Breastfeeding: contraindicated according to regional labelling"
+  ],
+  "forms": "Marketed in India as tablets of 400 mg, sustained-release forms, syrup and injection, and combined with montelukast or other agents.",
+  "storage": "Store at room temperature away from moisture and light.",
+  "tradeNote": "Common in the respiratory segment with chest physicians and general practitioners as prescribers, with seasonal peaks. Check combination compositions against CDSCO lists, supply on prescription and rotate syrup stock.",
+  "faq": [
+    {
+      "q": "Is doxofylline safer than theophylline?",
+      "a": "It may cause fewer stimulant effects, but it is still a xanthine with heart and gut side effects. A doctor decides which is suitable."
+    },
+    {
+      "q": "Can it stop an asthma attack?",
+      "a": "No. Use the prescribed reliever inhaler and seek emergency care if breathing does not improve."
+    },
+    {
+      "q": "Does doxofylline need blood level monitoring?",
+      "a": "Routine monitoring is less commonly required than with theophylline, but the doctor may check if side effects appear."
+    },
+    {
+      "q": "Can it be taken with coffee?",
+      "a": "Heavy caffeine intake can add to palpitations and sleeplessness, so keep it moderate."
+    },
+    {
+      "q": "Is it approved in the US?",
+      "a": "No. It is used in India and some other countries but has no US FDA approval."
+    }
+  ],
+  "hi": {
+    "name": "डॉक्सोफाइलिन",
+    "title": "डॉक्सोफाइलिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "डॉक्सोफाइलिन सांस की नली खोलने वाली methylxanthine दवा है, जो asthma और COPD में दी जाती है। यह अचानक दौरे की दवा नहीं है। डॉक्टर की सलाह पर ही लें।",
+    "uses": [
+      "asthma में अतिरिक्त नियमित इलाज",
+      "COPD और सांस नली के spasm वाली अन्य फेफड़े की बीमारी"
+    ],
+    "howItWorks": "यह सांस की नली की मांसपेशी ढीली करती है।",
+    "sideEffects": [
+      "मितली",
+      "पेट दर्द",
+      "सिरदर्द",
+      "नींद न आना",
+      "गंभीर: धड़कन अनियमित होना"
+    ],
+    "precautions": [
+      "heart attack या low BP में न लें",
+      "theophylline के साथ न लें",
+      "अचानक सांस फूलने पर inhaler और अस्पताल",
+      "गर्भावस्था: डॉक्टर को साफ़ ज़रूरत लगे तभी; इंसानों पर अनुभव सीमित है",
+      "स्तनपान: इस दौरान न लें"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह theophylline से सुरक्षित है?",
+        "a": "कुछ असर कम हो सकते हैं, पर सावधानी जरूरी है।"
+      },
+      {
+        "q": "क्या दौरा रोकती है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "क्या coffee ले सकते हैं?",
+        "a": "सीमित।"
+      },
+      {
+        "q": "क्या US में approved है?",
+        "a": "नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Square Pharmaceuticals: Doxofylline product information",
+      "url": "https://squarepharma.com.bd/downloads/1610953408_pdoc_Flindof%20DS.pdf"
+    },
+    {
+      "title": "Medex: Doxofylline prescribing information",
+      "url": "https://medex.com.bd/attachments/S8JdUwRFD6gWa5fRXmq7cE3gcLzhvH/doxophylline-prescribing-information"
+    },
+    {
+      "title": "CDSCO: List of 156 prohibited FDCs dated 02.08.2024",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/List%20of%20Prohibited%20FDC%20drugs_%20156%20FDCs_%20dated%2002.08.2024.pdf"
+    }
+  ]
+}

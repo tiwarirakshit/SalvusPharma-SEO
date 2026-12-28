@@ -1,0 +1,121 @@
+{
+  "slug": "apixaban",
+  "name": "Apixaban",
+  "therapeuticClass": "Direct factor Xa inhibitor (anticoagulant)",
+  "category": "cardiovascular-hypertension",
+  "aliases": [],
+  "metaTitle": "Apixaban: Uses, Bleeding Risk and Cautions",
+  "metaDescription": "Apixaban is an oral blood thinner for stroke prevention in atrial fibrillation and for clots. Read boxed warnings, cautions and forms.",
+  "description": "Apixaban is an oral anticoagulant that blocks clotting factor Xa. It lowers stroke risk in non-valvular atrial fibrillation and is used to prevent and treat deep vein thrombosis and pulmonary embolism. The main danger is bleeding, and stopping it without a plan raises the risk of clots.",
+  "schedule": "",
+  "mechanism": "Factor Xa sits at the point where the two clotting pathways join and converts prothrombin into thrombin. Apixaban binds factor Xa directly and reversibly, so less thrombin and fibrin are formed. Unlike warfarin, it does not need routine INR testing, but kidney function, age and weight affect the dose a doctor chooses.",
+  "uses": [
+    "Reducing stroke and systemic embolism in non-valvular atrial fibrillation",
+    "Preventing DVT after hip or knee replacement surgery",
+    "Treating deep vein thrombosis",
+    "Treating pulmonary embolism",
+    "Reducing recurrence of DVT and PE"
+  ],
+  "sideEffects": {
+    "common": [
+      "Easy bruising",
+      "Gum or nose bleeding",
+      "Heavier menstrual bleeding",
+      "Nausea"
+    ],
+    "serious": [
+      "Major or fatal bleeding",
+      "Spinal or epidural haematoma with paralysis",
+      "Clots or stroke if stopped early",
+      "Severe allergic reaction"
+    ]
+  },
+  "precautions": [
+    "Not with active pathological bleeding",
+    "Do not stop without medical advice, and tell every surgeon and dentist that you take it",
+    "Not recommended with mechanical heart valves or triple positive antiphospholipid syndrome",
+    "Strong combined P-gp and CYP3A4 inhibitors or inducers change levels",
+    "NSAIDs, aspirin and other blood thinners increase bleeding",
+    "Severe kidney or liver disease needs specialist judgement",
+    "Pregnancy: not recommended, as it can raise bleeding risk. Breastfeeding is not recommended during treatment"
+  ],
+  "forms": "Commonly marketed in India as 2.5 mg and 5 mg film coated tablets.",
+  "storage": "Store as directed on the pack, usually at room temperature, away from moisture, heat and direct light, and out of the reach of children.",
+  "tradeNote": "A growing cardiology and orthopaedic segment product prescribed by cardiologists, physicians, neurologists and surgeons. Patients take it continuously, so reliable supply matters. Sell on prescription and avoid substitution without the prescriber.",
+  "faq": [
+    {
+      "q": "What is apixaban used for?",
+      "a": "It prevents strokes in atrial fibrillation and prevents or treats blood clots in legs and lungs."
+    },
+    {
+      "q": "Does apixaban need regular blood tests?",
+      "a": "It does not need INR monitoring like warfarin. Doctors still check kidney function, blood counts and other factors."
+    },
+    {
+      "q": "What bleeding signs need urgent care?",
+      "a": "Black stool, blood in urine or vomit, coughing blood, severe headache or bleeding that will not stop."
+    },
+    {
+      "q": "Can I stop apixaban before a dental procedure?",
+      "a": "Only if the doctor tells you to. Stopping on your own can cause a clot or stroke."
+    },
+    {
+      "q": "Can I take painkillers with apixaban?",
+      "a": "Ask first. NSAIDs and aspirin increase bleeding risk."
+    }
+  ],
+  "hi": {
+    "name": "एपिक्साबैन",
+    "title": "एपिक्साबैन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "एपिक्साबैन खून पतला करने वाली खाने की दवा है, जो atrial fibrillation में stroke रोकने और थक्कों के इलाज में दी जाती है। खून बहना इसका मुख्य खतरा है।",
+    "uses": [
+      "atrial fibrillation में stroke का खतरा घटाना",
+      "hip या knee operation के बाद थक्का रोकना",
+      "पैर की नस का थक्का (DVT)",
+      "फेफड़े का थक्का (PE)",
+      "थक्का दोबारा होने से बचाव"
+    ],
+    "howItWorks": "यह clotting factor Xa को रोकती है, जिससे थक्का कम बनता है।",
+    "sideEffects": [
+      "आसानी से नील पड़ना",
+      "मसूड़े या नाक से खून",
+      "गंभीर: भारी रक्तस्राव, रीढ़ के पास खून जमना"
+    ],
+    "precautions": [
+      "बिना सलाह बंद न करें",
+      "operation या दांत के इलाज से पहले बताएं",
+      "painkiller बिना पूछे न लें",
+      "खून बह रहा हो तो न लें",
+      "mechanical heart valve हो तो इसकी सलाह नहीं दी जाती",
+      "गर्भावस्था: इसकी सलाह नहीं दी जाती, क्योंकि खून बहने का खतरा बढ़ सकता है। इलाज के दौरान स्तनपान की सलाह नहीं दी जाती"
+    ],
+    "faq": [
+      {
+        "q": "INR जांच चाहिए?",
+        "a": "warfarin जैसी नहीं, पर किडनी जांच होती है।"
+      },
+      {
+        "q": "काला मल हो तो?",
+        "a": "तुरंत अस्पताल जाएं।"
+      },
+      {
+        "q": "अचानक बंद करने से?",
+        "a": "थक्का या stroke हो सकता है।"
+      },
+      {
+        "q": "दर्द की गोली साथ लें?",
+        "a": "पहले डॉक्टर से पूछें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Eliquis (apixaban) tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a454cd24-0c6d-46e8-b1e4-197388606175"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Apixaban",
+      "url": "https://medlineplus.gov/druginfo/meds/a613032.html"
+    }
+  ]
+}

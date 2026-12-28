@@ -1,0 +1,131 @@
+{
+  "slug": "ramipril-hydrochlorothiazide",
+  "name": "Ramipril + Hydrochlorothiazide",
+  "therapeuticClass": "ACE inhibitor + thiazide diuretic",
+  "category": "cardiovascular-hypertension",
+  "aliases": [],
+  "metaTitle": "Ramipril + Hydrochlorothiazide: Uses, Safety",
+  "metaDescription": "What ramipril with hydrochlorothiazide does, when doctors use the fixed combination for blood pressure, and the salt, kidney and pregnancy warnings.",
+  "components": [
+    "ramipril"
+  ],
+  "regulatoryNote": "The DCG(I) approved FDC list includes ramipril 2.5 mg, 5 mg or 10 mg with hydrochlorothiazide for hypertension. We did not find the pair in the Section 26A prohibition lists checked in December 2026. Ramipril with hydrochlorothiazide and telmisartan, or with hydrochlorothiazide and losartan, are prohibited (11 January 2019), so do not confuse the two-drug product with those. Confirm the approval of the exact strength on the CDSCO lists.",
+  "description": "Ramipril with hydrochlorothiazide is a two-drug blood pressure tablet: an ACE inhibitor plus a thiazide diuretic. Doctors generally use it when one medicine alone does not control hypertension, or to replace the same two medicines taken separately. It is not suitable in pregnancy, and it needs monitoring of kidney function and blood salts.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Ramipril blocks formation of angiotensin II, which relaxes blood vessels. Hydrochlorothiazide makes the kidneys pass more sodium and water. A diuretic tends to activate the renin system and lower potassium, and the ACE inhibitor counters part of both effects, so the two lower pressure more together.",
+  "uses": [
+    "High blood pressure not controlled by one medicine alone",
+    "Replacement for the same two medicines already taken separately"
+  ],
+  "sideEffects": {
+    "common": [
+      "Dizziness",
+      "Dry cough",
+      "Headache",
+      "Passing urine more often",
+      "Tiredness"
+    ],
+    "serious": [
+      "Angioedema",
+      "Severe low blood pressure or fainting",
+      "Low sodium, or high or low potassium",
+      "Kidney injury",
+      "Sudden eye pain or blurred vision from angle-closure glaucoma"
+    ]
+  },
+  "precautions": [
+    "Not for people with past angioedema, anuria or sulfonamide allergy",
+    "Separate from sacubitril-valsartan by at least 36 hours",
+    "The diuretic can raise blood sugar and uric acid and may trigger gout",
+    "Lithium levels can rise to toxic levels",
+    "Long use of hydrochlorothiazide is linked with non-melanoma skin cancer, so protect skin from sun",
+    "Can harm the unborn baby: do not take in pregnancy, and stop and contact the doctor as soon as pregnancy is detected",
+    "Do not use while breastfeeding"
+  ],
+  "forms": "Commonly marketed in India as tablets of ramipril 2.5 mg or 5 mg with hydrochlorothiazide 12.5 mg. Other ratios may exist, so check the approval of the exact strength.",
+  "storage": "Store as directed on the pack, usually below 30°C, protected from moisture and light, and out of the reach of children.",
+  "tradeNote": "This is a chronic hypertension line bought mainly on prescriptions from physicians and cardiologists. Keep strengths clearly separated on the shelf, since ramipril alone and the combination look alike in billing software, and record batches as for any Schedule H drug.",
+  "faq": [
+    {
+      "q": "Why is hydrochlorothiazide added to ramipril?",
+      "a": "It removes extra salt and water and lowers pressure by a different route. The pair often works where one medicine is not enough."
+    },
+    {
+      "q": "Is this combination a first choice for new hypertension?",
+      "a": "Not for everyone. Fixed combinations are usually chosen after one drug falls short, or when a doctor judges that two are needed from the start."
+    },
+    {
+      "q": "Which blood tests are needed?",
+      "a": "Doctors usually check creatinine, sodium, potassium, and often sugar and uric acid, at the start and at intervals."
+    },
+    {
+      "q": "Can I take it during vomiting or diarrhoea?",
+      "a": "Fluid loss raises the risk of low pressure and kidney injury. Contact your doctor promptly for advice."
+    },
+    {
+      "q": "Does it affect diabetes control?",
+      "a": "Thiazides can raise blood sugar in some people, so those with diabetes should keep monitoring."
+    }
+  ],
+  "hi": {
+    "name": "रैमिप्रिल + हाइड्रोक्लोरोथियाज़ाइड",
+    "title": "रैमिप्रिल + हाइड्रोक्लोरोथियाज़ाइड के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह ब्लड प्रेशर की दो दवाओं का मेल है: ACE inhibitor रैमिप्रिल और पेशाब बढ़ाने वाली hydrochlorothiazide। एक दवा से दबाव काबू न हो तो डॉक्टर इसे देते हैं।",
+    "uses": [
+      "एक दवा से काबू न होने वाला हाई ब्लड प्रेशर",
+      "अलग-अलग ली जा रही दोनों दवाओं की जगह"
+    ],
+    "howItWorks": "रैमिप्रिल नलियां फैलाती है और hydrochlorothiazide नमक-पानी बाहर निकालती है।",
+    "sideEffects": [
+      "चक्कर",
+      "सूखी खांसी",
+      "बार-बार पेशाब",
+      "गंभीर: नमक या पोटैशियम बिगड़ना",
+      "गले में सूजन"
+    ],
+    "precautions": [
+      "पहले angioedema हुआ हो या पेशाब न बनता हो तो न लें",
+      "गाउट या शुगर हो तो बताएं",
+      "lithium के साथ सावधानी",
+      "धूप से त्वचा बचाएं",
+      "गर्भस्थ शिशु को नुकसान हो सकता है: गर्भावस्था में न लें; गर्भ पता चलते ही बंद कर डॉक्टर से मिलें",
+      "स्तनपान के दौरान न लें"
+    ],
+    "faq": [
+      {
+        "q": "इसमें दो दवाएं क्यों हैं?",
+        "a": "दोनों अलग तरीके से दबाव घटाती हैं।"
+      },
+      {
+        "q": "कौन सी जांच चाहिए?",
+        "a": "creatinine, sodium, potassium और शुगर की जांच।"
+      },
+      {
+        "q": "उल्टी-दस्त में क्या करें?",
+        "a": "डॉक्टर से तुरंत पूछें, दबाव बहुत गिर सकता है।"
+      },
+      {
+        "q": "क्या शुगर बढ़ सकती है?",
+        "a": "कुछ लोगों में हां, इसलिए निगरानी रखें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Ramipril capsules prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=45707435-4fc8-457e-9ff2-02d7be9b4a6e"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Hydrochlorothiazide",
+      "url": "https://medlineplus.gov/druginfo/meds/a682571.html"
+    },
+    {
+      "title": "CDSCO: Fixed dose combination page (approval and prohibition lists)",
+      "url": "https://cdsco.gov.in/opencms/opencms/en/Drugs/FDC/"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to June 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalNewDrugs/dciApprovedfdc.pdf"
+    }
+  ]
+}

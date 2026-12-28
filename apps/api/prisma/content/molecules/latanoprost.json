@@ -1,0 +1,125 @@
+{
+ "slug": "latanoprost",
+ "name": "Latanoprost",
+ "therapeuticClass": "Prostaglandin analogue (ophthalmic)",
+ "category": "ophthalmology",
+ "aliases": [
+  "latanoprost eye drops"
+ ],
+ "metaTitle": "Latanoprost Eye Drops: Uses, Side Effects",
+ "metaDescription": "Latanoprost eye drops lower eye pressure in open-angle glaucoma and ocular hypertension. Iris colour and lash changes, storage and cautions.",
+ "description": "Latanoprost is a once-daily eye drop that lowers pressure inside the eye in open-angle glaucoma and ocular hypertension. It can permanently darken the iris and make lashes longer. Glaucoma damage is silent, so regular use and pressure checks matter.",
+ "schedule": "Schedule H (prescription only)",
+ "mechanism": "Latanoprost is a prostaglandin F2 alpha analogue. After absorption through the cornea it increases drainage of aqueous fluid, mainly through the uveoscleral route. Lower pressure protects the optic nerve. Using it more often than prescribed can reduce the effect.",
+ "uses": [
+  "Raised intraocular pressure in open-angle glaucoma",
+  "Raised intraocular pressure in ocular hypertension"
+ ],
+ "sideEffects": {
+  "common": [
+   "Red eye",
+   "Stinging or gritty feeling",
+   "Blurred vision",
+   "Eyelash thickening and darkening",
+   "Eyelid skin darkening"
+  ],
+  "serious": [
+   "Permanent increase in iris pigmentation",
+   "Macular oedema",
+   "Eye inflammation",
+   "Recurrence of herpes keratitis",
+   "Contamination-related keratitis"
+  ]
+ },
+ "precautions": [
+  "Contraindicated in hypersensitivity to latanoprost or benzalkonium chloride",
+  "Remove contact lenses before use and wait as directed",
+  "Caution in eye inflammation, herpes keratitis history and after cataract surgery",
+  "Treating one eye can cause visible colour difference",
+  "Separate other eye drops by at least five minutes",
+  "Do not touch the dropper tip to the eye",
+  "Use the eye drops in pregnancy only if the doctor advises; animal studies with injected drug showed harm",
+  "It is not known whether it passes into breast milk, so use with caution and tell the eye doctor"
+ ],
+ "forms": "Commonly marketed in India as 0.005% eye drops, alone or combined with timolol.",
+ "storage": "Keep unopened bottles refrigerated and protected from light; opened bottles follow the in-use limit on the label.",
+ "tradeNote": "An ophthalmology cold-chain product prescribed by eye specialists. Distributors need refrigeration for unopened stock, careful transport and expiry rotation, plus prescription-based sale records.",
+ "faq": [
+  {
+   "q": "What are latanoprost eye drops used for?",
+   "a": "To lower high eye pressure in open-angle glaucoma and ocular hypertension, which helps protect the optic nerve."
+  },
+  {
+   "q": "Will latanoprost change my eye colour?",
+   "a": "It can darken the iris, especially in mixed-colour eyes, and the change may be permanent."
+  },
+  {
+   "q": "Should latanoprost be kept in the fridge?",
+   "a": "Unopened bottles are stored cold. After opening, follow the label for room temperature storage and discard date."
+  },
+  {
+   "q": "Why is it usually used in the evening?",
+   "a": "Labelling recommends once daily evening use. More frequent use can weaken the pressure lowering."
+  },
+  {
+   "q": "Can I stop when my eyes feel fine?",
+   "a": "No. Glaucoma usually has no symptoms until vision is already lost."
+  }
+ ],
+ "hi": {
+  "name": "लैटानोप्रोस्ट",
+  "title": "लैटानोप्रोस्ट के उपयोग, साइड इफेक्ट और सावधानियां",
+  "description": "लैटानोप्रोस्ट आंख की बूंद है, जो open-angle glaucoma और बढ़े eye pressure में दबाव घटाती है। इससे आंख की पुतली के आसपास का रंग गहरा हो सकता है।",
+  "uses": [
+   "open-angle glaucoma",
+   "ocular hypertension"
+  ],
+  "howItWorks": "यह आंख के तरल की निकासी बढ़ाती है।",
+  "sideEffects": [
+   "आंख लाल होना",
+   "चुभन",
+   "पलकें घनी होना",
+   "गंभीर: धुंधलापन, आंख की सूजन"
+  ],
+  "precautions": [
+   "lens निकालकर डालें",
+   "dropper को न छुएं",
+   "दूसरी बूंद से अंतर रखें",
+   "आंख की सूजन बताएं",
+   "गर्भावस्था में eye drops डॉक्टर की सलाह पर ही डालें; पशुओं में injection से दिए जाने पर नुकसान देखा गया है",
+   "स्तनपान: पता नहीं कि दवा मां के दूध में जाती है या नहीं; सावधानी रखें और आंख के डॉक्टर को बताएं"
+  ],
+  "faq": [
+   {
+    "q": "क्या आंख का रंग बदलता है?",
+    "a": "iris गहरा हो सकता है, स्थायी रूप से।"
+   },
+   {
+    "q": "फ्रिज में रखें?",
+    "a": "बिना खुली बोतल फ्रिज में, खुलने के बाद label देखें।"
+   },
+   {
+    "q": "कब डालें?",
+    "a": "आमतौर पर शाम को एक बार।"
+   },
+   {
+    "q": "आराम लगे तो बंद करें?",
+    "a": "नहीं।"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "title": "DailyMed: Latanoprost ophthalmic solution prescribing information",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=113abcc6-6e5c-4a57-ad6a-d69508ee990e"
+  },
+  {
+   "title": "MedlinePlus: Latanoprost ophthalmic",
+   "url": "https://medlineplus.gov/druginfo/meds/a697003.html"
+  },
+  {
+   "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+   "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+  }
+ ]
+}

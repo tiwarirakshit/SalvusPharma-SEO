@@ -1,0 +1,136 @@
+{
+  "slug": "triamcinolone",
+  "name": "Triamcinolone",
+  "therapeuticClass": "Corticosteroid",
+  "category": "endocrinology-hormones",
+  "aliases": [
+    "Triamcinolone acetonide"
+  ],
+  "metaTitle": "Triamcinolone: Uses, Side Effects, Forms",
+  "metaDescription": "Triamcinolone is a corticosteroid used as injection, cream, mouth paste and nasal spray for inflammation and allergy. Risks, cautions and forms in India.",
+  "description": "Triamcinolone is a corticosteroid that reduces inflammation and immune activity. It is used as injections into joints or muscle, skin creams, a paste for mouth ulcers and a nasal spray. Long or heavy use can cause serious effects, and it should be taken or applied only as a doctor directs.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Triamcinolone enters cells and binds glucocorticoid receptors, which changes the activity of many genes. Production of inflammatory chemicals falls and immune cells are less active. It has strong anti-inflammatory action with very little salt-retaining effect.",
+  "uses": [
+    "Injection into joints for short-term relief of arthritis flare or knee osteoarthritis pain",
+    "Intramuscular use for severe allergic states when oral therapy is not feasible",
+    "Inflammatory skin conditions such as eczema and psoriasis (topical)",
+    "Inflammatory mouth lesions including ulcers (dental paste)",
+    "Allergic rhinitis (nasal spray)"
+  ],
+  "sideEffects": {
+    "common": [
+      "Pain or flare at injection site",
+      "Raised blood sugar",
+      "Skin thinning or pale patch",
+      "Nosebleed or dryness with spray",
+      "Fluid retention",
+      "Mood change"
+    ],
+    "serious": [
+      "Infection or its worsening",
+      "Adrenal suppression",
+      "Cushingoid changes",
+      "Cataract and glaucoma",
+      "Bone loss and joint damage",
+      "Serious events if injected into the spine (epidural)"
+    ]
+  },
+  "precautions": [
+    "Not for systemic fungal infection",
+    "Injectable form is not for epidural, spinal or intravenous use, and IM injection is not for immune thrombocytopenia",
+    "Do not stop long courses suddenly",
+    "Caution in diabetes, hypertension, ulcer, TB and osteoporosis",
+    "Avoid live vaccines with immunosuppressive doses",
+    "Do not apply creams to untreated fungal or bacterial infection or use on the face without advice",
+    "Pregnancy and breastfeeding: use only if your doctor advises, especially injections and long courses; do not apply cream or ointment on the breast before a feed"
+  ],
+  "forms": "Commonly marketed in India as 10 mg/mL and 40 mg/mL injectable suspension, 0.1% cream or ointment, 0.1% oral paste and nasal spray.",
+  "storage": "Keep injection vials upright and unfrozen; close paste and cream tubes tightly.",
+  "tradeNote": "Sells across orthopaedics, dermatology, dentistry and ENT, so one molecule means several product lines. Injections and most forms need a prescription; keep sale records and watch for steroid misuse in skin products.",
+  "faq": [
+    {
+      "q": "What is triamcinolone used for?",
+      "a": "Inflammation and allergy: joints, skin, mouth ulcers, nose and some severe allergic states, depending on the form."
+    },
+    {
+      "q": "Is triamcinolone a steroid?",
+      "a": "Yes, a corticosteroid. It is not an anabolic body-building steroid."
+    },
+    {
+      "q": "Can triamcinolone injection raise blood sugar?",
+      "a": "Yes, often for some days. People with diabetes should check more closely."
+    },
+    {
+      "q": "Can the cream be used for ringworm or fairness?",
+      "a": "No. Steroid creams can worsen fungal infections and damage skin. Use only for the condition your doctor diagnosed."
+    },
+    {
+      "q": "How often can a joint be injected?",
+      "a": "Doctors limit repeat injections because of joint and tendon risk. Your specialist decides the interval."
+    }
+  ],
+  "hi": {
+    "name": "ट्रायमसिनोलोन",
+    "title": "ट्रायमसिनोलोन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "ट्रायमसिनोलोन एक corticosteroid है, जो इंजेक्शन, क्रीम, मुंह के छालों के पेस्ट और नाक के स्प्रे के रूप में सूजन और एलर्जी घटाता है। लंबे या गलत इस्तेमाल से गंभीर नुकसान हो सकता है।",
+    "uses": [
+      "जोड़ में इंजेक्शन से गठिया या घुटने के दर्द में थोड़े समय की राहत",
+      "गंभीर एलर्जी, जब खाने वाली दवा संभव न हो (मांसपेशी में इंजेक्शन)",
+      "एक्जिमा और psoriasis जैसी त्वचा की सूजन",
+      "मुंह के छाले और सूजन",
+      "एलर्जिक राइनाइटिस"
+    ],
+    "howItWorks": "यह immune system की सूजन वाली प्रतिक्रिया दबाता है।",
+    "sideEffects": [
+      "शुगर बढ़ना",
+      "त्वचा पतली होना",
+      "इंजेक्शन की जगह दर्द",
+      "गंभीर: संक्रमण, आंख का दबाव"
+    ],
+    "precautions": [
+      "फंगल इन्फेक्शन पर क्रीम न लगाएं",
+      "डायबिटीज़ बताएं",
+      "लंबा कोर्स अचानक बंद न करें",
+      "बिना सलाह चेहरे पर न लगाएं",
+      "इंजेक्शन रीढ़, epidural या नस में नहीं दिया जाता",
+      "गर्भावस्था और स्तनपान: डॉक्टर की सलाह पर ही लें, खासकर injection और लंबे कोर्स; स्तनपान से पहले स्तन पर क्रीम या ointment न लगाएं"
+    ],
+    "faq": [
+      {
+        "q": "क्या गोरापन क्रीम की तरह लगा सकते हैं?",
+        "a": "बिल्कुल नहीं।"
+      },
+      {
+        "q": "इंजेक्शन से शुगर बढ़ेगी?",
+        "a": "कुछ दिन बढ़ सकती है।"
+      },
+      {
+        "q": "मुंह का पेस्ट कब लगाएं?",
+        "a": "पर्चे के अनुसार, अक्सर सोते समय या भोजन के बाद।"
+      },
+      {
+        "q": "क्या यह body building steroid है?",
+        "a": "नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Kenalog-40 (triamcinolone acetonide) injection prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4ce116aa-b330-4da9-9cdd-ba8e6be0c4ad"
+    },
+    {
+      "title": "DailyMed: Zilretta (triamcinolone acetonide extended-release) prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cd5c4673-21f2-4126-9556-da847b3a228b"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Triamcinolone topical",
+      "url": "https://medlineplus.gov/druginfo/meds/a601124.html"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (schedules)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

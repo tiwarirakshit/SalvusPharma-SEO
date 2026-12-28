@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { SITE_NAME, waLink } from '@/lib/site';
 import { api } from '@/lib/api';
+import { TOPICS } from '@/lib/topics';
 import { InquiryButton } from './Inquiry';
 import { ThemeToggle } from './ThemeToggle';
 import { HeaderScroll } from './HeaderScroll';
@@ -39,7 +40,7 @@ export async function Header() {
   const mobile: NavGroup[] = [
     { title: 'Products', links: [{ href: '/products', label: 'All products' }, ...divisions.slice(0, 4).map((d) => ({ href: `/divisions/${d.slug}`, label: d.name }))] },
     { title: 'Explore', links: [{ href: '/molecules', label: 'Molecules A-Z' }, { href: '/pcd-pharma-franchise', label: 'PCD Franchise' }, { href: '/third-party-manufacturing', label: 'Third-Party Manufacturing' }] },
-    { title: 'Resources', links: [{ href: '/blog', label: 'Guides' }, { href: '/regulatory', label: 'Regulatory Hub' }, { href: '/certifications', label: 'Certifications' }, { href: '/about', label: 'About' }, { href: '/contact', label: 'Contact' }] },
+    { title: 'Resources', links: [{ href: '/blog', label: 'Guides' }, { href: '/regulatory', label: 'Regulatory Hub' }, { href: '/tools/ptr-pts-calculator', label: 'PTR and PTS calculator' }, { href: '/glossary', label: 'Glossary' }, { href: '/hi', label: 'हिंदी' }, { href: '/certifications', label: 'Certifications' }, { href: '/about', label: 'About' }, { href: '/contact', label: 'Contact' }] },
   ];
   return (
     <header className="site-header pt-3">
@@ -96,7 +97,7 @@ export async function Header() {
               <Link href="/blog" className="nav-link">Resources</Link>
               <div className="mega-panel"><div className="mega-panel-inner">
                 <ul className="grid gap-0.5 sm:grid-cols-2">
-                  {[['/blog', 'Guides', 'Sourcing, licences and molecule explainers'], ['/regulatory', 'Regulatory Hub', 'WHO-GMP, Schedule M, licences'], ['/certifications', 'Certifications', 'Plants, audits, approvals'], ['/about', 'About', 'Who we are'], ['/contact', 'Contact', 'Talk to the team'], ['/sitemap', 'Sitemap', 'Every page']].map(([h, t, d]) => (
+                  {[['/blog', 'Guides', 'Sourcing, licences and molecule explainers'], ['/regulatory', 'Regulatory Hub', 'WHO-GMP, Schedule M, licences'], ['/tools/ptr-pts-calculator', 'PTR and PTS calculator', 'Work out trade prices'], ['/glossary', 'Glossary', 'Pharma full forms and terms'], ['/hi', 'हिंदी', 'Guides and medicines in Hindi'], ['/certifications', 'Certifications', 'Plants, audits, approvals'], ['/about', 'About', 'Who we are'], ['/contact', 'Contact', 'Talk to the team'], ['/sitemap', 'Sitemap', 'Every page']].map(([h, t, d]) => (
                     <li key={h}><Link href={h} className="mega-item"><span><span className="block text-sm font-semibold text-ink">{t}</span><span className="text-xs text-muted">{d}</span></span></Link></li>
                   ))}
                 </ul>
@@ -119,13 +120,14 @@ export async function Footer() {
   const cols = [
     { h: 'Products', l: [['/products', 'Product catalog'], ...divisions.slice(0, 5).map((d) => [`/divisions/${d.slug}`, d.name])] },
     { h: 'Business', l: [['/pcd-pharma-franchise', 'PCD Pharma Franchise'], ['/third-party-manufacturing', 'Third-Party Manufacturing'], ['/contact', 'Contact']] },
-    { h: 'Learn', l: [['/blog', 'Guides'], ['/molecules', 'Molecules A-Z'], ['/regulatory', 'Regulatory Hub'], ['/llms.txt', 'llms.txt']] },
+    { h: 'Learn', l: [['/blog', 'Guides'], ['/molecules', 'Molecules A-Z'], ['/regulatory', 'Regulatory Hub'], ['/glossary', 'Pharma glossary'], ['/tools/ptr-pts-calculator', 'PTR and PTS calculator'], ['/hi', 'हिंदी'], ['/llms.txt', 'llms.txt']] },
+    { h: 'Guides', l: TOPICS.map((t) => [`/blog/topic/${t.slug}`, t.name]) },
     { h: 'Company', l: [['/about', 'About'], ['/certifications', 'Certifications'], ['/sitemap', 'Sitemap']] },
   ];
   return (
     <footer className="theme-dark noise relative overflow-hidden bg-bg pb-6 pt-20 text-ink">
       <div className="container-x">
-        <div className="grid gap-12 lg:grid-cols-[1.4fr_repeat(4,1fr)]">
+        <div className="grid gap-12 lg:grid-cols-[1.4fr_repeat(5,1fr)]">
           <div>
             <Logo />
             <p className="mt-4 max-w-xs text-sm text-ink-2">WHO-GMP certified manufacturing, PCD franchise and contract manufacturing across India.</p>

@@ -1,0 +1,120 @@
+{
+  "slug": "sevelamer-carbonate",
+  "name": "Sevelamer Carbonate",
+  "therapeuticClass": "Non-calcium phosphate binder",
+  "category": "urology-nephrology",
+  "aliases": [
+    "Sevelamer"
+  ],
+  "metaTitle": "Sevelamer Carbonate: Uses and Cautions",
+  "metaDescription": "Sevelamer carbonate binds dietary phosphate in chronic kidney disease on dialysis. How to take it, side effects and interaction cautions.",
+  "description": "Sevelamer carbonate is a phosphate binder used to control high blood phosphorus in people with chronic kidney disease, mainly those on dialysis. It contains no calcium or aluminium. It is taken with meals and works inside the gut; it does not treat the kidney disease itself.",
+  "schedule": "",
+  "mechanism": "Sevelamer is a polymer that is not absorbed. In the intestine it picks up positively charged groups and holds on to phosphate from food, which then leaves in the stool. It also binds bile acids, which tends to lower LDL cholesterol.",
+  "uses": [
+    "Control of serum phosphorus in chronic kidney disease on dialysis",
+    "Control of serum phosphorus in children aged 6 years and older on dialysis, per US label"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Vomiting",
+      "Diarrhoea",
+      "Indigestion",
+      "Abdominal pain",
+      "Constipation"
+    ],
+    "serious": [
+      "Bowel obstruction or perforation",
+      "Difficulty swallowing with tablets stuck",
+      "Gastrointestinal bleeding or ulcer",
+      "Low levels of vitamins D, E, K or folate"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in bowel obstruction",
+    "Caution with swallowing disorders, severe gut motility problems or major gut surgery",
+    "Ciprofloxacin absorption falls; space other oral medicines as the doctor advises",
+    "Monitor thyroid levels if on levothyroxine and drug levels for ciclosporin or tacrolimus",
+    "Monitor phosphate, calcium and bicarbonate",
+    "Severe constipation needs prompt attention",
+    "Pregnancy and breastfeeding: it is not absorbed into the body, but can lower folic acid and fat-soluble vitamins in pregnancy, so use it under a doctor's supervision"
+  ],
+  "forms": "Commonly marketed in India as 400 mg and 800 mg tablets and as powder sachets for oral suspension.",
+  "storage": "Store at room temperature in a tightly closed pack, protected from moisture and out of the reach of children.",
+  "tradeNote": "This is a nephrology line with repeat demand near dialysis centres, prescribed by nephrologists. Packs are bulky and pill counts high, so plan stock and storage space, and keep containers closed because the tablets absorb moisture.",
+  "faq": [
+    {
+      "q": "Why must sevelamer be taken with food?",
+      "a": "It can only bind phosphate that is in the gut, so taking it with meals is what makes it work."
+    },
+    {
+      "q": "Does sevelamer contain calcium?",
+      "a": "No. That is why doctors may prefer it when calcium levels or vascular calcification are concerns."
+    },
+    {
+      "q": "Can I take other medicines at the same time?",
+      "a": "It can reduce absorption of some drugs. Ask your doctor how to space each of them."
+    },
+    {
+      "q": "Is constipation serious?",
+      "a": "Mild constipation is common, but severe pain or no stool needs urgent care because obstruction has been reported."
+    },
+    {
+      "q": "Can the tablets be chewed?",
+      "a": "Swallow them whole. If swallowing is difficult, ask about the powder form."
+    }
+  ],
+  "hi": {
+    "name": "सेवेलामर कार्बोनेट",
+    "title": "सेवेलामर कार्बोनेट के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह किडनी रोग, खासकर डायलिसिस वाले मरीज़ों में खून का फॉस्फोरस घटाने वाली दवा है। भोजन के साथ ली जाती है।",
+    "uses": [
+      "डायलिसिस पर किडनी रोगियों में फॉस्फोरस नियंत्रण",
+      "डायलिसिस पर 6 साल या उससे बड़े बच्चों में फॉस्फोरस नियंत्रण (US label)"
+    ],
+    "howItWorks": "यह आंत में भोजन का फॉस्फेट बांधकर बाहर निकालती है।",
+    "sideEffects": [
+      "जी मिचलाना",
+      "कब्ज",
+      "दस्त",
+      "पेट दर्द",
+      "गंभीर: आंत में रुकावट"
+    ],
+    "precautions": [
+      "आंत में रुकावट हो तो न लें",
+      "निगलने में दिक्कत हो तो बताएं",
+      "दूसरी दवाओं में अंतर रखें",
+      "फॉस्फेट की जांच कराएं",
+      "गर्भावस्था और स्तनपान: दवा शरीर में अवशोषित नहीं होती, पर गर्भावस्था में folic acid और वसा में घुलने वाले vitamin घट सकते हैं; डॉक्टर की निगरानी में लें"
+    ],
+    "faq": [
+      {
+        "q": "भोजन के साथ क्यों?",
+        "a": "तभी यह फॉस्फेट बांधती है।"
+      },
+      {
+        "q": "क्या इसमें calcium है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "दूसरी दवाएं कब लें?",
+        "a": "डॉक्टर के बताए अंतर पर।"
+      },
+      {
+        "q": "तेज़ कब्ज हो तो?",
+        "a": "तुरंत डॉक्टर को दिखाएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Sevelamer carbonate tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5533d82d-fb50-4aa6-b23e-d9cceae3d138"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Sevelamer",
+      "url": "https://medlineplus.gov/druginfo/meds/a601248.html"
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "slug": "aceclofenac-paracetamol-trypsin",
+  "name": "Aceclofenac + Paracetamol + Trypsin Chymotrypsin",
+  "therapeuticClass": "NSAID + analgesic + proteolytic enzymes",
+  "category": "analgesics-nsaids",
+  "aliases": [
+    "Aceclofenac paracetamol trypsin",
+    "Aceclofenac paracetamol trypsin-chymotrypsin"
+  ],
+  "metaTitle": "Aceclofenac, Paracetamol, Trypsin: Uses, Safety",
+  "metaDescription": "Aceclofenac, paracetamol and trypsin chymotrypsin is used for painful swelling in India. Read what the enzymes add, cautions and CDSCO status.",
+  "components": [
+    "aceclofenac",
+    "paracetamol",
+    "trypsin-chymotrypsin"
+  ],
+  "regulatoryNote": "CDSCO's 22 May 2019 notice lists aceclofenac 100 mg + paracetamol 325 mg or 500 mg + trypsin chymotrypsin with a Phase IV study condition, and a later CDSCO list includes the combination under policy review. We did not find it in the prohibition lists checked in December 2026. Aceclofenac 50 mg + paracetamol 125 mg is prohibited. Verify the exact strength.",
+  "description": "Aceclofenac + paracetamol + trypsin chymotrypsin is a combination used in India for pain and swelling after injury, surgery or dental procedures. Two ingredients treat pain, and the enzyme mixture is added with the aim of reducing swelling. Proof of extra benefit from the enzymes is limited. It is a prescription medicine and is not FDA approved.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Aceclofenac blocks prostaglandin production, easing pain and inflammation. Paracetamol adds central pain and fever relief. Trypsin and chymotrypsin are digestive enzymes of animal origin, given in an enteric coated form and proposed to help clear protein debris and tissue fluid at injured sites. How much active enzyme reaches the tissues is not well established.",
+  "uses": [
+    "Short-term relief of pain and swelling after injury, minor surgery or dental procedures"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Indigestion",
+      "Stomach pain",
+      "Loose stools",
+      "Change in stool colour or smell"
+    ],
+    "serious": [
+      "Allergic reaction to the enzymes, including anaphylaxis",
+      "Liver damage with excess paracetamol",
+      "Stomach ulcer or bleeding",
+      "Kidney injury",
+      "Heart and stroke risk with NSAIDs"
+    ]
+  },
+  "precautions": [
+    "Not for people allergic to the enzymes, aceclofenac or paracetamol",
+    "Do not add other paracetamol or NSAID products",
+    "Not with active ulcer or bleeding, or severe liver, kidney or heart disease",
+    "Caution with bleeding disorders and blood thinners",
+    "Pregnancy: avoid from about 20 weeks unless a doctor advises, and never in the last three months. Breastfeeding: not recommended unless a doctor decides it is needed",
+    "Swelling with fever or pus needs examination, not only a painkiller"
+  ],
+  "forms": "Commonly marketed in India as film coated or enteric coated tablets with aceclofenac 100 mg, paracetamol 325 mg or 500 mg and trypsin chymotrypsin.",
+  "storage": "Store as directed on the pack, usually at room temperature, away from moisture, heat and direct light, and out of the reach of children.",
+  "tradeNote": "This belongs to the pain and anti-swelling segment used by surgeons, orthopaedic surgeons and dentists. Enzyme ingredients are heat and moisture sensitive, so follow label storage in the warehouse and in transit. Record sales against prescriptions.",
+  "faq": [
+    {
+      "q": "Why is trypsin chymotrypsin added to painkillers?",
+      "a": "It is added with the aim of reducing swelling faster. The evidence for this extra benefit is limited, so a doctor should judge whether it is needed."
+    },
+    {
+      "q": "Is this the same as the serratiopeptidase combination?",
+      "a": "No. They use different enzymes. The painkillers are the same, and both carry the same NSAID and paracetamol cautions."
+    },
+    {
+      "q": "Who should not take it?",
+      "a": "People with enzyme allergy, active ulcer, severe liver, kidney or heart disease, or major bleeding problems should not take it without specialist advice."
+    },
+    {
+      "q": "What is its status in India?",
+      "a": "CDSCO's 2019 Kokate Committee notice lists strengths of this combination with a Phase IV study condition. We did not find it in the prohibition lists checked."
+    },
+    {
+      "q": "Should it be taken before or after food?",
+      "a": "Follow the prescription and pack leaflet. Enzyme tablets are often coated, so swallow them whole and do not crush them."
+    }
+  ],
+  "hi": {
+    "name": "एसिक्लोफेनाक + पैरासिटामोल + ट्रिप्सिन काइमोट्रिप्सिन",
+    "title": "एसिक्लोफेनाक + पैरासिटामोल + ट्रिप्सिन काइमोट्रिप्सिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह दर्द और सूजन के लिए combination है, जिसमें दो दर्द निवारक और enzyme मिश्रण होता है। enzyme के अतिरिक्त फायदे के प्रमाण सीमित हैं। पर्ची जरूरी है।",
+    "uses": [
+      "चोट, छोटे operation या दांत के इलाज के बाद दर्द और सूजन में थोड़े समय की राहत"
+    ],
+    "howItWorks": "दर्द निवारक prostaglandin और दर्द को घटाते हैं। enzyme सूजन वाली जगह के protein हटाने के उद्देश्य से जोड़े जाते हैं।",
+    "sideEffects": [
+      "जी मिचलाना",
+      "अपच",
+      "पेट दर्द",
+      "गंभीर: enzyme से तेज़ एलर्जी, पेट से खून"
+    ],
+    "precautions": [
+      "enzyme से एलर्जी हो तो न लें",
+      "दूसरी पैरासिटामोल या painkiller साथ न लें",
+      "अल्सर या लिवर, किडनी, दिल की गंभीर बीमारी में न लें",
+      "गोली तोड़ें या कुचलें नहीं",
+      "गर्भावस्था: लगभग 20 हफ्ते से डॉक्टर की सलाह के बिना न लें, और आखिरी तीन महीनों में बिल्कुल न लें",
+      "स्तनपान: डॉक्टर जरूरी न समझें तो न लें"
+    ],
+    "faq": [
+      {
+        "q": "enzyme क्यों जोड़े जाते हैं?",
+        "a": "सूजन घटाने के उद्देश्य से, हालांकि प्रमाण सीमित हैं।"
+      },
+      {
+        "q": "क्या बुखार में इसे ले सकते हैं?",
+        "a": "केवल डॉक्टर की सलाह पर।"
+      },
+      {
+        "q": "किसे सावधानी चाहिए?",
+        "a": "अल्सर, लिवर, किडनी या दिल के मरीज़ और खून पतला करने की दवा लेने वालों को।"
+      },
+      {
+        "q": "भारत में स्थिति क्या है?",
+        "a": "CDSCO के 2019 notice में कुछ strengths Phase IV अध्ययन की शर्त के साथ दर्ज हैं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO public notice, 22 May 2019: FDCs in category d of the Kokate Committee report",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadPublic_NoticesFiles/22.05.2019_Public%20Notice.pdf"
+    },
+    {
+      "title": "CDSCO: FDCs considered for continued marketing under the 18 month policy decision",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadPublic_NoticesFiles/fdcfinalclist28jan20.pdf"
+    },
+    {
+      "title": "CDSCO: List of drugs prohibited under Section 26A",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadAlertsFiles/banneddrugs.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

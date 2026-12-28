@@ -1,0 +1,123 @@
+{
+  "slug": "ticagrelor",
+  "name": "Ticagrelor",
+  "therapeuticClass": "P2Y12 platelet inhibitor",
+  "category": "cardiovascular-hypertension",
+  "aliases": [
+    "Ticagrelor tablets"
+  ],
+  "metaTitle": "Ticagrelor: Uses, Bleeding Risk, Precautions",
+  "metaDescription": "Ticagrelor is an antiplatelet used after acute coronary syndrome and to lower stroke risk. Bleeding warning, aspirin limit, interactions and forms.",
+  "description": "Ticagrelor is an antiplatelet medicine that stops platelets clumping. It is used, usually with low-dose aspirin, after acute coronary syndrome or a previous heart attack and after stenting, and in some people after minor stroke. It can cause serious or fatal bleeding, so it is taken only under specialist advice.",
+  "schedule": "",
+  "mechanism": "Ticagrelor binds reversibly to the P2Y12 receptor on platelets and blocks the ADP signal that makes them stick together. It acts directly without needing liver activation, unlike clopidogrel, so its effect starts quickly. Because binding is reversible, the effect wears off over a few days after stopping.",
+  "uses": [
+    "Acute coronary syndrome or previous heart attack, to reduce cardiovascular death, heart attack, stroke and stent clots",
+    "Lowering first heart attack or stroke risk in selected high-risk coronary disease",
+    "Reducing stroke risk after mild ischaemic stroke or high-risk TIA"
+  ],
+  "sideEffects": {
+    "common": [
+      "Easy bruising",
+      "Nosebleed",
+      "Breathlessness",
+      "Dizziness",
+      "Nausea"
+    ],
+    "serious": [
+      "Major or fatal bleeding",
+      "Bleeding inside the skull",
+      "Pauses in heartbeat and heart block",
+      "Severe allergic swelling",
+      "Raised uric acid and gout"
+    ]
+  },
+  "precautions": [
+    "Boxed warning: bleeding",
+    "Contraindicated with a history of brain haemorrhage or active bleeding; avoid in severe liver impairment",
+    "Do not stop early without the cardiologist, as clot risk rises",
+    "Higher maintenance doses of aspirin reduce its effect",
+    "Tell surgeons and dentists before procedures",
+    "Avoid strong CYP3A inhibitors and inducers; it also raises levels of simvastatin, lovastatin and digoxin",
+    "Data in pregnancy are limited; take it only if the doctor decides it is needed",
+    "Breastfeeding is not recommended during treatment"
+  ],
+  "forms": "Commonly marketed in India as 60 mg and 90 mg tablets, including dispersible forms.",
+  "storage": "Store at room temperature in the original pack and keep strips dry.",
+  "tradeNote": "A cardiology product tied to hospital discharge prescriptions, so supply gaps matter clinically. Cath lab linked pharmacies need dependable stock and clear records of prescription sales.",
+  "faq": [
+    {
+      "q": "What is ticagrelor used for?",
+      "a": "It helps prevent clots after heart attack, acute coronary syndrome, stenting and certain mild strokes."
+    },
+    {
+      "q": "Why do I feel breathless on ticagrelor?",
+      "a": "Breathlessness is a known side effect, often mild. Report it, especially if new or severe, so the doctor can rule out heart or lung causes."
+    },
+    {
+      "q": "Can I stop ticagrelor before a tooth extraction?",
+      "a": "Do not stop on your own. Ask your cardiologist and dentist to plan together."
+    },
+    {
+      "q": "Can painkillers be taken with it?",
+      "a": "NSAID painkillers add to bleeding risk. Ask your doctor which pain medicine is safer."
+    },
+    {
+      "q": "Is it the same as clopidogrel?",
+      "a": "Both block the same platelet receptor, but ticagrelor binds reversibly, works without activation and has its own side effects. Do not switch yourself."
+    }
+  ],
+  "hi": {
+    "name": "टिकाग्रेलर",
+    "title": "टिकाग्रेलर के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "टिकाग्रेलर खून के थक्के रोकने वाली antiplatelet दवा है, जो हार्ट अटैक या stent के बाद अक्सर कम खुराक aspirin के साथ दी जाती है। इससे गंभीर खून बह सकता है, इसलिए डॉक्टर की निगरानी जरूरी है।",
+    "uses": [
+      "acute coronary syndrome या पुराने हार्ट अटैक के बाद, stent के थक्के सहित खतरा घटाना",
+      "अधिक खतरे वाले कुछ हृदय धमनी रोगियों में पहले हार्ट अटैक या स्ट्रोक का खतरा घटाना",
+      "हल्के स्ट्रोक या TIA के बाद स्ट्रोक से बचाव"
+    ],
+    "howItWorks": "यह platelet को आपस में चिपकने से रोकती है।",
+    "sideEffects": [
+      "नील पड़ना",
+      "नाक से खून",
+      "सांस फूलना",
+      "गंभीर: काला मल, तेज सिरदर्द, खून न रुकना"
+    ],
+    "precautions": [
+      "दिमाग में पहले खून बहा हो या अभी कहीं खून बह रहा हो तो न लें",
+      "खुद बंद न करें",
+      "सर्जरी से पहले बताएं",
+      "दर्द की दवाएं पूछकर लें",
+      "गर्भावस्था में जानकारी सीमित है; डॉक्टर जरूरी माने तभी लें",
+      "इलाज के दौरान स्तनपान की सलाह नहीं दी जाती"
+    ],
+    "faq": [
+      {
+        "q": "सांस क्यों फूलती है?",
+        "a": "यह दवा का जाना हुआ असर है, फिर भी डॉक्टर को बताएं।"
+      },
+      {
+        "q": "क्या इसे बंद कर सकते हैं?",
+        "a": "डॉक्टर से पूछे बिना नहीं।"
+      },
+      {
+        "q": "काला मल आए तो?",
+        "a": "तुरंत अस्पताल जाएं।"
+      },
+      {
+        "q": "क्या aspirin साथ लेनी है?",
+        "a": "केवल उतनी जितनी डॉक्टर ने लिखी हो।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Ticagrelor tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=436d1bef-da01-7d0a-e063-6294a90abd90"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Ticagrelor",
+      "url": "https://medlineplus.gov/druginfo/meds/a611050.html"
+    }
+  ]
+}

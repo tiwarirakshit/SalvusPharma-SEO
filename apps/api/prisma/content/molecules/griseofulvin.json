@@ -1,0 +1,120 @@
+{
+  "slug": "griseofulvin",
+  "name": "Griseofulvin",
+  "therapeuticClass": "Antifungal",
+  "category": "antifungals",
+  "aliases": [],
+  "metaTitle": "Griseofulvin: Uses, Side Effects, Cautions",
+  "metaDescription": "Griseofulvin is an oral antifungal for ringworm of skin, hair and nails. It must not be taken in pregnancy. See other precautions.",
+  "description": "Griseofulvin is an oral antifungal used for ringworm (dermatophyte) infections of the skin, scalp hair and nails that need tablets. It does not work against yeast infections such as Candida. It must not be taken by pregnant women or those planning pregnancy, and needs a prescription.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Griseofulvin settles in newly forming skin, hair and nail keratin and disrupts fungal cell division through microtubules. Infected tissue has to grow out, so courses run for weeks to months. Because it mainly stops growth, clearing depends on shedding the infected tissue.",
+  "uses": [
+    "Tinea capitis (scalp ringworm)",
+    "Ringworm of body, groin, feet and beard area not suited to creams alone",
+    "Fungal nail infection caused by dermatophytes"
+  ],
+  "sideEffects": {
+    "common": [
+      "Headache",
+      "Nausea",
+      "Diarrhoea",
+      "Rash",
+      "Dizziness"
+    ],
+    "serious": [
+      "Severe skin reactions",
+      "Liver injury",
+      "Low white cell count",
+      "Lupus-like illness",
+      "Sensitivity to sunlight"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in pregnancy, porphyria and liver cell failure",
+    "Women should use reliable contraception as it weakens hormonal pills",
+    "Men are advised to avoid fathering a child during and for some months after",
+    "Can weaken warfarin and may trigger or worsen lupus",
+    "Alcohol may cause flushing and fast pulse",
+    "Protect skin from strong sun",
+    "Breastfeeding: infant safety is not established, so ask the doctor before taking it"
+  ],
+  "forms": "Commonly marketed in India as 125 mg, 250 mg, 375 mg and 500 mg tablets, microsize and ultramicrosize grades.",
+  "storage": "Room temperature storage in a tight, light-resistant container or strip.",
+  "tradeNote": "A dermatology antifungal with long course lengths, so refills matter. It is sold on prescription; keep microsize and ultramicrosize products distinct.",
+  "faq": [
+    {
+      "q": "Which infections does griseofulvin treat?",
+      "a": "Ringworm fungi of skin, hair and nails. It does not treat candida or bacterial infections."
+    },
+    {
+      "q": "Why is the course so long?",
+      "a": "The medicine protects new growth, while old infected hair or nail must grow out."
+    },
+    {
+      "q": "Can it be taken in pregnancy?",
+      "a": "No. It can harm the fetus, and women planning pregnancy should not take it."
+    },
+    {
+      "q": "Does it affect birth control pills?",
+      "a": "It can make them less reliable, so use a barrier method too and ask your doctor how long."
+    },
+    {
+      "q": "Should it be taken with food?",
+      "a": "A fatty meal improves absorption. Follow your prescription and pharmacist advice."
+    }
+  ],
+  "hi": {
+    "name": "ग्राइसियोफुल्विन",
+    "title": "ग्राइसियोफुल्विन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "ग्राइसियोफुल्विन त्वचा, बाल और नाखून के दाद की गोली है। गर्भावस्था या गर्भ की योजना में न लें।",
+    "uses": [
+      "सिर का दाद",
+      "शरीर और जांघ का दाद",
+      "नाखून का फंगस"
+    ],
+    "howItWorks": "नई बनती त्वचा और बालों में जमा होकर फंगस को बढ़ने से रोकती है।",
+    "sideEffects": [
+      "सिरदर्द",
+      "मितली",
+      "दस्त",
+      "चकत्ते",
+      "धूप से जलन"
+    ],
+    "precautions": [
+      "गर्भावस्था में न लें",
+      "liver रोग और porphyria में नहीं; lupus हो तो बताएं",
+      "गर्भनिरोधक गोली का असर घट सकता है",
+      "शराब से बचें",
+      "स्तनपान: शिशु के लिए सुरक्षा साबित नहीं है, लेने से पहले डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "क्या candida में काम करती है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "कितने समय लें?",
+        "a": "हफ्तों से महीने, डॉक्टर के अनुसार।"
+      },
+      {
+        "q": "पुरुष ले रहे हों तो?",
+        "a": "कुछ महीनों तक गर्भधारण की योजना टालें, डॉक्टर से पूछें।"
+      },
+      {
+        "q": "आराम आते ही बंद करें?",
+        "a": "नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Griseofulvin ultramicrosize tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=43fc5201-d23c-4d83-9247-baefe03774ef"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

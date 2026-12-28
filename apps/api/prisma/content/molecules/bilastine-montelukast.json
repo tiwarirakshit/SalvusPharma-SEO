@@ -1,0 +1,133 @@
+{
+  "slug": "bilastine-montelukast",
+  "name": "Bilastine + Montelukast",
+  "therapeuticClass": "Antihistamine and leukotriene antagonist combination",
+  "category": "antihistamines-anti-allergics",
+  "aliases": [
+    "Montelukast and bilastine"
+  ],
+  "metaTitle": "Bilastine + Montelukast: Uses and Warnings",
+  "metaDescription": "Bilastine with montelukast for allergic rhinitis: what each adds, the montelukast boxed warning, approval limits, side effects and forms.",
+  "components": [
+    "bilastine",
+    "montelukast"
+  ],
+  "regulatoryNote": "CDSCO's 2022 approval list shows bilastine 20 mg + montelukast 10 mg for allergic rhinitis in adults and 10 mg + 4 mg for children aged 6 to 11 years weighing at least 20 kg. Its 2024 list adds 40 mg + 10 mg for severe allergic rhinitis in adults, for a maximum of 4 weeks (6 June 2024). Check the approval of any other strength. We did not find the combination in the prohibited lists checked in December 2026.",
+  "description": "Bilastine with montelukast joins a non-sedating antihistamine and a leukotriene blocker for allergic rhinitis. Montelukast carries a boxed warning for serious mood and behaviour changes. CDSCO lists adult and paediatric strengths; the 40 mg plus 10 mg tablet is limited to severe allergic rhinitis in adults for up to 4 weeks. Prescription use only.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Bilastine blocks histamine H1 receptors, easing sneezing, itch and watery discharge. Montelukast blocks cysteinyl leukotriene receptors, which contribute to nasal blockage and airway inflammation. The two act on different allergy messengers.",
+  "uses": [
+    "Allergic rhinitis",
+    "Severe allergic rhinitis in adults for up to 4 weeks (40 mg + 10 mg strength)"
+  ],
+  "sideEffects": {
+    "common": [
+      "Headache",
+      "Sleepiness",
+      "Stomach pain",
+      "Upper respiratory symptoms"
+    ],
+    "serious": [
+      "Agitation, aggression, depression, sleep disturbance or suicidal thoughts (montelukast)",
+      "Allergic reaction",
+      "Rarely, eosinophilic vasculitis",
+      "QT prolongation reported with bilastine"
+    ]
+  },
+  "precautions": [
+    "Boxed warning for montelukast: neuropsychiatric events; stop and seek care if behaviour changes",
+    "For allergic rhinitis, the US label reserves montelukast for people not helped by other options",
+    "Not a reliever for an acute asthma attack",
+    "Take apart from food and fruit juice because of bilastine",
+    "Care with kidney impairment plus P-glycoprotein inhibitors",
+    "Pregnancy and breastfeeding need a doctor's decision"
+  ],
+  "forms": "Marketed in India as bilastine 20 mg with montelukast 10 mg tablets and paediatric dispersible tablets or suspensions; check the approval for each strength.",
+  "storage": "Store in the original pack, protected from light and moisture, as labelled.",
+  "tradeNote": "This is a popular respiratory and ENT combination. Before ordering a strength, ask the manufacturer for its CDSCO approval, since approvals are strength and age specific. Carry the montelukast mood warning in prescriber information and sell on prescription.",
+  "faq": [
+    {
+      "q": "What does montelukast add to bilastine?",
+      "a": "It blocks leukotrienes, which drive blockage and inflammation that an antihistamine alone may not fully control."
+    },
+    {
+      "q": "Is there a serious warning with this tablet?",
+      "a": "Yes. Montelukast can cause mood and behaviour changes, including suicidal thoughts. Contact a doctor at once if these appear."
+    },
+    {
+      "q": "How long can the combination be taken?",
+      "a": "The CDSCO-listed 40 mg plus 10 mg tablet is limited to four weeks. For other strengths, follow the prescriber and product label."
+    },
+    {
+      "q": "Is it useful for an asthma attack?",
+      "a": "No. An attack needs the prescribed reliever inhaler and urgent medical care."
+    },
+    {
+      "q": "Can it be taken with fruit juice?",
+      "a": "Fruit juice lowers bilastine absorption, so take it with water and at the advised time."
+    }
+  ],
+  "hi": {
+    "name": "बिलास्टिन और मोंटेलुकास्ट",
+    "title": "बिलास्टिन और मोंटेलुकास्ट के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह एलर्जिक राइनाइटिस की संयोजन दवा है: बिलास्टिन histamine रोकती है और मोंटेलुकास्ट leukotriene। मोंटेलुकास्ट से मन और व्यवहार में गंभीर बदलाव की चेतावनी है।",
+    "uses": [
+      "एलर्जिक राइनाइटिस",
+      "वयस्कों में गंभीर एलर्जिक राइनाइटिस, अधिकतम 4 हफ्ते (40 mg + 10 mg)"
+    ],
+    "howItWorks": "दो अलग रास्तों से छींक, खुजली और नाक बंद होना घटता है।",
+    "sideEffects": [
+      "सिरदर्द",
+      "नींद",
+      "पेट दर्द",
+      "गंभीर: उदासी, गुस्सा, आत्महत्या के विचार"
+    ],
+    "precautions": [
+      "व्यवहार बदले तो तुरंत डॉक्टर से मिलें",
+      "दमा के दौरे की दवा नहीं है",
+      "जूस और भोजन से अलग लें",
+      "खुद से लंबे समय तक न लें",
+      "गर्भावस्था या स्तनपान में लेने से पहले डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "मोंटेलुकास्ट क्यों जोड़ी जाती है?",
+        "a": "नाक बंद और सूजन घटाने के लिए।"
+      },
+      {
+        "q": "क्या बच्चों को दे सकते हैं?",
+        "a": "केवल बच्चों के लिए मंजूर रूप, डॉक्टर की सलाह से।"
+      },
+      {
+        "q": "बुरे सपने आएं तो?",
+        "a": "डॉक्टर को तुरंत बताएं।"
+      },
+      {
+        "q": "क्या इसे महीनों तक लें?",
+        "a": "डॉक्टर की समीक्षा के बिना नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: FDCs approved by DCG(I), January to October 2024",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/FIXED%20DOSE%20COMBINATIONS%20APPROVED%20BY%20DCGIoc24.pdf"
+    },
+    {
+      "title": "DailyMed: Montelukast sodium tablets prescribing information or drug label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1ee9f233-1406-4c70-a9b0-e7432bff165e"
+    },
+    {
+      "title": "emc: Bilastine 20 mg tablets, summary of product characteristics",
+      "url": "https://www.medicines.org.uk/emc/product/101237/smpc"
+    },
+    {
+      "title": "CDSCO: FDCs approved by DCG(I), January to August 2022",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/fdc01.01.2022%20to%2025.08.2022.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs Rules, 1945, compiled up to July 2024 (Schedules G and H)",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/drug_rules/Drugs%20Rules%201945_2024%2009.pdf"
+    }
+  ]
+}

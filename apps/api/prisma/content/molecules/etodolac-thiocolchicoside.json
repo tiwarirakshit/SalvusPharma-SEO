@@ -1,0 +1,134 @@
+{
+  "slug": "etodolac-thiocolchicoside",
+  "name": "Etodolac + Thiocolchicoside",
+  "therapeuticClass": "NSAID with muscle relaxant",
+  "category": "orthopedics",
+  "aliases": [
+    "thiocolchicoside and etodolac"
+  ],
+  "metaTitle": "Etodolac + Thiocolchicoside: Uses and Risks",
+  "metaDescription": "Etodolac with thiocolchicoside treats painful muscle spasm. Learn the short-course limit, pregnancy contraindication and other risks.",
+  "components": [
+    "etodolac",
+    "thiocolchicoside"
+  ],
+  "regulatoryNote": "CDSCO's approved list shows etodolac 300 mg with thiocolchicoside 4 mg or 8 mg (July 2010) for acute painful musculoskeletal conditions. The pair was not on the prohibited lists we checked in December 2026, but etodolac with paracetamol and serratiopeptidase is. Confirm the approval of any other strength, such as etodolac 400 mg.",
+  "description": "Etodolac with thiocolchicoside combines an anti-inflammatory painkiller with a muscle relaxant. It is prescribed for a short period for painful muscle spasm, as in acute low back pain or neck pain. Thiocolchicoside must not be used in pregnancy or breastfeeding, and long courses are not advised. A prescription is required.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Etodolac lowers prostaglandins that drive pain and swelling. Thiocolchicoside acts on GABA-A and glycine receptors to reduce muscle spasm. A breakdown product of thiocolchicoside has been linked in studies to chromosome damage in dividing cells, which is why European regulators limited its use.",
+  "uses": [
+    "Short-term treatment of acute painful musculoskeletal conditions with muscle spasm, such as acute low back or neck pain, in adults"
+  ],
+  "sideEffects": {
+    "common": [
+      "Stomach pain or acidity",
+      "Diarrhoea",
+      "Drowsiness",
+      "Nausea",
+      "Dizziness"
+    ],
+    "serious": [
+      "Gastrointestinal bleeding",
+      "Heart attack or stroke",
+      "Kidney injury",
+      "Liver injury",
+      "Seizures in susceptible people",
+      "Severe allergy"
+    ]
+  },
+  "precautions": [
+    "Do not use in pregnancy, while breastfeeding, or without contraception if pregnancy is possible",
+    "The European limit for oral thiocolchicoside is 7 consecutive days",
+    "Avoid in epilepsy or seizure risk",
+    "All NSAID warnings for stomach, heart and kidneys apply",
+    "Not for children under 16",
+    "Not for chronic pain"
+  ],
+  "forms": "Commonly marketed in India as tablets containing etodolac 300 mg or 400 mg with thiocolchicoside 4 mg or 8 mg. Check the label for the exact strength.",
+  "storage": "Keep in the sealed strip in a cool dry place, away from children.",
+  "tradeNote": "This is an orthopaedic short-course product. Supply strictly on prescription as a Schedule H medicine, and do not encourage repeat purchase without a fresh prescription.",
+  "faq": [
+    {
+      "q": "What does thiocolchicoside add to etodolac?",
+      "a": "Etodolac treats pain and inflammation, while thiocolchicoside targets muscle spasm. The pair is for pain where spasm is a clear part of the problem."
+    },
+    {
+      "q": "For how many days can it be taken?",
+      "a": "Only for the short course your doctor writes. European regulators limit oral thiocolchicoside to 7 consecutive days."
+    },
+    {
+      "q": "Why is pregnancy a concern?",
+      "a": "A metabolite of thiocolchicoside can affect dividing cells, and NSAIDs can harm the fetus. Both parts are reasons to avoid it."
+    },
+    {
+      "q": "Can men planning a child take it?",
+      "a": "Tell your doctor if you are planning a family. The concern about chromosome effects is why courses are kept short for everyone."
+    },
+    {
+      "q": "Is it useful for long-standing backache?",
+      "a": "No. It is not meant for chronic pain. Long-standing back pain needs assessment and a different plan."
+    }
+  ],
+  "hi": {
+    "name": "एटोडोलैक + थायोकोलचिकोसाइड",
+    "title": "एटोडोलैक + थायोकोलचिकोसाइड के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह दर्द निवारक और मांसपेशी ढीली करने वाली दवा का मिश्रण है, जो कमर या गर्दन की अकड़न में थोड़े दिनों के लिए दिया जाता है। गर्भावस्था में न लें।",
+    "uses": [
+      "वयस्कों में मांसपेशी की ऐंठन वाला अचानक दर्द, जैसे कमर या गर्दन दर्द, थोड़े दिनों के लिए"
+    ],
+    "howItWorks": "एटोडोलैक दर्द-सूजन घटाता है और थायोकोलचिकोसाइड ऐंठन कम करता है।",
+    "sideEffects": [
+      "पेट दर्द",
+      "दस्त",
+      "नींद",
+      "चक्कर",
+      "गंभीर: काला मल या दौरा"
+    ],
+    "precautions": [
+      "गर्भावस्था और स्तनपान में न लें",
+      "7 दिन से ज्यादा न लें",
+      "मिर्गी, पेट के अल्सर, दिल या गुर्दे की बीमारी में बचें",
+      "16 साल से कम उम्र में नहीं"
+    ],
+    "faq": [
+      {
+        "q": "क्या इसे बार-बार ले सकते हैं?",
+        "a": "डॉक्टर की नई सलाह के बिना नहीं।"
+      },
+      {
+        "q": "क्या गर्भ की योजना हो तो ले सकते हैं?",
+        "a": "पहले डॉक्टर को बताएं, गर्भनिरोधक जरूरी है।"
+      },
+      {
+        "q": "क्या इससे नींद आती है?",
+        "a": "कुछ लोगों को आती है।"
+      },
+      {
+        "q": "पुराने कमर दर्द में ठीक है?",
+        "a": "नहीं, जांच कराएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "EMA: restrictions on thiocolchicoside by mouth or injection",
+      "url": "https://www.ema.europa.eu/de/news/european-medicines-agency-recommends-restricting-use-thiocolchicoside-mouth-or-injection"
+    },
+    {
+      "title": "DailyMed: Etodolac tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=60cb4de0-ed88-a46b-e053-2a91aa0a8b6d"
+    },
+    {
+      "title": "CDSCO: 156 fixed dose combinations prohibited, August 2024",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/List%20of%20Prohibited%20FDC%20drugs_%20156%20FDCs_%20dated%2002.08.2024.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to June 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalNewDrugs/dciApprovedfdc.pdf"
+    }
+  ]
+}

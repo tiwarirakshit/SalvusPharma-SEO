@@ -1,0 +1,119 @@
+{
+  "slug": "clomiphene",
+  "name": "Clomiphene",
+  "therapeuticClass": "Selective oestrogen receptor modulator (ovulation inducer)",
+  "category": "gynaecology",
+  "aliases": [
+    "clomifene"
+  ],
+  "metaTitle": "Clomiphene: Uses, Side Effects, Precautions",
+  "metaDescription": "Clomiphene citrate for ovulation induction: who it is for, visual symptoms, multiple pregnancy risk, contraindications and tablet strengths.",
+  "description": "Clomiphene citrate is a tablet used to induce ovulation in women who want to become pregnant but do not release eggs regularly, including many with polycystic ovary syndrome. Other causes of infertility must be checked first. It raises the chance of twins and needs medical monitoring across a limited number of cycles.",
+  "schedule": "",
+  "mechanism": "It blocks oestrogen receptors in the hypothalamus, so the brain senses low oestrogen and releases more GnRH, FSH and LH. These hormones stimulate the ovary to mature and release an egg.",
+  "uses": [
+    "Ovulatory dysfunction, including with polycystic ovary syndrome, in women who want pregnancy"
+  ],
+  "sideEffects": {
+    "common": [
+      "Hot flushes",
+      "Abdominal or pelvic discomfort",
+      "Nausea",
+      "Breast tenderness",
+      "Headache",
+      "Abnormal bleeding"
+    ],
+    "serious": [
+      "Ovarian hyperstimulation syndrome",
+      "Blurred vision or visual spots, sometimes persistent",
+      "Multiple pregnancy",
+      "Liver-related harm",
+      "Very high triglycerides"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in liver disease or past liver dysfunction",
+    "Not for ovarian cysts or enlargement not due to polycystic ovaries",
+    "Not for unexplained uterine bleeding, uncontrolled thyroid or adrenal disease or a pituitary tumour",
+    "Stop and see a doctor for any visual symptom",
+    "Long-term cyclic use is not recommended",
+    "Pregnancy: contraindicated; pregnancy must be ruled out before each course",
+    "Breastfeeding: only on a doctor's advice; it may reduce milk supply"
+  ],
+  "forms": "Commonly marketed in India as 25 mg, 50 mg and 100 mg tablets.",
+  "storage": "Store at room temperature, protected from heat, light and excess moisture.",
+  "tradeNote": "A fertility segment medicine prescribed by gynaecologists and fertility specialists. Do not supply without prescription, and do not promote it for body building or other unlabelled use.",
+  "faq": [
+    {
+      "q": "What does clomiphene do?",
+      "a": "It helps a woman who is not ovulating to release an egg, by increasing her own pituitary hormones."
+    },
+    {
+      "q": "Does clomiphene cause twins?",
+      "a": "The chance of multiple pregnancy, mostly twins, is higher than without treatment."
+    },
+    {
+      "q": "Why do vision changes matter?",
+      "a": "Blurring or flashes can occur and occasionally persist. Stop and contact the doctor at once."
+    },
+    {
+      "q": "How many cycles are usually tried?",
+      "a": "Labelling advises against long cyclic therapy, commonly not beyond about six cycles in total. The specialist decides."
+    },
+    {
+      "q": "Can men take it?",
+      "a": "Male use is not an approved indication in the labelling."
+    }
+  ],
+  "hi": {
+    "name": "क्लोमिफीन",
+    "title": "क्लोमिफीन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "क्लोमिफीन अंडा न बनने (anovulation) वाली महिलाओं में ovulation कराने की गोली है, जो विशेषज्ञ की निगरानी में ली जाती है।",
+    "uses": [
+      "गर्भ चाहने वाली महिलाओं में ovulation की समस्या, PCOS सहित"
+    ],
+    "howItWorks": "यह दिमाग से FSH और LH हार्मोन का स्राव बढ़ाती है।",
+    "sideEffects": [
+      "गर्मी के झटके",
+      "पेट में भारीपन",
+      "मतली",
+      "गंभीर: धुंधला दिखना, पेट में तेज दर्द-सूजन"
+    ],
+    "precautions": [
+      "liver रोग में न लें",
+      "नज़र की दिक्कत पर तुरंत बताएं",
+      "खुद से cycle न दोहराएं",
+      "PCOS के अलावा ovary में cyst, बिना कारण रक्तस्राव या अनियंत्रित thyroid रोग में न लें",
+      "गर्भावस्था: बिल्कुल न लें; हर course से पहले गर्भ न होने की पुष्टि करें",
+      "स्तनपान: केवल डॉक्टर की सलाह पर; दूध कम हो सकता है"
+    ],
+    "faq": [
+      {
+        "q": "क्या इससे जुड़वां बच्चे हो सकते हैं?",
+        "a": "संभावना बढ़ जाती है।"
+      },
+      {
+        "q": "कब लें?",
+        "a": "डॉक्टर के बताए cycle के दिनों पर।"
+      },
+      {
+        "q": "कितने cycle?",
+        "a": "विशेषज्ञ तय करते हैं, सीमित संख्या में।"
+      },
+      {
+        "q": "क्या पुरुष लें?",
+        "a": "यह मंज़ूर उपयोग नहीं है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Clomiphene citrate tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=79f64995-7425-44c6-9f44-f7d20daeff65"
+    },
+    {
+      "title": "MedlinePlus: Clomiphene",
+      "url": "https://medlineplus.gov/druginfo/meds/a682704.html"
+    }
+  ]
+}

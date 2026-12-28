@@ -1,0 +1,124 @@
+{
+  "slug": "cholecalciferol",
+  "name": "Cholecalciferol (Vitamin D3)",
+  "therapeuticClass": "Vitamin D analogue (nutrient)",
+  "category": "vitamins-minerals-nutraceuticals",
+  "aliases": [
+    "vitamin D3",
+    "colecalciferol"
+  ],
+  "metaTitle": "Cholecalciferol (Vitamin D3): Uses and Safety",
+  "metaDescription": "Vitamin D3 for deficiency and bone health: forms, overdose warning, interactions and what distributors should check on the label.",
+  "description": "Cholecalciferol is vitamin D3, the form skin makes in sunlight. It is used to prevent and correct vitamin D deficiency and, with calcium, to support bone health in rickets, osteomalacia and osteoporosis. Too much can raise blood calcium dangerously, so high-strength packs should be taken only as a doctor directs.",
+  "schedule": "",
+  "mechanism": "The liver and then the kidneys convert cholecalciferol into calcitriol, the active hormone. Calcitriol increases absorption of calcium and phosphate from the gut and helps bones mineralise.",
+  "uses": [
+    "Prevention of vitamin D deficiency",
+    "Treatment of diagnosed vitamin D deficiency",
+    "Nutritional rickets and osteomalacia",
+    "Support with calcium in osteoporosis"
+  ],
+  "sideEffects": {
+    "common": [
+      "Usually none at recommended intake",
+      "Constipation",
+      "Nausea",
+      "Loss of appetite"
+    ],
+    "serious": [
+      "High blood calcium with vomiting, confusion or weakness",
+      "Kidney stones",
+      "Kidney damage",
+      "Irregular heartbeat from very high calcium"
+    ]
+  },
+  "precautions": [
+    "Avoid with existing high calcium or vitamin D toxicity",
+    "Do not take several vitamin D products together by mistake",
+    "Care in kidney stones, kidney disease and sarcoidosis",
+    "Thiazide diuretics can raise calcium further",
+    "Some seizure medicines, steroids and orlistat affect levels",
+    "Weekly high-strength doses must not be taken daily",
+    "Pregnancy: only the dose a doctor advises; avoid excess, and do not take high-strength weekly doses on your own",
+    "Breastfeeding: take on a doctor's advice; vitamin D passes into milk, so mention the baby's vitamin D drops"
+  ],
+  "forms": "Sold in India as 60,000 IU sachets, capsules and oral solutions, daily tablets of lower strength, paediatric drops and injections.",
+  "storage": "Store away from light and heat; drops and nano solutions have their own after-opening dates.",
+  "tradeNote": "A very large supplement and prescription segment used by physicians, orthopaedicians, gynaecologists and paediatricians. Check whether each pack is a licensed drug or an FSSAI food supplement, and never market it for unrelated diseases.",
+  "faq": [
+    {
+      "q": "What is cholecalciferol used for?",
+      "a": "Preventing and treating vitamin D deficiency and supporting bones along with calcium."
+    },
+    {
+      "q": "What happens if the weekly 60,000 IU dose is taken daily?",
+      "a": "It can cause vitamin D toxicity with high calcium, vomiting, confusion and kidney injury. Seek medical care."
+    },
+    {
+      "q": "Is D3 different from D2?",
+      "a": "Both are vitamin D. D3 is the animal or skin form and generally raises blood levels more effectively."
+    },
+    {
+      "q": "Should vitamin D be taken with food?",
+      "a": "It dissolves in fat, so taking it with a meal helps absorption."
+    },
+    {
+      "q": "Does vitamin D cure tiredness or immunity problems?",
+      "a": "Evidence supports correcting deficiency. Broader claims are not established."
+    }
+  ],
+  "hi": {
+    "name": "कोलेकैल्सीफेरोल (विटामिन D3)",
+    "title": "कोलेकैल्सीफेरोल (विटामिन D3) के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "विटामिन D3 कमी को रोकने और ठीक करने तथा calcium के साथ हड्डियों के लिए दिया जाता है। ज़्यादा मात्रा नुकसान करती है।",
+    "uses": [
+      "विटामिन D की कमी से बचाव",
+      "जांच में मिली विटामिन D की कमी का इलाज",
+      "rickets और osteomalacia",
+      "osteoporosis में calcium के साथ"
+    ],
+    "howItWorks": "यह शरीर में सक्रिय रूप में बदलकर आंत से calcium सोखना बढ़ाता है।",
+    "sideEffects": [
+      "कब्ज",
+      "मतली",
+      "भूख कम",
+      "गंभीर: ज़्यादा calcium, पथरी"
+    ],
+    "precautions": [
+      "calcium पहले से ज़्यादा हो तो न लें",
+      "साप्ताहिक dose रोज़ न लें",
+      "kidney रोग और पथरी बताएं",
+      "दो supplement साथ न लें",
+      "गर्भावस्था: डॉक्टर की बताई खुराक ही लें; अधिकता से बचें, तेज़ साप्ताहिक dose खुद न लें",
+      "स्तनपान: डॉक्टर की सलाह पर; vitamin D दूध में जाता है, बच्चे के vitamin D drops भी बताएं"
+    ],
+    "faq": [
+      {
+        "q": "60,000 IU रोज़ ले सकते हैं?",
+        "a": "नहीं, इससे toxicity हो सकती है।"
+      },
+      {
+        "q": "कब लें?",
+        "a": "भोजन के साथ बेहतर।"
+      },
+      {
+        "q": "क्या इससे हर थकान ठीक होती है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "जांच ज़रूरी है?",
+        "a": "डॉक्टर ज़रूरत पर 25-OH vitamin D जांच कराते हैं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "MedlinePlus: Cholecalciferol (Vitamin D3)",
+      "url": "https://medlineplus.gov/druginfo/meds/a620058.html"
+    },
+    {
+      "title": "MedlinePlus: Vitamin D",
+      "url": "https://medlineplus.gov/ency/article/002405.htm"
+    }
+  ]
+}

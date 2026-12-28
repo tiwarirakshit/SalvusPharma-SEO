@@ -1,0 +1,132 @@
+{
+  "slug": "losartan-amlodipine",
+  "name": "Losartan + Amlodipine",
+  "therapeuticClass": "ARB and calcium channel blocker combination",
+  "category": "cardiovascular-hypertension",
+  "aliases": [
+    "amlodipine losartan"
+  ],
+  "metaTitle": "Losartan + Amlodipine: Uses and Cautions",
+  "metaDescription": "Losartan with amlodipine lowers blood pressure two ways. When doctors combine them, ankle swelling, pregnancy warning and interactions.",
+  "components": [
+    "losartan",
+    "amlodipine"
+  ],
+  "regulatoryNote": "As checked in December 2026, losartan with amlodipine was not found on the CDSCO prohibited lists. A separate triple of hydrochlorothiazide, ramipril and losartan is prohibited. Verify current status with CDSCO.",
+  "description": "This combination pairs losartan, an angiotensin receptor blocker, with amlodipine, a calcium channel blocker. It is used when blood pressure is not controlled by one medicine. It must not be used in pregnancy because losartan can seriously harm the unborn baby.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Losartan stops angiotensin II from tightening vessels and releasing aldosterone. Amlodipine blocks calcium entry into artery muscle, widening vessels directly. The two mechanisms add to each other, and the receptor blocker can reduce some of the ankle swelling amlodipine causes.",
+  "uses": [
+    "Hypertension not adequately controlled on losartan or amlodipine alone"
+  ],
+  "sideEffects": {
+    "common": [
+      "Ankle swelling",
+      "Dizziness",
+      "Flushing",
+      "Headache",
+      "Tiredness"
+    ],
+    "serious": [
+      "Harm to the unborn baby",
+      "High potassium",
+      "Acute kidney injury",
+      "Angioedema",
+      "Severe low blood pressure",
+      "Worsening angina when starting amlodipine"
+    ]
+  },
+  "precautions": [
+    "Boxed warning (losartan): fetal toxicity; stop as soon as pregnancy is detected",
+    "Do not combine with aliskiren in diabetes",
+    "Potassium supplements or sparing diuretics raise potassium",
+    "NSAIDs weaken effect and can injure kidneys",
+    "Simvastatin dose is limited with amlodipine",
+    "Liver impairment and severe aortic stenosis need care",
+    "Lithium levels can rise",
+    "Breastfeeding is generally not advised during treatment"
+  ],
+  "forms": "Commonly marketed in India as tablets of losartan 50 mg with amlodipine 5 mg, among other strengths.",
+  "storage": "Keep the strip in its carton, dry, at room temperature.",
+  "tradeNote": "A chronic therapy combination for physicians and cardiologists. Keep single ingredient and combination packs separate so patients are not given duplicate drugs, and supply on prescription.",
+  "faq": [
+    {
+      "q": "Why are losartan and amlodipine combined?",
+      "a": "They lower pressure by different routes, so together they often achieve control that one drug does not, in a single tablet."
+    },
+    {
+      "q": "Does this combination cause swollen ankles?",
+      "a": "It can, from amlodipine. Tell your doctor if swelling is troublesome or one leg is more swollen."
+    },
+    {
+      "q": "Can it be taken in pregnancy?",
+      "a": "No. Losartan can seriously harm the fetus. Speak to a doctor before planning pregnancy."
+    },
+    {
+      "q": "Can I take painkillers with it?",
+      "a": "Regular NSAIDs can raise blood pressure and strain kidneys, so ask first."
+    },
+    {
+      "q": "What if I already take one of these separately?",
+      "a": "Never add the combination on top without the prescriber updating your list, or you may double one drug."
+    }
+  ],
+  "hi": {
+    "name": "लोसार्टन + एम्लोडिपिन",
+    "title": "लोसार्टन + एम्लोडिपिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह BP घटाने वाली दो दवाओं का मिश्रण है, जब एक दवा से नियंत्रण न हो। गर्भावस्था में इसे बिल्कुल न लें।",
+    "uses": [
+      "high BP, जो अकेली losartan या amlodipine से काबू न हो"
+    ],
+    "howItWorks": "एक हार्मोन का असर रोकती है और दूसरी नसें चौड़ी करती है।",
+    "sideEffects": [
+      "टखनों में सूजन",
+      "चक्कर",
+      "सिरदर्द",
+      "गंभीर: potassium बढ़ना, गुर्दे पर असर"
+    ],
+    "precautions": [
+      "गर्भावस्था में न लें; गर्भ का पता चलते ही बंद करके डॉक्टर को बताएं",
+      "potassium दवा बताएं",
+      "दर्द निवारक बिना पूछे न लें",
+      "liver रोग बताएं",
+      "इलाज के दौरान स्तनपान की आम तौर पर सलाह नहीं"
+    ],
+    "faq": [
+      {
+        "q": "दोनों साथ क्यों?",
+        "a": "अलग-अलग तरीके से BP घटता है।"
+      },
+      {
+        "q": "पैर सूजें तो?",
+        "a": "डॉक्टर को बताएं।"
+      },
+      {
+        "q": "गर्भावस्था में?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "क्या इसे अचानक बंद करें?",
+        "a": "डॉक्टर से पूछे बिना नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Losartan potassium and hydrochlorothiazide tablets (losartan warnings)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=03c0ec8d-9daf-43e8-8a4e-a2ddc3573ca7"
+    },
+    {
+      "title": "MedlinePlus: Losartan",
+      "url": "https://medlineplus.gov/druginfo/meds/a695008.html"
+    },
+    {
+      "title": "CDSCO: Consolidated list of drugs prohibited under Section 26A",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/Updated%20Banned%20Drugs%20List.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

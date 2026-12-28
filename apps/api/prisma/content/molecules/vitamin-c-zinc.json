@@ -1,0 +1,126 @@
+{
+  "slug": "vitamin-c-zinc",
+  "name": "Vitamin C + Zinc",
+  "therapeuticClass": "Vitamin and mineral supplement",
+  "category": "vitamins-minerals-nutraceuticals",
+  "aliases": [
+    "Ascorbic acid and zinc",
+    "Zinc with vitamin C"
+  ],
+  "metaTitle": "Vitamin C + Zinc: Uses and Limits",
+  "metaDescription": "Vitamin C with zinc supplements dietary intake and corrects shortfall. What evidence says about colds, side effects, interactions and product licensing.",
+  "components": [
+    "zinc-gluconate"
+  ],
+  "regulatoryNote": "The two-nutrient product was not found on the prohibited lists checked in December 2026, but many larger cold, cough and skin mixtures that contain zinc are prohibited. Check the current CDSCO list and whether the brand is licensed as a drug or a food supplement.",
+  "description": "Vitamin C + zinc is a supplement that provides two nutrients the body needs for immune function and wound healing. It is useful where intake is low or a doctor finds a deficiency. It does not treat or prevent infections on its own, and evidence for colds is limited and mixed.",
+  "schedule": "",
+  "mechanism": "Vitamin C is an antioxidant and a helper for enzymes that build collagen; it also improves absorption of plant iron. Zinc is part of hundreds of enzymes involved in cell division, immune cell function, taste and tissue repair. Neither is stored in large useful reserves.",
+  "uses": [
+    "Correcting or preventing low intake or deficiency of vitamin C and zinc"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Stomach upset",
+      "Diarrhoea",
+      "Metallic or bad taste"
+    ],
+    "serious": [
+      "Kidney stones with high-dose vitamin C in prone people",
+      "Copper deficiency with long high-dose zinc",
+      "Iron overload concern in haemochromatosis",
+      "Allergy to excipients"
+    ]
+  },
+  "precautions": [
+    "Keep within the labelled daily amount and count other supplements",
+    "Zinc reduces absorption of quinolone and tetracycline antibiotics and penicillamine, so separate them",
+    "People with kidney stones or kidney disease should ask first",
+    "Haemochromatosis needs caution with vitamin C",
+    "Check sugar content in chewable tablets if diabetic",
+    "Long-term use should be reviewed",
+    "Pregnancy: take only on a doctor's advice and count your prenatal supplements",
+    "Breastfeeding: take only on a doctor's advice"
+  ],
+  "forms": "Commonly marketed in India as chewable tablets, effervescent tablets, syrups and drops in varying strengths.",
+  "storage": "Vitamin C degrades with heat, light and damp; keep effervescent tubes tightly capped.",
+  "tradeNote": "A fast-moving wellness item. Check whether each brand is licensed as a drug or as a food supplement, since the licence and label rules differ, and avoid disease claims in promotion.",
+  "faq": [
+    {
+      "q": "Does vitamin C with zinc prevent colds?",
+      "a": "Not reliably. Regular vitamin C does not stop most people catching colds, and findings on zinc are mixed."
+    },
+    {
+      "q": "Can I take it every day?",
+      "a": "Within the labelled amount it is usually tolerated, but a balanced diet may already give enough. Ask your doctor about long use."
+    },
+    {
+      "q": "Can it be taken with antibiotics?",
+      "a": "Zinc can block absorption of some antibiotics. Separate the times as your doctor or pharmacist advises."
+    },
+    {
+      "q": "Is more better?",
+      "a": "No. Extra vitamin C is passed out, and too much zinc can cause copper deficiency."
+    },
+    {
+      "q": "Is it a medicine or a food supplement?",
+      "a": "Products may be registered either way in India. Check the label for a drug licence or FSSAI licence number."
+    }
+  ],
+  "hi": {
+    "name": "विटामिन C + ज़िंक",
+    "title": "विटामिन C + ज़िंक के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह दो पोषक तत्वों का supplement है, जो कमी या कम आहार की स्थिति में लिया जाता है। यह अकेले किसी संक्रमण का इलाज या बचाव नहीं करता; सर्दी पर प्रमाण सीमित और मिले-जुले हैं।",
+    "uses": [
+      "vitamin C और ज़िंक की कमी या कम आहार की पूर्ति"
+    ],
+    "howItWorks": "vitamin C collagen और antioxidant काम में, ज़िंक कई enzyme में मदद करता है।",
+    "sideEffects": [
+      "मितली",
+      "पेट खराब",
+      "दस्त",
+      "गंभीर: पथरी का खतरा (अधिक मात्रा)"
+    ],
+    "precautions": [
+      "लेबल से ज्यादा न लें",
+      "antibiotic के साथ अंतर रखें",
+      "पथरी हो तो पूछें",
+      "डायबिटीज़ में चीनी जांचें",
+      "गर्भावस्था: डॉक्टर की सलाह पर ही लें और prenatal supplements भी गिनें",
+      "स्तनपान: डॉक्टर की सलाह पर ही लें"
+    ],
+    "faq": [
+      {
+        "q": "क्या इससे immunity बढ़ती है?",
+        "a": "कमी हो तो पूरी होती है; अतिरिक्त फायदा साबित नहीं।"
+      },
+      {
+        "q": "क्या बच्चों को दें?",
+        "a": "बच्चों की मात्रा डॉक्टर तय करें।"
+      },
+      {
+        "q": "खाली पेट लें?",
+        "a": "पेट खराब हो तो भोजन के बाद लें।"
+      },
+      {
+        "q": "क्या रोज़ लेना जरूरी है?",
+        "a": "नहीं, आहार संतुलित हो तो अक्सर नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "MedlinePlus: Vitamin C and colds",
+      "url": "https://medlineplus.gov/ency/article/002145.htm"
+    },
+    {
+      "title": "NIH ODS: Zinc fact sheet for consumers",
+      "url": "https://ods.od.nih.gov/factsheets/Zinc-Consumer/"
+    },
+    {
+      "title": "CDSCO: List of prohibited FDCs (156), dated 2 August 2024",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/List%20of%20Prohibited%20FDC%20drugs_%20156%20FDCs_%20dated%2002.08.2024.pdf"
+    }
+  ]
+}

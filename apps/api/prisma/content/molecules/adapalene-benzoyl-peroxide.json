@@ -1,0 +1,116 @@
+{
+  "slug": "adapalene-benzoyl-peroxide",
+  "name": "Adapalene + Benzoyl Peroxide",
+  "therapeuticClass": "Topical retinoid + antimicrobial",
+  "category": "dermatology",
+  "aliases": [
+    "BPO and adapalene"
+  ],
+  "metaTitle": "Adapalene + Benzoyl Peroxide: Uses, Safety",
+  "metaDescription": "Adapalene with benzoyl peroxide is a topical gel for acne. Read what each does, irritation and sun cautions, pregnancy advice and forms.",
+  "regulatoryNote": "CDSCO's approved fixed dose combination list records adapalene 0.1% + benzoyl peroxide 2.5% gel (October 2008). We did not find it in the Section 26A prohibition lists checked in December 2026.",
+  "description": "Adapalene + benzoyl peroxide is a gel for acne vulgaris. Adapalene, a retinoid, helps stop pores from blocking, and benzoyl peroxide reduces acne bacteria. Because it contains no antibiotic, it does not add to antibiotic resistance. The FDA labelled gel is for patients aged 9 years and above.",
+  "schedule": "",
+  "mechanism": "Adapalene acts on retinoid receptors in the skin and normalises the shedding of cells lining the hair follicle, so fewer comedones form. It also has a calming effect on inflammation. Benzoyl peroxide releases oxygen species that kill Cutibacterium acnes and has a mild peeling action. The pair addresses both blockage and bacteria.",
+  "uses": [
+    "Acne vulgaris in patients aged 9 years and above"
+  ],
+  "sideEffects": {
+    "common": [
+      "Dry skin",
+      "Redness and scaling",
+      "Burning or stinging",
+      "Irritation",
+      "Contact dermatitis"
+    ],
+    "serious": [
+      "Severe irritant or allergic contact dermatitis",
+      "Serious allergic reaction with swelling or breathing difficulty",
+      "Blistering of skin"
+    ]
+  },
+  "precautions": [
+    "Limit sun and sunlamp exposure and use sunscreen",
+    "Do not apply on broken, eczematous or sunburnt skin",
+    "Keep away from eyes, lips and nostrils",
+    "Benzoyl peroxide can bleach hair and clothes",
+    "Avoid other peeling or drying products unless advised",
+    "Topical retinoids are generally avoided in pregnancy, so tell the doctor if pregnant or planning",
+    "While breastfeeding, use only on a doctor's advice and keep the gel off the chest area"
+  ],
+  "forms": "Commonly marketed in India as a gel with adapalene 0.1% and benzoyl peroxide 2.5%.",
+  "storage": "Store as directed on the pack, usually at room temperature, away from moisture, heat and direct light, and out of the reach of children.",
+  "tradeNote": "This sits in the dermatology acne segment and is prescribed mainly by dermatologists and general physicians. Protect tubes from heat as the label says, since benzoyl peroxide can degrade. Supply as the schedule caution on the pack requires.",
+  "faq": [
+    {
+      "q": "How is this gel used for acne?",
+      "a": "A thin layer is applied to the affected area as the prescription says, usually after gentle washing. More gel does not work faster and irritates more."
+    },
+    {
+      "q": "Why has my skin become red and dry?",
+      "a": "Both ingredients can irritate, especially in the first weeks. A gentle moisturiser helps. Contact the doctor if it is severe."
+    },
+    {
+      "q": "How long before acne improves?",
+      "a": "Improvement usually takes several weeks. Do not stop early or add other products without advice."
+    },
+    {
+      "q": "Can this gel stain clothes?",
+      "a": "Yes. Benzoyl peroxide bleaches coloured fabric and hair. Wash your hands and let the gel dry."
+    },
+    {
+      "q": "Is it an antibiotic gel?",
+      "a": "No. It has no antibiotic. That is one reason doctors use benzoyl peroxide to limit bacterial resistance."
+    }
+  ],
+  "hi": {
+    "name": "एडापैलीन + बेंज़ॉयल पेरोक्साइड",
+    "title": "एडापैलीन + बेंज़ॉयल पेरोक्साइड के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह मुंहासों का लगाने वाला gel है। एडापैलीन रोमछिद्र बंद होने से रोकती है और बेंज़ॉयल पेरोक्साइड मुंहासे के bacteria घटाती है। डॉक्टर की सलाह पर लगाएं।",
+    "uses": [
+      "9 साल और अधिक उम्र में मुंहासे (acne vulgaris)"
+    ],
+    "howItWorks": "एक घटक त्वचा की कोशिकाओं का झड़ना सामान्य करता है, दूसरा bacteria को मारता है।",
+    "sideEffects": [
+      "त्वचा सूखना",
+      "लालिमा",
+      "जलन",
+      "गंभीर: तेज़ एलर्जी, छाले"
+    ],
+    "precautions": [
+      "धूप से बचें और sunscreen लगाएं",
+      "कटी या जली त्वचा पर न लगाएं",
+      "कपड़े और बाल का रंग उड़ सकता है",
+      "गर्भावस्था में आम तौर पर इससे बचा जाता है; गर्भवती हों या योजना हो तो डॉक्टर को बताएं",
+      "स्तनपान में सिर्फ डॉक्टर की सलाह पर लगाएं और छाती पर न लगाएं"
+    ],
+    "faq": [
+      {
+        "q": "असर कब दिखता है?",
+        "a": "कई हफ्तों में।"
+      },
+      {
+        "q": "त्वचा छिलने लगे तो?",
+        "a": "डॉक्टर को बताएं, moisturiser मदद कर सकता है।"
+      },
+      {
+        "q": "क्या इसमें antibiotic है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "कपड़ों पर दाग लगेगा?",
+        "a": "रंग उड़ सकता है, सावधानी रखें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Adapalene and benzoyl peroxide gel prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c2b4c7a4-05e5-4e94-9f09-7f8f68f99eab"
+    },
+    {
+      "title": "CDSCO: List of approved fixed dose combinations up to December 2019",
+      "url": "https://www.cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/lApproved%20FD%20list%20till%2031st%20Dec2019.pdf"
+    }
+  ]
+}

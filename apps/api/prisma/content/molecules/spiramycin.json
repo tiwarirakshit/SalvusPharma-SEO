@@ -1,0 +1,122 @@
+{
+  "slug": "spiramycin",
+  "name": "Spiramycin",
+  "therapeuticClass": "Macrolide antibiotic",
+  "category": "antibacterials-antibiotics",
+  "aliases": [],
+  "metaTitle": "Spiramycin: Uses in Pregnancy and Safety",
+  "metaDescription": "Spiramycin is a macrolide used mainly for toxoplasma infection in pregnancy and some bacterial infections. Safety and interaction notes.",
+  "description": "Spiramycin is a macrolide antibiotic. Its best known use is in pregnant women with recently acquired toxoplasma infection, to lower the chance of passing it to the baby. It is not FDA approved for general sale in the United States, and it does not treat an infected fetus reliably.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Spiramycin binds the 50S part of bacterial and parasite ribosomes and slows protein synthesis. It concentrates in the placenta, which is why it is used to reduce transmission of Toxoplasma gondii from mother to baby. It slows growth of the organism more than it kills it.",
+  "uses": [
+    "Toxoplasmosis acquired early in pregnancy, to reduce transmission to the fetus",
+    "Respiratory, dental and skin infections caused by susceptible bacteria, where the Indian label lists them"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Vomiting",
+      "Abdominal pain",
+      "Diarrhoea",
+      "Skin rash"
+    ],
+    "serious": [
+      "QT prolongation",
+      "Severe skin reactions",
+      "C. difficile diarrhoea",
+      "Liver injury",
+      "Haemolysis in G6PD deficiency"
+    ]
+  },
+  "precautions": [
+    "Not for people with macrolide allergy",
+    "Caution with heart rhythm disease, low potassium or magnesium",
+    "Other QT prolonging medicines add risk",
+    "Ergot derivatives should be avoided",
+    "Ask about G6PD status and liver disease",
+    "In pregnancy, take it only under specialist supervision; if the baby is found infected, the specialist changes the treatment",
+    "Ask a doctor before taking it while breastfeeding"
+  ],
+  "forms": "Commonly marketed in India as 1.5 million IU and 3 million IU tablets.",
+  "storage": "Store as directed on the pack, usually below 30°C, protected from moisture and light, and out of the reach of children.",
+  "tradeNote": "A low-volume specialist product bought mainly for obstetric prescriptions. Keep a small dated stock, supply only on prescription, and expect demand to be irregular.",
+  "faq": [
+    {
+      "q": "Why is spiramycin used in pregnancy?",
+      "a": "If a woman catches toxoplasma early in pregnancy, spiramycin can lower the chance of passing it to the baby."
+    },
+    {
+      "q": "Does it cure an infected baby?",
+      "a": "No. It does not cross the placenta well enough to treat established fetal infection; specialists use other drugs."
+    },
+    {
+      "q": "How is toxoplasma infection confirmed?",
+      "a": "By blood antibody tests, sometimes repeated, and tests on amniotic fluid if the doctor advises."
+    },
+    {
+      "q": "Is it approved in the United States?",
+      "a": "Not as a routine marketed medicine. CDC says doctors obtain it through the FDA."
+    },
+    {
+      "q": "What side effects should I report?",
+      "a": "Fainting, irregular heartbeat, severe rash, jaundice or severe diarrhoea."
+    }
+  ],
+  "hi": {
+    "name": "स्पाइरामाइसिन",
+    "title": "स्पाइरामाइसिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "स्पाइरामाइसिन macrolide antibiotic है, जो गर्भावस्था में toxoplasma संक्रमण बच्चे तक पहुंचने का खतरा घटाने के लिए जानी जाती है।",
+    "uses": [
+      "गर्भावस्था की शुरुआत में toxoplasmosis",
+      "सांस, दांत और त्वचा के कुछ संक्रमण, जहां भारतीय label में हो"
+    ],
+    "howItWorks": "यह जीवाणु और parasite का प्रोटीन बनना धीमा करती है।",
+    "sideEffects": [
+      "जी मिचलाना",
+      "दस्त",
+      "पेट दर्द",
+      "चकत्ते",
+      "गंभीर: धड़कन अनियमित"
+    ],
+    "precautions": [
+      "macrolide एलर्जी हो तो न लें",
+      "दिल की लय की बीमारी बताएं",
+      "G6PD कमी बताएं",
+      "गर्भावस्था में विशेषज्ञ की निगरानी में ही लें; बच्चे में संक्रमण मिले तो विशेषज्ञ इलाज बदलते हैं",
+      "स्तनपान के दौरान लेने से पहले डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "गर्भावस्था में क्यों?",
+        "a": "बच्चे में संक्रमण का खतरा घटाने के लिए।"
+      },
+      {
+        "q": "क्या बच्चे का इलाज करती है?",
+        "a": "नहीं, तब दूसरी दवाएं दी जाती हैं।"
+      },
+      {
+        "q": "जांच कैसे होती है?",
+        "a": "खून की antibody जांच से।"
+      },
+      {
+        "q": "कौन से लक्षण बताएं?",
+        "a": "बेहोशी, तेज़ चकत्ते, पीलिया।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDC: Clinical Care of Toxoplasmosis",
+      "url": "https://www.cdc.gov/toxoplasmosis/hcp/clinical-care/"
+    },
+    {
+      "title": "PubMed: Management of Toxoplasma gondii infection during pregnancy",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18624630/"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules H and H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

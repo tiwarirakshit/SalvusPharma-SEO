@@ -1,0 +1,126 @@
+{
+  "slug": "labetalol",
+  "name": "Labetalol",
+  "therapeuticClass": "Alpha and beta blocker",
+  "category": "cardiovascular-hypertension",
+  "aliases": [
+    "labetalol hydrochloride"
+  ],
+  "metaTitle": "Labetalol: Uses, Side Effects, Pregnancy",
+  "metaDescription": "Labetalol blocks alpha and beta receptors to lower blood pressure. Uses including hypertensive emergencies, asthma caution and side effects.",
+  "description": "Labetalol is a blood pressure medicine that blocks both beta and alpha-1 receptors. It is used for hypertension, including severe hypertension by injection, and is widely used by obstetricians for high blood pressure in pregnancy. It must not be used in asthma or certain heart blocks.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Alpha-1 blockade widens blood vessels and lowers resistance, while beta blockade stops the heart from speeding up in response. Blood pressure falls with less reflex fast pulse than with a pure vasodilator. The injection acts within minutes.",
+  "uses": [
+    "Hypertension, alone or with diuretics and other medicines",
+    "Severe hypertension and hypertensive emergencies (injection)",
+    "High blood pressure in pregnancy as part of obstetric care"
+  ],
+  "sideEffects": {
+    "common": [
+      "Dizziness, especially on standing",
+      "Tiredness",
+      "Nausea",
+      "Tingling scalp",
+      "Nasal stuffiness"
+    ],
+    "serious": [
+      "Severe liver injury",
+      "Bronchospasm",
+      "Slow pulse or heart block",
+      "Heart failure",
+      "Marked low blood pressure"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in bronchial asthma, overt heart failure, greater than first degree heart block, cardiogenic shock and severe bradycardia",
+    "Can hide signs of low blood sugar",
+    "Do not stop suddenly in coronary disease",
+    "Stop and test if signs of liver injury appear",
+    "Tell the anaesthetist before surgery, including cataract surgery",
+    "Stand up slowly",
+    "Pregnancy: use under an obstetrician, with the newborn checked for slow pulse and low sugar. Breastfeeding: small amounts pass into milk, so tell the doctor"
+  ],
+  "forms": "Commonly marketed in India as 100 mg and 200 mg tablets and a 5 mg per ml injection.",
+  "storage": "Keep ampoules in their carton away from light; store tablets dry.",
+  "tradeNote": "Used by obstetricians, physicians and emergency units, so injection availability matters to hospitals and maternity homes. Supply on prescription and track injection batches and expiry.",
+  "faq": [
+    {
+      "q": "What is labetalol used for?",
+      "a": "High blood pressure, including urgent situations in hospital and hypertension during pregnancy under an obstetrician."
+    },
+    {
+      "q": "Is labetalol safe in pregnancy?",
+      "a": "It is commonly chosen for pregnancy hypertension, but the doctor weighs risks and monitors mother and baby, including the newborn's sugar and pulse."
+    },
+    {
+      "q": "Can people with asthma take labetalol?",
+      "a": "No. Beta blockade can trigger severe airway narrowing."
+    },
+    {
+      "q": "Why do I feel dizzy when standing?",
+      "a": "The alpha blocking effect can drop blood pressure on standing. Rise slowly and report fainting."
+    },
+    {
+      "q": "Can I stop it once my pressure is normal?",
+      "a": "Not on your own. A normal reading often reflects the medicine working."
+    }
+  ],
+  "hi": {
+    "name": "लेबेटालोल",
+    "title": "लेबेटालोल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "लेबेटालोल alpha और beta दोनों receptors रोकने वाली BP की दवा है। गर्भावस्था के high BP में भी डॉक्टर इसे अक्सर देते हैं। दमा के मरीज इसे न लें।",
+    "uses": [
+      "high blood pressure",
+      "गंभीर BP में injection",
+      "गर्भावस्था में high BP"
+    ],
+    "howItWorks": "नसें ढीली होती हैं और दिल की गति नहीं बढ़ती।",
+    "sideEffects": [
+      "चक्कर",
+      "थकान",
+      "सिर में झनझनाहट",
+      "गंभीर: सांस की नली सिकुड़ना, liver को नुकसान"
+    ],
+    "precautions": [
+      "दमा, heart block, heart failure या बहुत धीमी धड़कन में न लें",
+      "अचानक बंद न करें",
+      "शुगर के लक्षण छिप सकते हैं",
+      "धीरे उठें",
+      "गर्भावस्था: प्रसूति विशेषज्ञ की निगरानी में लें; नवजात की धड़कन और शुगर जांची जाए",
+      "स्तनपान: थोड़ी मात्रा दूध में जाती है, डॉक्टर को बताएं"
+    ],
+    "faq": [
+      {
+        "q": "क्या गर्भावस्था में ले सकते हैं?",
+        "a": "डॉक्टर की निगरानी में अक्सर दी जाती है।"
+      },
+      {
+        "q": "दमा में ले सकते हैं?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "खड़े होते ही चक्कर क्यों?",
+        "a": "BP अचानक गिर सकता है, धीरे उठें।"
+      },
+      {
+        "q": "BP ठीक हो जाए तो बंद करें?",
+        "a": "खुद से नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Labetalol hydrochloride tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=04f9dcdf-4023-48ee-9e7d-ca9366d9db72"
+    },
+    {
+      "title": "MedlinePlus: Labetalol",
+      "url": "https://medlineplus.gov/druginfo/meds/a685034.html"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

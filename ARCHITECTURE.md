@@ -66,3 +66,26 @@ See `docs/crawl-audit/unified-sitemap-blueprint.md` (produced in Phase 1). Core:
 - Errors: Nest default `{statusCode,message,error}`. Dup slug -> 409. Rate limit: 600 req/min global, leads 30/min, login 20/min (429).
 - Redis keys prefixed `seo:`; cache falls back to in-memory if Redis is down. Invalidate on any admin write to catalog/geo/posts/redirects/overrides and on publish.
 - Crawler hits are also logged automatically by middleware for any API request with a known bot UA; web should additionally call `POST /track/crawler` from its own middleware (bots hit the web, not the API).
+
+### Interlinking graph (added)
+Entities: product, molecule, division, therapeutic category (usage), dosage form, state, district, city. Each page loads ONE `GET /graph/...` payload that holds all of its outbound link blocks, so crawlers get a complete neighbourhood from any entry point.
+- Graph API: `/graph/product/:slug`, `/graph/molecule/:slug`, `/graph/division/:slug`, `/graph/therapeutic/:slug`, `/graph/dosage-form/:slug`, `/graph/location/:state[/:district]`, `/graph/scope/:type/:slug/:state[/:district]`, `/graph/index`, `GET /therapeutics`, `GET /resolve?q=` (alias lookup: MP, Vizag, Bangalore, Acetaminophen, ...).
+- Entity x place landing pages (canonical, no trailing slash): `/molecules/{m}/{state}[/{district}]`, `/divisions/{d}/{state}[/{district}]`, `/therapeutics/{c}/{state}[/{district}]`, `/dosage-forms/{f}/{state}[/{district}]`, `/products/{p}/{state}[/{district}]`. Entities with zero published products never link to these (they 404 by design) and are excluded from the sitemap.
+- New hubs: `/divisions`, `/therapeutics`, `/therapeutics/{slug}`, `/dosage-forms`, `/dosage-forms/{slug}`.
+- Aliases (`State.abbr/aliases`, `District.aliases`, `Molecule.aliases`, ...) 308-redirect to the canonical URL; they are also listed in llms.txt. Edit them in admin (comma-separated).
+- Sitemaps: `/sitemap.xml` index -> products (+divisions, categories, forms), molecules, locations, blogs, pages. llms.txt documents the URL patterns and lists every district.
+- Web -> API server calls send `x-internal-key` (env `INTERNAL_API_KEY`, must match on both sides) to skip rate limiting. `apiGet` returns null only on a real 404; other failures throw so a transient API error is never cached as "not found".
+- Verification: `node apps/web/scripts/interlink-audit.mjs --base http://localhost:3000 --max 40000` crawls from `/` and reports broken links, redirecting internal links, missing canonical/H1/JSON-LD/breadcrumb, and sitemap orphans. Run against a production build (`next build && next start`) with a clean `.next`.
+- Seed: all 28 states + 8 UTs (abbr + aliases), 211 districts, 15 therapeutic categories, 16 dosage forms. Category/description copy is PLACEHOLDER text to be replaced from admin.
+- City pages: `/pcd-pharma-franchise/{state}/{district}/{city}` (`GET /graph/city/...`), linked from the district page, in the `locations` sitemap and llms.txt; city aliases 308 to canonical.
+- Bulk product import: admin page `/admin/import` or `POST /admin/import/products {csv|rows, dryRun}` (dryRun defaults to TRUE, so nothing is written until `dryRun:false`). Upserts by slug; auto-creates divisions, dosage forms, categories and molecules; derives molecules/strength from composition when blank; max 20,000 rows; 25 MB body limit on that route only. ~3,000 rows import in about 7 s.
+- Entity x place pages (molecule, product, division, category, dosage form x state/district) are templated, so all of them are `noindex, follow` and left out of the sitemap and llms.txt. State and district franchise hubs stay indexable. To index a place page again it needs real local content first (`scopeMetadata` in `ScopePage.tsx`).
+- Not done yet: brand/strength-variant models.
+
+### Editorial content layer (added 2026-12-28)
+- Source of truth for shipped copy: `apps/api/prisma/content` (posts, molecule monographs, taxonomy copy) and `apps/web/src/content` (glossary, manufacturing pages). Rules and file shapes: `apps/api/prisma/content/README.md`.
+- `npm -w apps/api run content:check` validates shape, lengths, sources and internal links. `npm -w apps/api run seed:content` adds what is missing and keeps admin edits; `-- --force` overwrites.
+- `Post` gained `topic`, `lang`, `translationOf`, `sources`; `Molecule` gained `monograph` (JSON). `GET /posts` accepts `topic` and `lang`; `GET /posts/:slug` also returns `related` and `translations`; `GET /graph/index` returns `hindiMolecules`.
+- New routes: `/blog/topic/{topic}`, `/hi`, `/hi/molecules/{slug}`, `/glossary`, `/tools/ptr-pts-calculator`, `/third-party-manufacturing/{form}`, `/feed.xml`, `/og/{post-slug}.png`, `/og/default.png`, `/logo.png`. All pages are in the sitemaps and llms.txt.
+- Topic slugs live in `apps/api/src/core/topics.ts` and `apps/web/src/lib/topics.ts`; manufacturing slugs in `apps/api/src/core/manufacturing-forms.ts`. Keep each pair in sync.
+- Competitor topic inventory: `docs/content-plan/competitor-topics.csv` (rebuild with `node docs/content-plan/build-gap.cjs`).

@@ -1,0 +1,123 @@
+{
+  "slug": "adapalene-clindamycin",
+  "name": "Adapalene + Clindamycin",
+  "therapeuticClass": "Topical retinoid + lincosamide antibiotic",
+  "category": "dermatology",
+  "aliases": [
+    "Clindamycin and adapalene"
+  ],
+  "metaTitle": "Adapalene + Clindamycin: Uses, Safety, Forms",
+  "metaDescription": "Adapalene with clindamycin gel treats inflammatory acne. Read what each ingredient adds, resistance and bowel cautions and India approval.",
+  "regulatoryNote": "CDSCO's approved fixed dose combination list records adapalene 1 mg + clindamycin 10 mg per gram gel (May 2003). We did not find it in the Section 26A prohibition lists checked in December 2026. A different gel, azithromycin + adapalene, is prohibited.",
+  "description": "Adapalene + clindamycin is a prescription gel for acne that has both blocked pores and inflamed pimples. Adapalene is a retinoid that unclogs follicles, while clindamycin is an antibiotic that lowers acne bacteria and inflammation. It is usually used for a limited period, because long antibiotic use encourages resistance.",
+  "schedule": "",
+  "mechanism": "Adapalene regulates how skin cells inside the follicle mature and shed, which prevents new comedones. Clindamycin binds the bacterial 50S ribosomal subunit and stops protein production by Cutibacterium acnes, and so reduces inflamed lesions. Retinoids may also improve penetration of the antibiotic into the follicle.",
+  "uses": [
+    "Acne vulgaris with comedones and inflamed pimples"
+  ],
+  "sideEffects": {
+    "common": [
+      "Dryness",
+      "Peeling and redness",
+      "Burning or itching",
+      "Oily skin",
+      "Mild irritation"
+    ],
+    "serious": [
+      "Antibiotic-associated colitis with severe or bloody diarrhoea",
+      "Severe allergic reaction",
+      "Marked contact dermatitis"
+    ]
+  },
+  "precautions": [
+    "Not for people with a history of ulcerative colitis, regional enteritis or antibiotic-associated colitis",
+    "Stop and see a doctor for persistent diarrhoea",
+    "Do not use with erythromycin products, which may oppose clindamycin",
+    "Avoid sunlight and use sunscreen",
+    "Keep off eyes, lips and broken skin",
+    "Topical retinoids are generally avoided in pregnancy and planned pregnancy; ask the doctor before use while breastfeeding",
+    "Do not use for longer than advised"
+  ],
+  "forms": "Commonly marketed in India as a gel with adapalene 0.1% and clindamycin phosphate equivalent to clindamycin 1%.",
+  "storage": "Store as directed on the pack, usually at room temperature, away from moisture, heat and direct light, and out of the reach of children.",
+  "tradeNote": "A dermatology acne product prescribed by dermatologists and physicians. Because it contains an antibiotic, encourage prescription-only supply and avoid repeat sale without a fresh prescription. Keep tubes away from heat.",
+  "faq": [
+    {
+      "q": "Why does the gel contain an antibiotic?",
+      "a": "Clindamycin reduces the bacteria that drive inflamed acne. Adapalene deals with blocked pores. A doctor uses both when both problems are present."
+    },
+    {
+      "q": "How long should adapalene clindamycin gel be used?",
+      "a": "Only as long as your doctor says, usually for a limited course, to limit antibiotic resistance."
+    },
+    {
+      "q": "Can a gel cause stomach problems?",
+      "a": "Rarely. Some clindamycin is absorbed, and colitis has been reported with topical use. Report persistent or bloody diarrhoea."
+    },
+    {
+      "q": "How is it different from adapalene with benzoyl peroxide?",
+      "a": "That gel has no antibiotic. This one has clindamycin, so resistance is a consideration. Your doctor will choose."
+    },
+    {
+      "q": "Can I use it during pregnancy?",
+      "a": "Ask your doctor first. Topical retinoids such as adapalene are generally avoided in pregnancy."
+    }
+  ],
+  "hi": {
+    "name": "एडापैलीन + क्लिंडामाइसिन",
+    "title": "एडापैलीन + क्लिंडामाइसिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह मुंहासों का पर्ची वाला gel है। एडापैलीन रोमछिद्र खोलने में मदद करती है और क्लिंडामाइसिन antibiotic है जो bacteria घटाती है।",
+    "uses": [
+      "blackheads और सूजे दानों वाले मुंहासे (acne vulgaris)"
+    ],
+    "howItWorks": "retinoid follicle की कोशिकाओं को सामान्य करती है, antibiotic bacteria का protein बनना रोकती है।",
+    "sideEffects": [
+      "सूखापन",
+      "लालिमा और छिलना",
+      "जलन",
+      "गंभीर: तेज़ या खून वाला दस्त, एलर्जी"
+    ],
+    "precautions": [
+      "colitis का इतिहास हो तो न लगाएं",
+      "erythromycin के साथ न लगाएं",
+      "धूप से बचें",
+      "गर्भावस्था में डॉक्टर से पूछें",
+      "स्तनपान में लेने से पहले डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "antibiotic क्यों है?",
+        "a": "सूजन वाले मुंहासे के bacteria घटाने के लिए।"
+      },
+      {
+        "q": "कितने दिन लगाएं?",
+        "a": "जितने दिन डॉक्टर कहें।"
+      },
+      {
+        "q": "दस्त हो तो?",
+        "a": "दवा रोकें और डॉक्टर को बताएं।"
+      },
+      {
+        "q": "गर्भावस्था में?",
+        "a": "पहले डॉक्टर से पूछें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: List of approved fixed dose combinations up to December 2019",
+      "url": "https://www.cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/lApproved%20FD%20list%20till%2031st%20Dec2019.pdf"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Clindamycin Topical",
+      "url": "https://medlineplus.gov/druginfo/meds/a609005.html"
+    },
+    {
+      "title": "DailyMed: Adapalene and benzoyl peroxide gel (adapalene safety) prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c2b4c7a4-05e5-4e94-9f09-7f8f68f99eab"
+    }
+  ],
+  "components": [
+    "clindamycin"
+  ]
+}

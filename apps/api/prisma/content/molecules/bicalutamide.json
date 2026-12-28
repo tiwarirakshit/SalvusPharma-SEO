@@ -1,0 +1,117 @@
+{
+  "slug": "bicalutamide",
+  "name": "Bicalutamide",
+  "therapeuticClass": "Anti-androgen",
+  "category": "oncology",
+  "aliases": [],
+  "metaTitle": "Bicalutamide: Uses, Side Effects, Cautions",
+  "metaDescription": "Bicalutamide is an anti-androgen for metastatic prostate cancer used with an LHRH analogue. See liver, pregnancy and bleeding cautions.",
+  "description": "Bicalutamide is an anti-androgen used in men with advanced (metastatic) prostate cancer, together with an LHRH analogue. It blocks testosterone at its receptor. It has no approved use in women and can harm an unborn baby. Cancer specialists prescribe it and monitor liver function.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Bicalutamide is a non-steroidal antagonist of the androgen receptor. It stops testosterone and dihydrotestosterone from stimulating prostate cancer cells. It is started with an LHRH analogue so that the early testosterone surge from that medicine is blunted.",
+  "uses": [
+    "Metastatic (stage D2) prostate cancer in men, with an LHRH analogue"
+  ],
+  "sideEffects": {
+    "common": [
+      "Hot flushes",
+      "Pain in back, pelvis or abdomen",
+      "Weakness",
+      "Constipation or diarrhoea",
+      "Breast enlargement and tenderness",
+      "Swelling of the legs"
+    ],
+    "serious": [
+      "Severe liver injury",
+      "Bleeding when combined with warfarin-type medicines",
+      "Breathlessness from lung disease",
+      "Allergic swelling"
+    ]
+  },
+  "precautions": [
+    "Liver tests are needed before and during treatment",
+    "Coumarin anticoagulants need close INR monitoring",
+    "Blood sugar should be watched, especially in diabetes",
+    "150 mg daily alone is not a US-approved use",
+    "Effective contraception is advised for partners, as the label states",
+    "Not for women: contraindicated in pregnancy as it can harm the baby, and not to be used while breastfeeding"
+  ],
+  "forms": "Commonly marketed in India as 50 mg and 150 mg tablets.",
+  "storage": "Keep in the original pack at the labelled temperature, away from children and women who may be pregnant.",
+  "tradeNote": "Bicalutamide is an oncology product handled by urologists and medical oncologists, often supplied through hospital pharmacies. Demand is patient-linked, so plan stock against prescriptions. It is in Schedule H.",
+  "faq": [
+    {
+      "q": "Why is bicalutamide given with an injection?",
+      "a": "The LHRH injection lowers testosterone production, while bicalutamide blocks what remains and the early surge. Together they suppress androgen action."
+    },
+    {
+      "q": "Can bicalutamide cause breast swelling?",
+      "a": "Yes. Breast enlargement and tenderness are known effects. Tell your oncologist if troublesome."
+    },
+    {
+      "q": "Does bicalutamide affect the liver?",
+      "a": "It can, rarely severely. Blood tests are scheduled, and jaundice or dark urine must be reported at once."
+    },
+    {
+      "q": "Can women handle or take bicalutamide?",
+      "a": "Women should not take it. It can harm a fetus, so care in handling is sensible, especially in pregnancy."
+    },
+    {
+      "q": "Is bicalutamide chemotherapy?",
+      "a": "It is hormone therapy, not cytotoxic chemotherapy. It works by blocking male hormone signals."
+    }
+  ],
+  "hi": {
+    "name": "बाइकालुटामाइड",
+    "title": "बाइकालुटामाइड के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "बाइकालुटामाइड anti-androgen दवा है, जो फैल चुके प्रोस्टेट कैंसर में LHRH इंजेक्शन के साथ पुरुषों को दी जाती है। महिलाएं इसे न लें।",
+    "uses": [
+      "पुरुषों के फैल चुके प्रोस्टेट कैंसर में, LHRH दवा के साथ"
+    ],
+    "howItWorks": "यह पुरुष हार्मोन के रिसेप्टर को रोककर कैंसर कोशिकाओं की वृद्धि धीमी करती है।",
+    "sideEffects": [
+      "गर्मी की लहरें",
+      "कमजोरी",
+      "स्तन में सूजन या दर्द",
+      "गंभीर: लिवर को नुकसान"
+    ],
+    "precautions": [
+      "लिवर जांच कराएं",
+      "warfarin लेते हों तो INR जांचें",
+      "शुगर पर नजर रखें",
+      "महिलाओं के लिए नहीं: गर्भावस्था में वर्जित, क्योंकि बच्चे को नुकसान हो सकता है, और स्तनपान के दौरान भी उपयोग न करें"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह कीमोथेरेपी है?",
+        "a": "नहीं, यह हार्मोन थेरेपी है।"
+      },
+      {
+        "q": "पीलिया दिखे तो?",
+        "a": "तुरंत डॉक्टर से मिलें।"
+      },
+      {
+        "q": "क्या अकेले ली जाती है?",
+        "a": "आम तौर पर LHRH दवा के साथ, डॉक्टर तय करें।"
+      },
+      {
+        "q": "स्तन में दर्द हो तो?",
+        "a": "यह ज्ञात असर है, डॉक्टर को बताएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Bicalutamide tablets prescribing information or drug label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=26e30155-a50b-df14-e063-6394a90a9be4"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Bicalutamide",
+      "url": "https://medlineplus.gov/druginfo/meds/a697047.html"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules H and H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

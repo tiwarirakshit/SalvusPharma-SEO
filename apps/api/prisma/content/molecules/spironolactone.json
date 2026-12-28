@@ -1,0 +1,124 @@
+{
+  "slug": "spironolactone",
+  "name": "Spironolactone",
+  "therapeuticClass": "Mineralocorticoid receptor antagonist",
+  "category": "cardiovascular-hypertension",
+  "aliases": [],
+  "metaTitle": "Spironolactone: Uses, Side Effects, Forms",
+  "metaDescription": "Spironolactone is a potassium-sparing diuretic for heart failure, oedema, hypertension and aldosteronism. High potassium warnings.",
+  "description": "Spironolactone is a potassium-sparing diuretic that blocks the hormone aldosterone. It is used in heart failure with reduced ejection fraction, resistant hypertension, fluid build-up in liver cirrhosis and primary hyperaldosteronism. The main danger is high potassium, so blood tests are needed.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Aldosterone makes the kidney keep sodium and lose potassium. Spironolactone blocks its receptor, so the body loses salt and water while holding potassium. In the heart it also appears to limit the scarring that aldosterone promotes. Its action builds over a few days.",
+  "uses": [
+    "Heart failure with reduced ejection fraction",
+    "High blood pressure as add-on therapy",
+    "Oedema from liver cirrhosis or nephrotic syndrome",
+    "Primary hyperaldosteronism"
+  ],
+  "sideEffects": {
+    "common": [
+      "Breast tenderness or enlargement in men",
+      "Menstrual irregularity",
+      "Dizziness",
+      "Nausea or cramps",
+      "Leg cramps"
+    ],
+    "serious": [
+      "High potassium with dangerous heart rhythm",
+      "Kidney injury",
+      "Low sodium",
+      "Severe skin reactions",
+      "Low blood pressure"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in high potassium and Addison disease",
+    "Avoid with eplerenone",
+    "ACE inhibitors, ARBs, NSAIDs and potassium supplements raise potassium",
+    "Check potassium and creatinine early and regularly",
+    "Lithium toxicity risk rises",
+    "Pregnancy: may affect development of a male baby through its anti-androgen effect, so use only if a doctor decides. Breastfeeding: small amounts of its breakdown product reach milk; ask the doctor"
+  ],
+  "forms": "Commonly marketed in India as 25 mg, 50 mg and 100 mg tablets, and in combinations with furosemide or torsemide.",
+  "storage": "Store as directed on the pack, usually below 30°C, protected from moisture and light, and out of the reach of children.",
+  "tradeNote": "A cardiology, hepatology and nephrology product with repeat demand. Sell on prescription as a Schedule H medicine, and keep the combination strengths distinct to avoid dispensing errors.",
+  "faq": [
+    {
+      "q": "What is spironolactone used for?",
+      "a": "Heart failure, resistant blood pressure, fluid from liver disease and excess aldosterone, as prescribed."
+    },
+    {
+      "q": "Why are potassium tests needed?",
+      "a": "It keeps potassium in the body. Too much can disturb the heart, often without early symptoms."
+    },
+    {
+      "q": "Why do some men get breast changes?",
+      "a": "It blocks male hormone effects. Report it, since another medicine may be considered."
+    },
+    {
+      "q": "Is it used for acne?",
+      "a": "Some doctors use it off label for hormonal acne in women. That is not a standard labelled use here."
+    },
+    {
+      "q": "Can I eat bananas and coconut water?",
+      "a": "Ask your doctor. Large amounts of potassium foods can matter, especially with kidney disease."
+    }
+  ],
+  "hi": {
+    "name": "स्पिरोनोलैक्टोन",
+    "title": "स्पिरोनोलैक्टोन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "स्पिरोनोलैक्टोन potassium बचाने वाली diuretic है, जो हार्ट फेल्योर, सूजन, कठिन BP और aldosterone की अधिकता में दी जाती है।",
+    "uses": [
+      "कम ejection fraction वाला हार्ट फेल्योर",
+      "प्रतिरोधी हाई BP",
+      "लिवर सिरोसिस या nephrotic syndrome की सूजन",
+      "hyperaldosteronism"
+    ],
+    "howItWorks": "यह aldosterone का असर रोककर नमक-पानी निकालती और potassium रोकती है।",
+    "sideEffects": [
+      "स्तन में दर्द",
+      "माहवारी में बदलाव",
+      "चक्कर",
+      "गंभीर: potassium बढ़ना"
+    ],
+    "precautions": [
+      "potassium बढ़ा हो या Addison रोग हो तो न लें; eplerenone के साथ न लें",
+      "किडनी और potassium जांच कराएं",
+      "potassium supplement खुद न लें",
+      "गर्भावस्था: पुरुष भ्रूण के विकास पर असर हो सकता है; डॉक्टर तय करें तभी लें",
+      "स्तनपान: दवा का थोड़ा अंश दूध में जा सकता है, डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "किस काम की है?",
+        "a": "हार्ट फेल्योर, सूजन और कुछ BP मामलों में।"
+      },
+      {
+        "q": "जांच क्यों?",
+        "a": "potassium बढ़ने का खतरा है।"
+      },
+      {
+        "q": "पुरुषों में स्तन बढ़े तो?",
+        "a": "डॉक्टर को बताएं।"
+      },
+      {
+        "q": "नारियल पानी?",
+        "a": "डॉक्टर से पूछें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Spironolactone tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0347c155-4164-46bb-a554-2d5b96489b6f"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Spironolactone",
+      "url": "https://medlineplus.gov/druginfo/meds/a682627.html"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules H and H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

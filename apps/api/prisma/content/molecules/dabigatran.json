@@ -1,0 +1,127 @@
+{
+  "slug": "dabigatran",
+  "name": "Dabigatran",
+  "therapeuticClass": "Direct thrombin inhibitor anticoagulant",
+  "category": "cardiovascular-hypertension",
+  "aliases": [
+    "dabigatran etexilate"
+  ],
+  "metaTitle": "Dabigatran: Uses, Side Effects, Warnings",
+  "metaDescription": "Dabigatran anticoagulant: stroke prevention in atrial fibrillation, DVT and PE uses, boxed warnings, kidney checks and capsule handling.",
+  "description": "Dabigatran etexilate is an oral anticoagulant that directly blocks thrombin. It reduces stroke risk in non-valvular atrial fibrillation, treats and prevents deep vein thrombosis and pulmonary embolism, and prevents clots after hip replacement. It must not be stopped early without cover, and it is not for mechanical heart valves.",
+  "schedule": "",
+  "mechanism": "The prodrug is converted to dabigatran, which binds thrombin so fibrin clots cannot form. It is cleared mainly by the kidneys, and idarucizumab can reverse its effect in emergencies.",
+  "uses": [
+    "Stroke and systemic embolism prevention in non-valvular atrial fibrillation",
+    "Treatment of DVT and pulmonary embolism after initial injectable therapy",
+    "Reducing recurrence of DVT and PE",
+    "Clot prevention after hip replacement"
+  ],
+  "sideEffects": {
+    "common": [
+      "Indigestion",
+      "Heartburn",
+      "Abdominal pain",
+      "Minor bleeding",
+      "Nausea"
+    ],
+    "serious": [
+      "Major or fatal bleeding",
+      "Clots if stopped early",
+      "Spinal or epidural haematoma",
+      "Severe allergic reaction"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in active bleeding and with mechanical valves; not recommended with bioprosthetic valves",
+    "Check kidney function before and during use; European labelling contraindicates it in severe kidney impairment",
+    "P-glycoprotein inhibitors or inducers change levels",
+    "Aspirin, NSAIDs and antiplatelets add bleeding risk",
+    "Boxed warning: spinal or epidural haematoma with spinal anaesthesia or puncture; tell surgeons and dentists beforehand",
+    "Avoid in pregnancy unless clearly necessary, and do not breastfeed during treatment; labelling also restricts antiphospholipid syndrome"
+  ],
+  "forms": "Marketed as 75 mg, 110 mg and 150 mg capsules.",
+  "storage": "Keep capsules in the original pack or blister to protect from moisture; do not open, crush or chew them.",
+  "tradeNote": "A chronic cardiology and vascular product prescribed by cardiologists, neurologists and physicians. Moisture control and continuous availability matter; dispense in original packaging only.",
+  "faq": [
+    {
+      "q": "Why should capsules not be opened?",
+      "a": "Opening greatly increases the amount absorbed and the bleeding risk."
+    },
+    {
+      "q": "Do I need INR tests like with warfarin?",
+      "a": "Routine INR monitoring is not used, but kidney function and bleeding signs are reviewed."
+    },
+    {
+      "q": "Is there an antidote?",
+      "a": "Yes, idarucizumab is used by hospitals for emergencies."
+    },
+    {
+      "q": "What if I miss doses or stop?",
+      "a": "Clot and stroke risk rises quickly. Speak to your doctor; never stop on your own."
+    },
+    {
+      "q": "Can I use it with a mechanical valve?",
+      "a": "No. It is contraindicated."
+    }
+  ],
+  "hi": {
+    "name": "डैबिगैट्रान",
+    "title": "डैबिगैट्रान के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "डैबिगैट्रान खून पतला करने वाली दवा है, जो atrial fibrillation में stroke रोकने और DVT-PE में दी जाती है। अचानक बंद न करें।",
+    "uses": [
+      "non-valvular atrial fibrillation में stroke से बचाव",
+      "शुरुआती injection के बाद DVT और PE का इलाज",
+      "DVT और PE दोबारा होने से बचाव",
+      "hip replacement के बाद थक्के से बचाव"
+    ],
+    "howItWorks": "यह thrombin को रोककर थक्का बनने से बचाती है।",
+    "sideEffects": [
+      "अपच",
+      "सीने में जलन",
+      "हल्का खून बहना",
+      "गंभीर: काला मल, तेज सिरदर्द"
+    ],
+    "precautions": [
+      "mechanical valve या चालू रक्तस्राव (active bleeding) में न लें",
+      "kidney जांच कराएं",
+      "capsule न खोलें",
+      "operation से पहले बताएं",
+      "spinal या epidural injection के समय खून जमने (haematoma) और लकवे का खतरा; पहले बताएं",
+      "bioprosthetic valve में इसकी सलाह नहीं है",
+      "गर्भावस्था में डॉक्टर की सलाह पर ही; इलाज के दौरान स्तनपान न कराएं"
+    ],
+    "faq": [
+      {
+        "q": "capsule खोल सकते हैं?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "अचानक बंद करें?",
+        "a": "नहीं, stroke का खतरा।"
+      },
+      {
+        "q": "क्या antidote है?",
+        "a": "हां, अस्पताल में idarucizumab।"
+      },
+      {
+        "q": "NSAID साथ लें?",
+        "a": "बिना सलाह नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Dabigatran etexilate capsules prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e7eff2fc-3fac-4ad5-985b-2b8cc28eb84a"
+    },
+    {
+      "title": "MedlinePlus: Dabigatran",
+      "url": "https://medlineplus.gov/druginfo/meds/a610024.html"
+    },
+    {
+      "title": "emc: Pradaxa (dabigatran etexilate) SmPC",
+      "url": "https://www.medicines.org.uk/emc/product/4703/smpc"
+    }
+  ]
+}

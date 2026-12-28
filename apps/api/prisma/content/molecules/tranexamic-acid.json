@@ -1,0 +1,133 @@
+{
+  "slug": "tranexamic-acid",
+  "name": "Tranexamic Acid",
+  "therapeuticClass": "Antifibrinolytic",
+  "category": "gynaecology",
+  "aliases": [
+    "TXA",
+    "trans-4-aminomethylcyclohexanecarboxylic acid"
+  ],
+  "metaTitle": "Tranexamic Acid: Uses, Clot Risk, Forms",
+  "metaDescription": "Tranexamic acid reduces bleeding, including heavy periods and dental bleeding in haemophilia. Clot contraindications, injection route warning and forms.",
+  "regulatoryNote": "Single-ingredient tranexamic acid is approved. Some combinations are prohibited, including tranexamic acid with proanthocyanidin and tranexamic acid with mefenamic acid and vitamin K1 (August 2024). Check the current CDSCO list for any combination product.",
+  "description": "Tranexamic acid is a medicine that reduces bleeding by stopping blood clots from breaking down too fast. It is used for heavy menstrual bleeding and for bleeding control such as dental extraction in haemophilia. It must not be used by people with active clots or certain clot risks. Prescription only.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "When a clot forms, the enzyme plasmin later dissolves its fibrin mesh. Tranexamic acid occupies the lysine binding sites on plasminogen, so it cannot attach to fibrin and dissolve it. Clots last longer. It does not create new clots or replace missing clotting factors.",
+  "uses": [
+    "Heavy cyclic menstrual bleeding",
+    "Reducing bleeding during and after tooth extraction in haemophilia"
+  ],
+  "sideEffects": {
+    "common": [
+      "Headache",
+      "Nausea",
+      "Diarrhoea",
+      "Back or muscle pain",
+      "Tiredness"
+    ],
+    "serious": [
+      "Blood clots in legs, lungs, brain or eye",
+      "Seizures",
+      "Fatal reactions if injected into the spine by mistake",
+      "Visual disturbance",
+      "Severe allergy"
+    ]
+  },
+  "precautions": [
+    "Contraindicated with active clotting, a history or high risk of clots, or subarachnoid haemorrhage",
+    "The menstrual label contraindicates use with combined hormonal contraceptives",
+    "Injection is intravenous only, never spinal or epidural",
+    "Reduce dose in kidney impairment",
+    "Report visual changes",
+    "Caution with other clot-promoting drugs and tretinoin",
+    "Skin use for pigmentation is outside these labelled uses; ask the doctor in pregnancy or breastfeeding"
+  ],
+  "forms": "Commonly marketed in India as 250 mg and 500 mg tablets and 100 mg/mL injection, and in combination with mefenamic acid.",
+  "storage": "Keep ampoules in a clearly marked place, away from local anaesthetics, and tablets dry at room temperature.",
+  "tradeNote": "Steady demand from gynaecology, surgery and hospital pharmacies. Point hospital buyers to clear ampoule labelling because of the wrong-route warning, and keep Schedule H records.",
+  "faq": [
+    {
+      "q": "What is tranexamic acid used for?",
+      "a": "Mainly to cut heavy period bleeding and to control certain other bleeding, as a doctor decides."
+    },
+    {
+      "q": "Does tranexamic acid stop periods?",
+      "a": "No. It reduces the amount of blood lost during a period but does not change the cycle."
+    },
+    {
+      "q": "Can tranexamic acid cause blood clots?",
+      "a": "It can raise the concern, so it is not for people with current or past clots. Leg swelling, chest pain or breathlessness need urgent care."
+    },
+    {
+      "q": "Can it be taken with birth control pills?",
+      "a": "The US label says not with combined hormonal contraception. Tell your doctor about all hormones you use."
+    },
+    {
+      "q": "Is it used for melasma?",
+      "a": "Some doctors discuss it, but that is not among the labelled uses given here and it carries the same clot cautions."
+    }
+  ],
+  "hi": {
+    "name": "ट्रानेक्सामिक एसिड",
+    "title": "ट्रानेक्सामिक एसिड के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "ट्रानेक्सामिक एसिड खून के थक्के जल्दी घुलने से रोककर रक्तस्राव घटाती है, जैसे माहवारी में ज्यादा खून आना। जिन्हें खून के थक्के की बीमारी रही हो, वे न लें। डॉक्टर के पर्चे पर ही लें।",
+    "uses": [
+      "माहवारी में ज्यादा रक्तस्राव",
+      "haemophilia में दांत निकालते समय"
+    ],
+    "howItWorks": "यह बने हुए थक्के को टिकाए रखती है।",
+    "sideEffects": [
+      "सिरदर्द",
+      "मितली",
+      "दस्त",
+      "गंभीर: पैर में सूजन, सांस फूलना, दौरा"
+    ],
+    "precautions": [
+      "थक्के की हिस्ट्री या subarachnoid haemorrhage (दिमाग के आसपास रक्तस्राव) में न लें",
+      "हार्मोन वाली गर्भनिरोधक (combined) गोली के साथ न लें",
+      "किडनी रोग बताएं",
+      "इंजेक्शन केवल नस में",
+      "गर्भावस्था या स्तनपान में लेने से पहले डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "क्या इससे माहवारी रुक जाती है?",
+        "a": "नहीं, खून की मात्रा घटती है।"
+      },
+      {
+        "q": "कब न लें?",
+        "a": "जब शरीर में थक्का हो या पहले रहा हो।"
+      },
+      {
+        "q": "क्या किडनी रोग में ले सकते हैं?",
+        "a": "खुराक डॉक्टर तय करें।"
+      },
+      {
+        "q": "क्या झाइयों के लिए लें?",
+        "a": "खुद से न लें, यह लेबल वाला उपयोग नहीं है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Tranexamic acid tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e5a52dad-e328-48f2-9182-4df46f5572ef"
+    },
+    {
+      "title": "DailyMed: Cyklokapron (tranexamic acid) injection prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6e89a7d9-4da4-42aa-b7f8-c602c24eefe5"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (schedules)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs prohibited under Section 26A (status as on 22 November 2021)",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/Updated%20Banned%20Drugs%20List.pdf"
+    },
+    {
+      "title": "CDSCO: List of 156 prohibited fixed dose combinations, 2 August 2024",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/List%20of%20Prohibited%20FDC%20drugs_%20156%20FDCs_%20dated%2002.08.2024.pdf"
+    }
+  ]
+}

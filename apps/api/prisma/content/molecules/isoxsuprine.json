@@ -1,0 +1,126 @@
+{
+  "slug": "isoxsuprine",
+  "name": "Isoxsuprine",
+  "therapeuticClass": "Beta agonist vasodilator and uterine relaxant",
+  "category": "gynaecology",
+  "aliases": [
+    "isoxsuprine hydrochloride"
+  ],
+  "metaTitle": "Isoxsuprine: Uses, EU Restrictions, Safety",
+  "metaDescription": "Isoxsuprine is a beta agonist once widely used to relax the uterus. EU restrictions on tablets in obstetrics, heart risks and key cautions.",
+  "regulatoryNote": "Isoxsuprine is listed in Schedule H in India and is marketed here. In the EU, a 2013 referral ended obstetric use of its oral and suppository forms because of cardiovascular risk. Check the current Indian label before any obstetric use.",
+  "description": "Isoxsuprine is a beta-adrenergic agonist that relaxes the muscle of the uterus and blood vessels. It has been used in threatened premature labour and circulation disorders, but European regulators stopped obstetric use of the tablets because of heart risks and weak evidence. Use needs careful specialist judgement.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Isoxsuprine stimulates beta receptors, which relaxes uterine smooth muscle and widens some blood vessels. The same stimulation speeds the heart and can lower blood pressure in the mother, and may affect the baby's heart rate.",
+  "uses": [
+    "Short-term delay of uncomplicated premature labour by injection, under an obstetrician, where the label permits",
+    "Certain peripheral or cerebral vascular disorders on older labels, with weak evidence"
+  ],
+  "sideEffects": {
+    "common": [
+      "Palpitations and fast heartbeat",
+      "Flushing",
+      "Tremor",
+      "Nausea",
+      "Dizziness"
+    ],
+    "serious": [
+      "Serious heart rhythm problems",
+      "Fluid in the lungs during pregnancy use",
+      "Marked fall in blood pressure",
+      "Myocardial ischaemia",
+      "Severe rash"
+    ]
+  },
+  "precautions": [
+    "Avoid in heart disease or significant cardiac risk factors",
+    "Avoid with recent arterial bleeding and in conditions where prolonging pregnancy is dangerous",
+    "Not for use immediately after delivery",
+    "Caution with diabetes and hyperthyroidism",
+    "Monitor pulse and blood pressure of mother and baby with injection",
+    "Beta blockers oppose its action",
+    "In pregnancy, use only on an obstetrician's decision; the EU no longer permits oral forms for obstetric use because of heart risks",
+    "Ask a doctor before using it while breastfeeding"
+  ],
+  "forms": "Commonly marketed in India as tablets of 10 mg and sustained-release 40 mg, and an injection.",
+  "storage": "Store ampoules and tablets away from light and heat as printed on the pack.",
+  "tradeNote": "A gynaecology product whose demand comes from obstetric practice. Because regulators abroad restricted it, stock only with verified approval papers, supply against prescription and avoid promotional claims about pregnancy protection.",
+  "faq": [
+    {
+      "q": "What is isoxsuprine used for?",
+      "a": "It has been used to relax the uterus in threatened early labour and for some circulation problems. Its current role is limited."
+    },
+    {
+      "q": "Are isoxsuprine tablets safe in pregnancy?",
+      "a": "The EU no longer permits oral forms for obstetric use because of heart risks. Only an obstetrician should decide on any use."
+    },
+    {
+      "q": "Why does it cause a fast heartbeat?",
+      "a": "It stimulates beta receptors, which also act on the heart."
+    },
+    {
+      "q": "Does it prevent miscarriage?",
+      "a": "Reliable evidence for this is lacking. Bleeding or pain in early pregnancy needs examination, not self-medication."
+    },
+    {
+      "q": "Who should avoid it?",
+      "a": "People with heart disease, rhythm problems, recent heavy bleeding or conditions where delivery should not be delayed."
+    }
+  ],
+  "hi": {
+    "name": "आइसोक्ससुप्रीन",
+    "title": "आइसोक्ससुप्रीन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "आइसोक्ससुप्रीन गर्भाशय और नसों की मांसपेशी ढीली करने वाली beta agonist दवा है। दिल पर खतरे के कारण यूरोप में प्रसूति के लिए इसकी गोलियों का उपयोग बंद है। विशेषज्ञ की सलाह जरूरी है।",
+    "uses": [
+      "समय से पहले प्रसव को injection से थोड़े समय टालना, प्रसूति विशेषज्ञ की देखरेख में, जहां label में हो",
+      "पुराने label के अनुसार कुछ रक्त संचार विकार, प्रमाण कमजोर"
+    ],
+    "howItWorks": "यह beta receptors को सक्रिय कर मांसपेशी ढीली करती है।",
+    "sideEffects": [
+      "धड़कन तेज",
+      "चेहरा लाल होना",
+      "कंपन",
+      "गंभीर: BP गिरना, फेफड़ों में पानी"
+    ],
+    "precautions": [
+      "दिल की बीमारी में न लें",
+      "रक्तस्राव हो या प्रसव के तुरंत बाद न लें",
+      "diabetes और thyroid बताएं",
+      "खुद से न लें",
+      "गर्भावस्था में केवल प्रसूति विशेषज्ञ के निर्णय पर लें; EU में दिल के जोखिम के कारण गर्भ से जुड़े उपयोग के लिए खाने वाली दवा की अनुमति नहीं है",
+      "स्तनपान के दौरान लेने से पहले डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह गर्भपात रोकती है?",
+        "a": "इसका भरोसेमंद प्रमाण नहीं है।"
+      },
+      {
+        "q": "क्या गर्भावस्था में सुरक्षित है?",
+        "a": "केवल प्रसूति विशेषज्ञ तय करें।"
+      },
+      {
+        "q": "धड़कन क्यों बढ़ती है?",
+        "a": "दिल के receptors भी सक्रिय होते हैं।"
+      },
+      {
+        "q": "किसे बचना चाहिए?",
+        "a": "दिल के रोगी और जिन्हें भारी रक्तस्राव हो।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "EMA: Short-acting beta-agonists referral",
+      "url": "https://www.ema.europa.eu/en/medicines/human/referrals/short-acting-beta-agonists"
+    },
+    {
+      "title": "EMA: Restrictions on short-acting beta-agonists in obstetric indications",
+      "url": "https://www.ema.europa.eu/en/documents/referral/restrictions-use-short-acting-beta-agonists-obstetric-indications-cmdh-endorses-prac-recommendations_en.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

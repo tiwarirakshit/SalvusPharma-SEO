@@ -1,0 +1,126 @@
+{
+  "slug": "empagliflozin-linagliptin",
+  "name": "Empagliflozin + Linagliptin",
+  "therapeuticClass": "SGLT2 and DPP-4 inhibitor combination",
+  "category": "antidiabetics",
+  "aliases": [],
+  "metaTitle": "Empagliflozin + Linagliptin: Uses, Safety",
+  "metaDescription": "Empagliflozin with linagliptin for adults with type 2 diabetes: what each adds, pancreatitis and ketoacidosis warnings, forms and status.",
+  "components": [
+    "empagliflozin",
+    "linagliptin"
+  ],
+  "regulatoryNote": "CDSCO's list of approved fixed dose combinations records empagliflozin 10 mg or 25 mg with linagliptin 5 mg for adults with type 2 diabetes (2017). Also approved by the US FDA.",
+  "description": "Empagliflozin with linagliptin is a once-daily combination for adults with type 2 diabetes, used with diet and exercise. One drug removes glucose in urine and the other boosts the body's meal-time insulin signals. It is not for type 1 diabetes or ketoacidosis. Use only as prescribed by a registered medical practitioner.",
+  "schedule": "",
+  "mechanism": "Empagliflozin blocks glucose reabsorption in the kidney. Linagliptin blocks DPP-4, so incretin hormones last longer and release insulin in response to meals while lowering glucagon. The actions are complementary.",
+  "uses": [
+    "Type 2 diabetes in adults when both medicines are appropriate, with diet and exercise"
+  ],
+  "sideEffects": {
+    "common": [
+      "Urinary tract infection",
+      "Stuffy or runny nose",
+      "Upper respiratory infection",
+      "Genital fungal infection"
+    ],
+    "serious": [
+      "Ketoacidosis",
+      "Pancreatitis",
+      "Severe joint pain",
+      "Bullous pemphigoid",
+      "Heart failure concern with some DPP-4 drugs",
+      "Volume depletion",
+      "Fournier gangrene"
+    ]
+  },
+  "precautions": [
+    "Not for type 1 diabetes",
+    "Not for people on dialysis",
+    "Stop and seek care for severe persistent abdominal pain",
+    "Lower insulin or sulfonylurea may be needed to avoid lows",
+    "Rifampicin reduces linagliptin effect",
+    "Avoid in later pregnancy and breastfeeding",
+    "Pause as advised before surgery"
+  ],
+  "forms": "Sold as tablets of empagliflozin 10 mg or 25 mg with linagliptin 5 mg, some with metformin added as a triple.",
+  "storage": "Store at room temperature, dry, in the original strip.",
+  "tradeNote": "Prescribed by diabetologists and physicians for maintenance therapy. Check the two strengths carefully and whether metformin is included, and keep prescription records.",
+  "faq": [
+    {
+      "q": "Why pair these two diabetes medicines?",
+      "a": "They lower sugar by separate routes, and one tablet may simplify treatment."
+    },
+    {
+      "q": "Is linagliptin safe for weak kidneys?",
+      "a": "Linagliptin itself needs no dose change, but empagliflozin's sugar-lowering fades as kidney function falls, so a doctor reviews both."
+    },
+    {
+      "q": "Can it cause hypoglycaemia?",
+      "a": "Alone it rarely does. With insulin or sulfonylureas the risk rises."
+    },
+    {
+      "q": "Which symptoms need urgent care?",
+      "a": "Severe abdominal pain, vomiting with tiredness, blistering skin, or genital pain with fever."
+    },
+    {
+      "q": "Does it replace metformin?",
+      "a": "Not necessarily. Many people continue metformin, depending on the doctor's plan."
+    }
+  ],
+  "hi": {
+    "name": "एम्पाग्लिफ्लोज़िन + लिनाग्लिप्टिन",
+    "title": "एम्पाग्लिफ्लोज़िन + लिनाग्लिप्टिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह type 2 diabetes के वयस्कों के लिए दो दवाओं का संयोजन है, जो आहार और व्यायाम के साथ दिया जाता है। type 1 diabetes या ketoacidosis में नहीं।",
+    "uses": [
+      "वयस्कों की type 2 diabetes, जब दोनों दवाएं उपयुक्त हों, आहार और व्यायाम के साथ"
+    ],
+    "howItWorks": "एक दवा पेशाब से glucose निकालती है, दूसरी भोजन पर insulin संकेत बढ़ाती है।",
+    "sideEffects": [
+      "पेशाब का infection",
+      "जुकाम",
+      "genital infection",
+      "गंभीर: pancreas में सूजन, ketoacidosis",
+      "तेज जोड़ दर्द"
+    ],
+    "precautions": [
+      "dialysis पर न लें",
+      "तेज पेट दर्द पर रोकें और दिखाएं",
+      "insulin के साथ low sugar पर नजर",
+      "गर्भावस्था के बाद के महीनों और स्तनपान में न लें",
+      "सर्जरी या लंबे उपवास से पहले डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "दोनों साथ क्यों?",
+        "a": "अलग तरीके से sugar घटाती हैं।"
+      },
+      {
+        "q": "क्या low sugar होता है?",
+        "a": "insulin के साथ खतरा बढ़ता है।"
+      },
+      {
+        "q": "कब अस्पताल जाएं?",
+        "a": "तेज पेट दर्द या उल्टी पर।"
+      },
+      {
+        "q": "क्या metformin बंद करें?",
+        "a": "डॉक्टर के कहे बिना नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Glyxambi (empagliflozin and linagliptin) prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ddbab689-f76c-488c-9613-4168d41dd730"
+    },
+    {
+      "title": "CDSCO: List of 156 prohibited FDCs dated 02.08.2024",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/List%20of%20Prohibited%20FDC%20drugs_%20156%20FDCs_%20dated%2002.08.2024.pdf"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to December 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/01.07.2021%20Approved%20FDC%20list%20till%2031st%20Dec%202019.pdf"
+    }
+  ]
+}

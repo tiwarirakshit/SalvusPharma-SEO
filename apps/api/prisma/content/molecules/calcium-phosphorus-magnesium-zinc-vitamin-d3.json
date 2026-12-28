@@ -1,0 +1,119 @@
+{
+  "slug": "calcium-phosphorus-magnesium-zinc-vitamin-d3",
+  "name": "Calcium + Phosphorus + Magnesium + Zinc + Vitamin D3",
+  "therapeuticClass": "Mineral and vitamin D supplement",
+  "category": "pediatrics",
+  "aliases": [
+    "Calcium syrup with vitamin D3 and zinc"
+  ],
+  "metaTitle": "Calcium, Zinc and Vitamin D3 Syrup: Uses",
+  "metaDescription": "Calcium, phosphorus, magnesium, zinc and vitamin D3 supplement for children and pregnancy: uses, overdose caution and checks.",
+  "components": [
+    "calcium-phosphorus",
+    "cholecalciferol"
+  ],
+  "regulatoryNote": "We did not find this combination in the CDSCO prohibited lists checked in December 2026. Status depends on the licence of the product. Check the current CDSCO list.",
+  "description": "This syrup or tablet combines calcium and phosphorus with magnesium, zinc and vitamin D3. It is used as a nutritional supplement, often for children and during pregnancy when diet falls short. It supports bone health but is not a treatment for rickets on its own, which needs a doctor's plan.",
+  "schedule": "",
+  "mechanism": "Vitamin D3 improves uptake of calcium and phosphate from the gut. The two minerals build bone, magnesium takes part in vitamin D handling and hundreds of enzymes, and zinc is needed for growth and immunity.",
+  "uses": [
+    "Nutritional supplementation when diet falls short, including in growing children, pregnancy and breastfeeding on medical advice"
+  ],
+  "sideEffects": {
+    "common": [
+      "Constipation or loose stools",
+      "Nausea",
+      "Metallic taste"
+    ],
+    "serious": [
+      "Vitamin D toxicity or high calcium from overuse",
+      "Kidney stones",
+      "Allergic reaction"
+    ]
+  },
+  "precautions": [
+    "Do not give with a separate high-strength vitamin D course unless the doctor says so",
+    "Avoid in high calcium states and use care in kidney disease",
+    "Zinc and calcium reduce absorption of some antibiotics",
+    "Use a measuring cup, not a kitchen spoon, for liquids",
+    "Store out of reach of children to avoid accidental excess",
+    "Pregnancy: take only the amount your doctor advises and count all calcium and vitamin D products",
+    "Breastfeeding: take on a doctor's advice; calcium and vitamin D pass into milk, so tell the doctor about the baby's supplements"
+  ],
+  "forms": "Commonly marketed in India as suspensions, syrups and chewable tablets.",
+  "storage": "Keep the bottle capped, away from heat, and use within the period shown after opening.",
+  "tradeNote": "A core paediatric and maternity supplement line. Paediatricians, gynaecologists and orthopaedicians suggest it. Flavour and label amounts matter to buyers, so verify composition and licence and rotate by expiry.",
+  "faq": [
+    {
+      "q": "Why is magnesium added to calcium syrup?",
+      "a": "Magnesium is involved in bone metabolism and vitamin D activation. Most benefit comes where intake is low."
+    },
+    {
+      "q": "Can it treat rickets?",
+      "a": "Rickets needs diagnosis and usually specific vitamin D and calcium amounts. A general supplement is not enough on its own."
+    },
+    {
+      "q": "Can a child take it with drops of vitamin D?",
+      "a": "The doses add up. Show both products to the paediatrician before giving them together."
+    },
+    {
+      "q": "Can an overdose happen?",
+      "a": "Yes, mainly through vitamin D and calcium over weeks. Follow the advised amount."
+    }
+  ],
+  "hi": {
+    "name": "कैल्शियम, फास्फोरस, मैग्नीशियम, जिंक और विटामिन D3",
+    "title": "कैल्शियम-D3-जिंक सिरप के उपयोग और सावधानियां",
+    "description": "कैल्शियम, फास्फोरस, मैग्नीशियम, जिंक और vitamin D3 वाला पोषण पूरक, जो बच्चों और गर्भावस्था में कमी के समय दिया जाता है। rickets के लिए अलग इलाज चाहिए।",
+    "uses": [
+      "आहार में कमी होने पर पोषण पूरक; बढ़ते बच्चों, गर्भावस्था और स्तनपान में सलाह पर"
+    ],
+    "howItWorks": "vitamin D3 खनिजों का अवशोषण बढ़ाता है।",
+    "sideEffects": [
+      "कब्ज",
+      "मितली",
+      "धातु जैसा स्वाद",
+      "गंभीर: ज्यादा कैल्शियम"
+    ],
+    "precautions": [
+      "vitamin D की अलग खुराक बताएं",
+      "खून में कैल्शियम ज्यादा हो तो न दें; किडनी रोग में सावधानी",
+      "नाप वाले कप से दें",
+      "बच्चों की पहुंच से दूर रखें",
+      "गर्भावस्था: डॉक्टर की बताई मात्रा ही लें और कैल्शियम-vitamin D वाले सभी उत्पाद गिनें",
+      "स्तनपान: डॉक्टर की सलाह पर लें; कैल्शियम और vitamin D दूध में जाते हैं, बच्चे के supplement भी बताएं"
+    ],
+    "faq": [
+      {
+        "q": "क्या बच्चे को रोज दें?",
+        "a": "डॉक्टर की सलाह पर।"
+      },
+      {
+        "q": "क्या vitamin D drops के साथ दें?",
+        "a": "पहले डॉक्टर को दिखाएं।"
+      },
+      {
+        "q": "क्या rickets ठीक करेगा?",
+        "a": "अकेले काफी नहीं।"
+      },
+      {
+        "q": "खोलने के बाद कब तक?",
+        "a": "बोतल पर लिखी अवधि देखें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "NIH Office of Dietary Supplements: fact sheet list (calcium, vitamin D, minerals)",
+      "url": "https://ods.od.nih.gov/factsheets/list-all/"
+    },
+    {
+      "title": "MedlinePlus: Zinc in diet",
+      "url": "https://medlineplus.gov/ency/article/002416.htm"
+    },
+    {
+      "title": "MedlinePlus: Magnesium in diet",
+      "url": "https://medlineplus.gov/ency/article/002423.htm"
+    }
+  ]
+}

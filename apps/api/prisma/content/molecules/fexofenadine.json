@@ -1,0 +1,117 @@
+{
+  "slug": "fexofenadine",
+  "name": "Fexofenadine",
+  "therapeuticClass": "Second generation antihistamine",
+  "category": "antihistamines-anti-allergics",
+  "aliases": [
+    "fexofenadine hydrochloride"
+  ],
+  "metaTitle": "Fexofenadine: Uses, Side Effects, Forms",
+  "metaDescription": "Fexofenadine is a non-drowsy type antihistamine for allergic rhinitis and hives. See fruit juice and antacid interactions and forms.",
+  "description": "Fexofenadine is a second generation antihistamine used to relieve sneezing, runny nose and itchy, watery eyes of allergic rhinitis, and itching of chronic urticaria. It causes much less sleepiness than older antihistamines. It does not treat anaphylaxis, which needs emergency care.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Fexofenadine blocks H1 histamine receptors on blood vessels, nerves and mucous glands. It crosses into the brain very little, so sedation is uncommon. It is absorbed by gut transporters that fruit juices can inhibit. Its effect on symptoms usually lasts through much of the day.",
+  "uses": [
+    "Allergic rhinitis, seasonal and perennial where labelled",
+    "Chronic idiopathic urticaria"
+  ],
+  "sideEffects": {
+    "common": [
+      "Headache",
+      "Nausea",
+      "Drowsiness in some",
+      "Dizziness",
+      "Indigestion"
+    ],
+    "serious": [
+      "Severe allergic reaction with swelling of face or throat",
+      "Palpitations, rarely"
+    ]
+  },
+  "precautions": [
+    "Do not take with orange, apple or grapefruit juice, which lowers absorption",
+    "Aluminium or magnesium antacids reduce its effect if taken close together",
+    "Lower doses may be needed in kidney disease, as the doctor decides",
+    "Not a treatment for asthma attacks or anaphylaxis",
+    "Use child strengths only as prescribed",
+    "In pregnancy, ask a doctor before taking it",
+    "While breastfeeding, ask a doctor before taking it"
+  ],
+  "forms": "Commonly marketed in India as 120 mg and 180 mg tablets, 30 mg tablets and paediatric suspension, and with montelukast.",
+  "storage": "Store at room temperature, dry; shake suspension well and keep the cap tight.",
+  "tradeNote": "Fexofenadine is a steady allergy line prescribed by physicians, ENT specialists, paediatricians and dermatologists, with seasonal peaks. Check the pack schedule warning before supply and rotate stock by expiry ahead of allergy season.",
+  "faq": [
+    {
+      "q": "Does fexofenadine cause sleep?",
+      "a": "It is among the least sedating antihistamines, though a few people still feel drowsy. See how you react before driving."
+    },
+    {
+      "q": "Why avoid fruit juice with it?",
+      "a": "Juices such as orange, apple and grapefruit reduce how much is absorbed. Take it with water."
+    },
+    {
+      "q": "Is fexofenadine useful for hives?",
+      "a": "Yes, it is labelled for chronic hives of unknown cause. New hives with breathing difficulty is an emergency."
+    },
+    {
+      "q": "Can it be taken with an antacid?",
+      "a": "Antacids with aluminium or magnesium lower its levels. Keep them well apart, as your pharmacist advises."
+    },
+    {
+      "q": "Can children take fexofenadine?",
+      "a": "Paediatric forms exist, but the strength depends on age and kidney function, so use only as a doctor advises."
+    }
+  ],
+  "hi": {
+    "name": "फेक्सोफेनाडीन",
+    "title": "फेक्सोफेनाडीन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "फेक्सोफेनाडीन एलर्जी की दवा है, जो छींक, बहती नाक और पित्ती में दी जाती है और इससे नींद कम आती है।",
+    "uses": [
+      "एलर्जी वाली नाक (मौसमी, और label पर हो तो साल भर की)",
+      "बिना स्पष्ट कारण की पुरानी पित्ती"
+    ],
+    "howItWorks": "यह histamine के H1 receptor को रोकती है।",
+    "sideEffects": [
+      "सिरदर्द",
+      "मितली",
+      "कुछ लोगों में नींद",
+      "चक्कर"
+    ],
+    "precautions": [
+      "फलों के जूस के साथ न लें",
+      "antacid से अलग लें",
+      "गुर्दा रोग बताएं",
+      "सांस रुकने जैसी एलर्जी में तुरंत अस्पताल",
+      "गर्भावस्था में लेने से पहले डॉक्टर से पूछें",
+      "स्तनपान के दौरान लेने से पहले डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "क्या इससे नींद आती है?",
+        "a": "आम तौर पर कम।"
+      },
+      {
+        "q": "जूस से ले सकते हैं?",
+        "a": "नहीं, पानी से लें।"
+      },
+      {
+        "q": "क्या दमे के दौरे में काम आती है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "बच्चों को कितनी दें?",
+        "a": "डॉक्टर की सलाह पर।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Fexofenadine hydrochloride tablets label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=313fe786-bdf1-4179-9682-eefacb057f91"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

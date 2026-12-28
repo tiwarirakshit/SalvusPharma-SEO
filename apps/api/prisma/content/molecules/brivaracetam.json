@@ -1,0 +1,116 @@
+{
+  "slug": "brivaracetam",
+  "name": "Brivaracetam",
+  "therapeuticClass": "Antiepileptic",
+  "category": "neurology-neuropathic-pain",
+  "aliases": [],
+  "metaTitle": "Brivaracetam: Uses, Side Effects, Forms",
+  "metaDescription": "Brivaracetam is an antiseizure medicine for focal seizures. Read about mood warnings, interactions, side effects and common forms.",
+  "description": "Brivaracetam is an antiseizure medicine used for partial-onset (focal) seizures. The US label covers patients aged 1 month and older. Like other antiepileptics it needs watching for mood changes and suicidal thoughts, and it must not be stopped suddenly. A registered medical practitioner, usually a neurologist, prescribes it.",
+  "schedule": "",
+  "mechanism": "Brivaracetam binds with high affinity to synaptic vesicle protein 2A (SV2A) in the brain. This is thought to regulate release of neurotransmitters and reduce the abnormal electrical spread that causes seizures.",
+  "uses": [
+    "Partial-onset seizures in adults and in children from 1 month of age (US label)"
+  ],
+  "sideEffects": {
+    "common": [
+      "Sleepiness",
+      "Dizziness",
+      "Fatigue",
+      "Nausea and vomiting"
+    ],
+    "serious": [
+      "Suicidal thoughts or behaviour",
+      "Irritability, aggression or psychotic symptoms",
+      "Bronchospasm and angioedema",
+      "Serious skin reactions",
+      "More seizures if stopped suddenly"
+    ]
+  },
+  "precautions": [
+    "Not for people allergic to brivaracetam; watch for new or worse depression and behaviour change",
+    "Do not stop abruptly",
+    "Rifampicin lowers levels; it can also affect carbamazepine metabolite and phenytoin levels",
+    "Liver disease needs dose review by the doctor",
+    "Avoid driving until the effect is known",
+    "Human data in pregnancy are not enough to judge the risk; tell the doctor if pregnant or planning, and do not stop it on your own",
+    "It passes into breast milk, so discuss breastfeeding with the doctor"
+  ],
+  "forms": "Commonly marketed in India as 25 mg, 50 mg and 100 mg tablets, oral solution and injection.",
+  "storage": "Store at the temperature on the label; follow the opened-bottle period for oral solution.",
+  "tradeNote": "Brivaracetam is a specialist epilepsy product with refill-driven demand. Neurologists and paediatric neurologists prescribe it. Avoid brand switching at the counter without the prescriber, and never let a patient's supply break.",
+  "faq": [
+    {
+      "q": "How is brivaracetam different from levetiracetam?",
+      "a": "Both act on SV2A, but brivaracetam binds more strongly and has its own dosing and interactions. Any switch must be made by the neurologist."
+    },
+    {
+      "q": "Can brivaracetam change mood?",
+      "a": "Yes. Irritability, depression and aggression can occur. Families should report changes early, especially suicidal thoughts."
+    },
+    {
+      "q": "What if a dose is missed?",
+      "a": "Follow the prescriber's advice. Do not double up without guidance, and keep a reminder to avoid gaps."
+    },
+    {
+      "q": "Can it be stopped after months without fits?",
+      "a": "Only on a neurologist's plan. Abrupt withdrawal raises the risk of seizures, including prolonged ones."
+    },
+    {
+      "q": "Is it given to children?",
+      "a": "The US label allows use from 1 month of age for partial-onset seizures. A specialist decides the form and amount."
+    }
+  ],
+  "hi": {
+    "name": "ब्रिवारासिटाम",
+    "title": "ब्रिवारासिटाम के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "ब्रिवारासिटाम मिर्गी की दवा है, जो focal (partial-onset) दौरों में दी जाती है। अचानक बंद न करें और मन के बदलाव पर नजर रखें।",
+    "uses": [
+      "वयस्कों और 1 महीने से बड़े बच्चों के focal दौरे (US label)"
+    ],
+    "howItWorks": "यह दिमाग के SV2A प्रोटीन से जुड़कर असामान्य विद्युत गतिविधि घटाती है।",
+    "sideEffects": [
+      "नींद",
+      "चक्कर",
+      "थकान",
+      "मितली",
+      "गंभीर: उदासी या आत्महत्या के विचार"
+    ],
+    "precautions": [
+      "दवा अचानक बंद न करें",
+      "व्यवहार बदले तो बताएं",
+      "rifampicin या carbamazepine हो तो बताएं",
+      "गाड़ी चलाने में सावधानी",
+      "गर्भावस्था में जोखिम तय करने लायक जानकारी नहीं है; गर्भ या उसकी योजना हो तो डॉक्टर को बताएं, खुद दवा बंद न करें",
+      "यह मां के दूध में जाती है, इसलिए स्तनपान पर डॉक्टर से बात करें"
+    ],
+    "faq": [
+      {
+        "q": "खुराक छूट जाए तो?",
+        "a": "डॉक्टर से पूछें, खुद दोगुनी न लें।"
+      },
+      {
+        "q": "क्या गुस्सा बढ़ सकता है?",
+        "a": "हां, ऐसा हो सकता है।"
+      },
+      {
+        "q": "दौरे बंद होने पर दवा रोक दें?",
+        "a": "केवल न्यूरोलॉजिस्ट की योजना से।"
+      },
+      {
+        "q": "क्या बच्चे ले सकते हैं?",
+        "a": "विशेषज्ञ के निर्णय पर।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Briviact (brivaracetam) tablets, oral solution and injection prescribing information or drug label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3cf2f439-0e97-443e-8e33-25ecef616f6c"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Brivaracetam",
+      "url": "https://medlineplus.gov/druginfo/meds/a616027.html"
+    }
+  ]
+}

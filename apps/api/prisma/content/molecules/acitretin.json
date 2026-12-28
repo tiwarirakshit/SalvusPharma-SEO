@@ -1,0 +1,120 @@
+{
+  "slug": "acitretin",
+  "name": "Acitretin",
+  "therapeuticClass": "Systemic retinoid",
+  "category": "dermatology",
+  "aliases": [],
+  "metaTitle": "Acitretin: Uses, Side Effects and Warnings",
+  "metaDescription": "Acitretin is an oral retinoid for severe psoriasis. Pregnancy must be avoided for three years after stopping. Read warnings, uses and forms.",
+  "description": "Acitretin is an oral retinoid, a vitamin A derivative, used for severe psoriasis in adults. It can cause severe birth defects, so it must not be used in pregnancy and pregnancy must be avoided for at least three years after stopping. It should be prescribed only by doctors experienced with retinoids.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Acitretin binds to retinoid receptors in skin cells and changes how they grow and mature. In psoriasis, skin cells multiply too quickly and form thick scaly plaques. Acitretin helps slow this and normalise keratinisation, reducing scaling and thickness. It does not suppress the immune system in the way methotrexate or ciclosporin do.",
+  "uses": [
+    "Severe psoriasis in adults, including plaque, pustular and erythrodermic forms; in women who could become pregnant, only when other treatments have failed or cannot be used"
+  ],
+  "sideEffects": {
+    "common": [
+      "Dry and peeling lips",
+      "Dry skin, eyes and nose",
+      "Hair thinning",
+      "Nail changes",
+      "Sticky skin and itching"
+    ],
+    "serious": [
+      "Severe birth defects",
+      "Liver injury",
+      "High triglycerides and cholesterol, with heart risk",
+      "Raised pressure inside the skull",
+      "Depression or mood changes",
+      "Bone and ligament changes with long use"
+    ]
+  },
+  "precautions": [
+    "No alcohol for women of child-bearing potential during treatment and two months after",
+    "Do not donate blood during treatment and for three years after",
+    "Not in severe liver or kidney impairment or persistently raised blood lipids",
+    "Not with methotrexate or tetracyclines",
+    "Progestin-only contraceptive pills may not be dependable",
+    "Liver tests and lipids must be checked regularly",
+    "Never in pregnancy (reliable contraception during treatment and for at least three years after), and do not breastfeed during treatment or if you took it before nursing"
+  ],
+  "forms": "Commonly marketed in India as 10 mg and 25 mg capsules.",
+  "storage": "Store as directed on the pack, usually at room temperature, away from moisture, heat and direct light, and out of the reach of children.",
+  "tradeNote": "A specialist dermatology product prescribed mainly by dermatologists. Supply only on prescription with the pregnancy warning intact on the pack, and never split or repack in a way that removes it. Keep traceable batch and sale records.",
+  "faq": [
+    {
+      "q": "What is acitretin used for?",
+      "a": "It is used for severe psoriasis in adults. It is not a first choice for mild patches."
+    },
+    {
+      "q": "How long should pregnancy be avoided after acitretin?",
+      "a": "At least three years after the last dose, because the drug and a related compound can stay in the body for a long time."
+    },
+    {
+      "q": "Can I drink alcohol while taking acitretin?",
+      "a": "Women who can become pregnant must avoid alcohol during treatment and for two months after, as alcohol converts it into a longer lasting compound."
+    },
+    {
+      "q": "Does acitretin affect the liver?",
+      "a": "It can. Doctors check liver tests and blood fats before and during treatment. Report yellow eyes, dark urine or severe tiredness."
+    },
+    {
+      "q": "Does psoriasis come back after stopping?",
+      "a": "Often yes. Most people relapse at some point, and a specialist can plan further treatment."
+    }
+  ],
+  "hi": {
+    "name": "एसिट्रेटिन",
+    "title": "एसिट्रेटिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "एसिट्रेटिन गंभीर psoriasis की खाने वाली retinoid दवा है। गर्भावस्था में यह बिल्कुल वर्जित है और दवा बंद करने के बाद भी कम से कम तीन साल गर्भधारण से बचना होता है।",
+    "uses": [
+      "वयस्कों का गंभीर psoriasis (plaque, pustular, erythrodermic); गर्भधारण की उम्र की महिलाओं में केवल तब जब दूसरे इलाज काम न करें"
+    ],
+    "howItWorks": "यह त्वचा की कोशिकाओं के बहुत तेज़ बढ़ने को धीमा करके पपड़ी घटाती है।",
+    "sideEffects": [
+      "होंठ और त्वचा सूखना",
+      "बाल पतले होना",
+      "खुजली",
+      "गंभीर: जन्म दोष, लिवर को नुकसान, lipids बढ़ना"
+    ],
+    "precautions": [
+      "इलाज के दौरान और तीन साल बाद तक रक्तदान न करें",
+      "गर्भधारण की उम्र की महिलाएं इलाज के दौरान और दो महीने बाद तक शराब न लें",
+      "methotrexate या tetracycline के साथ न लें",
+      "लिवर या किडनी की गंभीर बीमारी में न लें",
+      "गर्भावस्था में कभी न लें (इलाज के दौरान और कम से कम तीन साल बाद तक भरोसेमंद गर्भनिरोध जरूरी), और इलाज के दौरान या स्तनपान से पहले यह दवा ली हो तो स्तनपान न कराएं"
+    ],
+    "faq": [
+      {
+        "q": "यह किस रोग में दी जाती है?",
+        "a": "गंभीर psoriasis में।"
+      },
+      {
+        "q": "गर्भधारण कब तक टालें?",
+        "a": "आखिरी खुराक के बाद कम से कम तीन साल।"
+      },
+      {
+        "q": "क्या शराब पी सकते हैं?",
+        "a": "गर्भधारण की उम्र की महिलाओं को इलाज के दौरान और दो महीने बाद तक नहीं।"
+      },
+      {
+        "q": "कौन सी जांच जरूरी है?",
+        "a": "लिवर और blood lipids की नियमित जांच।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Acitretin capsules prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=08ce9fdd-1e84-4043-b085-91053f975b64"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Acitretin",
+      "url": "https://medlineplus.gov/druginfo/meds/a601010.html"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

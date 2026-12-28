@@ -1,0 +1,126 @@
+{
+  "slug": "norethisterone",
+  "name": "Norethisterone",
+  "therapeuticClass": "Progestogen",
+  "category": "gynaecology",
+  "aliases": [
+    "Norethindrone",
+    "Norethisterone acetate",
+    "नोरएथिस्टेरोन"
+  ],
+  "metaTitle": "Norethisterone: Uses, Side Effects, Cautions",
+  "metaDescription": "Norethisterone is a progestogen for heavy or irregular bleeding and period delay. Read contraindications, clot warning and forms.",
+  "description": "Norethisterone is a synthetic progestogen used for menstrual problems such as heavy or irregular bleeding, endometriosis and, in some cases, delaying a period. It is not for use in pregnancy and can raise clot risk in some women. It should be taken only on a registered medical practitioner’s prescription.",
+  "schedule": "",
+  "mechanism": "Norethisterone acts on progesterone receptors to stabilise the womb lining. While it is taken the lining is held in place, and bleeding usually follows within a few days of stopping. Higher amounts can suppress ovulation.",
+  "uses": [
+    "Abnormal, heavy or irregular uterine bleeding",
+    "Endometriosis",
+    "Premenstrual symptoms in selected cases",
+    "Postponement of menstruation"
+  ],
+  "sideEffects": {
+    "common": [
+      "Breakthrough bleeding or spotting",
+      "Nausea",
+      "Headache",
+      "Breast tenderness",
+      "Bloating and mood change"
+    ],
+    "serious": [
+      "Blood clots in legs or lungs",
+      "Stroke or heart attack",
+      "Jaundice or liver problems",
+      "Severe migraine with vision change",
+      "Allergic reaction"
+    ]
+  },
+  "precautions": [
+    "Contraindicated with past or current clots, severe liver disease, hormone-sensitive cancer and undiagnosed vaginal bleeding",
+    "Higher-dose tablets are not a contraceptive unless prescribed as one",
+    "Care with diabetes, epilepsy, migraine, depression and high blood pressure",
+    "Enzyme inducers such as rifampicin reduce effect",
+    "May change ciclosporin levels",
+    "Stop and seek help for calf pain, chest pain or sudden breathlessness",
+    "Do not take if pregnant; exclude pregnancy first",
+    "Ask a doctor before taking it while breastfeeding"
+  ],
+  "forms": "Marketed in India as tablets, commonly 5 mg, and controlled-release tablets in higher strengths.",
+  "storage": "Store as directed on the pack, usually below 25 to 30 degrees C, dry and away from light, out of the reach of children.",
+  "tradeNote": "Norethisterone is a high-use gynaecology product prescribed by gynaecologists and physicians. It is often requested at counters to delay periods, so supply only against prescription and record it.",
+  "faq": [
+    {
+      "q": "What is norethisterone used for?",
+      "a": "Heavy or irregular bleeding, endometriosis, some premenstrual complaints and postponing a period, after medical assessment."
+    },
+    {
+      "q": "Can I take it to delay my period for an event?",
+      "a": "Only after a doctor checks your clot risk and rules out pregnancy. It is not right for everyone."
+    },
+    {
+      "q": "Does it prevent pregnancy?",
+      "a": "Tablets used for bleeding problems should not be relied on for contraception. Use a barrier method unless told otherwise."
+    },
+    {
+      "q": "When will my period come after stopping?",
+      "a": "Bleeding usually starts within a few days. If it does not, check for pregnancy and speak to your doctor."
+    },
+    {
+      "q": "Who must not take it?",
+      "a": "Women who are pregnant, have had clots, have serious liver disease or unexplained bleeding, or a hormone-sensitive cancer."
+    }
+  ],
+  "hi": {
+    "name": "नोरएथिस्टेरोन",
+    "title": "नोरएथिस्टेरोन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "नोरएथिस्टेरोन एक प्रोजेस्टोजेन दवा है, जो ज्यादा या अनियमित रक्तस्राव, endometriosis और कभी पीरियड टालने में दी जाती है। डॉक्टर के पर्चे पर ही लें।",
+    "uses": [
+      "अनियमित या भारी रक्तस्राव",
+      "endometriosis",
+      "कुछ मामलों में माहवारी से पहले के लक्षण",
+      "पीरियड टालना"
+    ],
+    "howItWorks": "यह गर्भाशय की परत को स्थिर रखती है; बंद करने पर रक्तस्राव होता है।",
+    "sideEffects": [
+      "धब्बे लगना",
+      "मितली, सिरदर्द",
+      "स्तन में दर्द",
+      "खून के थक्के (गंभीर)"
+    ],
+    "precautions": [
+      "पहले थक्का बना हो, गंभीर लिवर रोग, हार्मोन से जुड़ा कैंसर या बिना कारण पता चला रक्तस्राव हो तो न लें",
+      "इसे गर्भनिरोधक न समझें",
+      "पिंडली या सीने में दर्द हो तो तुरंत इलाज लें",
+      "गर्भावस्था में न लें; पहले गर्भ न होने की पुष्टि करें",
+      "स्तनपान के दौरान लेने से पहले डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "क्या पीरियड टालने के लिए खुद लें?",
+        "a": "नहीं, पहले डॉक्टर से मिलें।"
+      },
+      {
+        "q": "क्या इससे गर्भ रुकता है?",
+        "a": "इलाज वाली गोलियों पर भरोसा न करें।"
+      },
+      {
+        "q": "बंद करने पर पीरियड कब?",
+        "a": "आम तौर पर कुछ दिन में।"
+      },
+      {
+        "q": "कौन न ले?",
+        "a": "गर्भवती, थक्के या गंभीर लिवर रोग वाली महिलाएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "emc: Norethisterone 5 mg tablets SmPC",
+      "url": "https://www.medicines.org.uk/emc/product/1494/smpc"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Norethindrone",
+      "url": "https://medlineplus.gov/druginfo/meds/a604034.html"
+    }
+  ]
+}

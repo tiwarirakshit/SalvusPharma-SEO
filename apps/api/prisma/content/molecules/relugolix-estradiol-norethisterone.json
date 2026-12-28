@@ -1,0 +1,132 @@
+{
+  "slug": "relugolix-estradiol-norethisterone",
+  "name": "Relugolix + Estradiol + Norethisterone",
+  "therapeuticClass": "GnRH antagonist + hormone add-back",
+  "category": "gynaecology",
+  "aliases": [
+    "Relugolix + Estradiol + Norethindrone acetate"
+  ],
+  "metaTitle": "Relugolix Estradiol Norethisterone: Uses",
+  "metaDescription": "Relugolix with estradiol and norethisterone treats fibroid bleeding and endometriosis pain. Clot and bone warnings, and Indian approval status.",
+  "components": [
+    "estradiol",
+    "norethisterone"
+  ],
+  "regulatoryNote": "Approved by the US FDA. A CDSCO expert committee recommended it in June 2025, and a published review lists Indian approval on 16 July 2025 for heavy menstrual bleeding with uterine fibroids. We did not see it on a CDSCO list ourselves, so check the permission for the exact product.",
+  "description": "Relugolix with estradiol and norethisterone acetate is a single daily tablet for premenopausal women, approved by the US FDA for heavy menstrual bleeding due to uterine fibroids and for moderate to severe endometriosis pain. A published review lists Indian approval in July 2025 for fibroid bleeding only; confirm this with CDSCO.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Relugolix blocks gonadotropin releasing hormone receptors in the pituitary, so the ovaries make much less oestrogen and progesterone. That starves fibroids and endometriosis tissue. The added low-dose estradiol limits hot flushes and bone loss, and norethisterone protects the womb lining from the effect of estradiol.",
+  "uses": [
+    "Heavy menstrual bleeding with uterine fibroids in premenopausal women",
+    "Moderate to severe pain of endometriosis in premenopausal women (US labelling)"
+  ],
+  "sideEffects": {
+    "common": [
+      "Hot flushes and sweating",
+      "Irregular or absent periods",
+      "Headache",
+      "Hair thinning",
+      "Low libido"
+    ],
+    "serious": [
+      "Blood clots, stroke or heart attack",
+      "Bone mineral density loss",
+      "Mood changes or suicidal thoughts",
+      "Liver injury",
+      "Gallbladder disease and raised blood pressure"
+    ]
+  },
+  "precautions": [
+    "Boxed warning: thrombotic and vascular events, not for women over 35 who smoke or with uncontrolled hypertension",
+    "Contraindicated in pregnancy, osteoporosis, breast or hormone-sensitive cancer and significant liver disease",
+    "Total use is limited, generally up to 24 months",
+    "Use non-hormonal contraception, as other hormonal methods interfere",
+    "P-glycoprotein inhibitors and strong inducers change relugolix levels",
+    "Missed periods can hide an early pregnancy"
+  ],
+  "forms": "The approved US strength is one tablet of relugolix 40 mg, estradiol 1 mg and norethisterone acetate 0.5 mg. Indian availability should be confirmed against current CDSCO permission.",
+  "storage": "Store as directed on the pack, usually below 30°C, protected from moisture and light, and out of the reach of children.",
+  "tradeNote": "This is a specialist gynaecology product, not a fast-moving general line. Do not buy any Indian brand until the supplier shows the CDSCO new drug permission, and supply only on a specialist prescription.",
+  "faq": [
+    {
+      "q": "What is relugolix add-back therapy?",
+      "a": "Relugolix lowers oestrogen very low. Small amounts of estradiol and norethisterone are added back to reduce flushes, bone loss and womb lining risk."
+    },
+    {
+      "q": "Does it work as a contraceptive?",
+      "a": "Do not rely on it unless your doctor says so for your product. Non-hormonal contraception is advised in early use, and pregnancy must be ruled out."
+    },
+    {
+      "q": "Why is the treatment time limited?",
+      "a": "Bone density can fall with longer use and may not fully recover. Doctors may check bone density."
+    },
+    {
+      "q": "Is it approved in India?",
+      "a": "A published review lists approval on 16 July 2025 for heavy bleeding with uterine fibroids, after a CDSCO expert committee recommendation. We did not see the CDSCO notice ourselves, so verify the exact product."
+    },
+    {
+      "q": "Who should not take it?",
+      "a": "Women with a clot risk, pregnancy, osteoporosis, hormone-sensitive cancer or serious liver disease should not take it."
+    }
+  ],
+  "hi": {
+    "name": "रेलुगोलिक्स + एस्ट्राडियोल + नोरएथिस्टेरोन",
+    "title": "रेलुगोलिक्स + एस्ट्राडियोल + नोरएथिस्टेरोन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह fibroids के कारण भारी माहवारी और endometriosis के दर्द के लिए एक संयुक्त टैबलेट है, जिसे US FDA ने मंज़ूरी दी है। एक प्रकाशित समीक्षा के अनुसार भारत में जुलाई 2025 में केवल fibroids के रक्तस्राव के लिए मंज़ूरी मिली; CDSCO से पुष्टि करें।",
+    "uses": [
+      "fibroids से भारी रक्तस्राव",
+      "endometriosis का मध्यम से तेज़ दर्द (US label)"
+    ],
+    "howItWorks": "Relugolix हार्मोन घटाती है; थोड़ा estradiol और norethisterone हड्डी और गर्भाशय की रक्षा करते हैं।",
+    "sideEffects": [
+      "गर्मी के झटके",
+      "माहवारी बदलना",
+      "सिरदर्द",
+      "गंभीर: खून का थक्का",
+      "हड्डी कमज़ोर होना"
+    ],
+    "precautions": [
+      "35 से अधिक उम्र में धूम्रपान करने वाली, पहले खून का थक्का या बेकाबू BP वाली महिलाएं न लें",
+      "गर्भावस्था में न लें",
+      "बिना हार्मोन वाला गर्भनिरोधक अपनाएं",
+      "लिवर रोग, हड्डी की कमज़ोरी या स्तन कैंसर हो तो न लें",
+      "स्तनपान में लेने से पहले डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "यह किस काम आती है?",
+        "a": "fibroids के रक्तस्राव और endometriosis के दर्द में।"
+      },
+      {
+        "q": "क्या यह गर्भनिरोधक है?",
+        "a": "इस पर भरोसा न करें; डॉक्टर से गर्भनिरोधक पूछें।"
+      },
+      {
+        "q": "लंबे समय तक क्यों नहीं लेते?",
+        "a": "हड्डी का घनत्व घट सकता है।"
+      },
+      {
+        "q": "भारत में मंज़ूर है?",
+        "a": "एक प्रकाशित समीक्षा जुलाई 2025 की मंज़ूरी बताती है (fibroids के रक्तस्राव के लिए); CDSCO से पुष्टि करें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Myfembree (relugolix, estradiol and norethindrone acetate) prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fc3feb73-cc84-43a8-aa32-b262460495e8"
+    },
+    {
+      "title": "Medical Dialogues: CDSCO panel recommendation for the relugolix combination",
+      "url": "https://medicaldialogues.in/news/industry/pharma/cdsco/sun-pharma-gets-cdsco-panel-go-ahead-to-manufacture-market-relugolix-estradiol-norethindrone-acetate-fdc-150998"
+    },
+    {
+      "title": "PMC: The Indian Pharmaceutical Landscape in 2025, CDSCO-approved small molecules",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13764813/"
+    },
+    {
+      "title": "CDSCO: Drugs Rules, 1945, compiled up to July 2024 (Schedules G and H)",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/drug_rules/Drugs%20Rules%201945_2024%2009.pdf"
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "slug": "solifenacin-mirabegron",
+  "name": "Solifenacin + Mirabegron",
+  "therapeuticClass": "Antimuscarinic + beta-3 agonist",
+  "category": "urology-nephrology",
+  "aliases": [
+    "Mirabegron + Solifenacin"
+  ],
+  "metaTitle": "Solifenacin + Mirabegron: Uses and Safety",
+  "metaDescription": "Solifenacin with mirabegron for overactive bladder: how the two act, blood pressure and retention cautions, and CDSCO approval points.",
+  "components": [
+    "solifenacin",
+    "mirabegron"
+  ],
+  "regulatoryNote": "CDSCO's 2022 list shows a mirabegron extended release + solifenacin capsule (25 mg/5 mg and 50 mg/5 mg). The DCGI letter of 11 April 2025 listed a combipack of mirabegron 25 mg and solifenacin 5 mg tablets among unapproved fixed dose combinations. Verify the exact product.",
+  "description": "Solifenacin with mirabegron combines two different bladder relaxants for overactive bladder when one medicine alone has not controlled urgency and leakage. CDSCO approval records include a capsule form, while a two-tablet combipack was listed as unapproved in 2025, so the exact presentation matters.",
+  "schedule": "",
+  "mechanism": "Solifenacin blocks muscarinic receptors that trigger bladder contraction. Mirabegron stimulates beta-3 receptors that relax the bladder during filling. Acting on separate pathways, they can add to each other without doubling the antimuscarinic dose. Neither medicine removes a blockage or treats urine infection, so these should be excluded first.",
+  "uses": [
+    "Overactive bladder with urgency, frequency and urge incontinence, not controlled with one medicine"
+  ],
+  "sideEffects": {
+    "common": [
+      "Dry mouth",
+      "Constipation",
+      "Raised blood pressure",
+      "Urinary tract infection",
+      "Headache"
+    ],
+    "serious": [
+      "Urinary retention",
+      "Severe hypertension",
+      "Angioedema",
+      "Fast or irregular heartbeat",
+      "Confusion in older people"
+    ]
+  },
+  "precautions": [
+    "Not for urinary retention, severe uncontrolled hypertension or uncontrolled narrow-angle glaucoma",
+    "Check blood pressure before and during treatment",
+    "Mirabegron raises levels of digoxin and of CYP2D6 medicines such as metoprolol",
+    "Strong CYP3A4 inhibitors limit solifenacin strength",
+    "Men with bladder outlet obstruction need caution",
+    "Avoid in severe kidney or liver impairment",
+    "Pregnancy: avoid unless a doctor decides it is necessary; there are no human studies",
+    "Breastfeeding: do not take it while breastfeeding"
+  ],
+  "forms": "CDSCO approval records from 2022 include capsules with mirabegron extended release 25 mg or 50 mg and solifenacin 5 mg. Confirm the pack matches an approved presentation.",
+  "storage": "Store as directed on the pack, usually below 30°C, protected from moisture and light, and out of the reach of children.",
+  "tradeNote": "A niche urology and urogynaecology line. Ask the supplier for the CDSCO permission for the exact form: the DCGI letter of April 2025 listed a combipack of mirabegron 25 mg and solifenacin 5 mg tablets among unapproved products.",
+  "faq": [
+    {
+      "q": "Why use two bladder medicines?",
+      "a": "They act differently, so some people get better control than with one, without a higher antimuscarinic strength."
+    },
+    {
+      "q": "Is this combination approved in India?",
+      "a": "A capsule form appears in CDSCO approval records. A combipack of two tablets was listed as unapproved in 2025."
+    },
+    {
+      "q": "Do I need blood pressure checks?",
+      "a": "Yes, mirabegron can raise blood pressure, especially if it is already high."
+    },
+    {
+      "q": "Can it cause retention?",
+      "a": "It can, particularly in men with prostate obstruction. Difficulty passing urine needs prompt care."
+    },
+    {
+      "q": "Who should not take it?",
+      "a": "Those with urine retention, uncontrolled severe hypertension or uncontrolled glaucoma."
+    }
+  ],
+  "hi": {
+    "name": "सोलिफेनासिन + मिराबेग्रॉन",
+    "title": "सोलिफेनासिन + मिराबेग्रॉन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह overactive bladder के लिए दो अलग तरह की दवाओं का मेल है, जब एक दवा काफ़ी न हो। capsule रूप CDSCO की मंज़ूरी सूची में है, पर दो गोलियों वाले combipack को 2025 में unapproved बताया गया।",
+    "uses": [
+      "एक दवा से काबू न हुआ overactive bladder (अचानक तलब, बार-बार पेशाब, रिसाव)"
+    ],
+    "howItWorks": "एक दवा सिकुड़न रोकती है, दूसरी मूत्राशय ढीला करती है।",
+    "sideEffects": [
+      "मुंह सूखना",
+      "कब्ज",
+      "BP बढ़ना",
+      "सिरदर्द",
+      "गंभीर: पेशाब रुकना"
+    ],
+    "precautions": [
+      "तेज़ अनियंत्रित BP में न लें",
+      "BP जांचते रहें",
+      "पेशाब रुकता हो या अनियंत्रित glaucoma हो तो न लें; prostate की रुकावट बताएं",
+      "metoprolol, digoxin लेते हों तो बताएं",
+      "गर्भावस्था: डॉक्टर ज़रूरी न समझें तो न लें; इंसानों पर अध्ययन नहीं हैं",
+      "स्तनपान: इस दौरान न लें"
+    ],
+    "faq": [
+      {
+        "q": "दो दवाएं क्यों?",
+        "a": "अलग असर से बेहतर नियंत्रण के लिए।"
+      },
+      {
+        "q": "क्या मंज़ूर है?",
+        "a": "capsule रूप CDSCO रिकॉर्ड में है; combipack को 2025 में unapproved बताया गया।"
+      },
+      {
+        "q": "BP पर असर?",
+        "a": "बढ़ सकता है।"
+      },
+      {
+        "q": "पेशाब रुके तो?",
+        "a": "तुरंत डॉक्टर के पास जाएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: Fixed dose combinations approved, 1 January to 25 August 2022",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/fdc01.01.2022%20to%2025.08.2022.pdf"
+    },
+    {
+      "title": "CDSCO: DCGI letter of 11 April 2025 on unapproved fixed dose combinations",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadPublic_NoticesFiles/4-01-2023-DC.pdf"
+    },
+    {
+      "title": "DailyMed: Mirabegron extended-release tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0562af5d-1a1a-4174-be46-ca37f9d2bdbe"
+    },
+    {
+      "title": "DailyMed: Solifenacin succinate tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b0a0651e-1488-36b7-e053-2995a90a3f14"
+    }
+  ]
+}

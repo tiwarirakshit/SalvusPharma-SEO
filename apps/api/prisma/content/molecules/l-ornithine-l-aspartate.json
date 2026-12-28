@@ -1,0 +1,117 @@
+{
+  "slug": "l-ornithine-l-aspartate",
+  "name": "L-Ornithine L-Aspartate",
+  "therapeuticClass": "Ammonia lowering agent",
+  "category": "gastroenterology-antacids",
+  "aliases": [
+    "LOLA",
+    "ornithine aspartate"
+  ],
+  "metaTitle": "L-Ornithine L-Aspartate (LOLA): Uses, Evidence",
+  "metaDescription": "L-ornithine L-aspartate is used to lower ammonia in liver disease with hepatic encephalopathy. What the evidence shows, side effects and cautions.",
+  "description": "L-ornithine L-aspartate (LOLA) is a pair of amino acids used to help lower blood ammonia in people with liver disease, mainly hepatic encephalopathy. It is marketed in India and parts of Europe but is not US FDA approved, and reviews rate the supporting evidence as weak.",
+  "schedule": "",
+  "mechanism": "Ornithine and aspartate feed two routes that remove ammonia: the urea cycle in the liver and glutamine formation in muscle and liver. Providing more of these substrates can raise ammonia clearance. It does not repair scarring or replace treatment of the liver disease.",
+  "uses": [
+    "Hepatic encephalopathy with raised blood ammonia in chronic liver disease, alongside standard care"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Vomiting",
+      "Stomach discomfort",
+      "Diarrhoea",
+      "Flatulence"
+    ],
+    "serious": [
+      "Severe allergic reaction",
+      "Worsening with severe kidney failure"
+    ]
+  },
+  "precautions": [
+    "Avoid in severe kidney impairment",
+    "Treat triggers of encephalopathy such as infection, bleeding and constipation",
+    "Does not replace lactulose or rifaximin chosen by the doctor",
+    "Data in children are limited",
+    "Intravenous use needs monitoring",
+    "Alcohol should be stopped in alcohol related disease",
+    "There are limited data in pregnancy, so use it only if a doctor advises",
+    "Ask a doctor before using it while breastfeeding"
+  ],
+  "forms": "Commonly marketed in India as granules or sachets, tablets and an injection, sometimes combined with other agents.",
+  "storage": "Keep sachets sealed and dry, since granules absorb moisture.",
+  "tradeNote": "A hepatology support product used by gastroenterologists, hepatologists and physicians. Make no liver protection claims beyond the approved label, supply on prescription and check combination packs against CDSCO lists.",
+  "faq": [
+    {
+      "q": "What is LOLA used for?",
+      "a": "To help reduce ammonia in people with liver disease, particularly those with confusion from hepatic encephalopathy."
+    },
+    {
+      "q": "Does LOLA cure liver disease?",
+      "a": "No. It only addresses ammonia handling. The cause of liver damage needs separate treatment."
+    },
+    {
+      "q": "How strong is the evidence?",
+      "a": "A Cochrane review found possible benefit over placebo but judged the evidence very weak, with no clear advantage over other treatments."
+    },
+    {
+      "q": "Can LOLA be used with lactulose?",
+      "a": "Doctors sometimes combine them. Do not stop lactulose on your own."
+    },
+    {
+      "q": "Is it useful for fatty liver?",
+      "a": "This is not an established use. Weight, diet and medical follow-up are the main steps for fatty liver."
+    }
+  ],
+  "hi": {
+    "name": "एल-ऑर्निथीन एल-एस्पार्टेट",
+    "title": "एल-ऑर्निथीन एल-एस्पार्टेट के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "LOLA दो amino acids से बनी दवा है, जो liver रोग में बढ़े ammonia को घटाने के लिए दी जाती है, खासकर hepatic encephalopathy में। इसके प्रमाण सीमित हैं।",
+    "uses": [
+      "पुराने liver रोग में ammonia बढ़ने से होने वाली hepatic encephalopathy, मानक इलाज के साथ"
+    ],
+    "howItWorks": "यह ammonia को urea और glutamine में बदलने की प्रक्रिया को बढ़ाती है।",
+    "sideEffects": [
+      "मतली",
+      "उल्टी",
+      "पेट खराब",
+      "गंभीर: एलर्जी"
+    ],
+    "precautions": [
+      "गंभीर गुर्दा रोग में न लें",
+      "lactulose खुद बंद न करें",
+      "शराब छोड़ें",
+      "भ्रम बढ़े तो तुरंत अस्पताल जाएं",
+      "गर्भावस्था में जानकारी सीमित है, इसलिए डॉक्टर की सलाह पर ही लें",
+      "स्तनपान के दौरान लेने से पहले डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह liver ठीक करती है?",
+        "a": "नहीं, केवल ammonia घटाने में मदद करती है।"
+      },
+      {
+        "q": "क्या fatty liver में उपयोगी है?",
+        "a": "यह स्थापित उपयोग नहीं है।"
+      },
+      {
+        "q": "प्रमाण कितने मजबूत हैं?",
+        "a": "Cochrane के अनुसार बहुत कमजोर।"
+      },
+      {
+        "q": "क्या sachet रोज लें?",
+        "a": "डॉक्टर के बताए अनुसार।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Cochrane: L-ornithine L-aspartate for hepatic encephalopathy in cirrhosis (CD012410)",
+      "url": "https://www.cochrane.org/CD012410/"
+    },
+    {
+      "title": "CDSCO: Consolidated list of drugs prohibited under Section 26A",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/Updated%20Banned%20Drugs%20List.pdf"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "slug": "sucralfate-oxetacaine",
+  "name": "Sucralfate + Oxetacaine",
+  "therapeuticClass": "Mucosal protectant + local anaesthetic",
+  "category": "gastroenterology-antacids",
+  "aliases": [
+    "Sucralfate + Oxethazaine",
+    "Oxetacaine with sucralfate"
+  ],
+  "metaTitle": "Sucralfate + Oxetacaine Suspension: Uses",
+  "metaDescription": "Sucralfate with oxetacaine suspension coats the gut lining and numbs pain in gastritis and ulcer. Cautions and regulatory checks.",
+  "components": [
+    "sucralfate"
+  ],
+  "regulatoryNote": "We did not find the two-ingredient sucralfate + oxetacaine suspension in the Section 26A prohibition lists checked in December 2026, but it was not seen in the DCG(I) approval list up to June 2019 either, so its approval is unconfirmed. Oxetacaine + magaldrate + famotidine and several sucralfate mixtures are prohibited. Confirm approval of the exact composition.",
+  "description": "Sucralfate with oxetacaine is an oral suspension in which sucralfate coats damaged lining and oxetacaine numbs pain. In India it is used for painful gastritis and ulcer; we could not confirm its approval in the CDSCO list we checked. It relieves symptoms, so persistent pain, weight loss or bleeding still needs investigation.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Sucralfate forms a protective barrier over inflamed or ulcerated spots. Oxetacaine, also called oxethazaine, is a local anaesthetic that stays active in acid and dulls nerve endings in the stomach and oesophagus. One protects while the other gives quicker pain relief.",
+  "uses": [
+    "Pain of gastritis and peptic ulcer, as labelled in India"
+  ],
+  "sideEffects": {
+    "common": [
+      "Constipation",
+      "Numbness in mouth or throat",
+      "Nausea",
+      "Dizziness"
+    ],
+    "serious": [
+      "Allergy to a local anaesthetic",
+      "Aluminium build-up in kidney failure",
+      "Drowsiness or confusion with overuse",
+      "Choking risk if throat stays numb"
+    ]
+  },
+  "precautions": [
+    "Do not exceed the prescribed amount since oxetacaine can be absorbed",
+    "Do not eat or drink hot items while the throat is numb",
+    "Caution in kidney disease",
+    "Separate from other medicines as advised",
+    "Data in young children are limited; in pregnancy or breastfeeding use only on a doctor's advice",
+    "Alarm signs need endoscopy rather than repeated suspension"
+  ],
+  "forms": "Commonly marketed in India as 100 ml and 200 ml suspensions with sucralfate and oxetacaine per 10 ml; strengths differ between labels.",
+  "storage": "Store as directed on the pack, usually below 30°C, protected from moisture and light, and out of the reach of children.",
+  "tradeNote": "A fast-moving suspension among physicians and surgeons for acid and ulcer pain. Stock only compositions with a clear approval, and note that some oxetacaine mixtures, such as with magaldrate and famotidine, are on the prohibited list.",
+  "faq": [
+    {
+      "q": "Why is oxetacaine added?",
+      "a": "It numbs painful spots quickly while sucralfate forms a protective layer."
+    },
+    {
+      "q": "Can I use it for daily acidity?",
+      "a": "Not on your own. Repeated acidity needs a doctor to find the cause."
+    },
+    {
+      "q": "Why does my mouth feel numb?",
+      "a": "That is the anaesthetic. Avoid hot food and drink until feeling returns."
+    },
+    {
+      "q": "Is this combination banned?",
+      "a": "We did not find sucralfate with oxetacaine alone in the lists checked. Absence from a ban list is not approval, and other oxetacaine and sucralfate mixtures are prohibited."
+    },
+    {
+      "q": "Should children take it?",
+      "a": "Only if a doctor prescribes it, because local anaesthetic safety data in children are limited."
+    }
+  ],
+  "hi": {
+    "name": "सुक्रालफेट + ऑक्सेटाकेन",
+    "title": "सुक्रालफेट + ऑक्सेटाकेन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह suspension पेट की परत पर सुरक्षा चढ़ाती है और दर्द को सुन्न करती है। जांची गई CDSCO सूची में इसकी मंज़ूरी की पुष्टि नहीं हुई। लगातार दर्द या खून आने पर जांच ज़रूरी है।",
+    "uses": [
+      "gastritis और पेट के अल्सर का दर्द, भारत के लेबल के अनुसार"
+    ],
+    "howItWorks": "एक घटक परत बनाता है, दूसरा दर्द सुन्न करता है।",
+    "sideEffects": [
+      "कब्ज",
+      "मुंह सुन्न होना",
+      "जी मिचलाना",
+      "चक्कर",
+      "गंभीर: एलर्जी"
+    ],
+    "precautions": [
+      "बताई मात्रा से अधिक न लें",
+      "मुंह सुन्न हो तो गरम चीज़ न लें",
+      "किडनी रोग बताएं",
+      "खतरे के लक्षणों पर जांच कराएं",
+      "गर्भावस्था या स्तनपान में सिर्फ डॉक्टर की सलाह पर लें"
+    ],
+    "faq": [
+      {
+        "q": "oxetacaine क्यों?",
+        "a": "जल्दी दर्द घटाने के लिए।"
+      },
+      {
+        "q": "रोज़ ले सकते हैं?",
+        "a": "डॉक्टर से पूछे बिना नहीं।"
+      },
+      {
+        "q": "क्या यह प्रतिबंधित है?",
+        "a": "यह दो दवाओं वाला रूप सूचियों में नहीं मिला; कुछ अन्य मिश्रण प्रतिबंधित हैं।"
+      },
+      {
+        "q": "बच्चों को?",
+        "a": "केवल डॉक्टर के कहने पर।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: Consolidated list of drugs prohibited under Section 26A",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/Updated%20Banned%20Drugs%20List.pdf"
+    },
+    {
+      "title": "CDSCO: 156 fixed dose combinations prohibited on 2 August 2024",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/List%20of%20Prohibited%20FDC%20drugs_%20156%20FDCs_%20dated%2002.08.2024.pdf"
+    },
+    {
+      "title": "CDSCO: Fixed dose combination page (approval and prohibition lists)",
+      "url": "https://cdsco.gov.in/opencms/opencms/en/Drugs/FDC/"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to June 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalNewDrugs/dciApprovedfdc.pdf"
+    }
+  ]
+}

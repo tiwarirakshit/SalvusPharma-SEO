@@ -1,0 +1,127 @@
+{
+  "slug": "gabapentin-nortriptyline",
+  "name": "Gabapentin + Nortriptyline",
+  "therapeuticClass": "Neuropathic pain combination",
+  "category": "neurology-neuropathic-pain",
+  "aliases": [
+    "nortriptyline with gabapentin"
+  ],
+  "metaTitle": "Gabapentin + Nortriptyline: Uses and Safety",
+  "metaDescription": "Gabapentin with nortriptyline treats nerve pain that one drug does not control. Read the sedation, heart and suicide warnings.",
+  "components": [
+    "gabapentin"
+  ],
+  "regulatoryNote": "This pair is not on the CDSCO prohibited lists we checked in December 2026. Confirm approval of the exact strengths on the current CDSCO list.",
+  "description": "Gabapentin with nortriptyline pairs two medicines that act on nerve pain by different routes. Doctors use it when pain persists despite a single drug, often with disturbed sleep. It adds sedation, dry mouth and heart rhythm cautions, and nortriptyline carries a boxed suicide warning. It must be prescribed and reviewed.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Gabapentin reduces release of excitatory signals by binding calcium channel subunits. Nortriptyline, a tricyclic, raises noradrenaline and serotonin in pain-dampening pathways and also blocks cholinergic and sodium channels, which causes many of its side effects. Pain relief from either builds gradually over some weeks.",
+  "uses": [
+    "Neuropathic pain not controlled by one medicine, such as painful diabetic neuropathy or post-herpetic neuralgia"
+  ],
+  "sideEffects": {
+    "common": [
+      "Drowsiness",
+      "Dry mouth",
+      "Constipation",
+      "Dizziness",
+      "Weight gain"
+    ],
+    "serious": [
+      "Heart rhythm disturbance",
+      "Suicidal thoughts",
+      "Breathing depression",
+      "Urine retention",
+      "Acute angle closure glaucoma",
+      "Seizures"
+    ]
+  },
+  "precautions": [
+    "Boxed warning (nortriptyline): antidepressants can increase suicidal thinking in young people",
+    "Avoid after a recent heart attack and with MAO inhibitors",
+    "Care with heart block, glaucoma, prostate enlargement and epilepsy",
+    "Overdose of nortriptyline is dangerous, so limit stored quantity at home",
+    "Adjust gabapentin in kidney disease, and taper both rather than stopping suddenly",
+    "Pregnancy and breastfeeding: safety is not established and gabapentin passes into milk, so use only if your doctor advises"
+  ],
+  "forms": "Commonly marketed in India as tablets with gabapentin 100 mg to 400 mg and nortriptyline 10 mg.",
+  "storage": "Keep locked away at room temperature, dry and out of reach.",
+  "tradeNote": "A prescription neuropathy combination used by neurologists, diabetologists and pain specialists. It is Schedule H; record sales and avoid supplying more than the prescribed duration.",
+  "faq": [
+    {
+      "q": "Why would a doctor add nortriptyline to gabapentin?",
+      "a": "The two act differently, so together they can relieve pain that one alone does not, and nortriptyline may aid sleep."
+    },
+    {
+      "q": "Is this an antidepressant?",
+      "a": "Nortriptyline is one, used here in smaller amounts for pain. The safety warnings still apply."
+    },
+    {
+      "q": "Can heart patients take it?",
+      "a": "Many should not. Nortriptyline affects heart conduction, so the doctor may ask for an ECG first."
+    },
+    {
+      "q": "What can I do about dry mouth and constipation?",
+      "a": "Fluids, fibre and sugar-free lozenges help. Report severe constipation or trouble passing urine."
+    },
+    {
+      "q": "Can I drink alcohol with it?",
+      "a": "Avoid it. It deepens sedation and raises the risk of falls and breathing problems."
+    }
+  ],
+  "hi": {
+    "name": "गाबापेंटिन + नॉर्ट्रिप्टिलीन",
+    "title": "गाबापेंटिन + नॉर्ट्रिप्टिलीन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह नस के दर्द की दो दवाओं का मिश्रण है, जब एक दवा काफी न हो। दिल, नींद और मन पर असर के कारण डॉक्टर की निगरानी जरूरी है।",
+    "uses": [
+      "एक दवा से काबू न होने वाला नसों का दर्द, जैसे diabetic neuropathy या shingles के बाद का दर्द"
+    ],
+    "howItWorks": "दोनों अलग रास्तों से दर्द के संकेत घटाती हैं।",
+    "sideEffects": [
+      "नींद",
+      "मुंह सूखना",
+      "कब्ज",
+      "चक्कर",
+      "गंभीर: धड़कन गड़बड़"
+    ],
+    "precautions": [
+      "हाल का heart attack हो या MAO inhibitor लेते हों तो न लें",
+      "glaucoma और prostate बताएं",
+      "शराब न पिएं",
+      "अचानक बंद न करें",
+      "मन में खुद को नुकसान के विचार आएं तो तुरंत मदद लें",
+      "गर्भावस्था और स्तनपान: सुरक्षा स्थापित नहीं है और gabapentin दूध में जाती है, इसलिए केवल डॉक्टर की सलाह पर लें"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह नींद की दवा है?",
+        "a": "नहीं, पर नींद आ सकती है।"
+      },
+      {
+        "q": "क्या ECG जरूरी है?",
+        "a": "डॉक्टर उम्र और बीमारी देखकर तय करते हैं।"
+      },
+      {
+        "q": "खुराक भूल जाएं तो?",
+        "a": "दो गुना न लें।"
+      },
+      {
+        "q": "मन उदास हो तो?",
+        "a": "तुरंत डॉक्टर से बात करें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Nortriptyline hydrochloride capsules prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=60763e7a-d22c-47d5-a260-f64bd4a4f654"
+    },
+    {
+      "title": "DailyMed: Gabapentin capsules prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=11645bd6-7cfe-49b2-9292-2e4b0dbb84ae"
+    },
+    {
+      "title": "CDSCO: Drugs prohibited under Section 26A, status as on 22.11.2021",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/Updated%20Banned%20Drugs%20List.pdf"
+    }
+  ]
+}

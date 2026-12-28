@@ -1,0 +1,142 @@
+{
+  "slug": "pantoprazole-domperidone",
+  "name": "Pantoprazole + Domperidone",
+  "therapeuticClass": "PPI and prokinetic",
+  "category": "gastroenterology-antacids",
+  "aliases": [
+    "Domperidone and pantoprazole",
+    "Pantoprazole DSR"
+  ],
+  "metaTitle": "Pantoprazole + Domperidone (DSR): Uses",
+  "metaDescription": "Pantoprazole with domperidone capsules: role of each, who should avoid domperidone, side effects, common strengths and Indian status.",
+  "components": [
+    "pantoprazole",
+    "domperidone"
+  ],
+  "regulatoryNote": "The CDSCO approved FDC list includes pantoprazole + domperidone for GERD not responding to pantoprazole alone (from 2004). We did not find the two-drug combination in the prohibited lists checked in December 2026. Some larger combinations containing these drugs are prohibited. Confirm the approval of the exact strength and release form.",
+  "description": "Pantoprazole with domperidone is a widely prescribed Indian combination: pantoprazole lowers stomach acid and domperidone relieves nausea, vomiting and slow emptying. It suits reflux or dyspepsia where nausea is part of the problem. Plain heartburn often needs no domperidone, and people with heart rhythm risk should not take it.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Pantoprazole shuts down acid pumps in the stomach wall. Domperidone blocks dopamine receptors, which raises the tone of the lower food pipe, moves food onward and calms the vomiting trigger zone. Sustained-release domperidone gives the \"DSR\" label.",
+  "uses": [
+    "Gastro-oesophageal reflux disease not responding to pantoprazole alone"
+  ],
+  "sideEffects": {
+    "common": [
+      "Headache",
+      "Dry mouth",
+      "Diarrhoea",
+      "Abdominal discomfort",
+      "Dizziness"
+    ],
+    "serious": [
+      "QT prolongation and dangerous heart rhythm",
+      "Raised prolactin with breast changes",
+      "Kidney inflammation or low magnesium with long PPI use",
+      "C. difficile diarrhoea",
+      "Severe skin reaction"
+    ]
+  },
+  "precautions": [
+    "Not for people with known QT prolongation, heart failure or major electrolyte imbalance",
+    "Avoid with strong CYP3A4 inhibitors such as clarithromycin or ketoconazole",
+    "Avoid in moderate or severe liver disease",
+    "Contraindicated with rilpivirine-containing medicines",
+    "Higher heart risk above 60 years",
+    "Review need regularly; avoid open-ended refills",
+    "Pregnancy: preferably avoided; take only if a doctor finds it necessary",
+    "Breastfeeding: both can pass into milk and heart effects in the baby cannot be ruled out; take only if a doctor advises"
+  ],
+  "forms": "Commonly marketed in India as capsules of pantoprazole 40 mg with domperidone 30 mg sustained release, and tablets with 10 mg domperidone.",
+  "storage": "Keep in the original pack below the temperature printed on it, dry and out of the reach of children.",
+  "tradeNote": "One of the fastest moving gastrointestinal combinations, so near-expiry and look-alike strength errors are the practical risks. Supply against prescription and record purchases and sales as your licence requires.",
+  "faq": [
+    {
+      "q": "What does DSR mean on a pantoprazole capsule?",
+      "a": "It usually means domperidone in sustained-release form alongside gastro-resistant pantoprazole."
+    },
+    {
+      "q": "Can I take it daily for acidity?",
+      "a": "Not without a doctor's review. Domperidone is meant for short periods, and long PPI use has its own risks."
+    },
+    {
+      "q": "Is it safe for heart patients?",
+      "a": "Domperidone can disturb heart rhythm. Tell your doctor about any heart disease, fainting or other medicines before taking it."
+    },
+    {
+      "q": "Do I need domperidone for simple heartburn?",
+      "a": "Often not. It is added for nausea, vomiting or delayed emptying. Ask if pantoprazole alone would do."
+    },
+    {
+      "q": "Is pantoprazole domperidone banned?",
+      "a": "We did not find the two-drug combination in the CDSCO prohibited lists checked. Some mixes with more ingredients are prohibited."
+    }
+  ],
+  "hi": {
+    "name": "पैंटोप्राज़ोल + डोमपेरिडोन",
+    "title": "पैंटोप्राज़ोल + डोमपेरिडोन (DSR) के उपयोग और सावधानियां",
+    "description": "पैंटोप्राज़ोल एसिड घटाती है और डोमपेरिडोन मतली-उल्टी तथा पेट की धीमी गति में मदद करती है। हर एसिडिटी में इसकी जरूरत नहीं होती।",
+    "uses": [
+      "केवल पैंटोप्राज़ोल से ठीक न होने वाला reflux (GERD)"
+    ],
+    "howItWorks": "एक दवा acid pump रोकती है, दूसरी भोजन को आगे बढ़ाती है।",
+    "sideEffects": [
+      "सिरदर्द",
+      "मुंह सूखना",
+      "दस्त",
+      "गंभीर: धड़कन की गड़बड़ी",
+      "स्तन में बदलाव"
+    ],
+    "precautions": [
+      "QT समस्या या heart failure में न लें; बेहोशी का इतिहास बताएं",
+      "लिवर रोग में न लें",
+      "कुछ antibiotic या antifungal के साथ न लें",
+      "लंबे समय तक खुद से न लें",
+      "गर्भावस्था: आम तौर पर बचें; डॉक्टर ज़रूरी समझें तभी लें",
+      "स्तनपान: दोनों दवाएं दूध में जा सकती हैं और बच्चे के दिल पर असर से इनकार नहीं; डॉक्टर कहें तभी"
+    ],
+    "faq": [
+      {
+        "q": "DSR का क्या मतलब है?",
+        "a": "इसमें डोमपेरिडोन धीरे निकलने वाले रूप में होती है।"
+      },
+      {
+        "q": "क्या रोज ले सकते हैं?",
+        "a": "डॉक्टर की समीक्षा के बिना नहीं।"
+      },
+      {
+        "q": "दिल के मरीज ले सकते हैं?",
+        "a": "पहले डॉक्टर से पूछें, खतरा हो सकता है।"
+      },
+      {
+        "q": "साधारण एसिडिटी में जरूरी है?",
+        "a": "अक्सर नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "MedlinePlus Drug Information: Pantoprazole",
+      "url": "https://medlineplus.gov/druginfo/meds/a601246.html"
+    },
+    {
+      "title": "EMA: domperidone referral, restrictions on use",
+      "url": "https://www.ema.europa.eu/en/documents/referral/domperidone-article-31-referral-restrictions-use-domperidone-containing-medicines_en.pdf"
+    },
+    {
+      "title": "CDSCO: consolidated list of drugs prohibited under Section 26A (status as on 22.11.2021)",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/Updated%20Banned%20Drugs%20List.pdf"
+    },
+    {
+      "title": "CDSCO: list of 156 prohibited FDCs dated 02.08.2024",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/List%20of%20Prohibited%20FDC%20drugs_%20156%20FDCs_%20dated%2002.08.2024.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to December 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/01.07.2021%20Approved%20FDC%20list%20till%2031st%20Dec%202019.pdf"
+    }
+  ]
+}

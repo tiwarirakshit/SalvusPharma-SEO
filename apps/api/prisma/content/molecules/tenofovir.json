@@ -1,0 +1,123 @@
+{
+  "slug": "tenofovir",
+  "name": "Tenofovir",
+  "therapeuticClass": "Nucleotide reverse transcriptase inhibitor (antiviral)",
+  "category": "antivirals-antimalarials",
+  "aliases": [
+    "Tenofovir disoproxil fumarate",
+    "TDF"
+  ],
+  "metaTitle": "Tenofovir (TDF): Uses, Side Effects, Warnings",
+  "metaDescription": "Tenofovir disoproxil fumarate for HIV (in combination) and chronic hepatitis B: kidney and bone risks, the hepatitis B flare warning and forms.",
+  "description": "Tenofovir disoproxil fumarate (TDF) is an antiviral used with other medicines to treat HIV infection, and for chronic hepatitis B. It controls the viruses but does not cure them. Stopping it can cause a severe hepatitis B flare, so treatment changes belong with a specialist. It is a prescription medicine.",
+  "schedule": "",
+  "mechanism": "Tenofovir is a nucleotide analogue. Inside cells it is converted to an active form that the viral reverse transcriptase picks up while copying genetic material. Once added, it ends the growing DNA chain. This slows multiplication of HIV and hepatitis B virus, lowering the viral load in blood.",
+  "uses": [
+    "HIV-1 infection, always with other antiretroviral medicines",
+    "Chronic hepatitis B in adults and in children within the labelled age and weight limits"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Diarrhoea",
+      "Headache",
+      "Weakness",
+      "Rash",
+      "Sleep disturbance"
+    ],
+    "serious": [
+      "Severe hepatitis B flare after stopping",
+      "Kidney injury including Fanconi syndrome",
+      "Loss of bone mineral density",
+      "Lactic acidosis with enlarged fatty liver",
+      "Immune reconstitution syndrome"
+    ]
+  },
+  "precautions": [
+    "Boxed warning: acute exacerbation of hepatitis B after stopping",
+    "Test for HIV before using it for hepatitis B, since single-drug use in undiagnosed HIV breeds resistance",
+    "Check kidney function before and during treatment",
+    "Avoid with other kidney-toxic drugs including high-dose NSAIDs; do not combine with adefovir or a second tenofovir product",
+    "Consider bone health in people with fracture history",
+    "Dose interval may need change in kidney impairment",
+    "Pregnancy: tell the doctor; it is used when needed for HIV or hepatitis B, so do not stop on your own",
+    "Breastfeeding: discuss with the doctor; very little passes into milk, and advice depends on whether the infection is HIV or hepatitis B"
+  ],
+  "forms": "Commonly marketed in India as 300 mg tablets and in fixed combinations with lamivudine or emtricitabine, with or without efavirenz or dolutegravir.",
+  "storage": "Keep in the original bottle with the desiccant, tightly closed, at the labelled temperature.",
+  "tradeNote": "An antiviral line driven by hepatologists, infectious disease physicians and ART programmes, where refill continuity matters. Keep batch and prescription records and watch near-expiry bottles in slow-moving outlets.",
+  "faq": [
+    {
+      "q": "What is tenofovir used for?",
+      "a": "It treats HIV as part of a combination and chronic hepatitis B. A specialist decides the regimen."
+    },
+    {
+      "q": "Does tenofovir cure hepatitis B?",
+      "a": "No. It suppresses the virus and lowers liver damage risk, but most people need long-term treatment and regular tests."
+    },
+    {
+      "q": "What happens if I stop tenofovir suddenly?",
+      "a": "Hepatitis B can flare severely, sometimes causing liver failure. Never stop or skip supply without your doctor."
+    },
+    {
+      "q": "Is tenofovir hard on the kidneys?",
+      "a": "It can be. Doctors check creatinine, and sometimes phosphate and urine, before and during therapy."
+    },
+    {
+      "q": "How is TDF different from TAF?",
+      "a": "Both deliver tenofovir. Tenofovir alafenamide reaches liver cells more efficiently at a much smaller dose, with less effect on kidney and bone markers."
+    }
+  ],
+  "hi": {
+    "name": "टेनोफोविर",
+    "title": "टेनोफोविर के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "टेनोफोविर (TDF) एक antiviral दवा है, जो HIV में दूसरी दवाओं के साथ और क्रोनिक हेपेटाइटिस B में दी जाती है। यह वायरस को दबाती है, खत्म नहीं करती। खुद बंद करने पर हेपेटाइटिस B अचानक बिगड़ सकता है।",
+    "uses": [
+      "HIV (अन्य दवाओं के साथ)",
+      "क्रोनिक हेपेटाइटिस B"
+    ],
+    "howItWorks": "यह वायरस को अपनी प्रतिलिपि बनाने से रोकती है।",
+    "sideEffects": [
+      "मितली",
+      "दस्त",
+      "सिरदर्द",
+      "गंभीर: किडनी पर असर, हड्डी कमजोर होना"
+    ],
+    "precautions": [
+      "खुद बंद न करें",
+      "शुरू करने से पहले HIV जांच",
+      "किडनी की नियमित जांच",
+      "दर्द की दवाएं पूछकर लें, adefovir या दूसरी tenofovir दवा साथ न लें",
+      "गर्भावस्था: डॉक्टर को बताएं; HIV या hepatitis B में ज़रूरत पर दी जाती है, खुद बंद न करें",
+      "स्तनपान: डॉक्टर से बात करें; बहुत कम दवा दूध में जाती है, सलाह इस पर निर्भर है कि संक्रमण HIV है या hepatitis B"
+    ],
+    "faq": [
+      {
+        "q": "क्या इससे हेपेटाइटिस B ठीक हो जाता है?",
+        "a": "नहीं, वायरस दबता है पर दवा लंबे समय तक चलती है।"
+      },
+      {
+        "q": "खुराक छूट जाए तो?",
+        "a": "डॉक्टर से पूछें और आगे नियम से लें।"
+      },
+      {
+        "q": "कौन सी जांच होती है?",
+        "a": "किडनी, लिवर और वायरल लोड।"
+      },
+      {
+        "q": "क्या इसे अकेले HIV में ले सकते हैं?",
+        "a": "नहीं, HIV में हमेशा दूसरी दवाओं के साथ।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Tenofovir disoproxil fumarate tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bcd3120b-60f6-41d8-a512-ed4a62c836b4"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Tenofovir",
+      "url": "https://medlineplus.gov/druginfo/meds/a602018.html"
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "slug": "fluconazole",
+  "description": "Fluconazole is a triazole antifungal used for yeast and other fungal infections, such as candida of the mouth, throat or vagina and cryptococcal meningitis. It has many drug interactions, can affect heart rhythm and the liver, and may harm a pregnancy. It is taken only on a doctor's advice.",
+  "schedule": "",
+  "mechanism": "Fluconazole blocks a fungal enzyme needed to make ergosterol, a key part of the fungal cell membrane. The membrane weakens and fungal growth slows. It also blocks several human liver enzymes, which raises the levels of many other medicines. This is why a full medicine list matters.",
+  "uses": [
+    "Vaginal yeast infection (candidiasis)",
+    "Candida infection of mouth, throat and food pipe",
+    "Systemic and abdominal candida infections",
+    "Cryptococcal meningitis",
+    "Prevention of fungal infection in people undergoing chemotherapy or transplant",
+    "Some skin fungal infections where the doctor advises"
+  ],
+  "sideEffects": {
+    "common": [
+      "Headache",
+      "Dizziness",
+      "Diarrhoea or stomach pain",
+      "Heartburn",
+      "Change in taste"
+    ],
+    "serious": [
+      "Liver injury with jaundice or dark urine",
+      "Heart rhythm problems (QT prolongation)",
+      "Seizures",
+      "Blistering or peeling skin",
+      "Severe allergic reaction"
+    ]
+  },
+  "precautions": [
+    "May harm the fetus, especially in the first 3 months; tell the doctor about pregnancy and use contraception as advised for 1 week after the last dose",
+    "Many interactions, including warfarin, some diabetes medicines, statins, domperidone and other QT-prolonging medicines",
+    "Tell the doctor about heart rhythm problems or low potassium or magnesium",
+    "Caution in liver or kidney disease",
+    "Tell the doctor about allergy to other azole antifungals",
+    "Ask before using while breastfeeding"
+  ],
+  "forms": "Commonly seen as 50 mg, 150 mg and 200 mg tablets or capsules, oral suspension, intravenous infusion and eye drops.",
+  "storage": "Store in a cool, dry place away from direct light, in the original pack, as directed on the label and out of reach of children.",
+  "tradeNote": "Fluconazole is an antifungal prescribed by dermatologists, gynaecologists, physicians and intensive care teams. It is a prescription medicine in practice, so confirm the schedule warning on the pack, sell against a prescription and keep batch records.",
+  "faq": [
+    {
+      "q": "What is fluconazole used for?",
+      "a": "It treats fungal infections, especially candida (yeast) infections, and some serious infections such as cryptococcal meningitis. A doctor confirms that the problem is fungal."
+    },
+    {
+      "q": "Is one fluconazole tablet enough for a fungal infection?",
+      "a": "It depends on the infection. Some need a single dose and others weeks of treatment. Only a doctor can decide, so avoid self-medication."
+    },
+    {
+      "q": "Can fluconazole be taken during pregnancy?",
+      "a": "It is usually not recommended, as it may harm the fetus or raise miscarriage risk. Tell your doctor if you are pregnant or could be."
+    },
+    {
+      "q": "Which medicines interact with fluconazole?",
+      "a": "Many, including blood thinners, some diabetes and cholesterol medicines and heart rhythm medicines. Show your doctor everything you take."
+    },
+    {
+      "q": "Does fluconazole treat ringworm?",
+      "a": "Some doctors prescribe it for certain skin fungal infections. Choice and duration depend on examination, and steroid combination creams bought over the counter can make ringworm worse."
+    }
+  ],
+  "hi": {
+    "name": "फ्लुकोनाजोल",
+    "title": "फ्लुकोनाजोल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "फ्लुकोनाजोल फंगल इन्फेक्शन की दवा है, जो यीस्ट (candida) और कुछ गंभीर फंगल इन्फेक्शन में दी जाती है। इसका कई दवाओं से टकराव है और यह लिवर, दिल की धड़कन और गर्भ पर असर डाल सकती है। डॉक्टर की सलाह पर ही लें।",
+    "uses": [
+      "वेजाइनल यीस्ट इन्फेक्शन",
+      "मुंह और गले का फंगल इन्फेक्शन",
+      "खून या पेट के गंभीर फंगल इन्फेक्शन",
+      "क्रिप्टोकोकल मेनिन्जाइटिस"
+    ],
+    "howItWorks": "यह फंगस की कोशिका झिल्ली बनने से रोकती है, जिससे फंगस की बढ़त रुकती है।",
+    "sideEffects": [
+      "सिर दर्द, चक्कर",
+      "पेट दर्द, दस्त",
+      "स्वाद बदलना",
+      "गंभीर: लिवर पर असर, पीलिया",
+      "गंभीर: धड़कन बिगड़ना, दौरे, त्वचा पर छाले"
+    ],
+    "precautions": [
+      "गर्भावस्था में आमतौर पर न लें",
+      "दूसरी सभी दवाएं डॉक्टर को बताएं",
+      "दिल, लिवर या किडनी की बीमारी बताएं",
+      "स्तनपान में डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "फ्लुकोनाजोल किस काम आती है?",
+        "a": "यीस्ट और दूसरे कुछ फंगल इन्फेक्शन में।"
+      },
+      {
+        "q": "क्या एक गोली काफी है?",
+        "a": "यह इन्फेक्शन पर निर्भर है। खुद से न लें, डॉक्टर से पूछें।"
+      },
+      {
+        "q": "क्या प्रेगनेंसी में ले सकते हैं?",
+        "a": "आमतौर पर नहीं। डॉक्टर को जरूर बताएं।"
+      },
+      {
+        "q": "क्या दाद में काम आती है?",
+        "a": "कुछ मामलों में डॉक्टर देते हैं। बिना जांच स्टेरॉयड वाली क्रीम न लगाएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "MedlinePlus Drug Information: Fluconazole",
+      "url": "https://medlineplus.gov/druginfo/meds/a690002.html"
+    },
+    {
+      "title": "NHS medicines guide: Fluconazole",
+      "url": "https://www.nhs.uk/medicines/fluconazole/"
+    }
+  ]
+}

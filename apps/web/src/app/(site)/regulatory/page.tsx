@@ -1,17 +1,18 @@
 import Link from 'next/link';
 import { api } from '@/lib/api';
-import { breadcrumbLd, buildMetadata, JsonLd, medicalWebPageLd } from '@/lib/seo';
+import { abs } from '@/lib/site';
+import { breadcrumbLd, buildMetadata, JsonLd } from '@/lib/seo';
 import { EmptyState, IconTile, PageHeader, Section, stagger, type IconName } from '@/components/ui';
 
 export const revalidate = 300;
 export const metadata = buildMetadata({ title: 'Pharma Regulatory Hub: Licences, GMP & Compliance FAQs', description: 'Answers on drug licences, WHO-GMP, schedule M, GST and compliance for pharma franchise and manufacturing partners in India.', path: '/regulatory' });
 const TOPICS: { icon: IconName; t: string }[] = [{ icon: 'doc', t: 'Drug licences' }, { icon: 'shield', t: 'WHO-GMP' }, { icon: 'flask', t: 'Schedule M' }, { icon: 'globe', t: 'GST and trade' }];
 export default async function Regulatory() {
-  const r = await api.posts({ type: 'REGULATORY_FAQ', limit: 30 });
+  const r = await api.posts({ type: 'REGULATORY_FAQ', lang: 'en', limit: 100 });
   const crumbs = [{ name: 'Home', path: '/' }, { name: 'Regulatory', path: '/regulatory' }];
   return (
     <>
-      <JsonLd data={[breadcrumbLd(crumbs), medicalWebPageLd('Regulatory hub', '/regulatory', 'Regulatory and compliance answers for pharma partners')]} />
+      <JsonLd data={[breadcrumbLd(crumbs), { '@type': 'CollectionPage', name: 'Regulatory hub', url: abs('/regulatory'), mainEntity: { '@type': 'ItemList', itemListElement: (r?.items ?? []).map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: abs(`/blog/${p.slug}`), name: p.title })) } }]} />
       <PageHeader crumbs={crumbs} title="Regulatory *hub*" lead="Answer-first guides on licences, GMP and compliance for pharma businesses." art="regulatory-hero" />
       <div className="container-x -mt-10 relative z-10 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
         {TOPICS.map((t) => <div key={t.t} className="card flex items-center gap-3 p-4"><IconTile name={t.icon} className="!h-10 !w-10 !rounded-xl" /><span className="font-semibold text-ink">{t.t}</span></div>)}

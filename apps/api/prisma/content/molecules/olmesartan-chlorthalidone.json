@@ -1,0 +1,134 @@
+{
+  "slug": "olmesartan-chlorthalidone",
+  "name": "Olmesartan + Chlorthalidone",
+  "therapeuticClass": "ARB and thiazide-like diuretic",
+  "category": "cardiovascular-hypertension",
+  "aliases": [
+    "Olmesartan medoxomil and chlorthalidone",
+    "OLM-CTD"
+  ],
+  "metaTitle": "Olmesartan + Chlorthalidone: Uses and Safety",
+  "metaDescription": "Olmesartan with chlorthalidone for high blood pressure: what each adds, side effects, pregnancy warning, monitoring and Indian status.",
+  "regulatoryNote": "We did not find the two-drug olmesartan and chlorthalidone combination in the CDSCO prohibited lists checked in December 2026. The triple combination of olmesartan, hydrochlorothiazide and chlorthalidone is prohibited under Section 26A (S.O. 4455(E), 7 September 2018). This is not proof of approval; verify the product approval and the current CDSCO list.",
+  "description": "Olmesartan with chlorthalidone is a two-drug blood pressure combination: an angiotensin receptor blocker plus a long-acting thiazide-like diuretic. A doctor uses it when one medicine does not control blood pressure well enough. It must not be taken in pregnancy and needs periodic checks of kidney function and blood salts.",
+  "schedule": "Schedule G (take only under medical supervision)",
+  "mechanism": "Olmesartan blocks the AT1 receptor, so angiotensin II cannot narrow blood vessels or drive salt retention as strongly. Chlorthalidone makes the kidneys pass more sodium and water and has a long duration of action. The diuretic tends to lower potassium, while the blocker tends to raise it.",
+  "uses": [
+    "High blood pressure in adults not controlled by one medicine"
+  ],
+  "sideEffects": {
+    "common": [
+      "Dizziness",
+      "Tiredness",
+      "Headache",
+      "Raised uric acid",
+      "More frequent urination"
+    ],
+    "serious": [
+      "Fainting from low blood pressure, especially when dehydrated",
+      "Low sodium or low potassium, or high potassium",
+      "Acute kidney injury",
+      "Gout attack",
+      "Severe chronic diarrhoea with weight loss (sprue-like enteropathy)",
+      "Sudden eye pain or blurred vision"
+    ]
+  },
+  "precautions": [
+    "Stop and contact a doctor as soon as pregnancy is detected; it can injure or kill the foetus",
+    "Not for people who pass no urine or are allergic to sulfonamide drugs",
+    "Do not combine with aliskiren in diabetes",
+    "Lithium, NSAIDs and potassium supplements can interact",
+    "Correct dehydration or salt loss before starting",
+    "Monitor kidney function, sodium, potassium, uric acid and sugar",
+    "Breastfeeding: ask the doctor before use"
+  ],
+  "forms": "Commonly marketed in India as tablets, often olmesartan 20 mg or 40 mg with chlorthalidone 6.25 mg or 12.5 mg. Check the strength on the approval and pack.",
+  "storage": "Store at room temperature, dry and away from light, as the pack directs, and out of the reach of children.",
+  "tradeNote": "A cardiovascular combination for repeat prescriptions, mostly from physicians, cardiologists and nephrologists. Keep strengths clearly separated on the shelf, since several look alike, and record batch and expiry for purchase and sale.",
+  "faq": [
+    {
+      "q": "Why add chlorthalidone to olmesartan?",
+      "a": "The two lower blood pressure by different routes, so together they often lower it more than either alone. Chlorthalidone also acts for a long time. A doctor decides if a second drug is needed."
+    },
+    {
+      "q": "Is it the same as olmesartan with hydrochlorothiazide?",
+      "a": "No. Both add a diuretic, but chlorthalidone is longer acting and its dose does not convert one to one. Do not substitute without a prescription."
+    },
+    {
+      "q": "Can it be taken during pregnancy?",
+      "a": "No. Medicines that act on the renin-angiotensin system can harm or kill the unborn baby. Tell your doctor at once if you are pregnant or planning pregnancy."
+    },
+    {
+      "q": "Which tests are needed while taking it?",
+      "a": "Doctors usually check blood pressure, kidney function, sodium, potassium and uric acid, especially after starting or changing the dose and in older people."
+    },
+    {
+      "q": "Is this combination banned in India?",
+      "a": "We did not find this two-drug combination in the CDSCO prohibited lists checked in December 2026. The three-drug mix with hydrochlorothiazide added is prohibited."
+    }
+  ],
+  "hi": {
+    "name": "ओल्मेसार्टन + क्लोरथालिडोन",
+    "title": "ओल्मेसार्टन + क्लोरथालिडोन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह हाई ब्लड प्रेशर की दो दवाओं का संयोजन है: ओल्मेसार्टन (ARB) और क्लोरथालिडोन (पेशाब बढ़ाने वाली दवा)। एक दवा से BP काबू न हो तो डॉक्टर देते हैं। गर्भावस्था में न लें।",
+    "uses": [
+      "एक दवा से काबू न होने वाला हाई ब्लड प्रेशर"
+    ],
+    "howItWorks": "ओल्मेसार्टन रक्त नलियों को सिकुड़ने से रोकती है और क्लोरथालिडोन शरीर से अतिरिक्त नमक-पानी निकालती है।",
+    "sideEffects": [
+      "चक्कर",
+      "थकान",
+      "बार-बार पेशाब",
+      "यूरिक एसिड बढ़ना",
+      "गंभीर: बेहोशी, पोटेशियम या सोडियम गड़बड़ाना, किडनी पर असर"
+    ],
+    "precautions": [
+      "गर्भावस्था में बिल्कुल न लें",
+      "पेशाब बंद हो या sulfa दवा से एलर्जी हो तो न लें",
+      "दर्द निवारक (NSAID) या lithium ले रहे हों तो बताएं",
+      "दस्त-उल्टी में डॉक्टर से पूछें",
+      "खून की जांच समय पर कराएं",
+      "स्तनपान में लेने से पहले डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "इस संयोजन का उपयोग कब होता है?",
+        "a": "जब हाई ब्लड प्रेशर के लिए एक दवा काफी न हो।"
+      },
+      {
+        "q": "क्या गर्भावस्था में ले सकते हैं?",
+        "a": "नहीं, इससे गर्भस्थ शिशु को गंभीर नुकसान हो सकता है।"
+      },
+      {
+        "q": "कौन सी जांच जरूरी है?",
+        "a": "BP, किडनी, सोडियम, पोटेशियम और यूरिक एसिड।"
+      },
+      {
+        "q": "क्या खुद से दवा बंद कर सकते हैं?",
+        "a": "नहीं, पहले डॉक्टर से बात करें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Olmesartan medoxomil tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7835d2b0-8e5d-4d3f-a95f-9252fb65025b"
+    },
+    {
+      "title": "DailyMed: Chlorthalidone tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bf09d68f-af7a-4057-92f1-13f1ef85d532"
+    },
+    {
+      "title": "CDSCO: consolidated list of drugs prohibited under Section 26A (status as on 22.11.2021)",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/Updated%20Banned%20Drugs%20List.pdf"
+    },
+    {
+      "title": "CDSCO: list of 156 prohibited FDCs dated 02.08.2024",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/List%20of%20Prohibited%20FDC%20drugs_%20156%20FDCs_%20dated%2002.08.2024.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs Rules, 1945, compiled up to July 2024 (Schedules G and H)",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/drug_rules/Drugs%20Rules%201945_2024%2009.pdf"
+    }
+  ]
+}

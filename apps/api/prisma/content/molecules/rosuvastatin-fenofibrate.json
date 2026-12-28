@@ -1,0 +1,129 @@
+{
+  "slug": "rosuvastatin-fenofibrate",
+  "name": "Rosuvastatin + Fenofibrate",
+  "therapeuticClass": "Statin + fibrate",
+  "category": "cardiovascular-hypertension",
+  "aliases": [],
+  "metaTitle": "Rosuvastatin + Fenofibrate: Uses and Risks",
+  "metaDescription": "Rosuvastatin with fenofibrate is used for mixed dyslipidaemia with high triglycerides. Read the muscle, kidney and gallstone cautions.",
+  "components": [
+    "rosuvastatin",
+    "fenofibrate"
+  ],
+  "regulatoryNote": "The DCG(I) approved FDC list includes rosuvastatin 5 mg, 10 mg or 20 mg with fenofibrate (23 August 2010 and later) for combined hyperlipidaemia in patients with normal liver and kidney function. We did not find the pair in the Section 26A prohibition lists checked in December 2026. Confirm the approval of the exact strength and fenofibrate form on the current CDSCO lists.",
+  "description": "Rosuvastatin with fenofibrate pairs a statin with a fibrate for mixed dyslipidaemia, where LDL and triglycerides are both high. The statin mainly lowers LDL and fenofibrate mainly lowers triglycerides. The pair raises muscle and kidney concerns, so it suits selected patients under monitoring rather than everyone with high cholesterol.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Fenofibrate activates the PPAR-alpha receptor, which increases breakdown of triglyceride-rich particles and lifts HDL. Rosuvastatin blocks cholesterol synthesis in the liver and increases LDL removal. The two target different parts of the lipid profile. Neither ingredient replaces diet control or treatment of causes such as poor sugar control.",
+  "uses": [
+    "Combined (mixed) dyslipidaemia with high LDL and triglycerides, in patients with normal liver and kidney function"
+  ],
+  "sideEffects": {
+    "common": [
+      "Abdominal pain",
+      "Muscle aches",
+      "Headache",
+      "Back pain",
+      "Raised liver enzymes or creatinine"
+    ],
+    "serious": [
+      "Rhabdomyolysis",
+      "Liver injury",
+      "Gallstones",
+      "Pancreatitis",
+      "Blood clots or severe allergy"
+    ]
+  },
+  "precautions": [
+    "Avoid in severe kidney impairment, active liver disease or existing gallbladder disease",
+    "Avoid in breastfeeding and generally in pregnancy",
+    "Report muscle pain, weakness or dark urine",
+    "Fibrates raise the effect of warfarin, so INR needs checking",
+    "Gemfibrozil is a different fibrate and should not be added",
+    "Monitor kidney and liver tests",
+    "People of Asian origin, including Indians, may have higher rosuvastatin levels and muscle risk"
+  ],
+  "forms": "Commonly marketed in India as capsules or tablets with rosuvastatin 5 mg or 10 mg and fenofibrate 145 mg or 160 mg.",
+  "storage": "Store as directed on the pack, usually below 30°C, protected from moisture and light, and out of the reach of children.",
+  "tradeNote": "Demand comes from physicians, diabetologists and cardiologists treating diabetic dyslipidaemia. It is Schedule H, and the strengths and fenofibrate salt differ between brands, so do not substitute across labels without the prescriber.",
+  "faq": [
+    {
+      "q": "Why is fenofibrate added to rosuvastatin?",
+      "a": "To bring down high triglycerides that a statin alone may not control. Doctors decide after a lipid profile."
+    },
+    {
+      "q": "Is the combination riskier for muscles?",
+      "a": "Yes, combining a fibrate with a statin can raise muscle injury risk, more so with kidney disease, low thyroid or older age."
+    },
+    {
+      "q": "Why are creatinine tests needed?",
+      "a": "Fenofibrate can raise creatinine and is cleared by the kidneys, so function is checked before and during treatment."
+    },
+    {
+      "q": "Can it prevent pancreatitis?",
+      "a": "Very high triglycerides are linked with pancreatitis, but this combination is not a treatment for an attack. Severe upper abdominal pain needs a hospital."
+    },
+    {
+      "q": "Should alcohol be limited?",
+      "a": "Yes. Alcohol raises triglycerides and adds to liver strain."
+    }
+  ],
+  "hi": {
+    "name": "रोसुवास्टेटिन + फेनोफाइब्रेट",
+    "title": "रोसुवास्टेटिन + फेनोफाइब्रेट के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "LDL और triglyceride दोनों बढ़े हों तो डॉक्टर यह संयोजन दे सकते हैं। इसमें मांसपेशी और किडनी पर निगरानी ज़रूरी है।",
+    "uses": [
+      "mixed dyslipidaemia: LDL और triglyceride दोनों बढ़े हों, और लिवर व किडनी सामान्य हों"
+    ],
+    "howItWorks": "statin LDL घटाती है और fenofibrate triglyceride।",
+    "sideEffects": [
+      "पेट दर्द",
+      "मांसपेशी दर्द",
+      "सिरदर्द",
+      "गंभीर: गहरा पेशाब",
+      "पित्त की पथरी"
+    ],
+    "precautions": [
+      "गंभीर किडनी या लिवर रोग में न लें",
+      "warfarin लेते हों तो बताएं",
+      "पित्ताशय रोग हो तो बताएं",
+      "स्तनपान में न लें; गर्भावस्था में आम तौर पर न लें",
+      "एशियाई लोगों (भारतीयों सहित) में rosuvastatin का स्तर और मांसपेशी का खतरा अधिक हो सकता है"
+    ],
+    "faq": [
+      {
+        "q": "fenofibrate क्यों जोड़ी जाती है?",
+        "a": "triglyceride घटाने के लिए।"
+      },
+      {
+        "q": "क्या मांसपेशी का खतरा बढ़ता है?",
+        "a": "हां, निगरानी ज़रूरी है।"
+      },
+      {
+        "q": "creatinine जांच क्यों?",
+        "a": "दवा किडनी से निकलती है।"
+      },
+      {
+        "q": "शराब ले सकते हैं?",
+        "a": "सीमित रखें या बचें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Fenofibrate tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=66761695-8630-49ff-8264-965dee246437"
+    },
+    {
+      "title": "DailyMed: Rosuvastatin calcium tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1c97c9da-687b-47c1-9b9e-61f9a37bb9c4"
+    },
+    {
+      "title": "CDSCO: Fixed dose combination page (approval and prohibition lists)",
+      "url": "https://cdsco.gov.in/opencms/opencms/en/Drugs/FDC/"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to June 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalNewDrugs/dciApprovedfdc.pdf"
+    }
+  ]
+}

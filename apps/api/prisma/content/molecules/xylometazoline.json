@@ -1,0 +1,117 @@
+{
+  "slug": "xylometazoline",
+  "description": "Xylometazoline is a nasal decongestant used for short-term relief of a blocked nose from colds, hay fever, other allergic rhinitis or sinusitis. It should not be used for more than 5 days, because longer use can cause rebound congestion. Use it as advised by a registered medical practitioner or the pack label.",
+  "schedule": "",
+  "mechanism": "Xylometazoline is an alpha-adrenergic agonist. Sprayed or dropped into the nose, it narrows the swollen blood vessels in the nasal lining, which reduces swelling and opens the airway within minutes. When overused, the lining responds less and swells again as the effect wears off, a problem called rhinitis medicamentosa.",
+  "uses": [
+    "Blocked nose due to common cold",
+    "Seasonal allergic rhinitis (hay fever)",
+    "Perennial allergic rhinitis",
+    "Nasal congestion with sinusitis"
+  ],
+  "sideEffects": {
+    "common": [
+      "Headache",
+      "Dryness or discomfort in the nose",
+      "Burning at the application site",
+      "Nausea"
+    ],
+    "serious": [
+      "Rebound congestion with overuse",
+      "Severe allergic reaction",
+      "Fast or irregular heartbeat",
+      "Temporary visual disturbance",
+      "Nosebleed that does not settle"
+    ]
+  },
+  "precautions": [
+    "Do not use for more than 5 days in a row",
+    "Contraindicated after pituitary surgery through the nose or surgery exposing the dura, in narrow-angle glaucoma and in rhinitis sicca or atrophic rhinitis",
+    "Do not use with other decongestants, or with or within two weeks of MAO inhibitors",
+    "Caution in high blood pressure, heart disease, long QT syndrome, diabetes, hyperthyroidism, enlarged prostate and phaeochromocytoma",
+    "Strengths are age specific; the 0.1% spray is not for children under 12",
+    "Pregnancy: avoid unless a doctor advises",
+    "Breastfeeding: use only on a doctor's advice"
+  ],
+  "forms": "Commonly marketed in India as 0.1% adult and 0.05% paediatric nasal drops or sprays.",
+  "storage": "Store as directed on the pack, usually at room temperature, away from moisture, heat and direct light, and out of the reach of children.",
+  "tradeNote": "Xylometazoline is a seasonal ENT and cold-care product. Usual prescribers include ENT specialists, paediatricians and general physicians. Supply as advised by a registered medical practitioner, keep batch and expiry records, and confirm the current schedule status with your State Drugs Control authority.",
+  "faq": [
+    {
+      "q": "What is xylometazoline used for?",
+      "a": "Xylometazoline opens a blocked nose caused by cold, allergy or sinusitis for a short time. It relieves congestion only and does not treat the infection or allergy behind it."
+    },
+    {
+      "q": "For how many days can I use xylometazoline nasal drops?",
+      "a": "Not more than 5 days in a row. Longer use can cause rebound congestion, where the nose stays blocked and you feel the need to keep using it. See a doctor if symptoms persist."
+    },
+    {
+      "q": "Why does my nose block again after using the drops?",
+      "a": "Frequent or long use causes the nasal lining to swell again as the effect wears off. A doctor can help you stop it and treat the original cause."
+    },
+    {
+      "q": "Can xylometazoline be used for babies?",
+      "a": "Do not use adult strength in young children. Only a paediatrician should decide whether any decongestant is suitable for a baby and which strength."
+    },
+    {
+      "q": "Can a person with high blood pressure use xylometazoline?",
+      "a": "Ask a doctor first. It can raise blood pressure or affect heart rhythm in some people, especially with certain antidepressants or other decongestants."
+    }
+  ],
+  "hi": {
+    "name": "ज़ाइलोमेटाज़ोलिन",
+    "title": "ज़ाइलोमेटाज़ोलिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "ज़ाइलोमेटाज़ोलिन बंद नाक खोलने वाली nasal drop या spray है। इसे लगातार 5 दिन से ज्यादा इस्तेमाल न करें। डॉक्टर की सलाह पर ही लें।",
+    "uses": [
+      "सर्दी से बंद नाक",
+      "hay fever",
+      "साल भर रहने वाली नाक की एलर्जी",
+      "sinusitis में बंद नाक"
+    ],
+    "howItWorks": "यह नाक की सूजी हुई खून की नलियों को सिकोड़ती है, जिससे नाक खुलती है।",
+    "sideEffects": [
+      "सिरदर्द",
+      "नाक में सूखापन या जलन",
+      "मतली",
+      "ज्यादा इस्तेमाल से नाक और ज्यादा बंद होना",
+      "गंभीर: धड़कन तेज होना"
+    ],
+    "precautions": [
+      "लगातार 5 दिन से ज्यादा न डालें",
+      "नाक के रास्ते pituitary सर्जरी या dura खुलने वाली सर्जरी के बाद, narrow-angle glaucoma और rhinitis sicca या atrophic rhinitis में न डालें",
+      "दूसरे decongestant के साथ, या MAO inhibitor के साथ अथवा उसके दो हफ्ते के भीतर न डालें",
+      "हाई BP, दिल की बीमारी, long QT, डायबिटीज, hyperthyroidism, बढ़े prostate और phaeochromocytoma में सावधानी",
+      "strength उम्र के अनुसार होती है; 0.1% spray 12 साल से कम बच्चों के लिए नहीं",
+      "गर्भावस्था: डॉक्टर की सलाह बिना न डालें",
+      "स्तनपान: डॉक्टर की सलाह पर ही डालें"
+    ],
+    "faq": [
+      {
+        "q": "ज़ाइलोमेटाज़ोलिन किस काम आती है?",
+        "a": "कुछ समय के लिए बंद नाक खोलने में। डॉक्टर की सलाह पर लें।"
+      },
+      {
+        "q": "कितने दिन इस्तेमाल कर सकते हैं?",
+        "a": "लगातार 5 दिन से ज्यादा नहीं।"
+      },
+      {
+        "q": "drop डालने के बाद नाक फिर बंद क्यों हो जाती है?",
+        "a": "ज्यादा इस्तेमाल से rebound congestion होता है। डॉक्टर से मिलें।"
+      },
+      {
+        "q": "क्या बच्चों को डाल सकते हैं?",
+        "a": "केवल बाल रोग डॉक्टर की सलाह पर, बच्चों वाली strength।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "EMC: Otrivine (xylometazoline) 0.1% nasal spray SmPC",
+      "url": "https://www.medicines.org.uk/emc/product/3314/smpc"
+    },
+    {
+      "title": "MHRA Drug Safety Update: xylometazoline and oxymetazoline, rebound congestion",
+      "url": "https://www.gov.uk/drug-safety-update/nasal-decongestant-sprays-and-drops-containing-xylometazoline-hydrochloride-slash-oxymetazoline-hydrochloride-increased-risk-of-rebound-congestion-rhinitis-medicamentosa-and-tachyphylaxis-with-overuse"
+    }
+  ]
+}

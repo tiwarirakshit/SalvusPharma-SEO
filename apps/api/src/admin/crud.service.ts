@@ -35,6 +35,9 @@ export class CrudService {
         if (Number.isNaN(v)) throw new BadRequestException(`${f} must be a number`);
       }
       if (d.booleans?.includes(f)) v = v === true || v === 'true';
+      if (d.arrays?.includes(f)) v = (Array.isArray(v) ? v : String(v ?? '').split(',')).map((x) => String(x).trim()).filter(Boolean);
+      if (d.nullable?.includes(f) && v === '') v = null;
+      if (f === 'faq' && typeof v === 'string') { try { v = JSON.parse(v); } catch { throw new BadRequestException('faq must be valid JSON'); } }
       data[f] = v;
     }
     if (creating) {
@@ -101,7 +104,7 @@ export class CrudService {
       }
       if (!explicitJsonLd) await this.content.refreshJsonLd(row);
     }
-    if (['products', 'molecules', 'divisions', 'states', 'districts', 'cities', 'redirects', 'posts'].includes(resource)) await this.cache.invalidateSeo();
+    if (['products', 'molecules', 'divisions', 'dosage-forms', 'therapeutic-categories', 'states', 'districts', 'cities', 'redirects', 'posts'].includes(resource)) await this.cache.invalidateSeo();
   }
 
   async create(resource: string, role: Role, body: Body) {

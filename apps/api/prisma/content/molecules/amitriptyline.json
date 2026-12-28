@@ -1,0 +1,131 @@
+{
+  "slug": "amitriptyline",
+  "name": "Amitriptyline",
+  "therapeuticClass": "Tricyclic antidepressant",
+  "category": "psychiatry",
+  "aliases": [
+    "Amitriptyline hydrochloride"
+  ],
+  "metaTitle": "Amitriptyline: Uses, Side Effects, Cautions",
+  "metaDescription": "Amitriptyline is used for depression, nerve pain and migraine prevention. Read the suicidality warning, heart cautions, uses and forms.",
+  "description": "Amitriptyline is a tricyclic antidepressant used for depression and, in the UK and elsewhere, for nerve pain and the prevention of migraine and tension headache. It causes sleepiness and can affect heart rhythm, and overdose is dangerous. It should be taken only under medical supervision.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Amitriptyline blocks the reuptake of noradrenaline and serotonin, raising their levels at nerve junctions. This action helps mood and also dampens pain signals in the spinal cord. It also blocks histamine, muscarinic and alpha receptors, which explains drowsiness, dry mouth, constipation and dizziness on standing.",
+  "uses": [
+    "Depression",
+    "Neuropathic pain",
+    "Prevention of migraine",
+    "Prevention of chronic tension-type headache"
+  ],
+  "sideEffects": {
+    "common": [
+      "Sleepiness",
+      "Dry mouth",
+      "Constipation",
+      "Dizziness",
+      "Weight gain",
+      "Blurred vision"
+    ],
+    "serious": [
+      "Suicidal thoughts, mainly in young people",
+      "Heart rhythm problems and heart block",
+      "Seizures",
+      "Urinary retention",
+      "Acute angle glaucoma",
+      "Serotonin syndrome"
+    ]
+  },
+  "precautions": [
+    "Not with MAO inhibitors, leaving at least 14 days between them",
+    "Not after a recent heart attack",
+    "Care with heart disease, epilepsy, glaucoma, prostate enlargement and bipolar disorder",
+    "Alcohol and sedatives add to drowsiness, so do not drive if sleepy",
+    "Do not stop suddenly",
+    "Topiramate and CYP2D6 inhibiting drugs can raise levels",
+    "Pregnancy: not recommended unless clearly necessary; use near delivery can cause symptoms in the newborn",
+    "Breastfeeding: it passes into breast milk; the doctor decides whether to stop the medicine or breastfeeding"
+  ],
+  "forms": "Commonly marketed in India as 10 mg, 25 mg, 50 mg and 75 mg tablets.",
+  "storage": "Store as directed on the pack, usually at room temperature, away from moisture, heat and direct light, and out of the reach of children.",
+  "tradeNote": "A widely used low-cost molecule in psychiatry and pain practice, prescribed by psychiatrists, neurologists and physicians. It can be misused in overdose, so supply only the prescribed quantity and keep prescription records.",
+  "faq": [
+    {
+      "q": "Why is amitriptyline given for nerve pain?",
+      "a": "It changes the way pain signals travel in the nerves and spinal cord, often at lower doses than used for depression."
+    },
+    {
+      "q": "Does amitriptyline make you sleepy?",
+      "a": "Usually yes, especially at first. Doctors often advise taking it in the evening. Do not drive if drowsy."
+    },
+    {
+      "q": "Can amitriptyline be stopped suddenly?",
+      "a": "No. Stopping abruptly can cause nausea, headache and sleep problems. Reduce only as the doctor advises."
+    },
+    {
+      "q": "Is amitriptyline safe for the heart?",
+      "a": "It can affect rhythm. Tell your doctor about any heart disease, fainting or family history of sudden death."
+    },
+    {
+      "q": "What is the boxed warning?",
+      "a": "Antidepressants can increase suicidal thoughts in children, teenagers and young adults. Watch for mood changes and seek help quickly."
+    }
+  ],
+  "hi": {
+    "name": "एमिट्रिप्टिलीन",
+    "title": "एमिट्रिप्टिलीन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "एमिट्रिप्टिलीन depression, नसों के दर्द और migraine की रोकथाम में दी जाने वाली दवा है। इससे नींद आती है और दिल पर असर हो सकता है। डॉक्टर की निगरानी में लें।",
+    "uses": [
+      "depression",
+      "नसों का दर्द",
+      "migraine की रोकथाम",
+      "तनाव वाले पुराने सिरदर्द की रोकथाम"
+    ],
+    "howItWorks": "यह noradrenaline और serotonin का स्तर बढ़ाती है और दर्द के संकेत दबाती है।",
+    "sideEffects": [
+      "नींद आना",
+      "मुंह सूखना",
+      "कब्ज",
+      "गंभीर: आत्महत्या के विचार, धड़कन में गड़बड़ी"
+    ],
+    "precautions": [
+      "हाल में heart attack हुआ हो तो न लें, दिल की कोई भी बीमारी बताएं",
+      "शराब न लें",
+      "MAO inhibitor के साथ या उसे बंद करने के 14 दिन के भीतर न लें",
+      "अचानक बंद न करें",
+      "गर्भावस्था: बहुत ज़रूरी न हो तो न लें; प्रसव के पास लेने से नवजात में लक्षण हो सकते हैं",
+      "स्तनपान: यह दूध में जाती है; दवा रोकें या स्तनपान, डॉक्टर तय करें"
+    ],
+    "faq": [
+      {
+        "q": "क्या इससे नींद आती है?",
+        "a": "हां, अक्सर।"
+      },
+      {
+        "q": "अचानक बंद करें?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "दर्द में क्यों?",
+        "a": "नसों के दर्द संकेत घटाती है।"
+      },
+      {
+        "q": "मन में बुरे विचार आएं तो?",
+        "a": "तुरंत डॉक्टर या किसी अपने से बात करें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Amitriptyline tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dcdeb999-412e-475f-a21d-2e0ac42d136e"
+    },
+    {
+      "title": "NHS: Amitriptyline for pain and migraine",
+      "url": "https://www.nhs.uk/medicines/amitriptyline-for-pain/"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

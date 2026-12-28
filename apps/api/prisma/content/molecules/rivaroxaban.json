@@ -1,0 +1,127 @@
+{
+  "slug": "rivaroxaban",
+  "name": "Rivaroxaban",
+  "therapeuticClass": "Direct factor Xa inhibitor (anticoagulant)",
+  "category": "cardiovascular-hypertension",
+  "aliases": [],
+  "metaTitle": "Rivaroxaban: Uses, Side Effects, Warnings",
+  "metaDescription": "Rivaroxaban is a blood thinner for stroke prevention in atrial fibrillation and for DVT and PE. Bleeding risk, warnings and interactions.",
+  "description": "Rivaroxaban is an oral anticoagulant that blocks clotting factor Xa. It is used to prevent stroke in non-valvular atrial fibrillation, to treat and prevent deep vein thrombosis and pulmonary embolism, and to prevent clots after hip or knee replacement. Bleeding is its main risk.",
+  "schedule": "",
+  "mechanism": "Factor Xa turns prothrombin into thrombin, the enzyme that builds the fibrin clot. Rivaroxaban blocks factor Xa directly, so less thrombin forms. It does not dissolve an existing clot; it stops it growing while the body breaks it down. Routine INR monitoring is not used.",
+  "uses": [
+    "Stroke and embolism prevention in non-valvular atrial fibrillation",
+    "Treatment of deep vein thrombosis and pulmonary embolism, and reducing their recurrence",
+    "Prevention of clots after hip or knee replacement",
+    "With aspirin, reducing major cardiac events in chronic coronary or peripheral artery disease"
+  ],
+  "sideEffects": {
+    "common": [
+      "Easy bruising",
+      "Gum or nose bleeds",
+      "Heavier periods",
+      "Back pain",
+      "Dizziness"
+    ],
+    "serious": [
+      "Major or fatal bleeding",
+      "Bleeding in the brain or gut",
+      "Spinal or epidural haematoma",
+      "Liver injury",
+      "Severe allergy"
+    ]
+  },
+  "precautions": [
+    "Boxed warnings: stopping early raises clot risk, and spinal puncture or epidural can cause paralysing haematoma",
+    "Contraindicated with active major bleeding",
+    "Not for mechanical heart valves or triple-positive antiphospholipid syndrome",
+    "Antiplatelets, NSAIDs, SSRIs and other anticoagulants add bleeding risk",
+    "Strong combined CYP3A4 and P-gp inhibitors or inducers should be avoided",
+    "Kidney and liver function affect suitability",
+    "Avoid in pregnancy unless a specialist decides, because of bleeding risk",
+    "It passes into breast milk, so the doctor should decide between breastfeeding and the medicine"
+  ],
+  "forms": "Commonly marketed in India as film coated tablets of 2.5 mg, 10 mg, 15 mg and 20 mg. Higher strengths are labelled to be taken with food.",
+  "storage": "Store as directed on the pack, usually below 30°C, protected from moisture and light, and out of the reach of children.",
+  "tradeNote": "Rivaroxaban is a specialist cardiology, orthopaedic and vascular product. Stock the strengths separately, since 2.5 mg and 20 mg serve different indications, and supply only on a valid prescription with batch records.",
+  "faq": [
+    {
+      "q": "Is rivaroxaban a blood thinner?",
+      "a": "Yes. It is an anticoagulant that lowers the ability of blood to form clots. It does not actually make blood thinner."
+    },
+    {
+      "q": "Do I need regular INR tests?",
+      "a": "Not for rivaroxaban itself. Doctors still check kidney function, liver function and blood counts."
+    },
+    {
+      "q": "Can I take painkillers with it?",
+      "a": "NSAIDs and aspirin increase bleeding risk. Ask your doctor or pharmacist before any painkiller."
+    },
+    {
+      "q": "What if I plan surgery or a dental procedure?",
+      "a": "Tell the surgeon or dentist. The medical team decides when to pause and restart it."
+    },
+    {
+      "q": "Can I stop it once the swelling settles?",
+      "a": "Do not stop on your own. Early stopping can lead to stroke or a new clot."
+    },
+    {
+      "q": "When is bleeding an emergency?",
+      "a": "Black stools, vomiting blood, a severe sudden headache, or bleeding that will not stop need immediate hospital care."
+    }
+  ],
+  "hi": {
+    "name": "रिवारोक्साबन",
+    "title": "रिवारोक्साबन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "रिवारोक्साबन खून का थक्का बनने से रोकने वाली दवा है, जो atrial fibrillation में स्ट्रोक रोकने और DVT/PE के इलाज में दी जाती है। रक्तस्राव इसका मुख्य खतरा है।",
+    "uses": [
+      "atrial fibrillation में स्ट्रोक से बचाव",
+      "DVT और PE का इलाज",
+      "कूल्हे या घुटने के ऑपरेशन के बाद थक्के से बचाव",
+      "aspirin के साथ: कोरोनरी या पैरों की धमनी के रोग में बड़े हृदय जोखिम घटाना"
+    ],
+    "howItWorks": "यह factor Xa को रोककर थक्का बनना घटाती है।",
+    "sideEffects": [
+      "नील पड़ना",
+      "मसूड़ों से खून",
+      "गंभीर: भारी रक्तस्राव",
+      "काला मल"
+    ],
+    "precautions": [
+      "डॉक्टर से पूछे बिना बंद न करें",
+      "सक्रिय रक्तस्राव में या mechanical valve हो तो न लें",
+      "दर्द निवारक लेने से पहले पूछें",
+      "ऑपरेशन से पहले बताएं",
+      "रक्तस्राव के खतरे के कारण गर्भावस्था में विशेषज्ञ के निर्णय के बिना न लें",
+      "यह मां के दूध में जाती है; स्तनपान या दवा में से क्या चुनें, डॉक्टर तय करें"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह blood thinner है?",
+        "a": "हां, यह थक्का बनने की क्षमता घटाती है।"
+      },
+      {
+        "q": "क्या INR जांच चाहिए?",
+        "a": "इसके लिए नियमित INR नहीं होता।"
+      },
+      {
+        "q": "खुद बंद कर सकते हैं?",
+        "a": "नहीं, स्ट्रोक या थक्के का खतरा बढ़ता है।"
+      },
+      {
+        "q": "कब अस्पताल जाएं?",
+        "a": "काला मल, खून की उल्टी या तेज़ सिरदर्द पर तुरंत।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Xarelto (rivaroxaban) prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d0e105f6-28f3-45ee-83bd-7d458835242b"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Rivaroxaban",
+      "url": "https://medlineplus.gov/druginfo/meds/a611049.html"
+    }
+  ]
+}

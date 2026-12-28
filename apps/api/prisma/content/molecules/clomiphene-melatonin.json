@@ -1,0 +1,119 @@
+{
+  "slug": "clomiphene-melatonin",
+  "name": "Clomiphene + Melatonin",
+  "therapeuticClass": "Ovulation inducer with a pineal hormone",
+  "category": "gynaecology",
+  "aliases": [],
+  "metaTitle": "Clomiphene + Melatonin: Status and Cautions",
+  "metaDescription": "Clomiphene with melatonin in fertility practice: what melatonin adds, weak evidence, unconfirmed Indian approval and safety warnings.",
+  "components": [
+    "clomiphene",
+    "melatonin"
+  ],
+  "regulatoryNote": "Not approved by FDA or EMA, and no CDSCO approval record could be confirmed. It was not found on the prohibited lists checked in December 2026, but clomiphene + ubidecarenone, clomiphene + N-acetylcysteine and a clomiphene + estradiol valerate combikit were prohibited in 2024. Verify before manufacture or sale.",
+  "description": "Clomiphene + Melatonin is a combination sold in India for ovulation induction. Clomiphene triggers egg release, and melatonin is added on the theory that its antioxidant action may help egg quality. It is not FDA or EMA approved, evidence for the added melatonin is limited, and we could not confirm a CDSCO approval for this pair.",
+  "schedule": "",
+  "mechanism": "Clomiphene blocks oestrogen feedback in the brain, raising FSH and LH. Melatonin is a hormone that regulates sleep timing and mops up free radicals; its effect on follicles is still being studied.",
+  "uses": [
+    "Ovulation induction in anovulatory women, on specialist advice only (benefit of the added melatonin is unproven)"
+  ],
+  "sideEffects": {
+    "common": [
+      "Hot flushes",
+      "Sleepiness",
+      "Headache",
+      "Nausea",
+      "Pelvic discomfort"
+    ],
+    "serious": [
+      "Ovarian hyperstimulation",
+      "Visual disturbance",
+      "Multiple pregnancy",
+      "Liver-related problems"
+    ]
+  },
+  "precautions": [
+    "All clomiphene contraindications apply: pregnancy, liver disease, unexplained bleeding and non-PCOS ovarian cysts",
+    "Melatonin can add to sedatives and alcohol",
+    "Do not drive if drowsy",
+    "Report visual symptoms at once",
+    "Ask the specialist why the combination is preferred over clomiphene alone",
+    "Tell the doctor about blood thinners, seizure medicines and immunosuppressants",
+    "Breastfeeding: ask the doctor first, as clomiphene may reduce milk and it is not known if it passes into milk"
+  ],
+  "forms": "Seen in India as tablets or capsules of clomiphene citrate 50 mg or 100 mg with melatonin 3 mg.",
+  "storage": "Protect from light and heat and keep in the original pack.",
+  "tradeNote": "Before stocking, ask the supplier for the written CDSCO approval of this exact combination. If it cannot be shown, do not trade it. It is a specialist prescription line only.",
+  "faq": [
+    {
+      "q": "Is clomiphene with melatonin approved in India?",
+      "a": "We could not confirm an approval record. Verify on CDSCO lists or ask the manufacturer for the approval copy."
+    },
+    {
+      "q": "What does melatonin add?",
+      "a": "A proposed antioxidant support for the egg. Proof that it raises live birth rates is not established."
+    },
+    {
+      "q": "Is it safer than clomiphene alone?",
+      "a": "No. The clomiphene risks remain unchanged, and sleepiness may be added."
+    },
+    {
+      "q": "Is any clomiphene combination banned?",
+      "a": "Yes. Clomiphene with coenzyme Q10, with N-acetylcysteine and an estradiol combikit were prohibited in 2024."
+    }
+  ],
+  "hi": {
+    "name": "क्लोमिफीन + मेलाटोनिन",
+    "title": "क्लोमिफीन + मेलाटोनिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह ovulation के लिए बिकने वाला combination है। मेलाटोनिन का अतिरिक्त फ़ायदा साबित नहीं है और इसकी CDSCO मंज़ूरी की पुष्टि नहीं हो सकी।",
+    "uses": [
+      "विशेषज्ञ की निगरानी में ovulation induction (melatonin का अतिरिक्त फ़ायदा साबित नहीं)"
+    ],
+    "howItWorks": "clomiphene अंडा बनाने वाले हार्मोन बढ़ाती है, melatonin antioxidant माना जाता है।",
+    "sideEffects": [
+      "गर्मी के झटके",
+      "नींद",
+      "सिरदर्द",
+      "गंभीर: धुंधला दिखना, पेट में तेज सूजन"
+    ],
+    "precautions": [
+      "गर्भावस्था, liver रोग, बिना कारण रक्तस्राव और PCOS के अलावा अंडाशय cyst में न लें",
+      "नींद हो तो गाड़ी न चलाएं",
+      "नज़र बदलने पर डॉक्टर से मिलें",
+      "मंज़ूरी की जांच करें",
+      "स्तनपान में पहले डॉक्टर से पूछें; clomiphene दूध घटा सकता है"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह मंज़ूर combination है?",
+        "a": "पुष्टि नहीं हुई, CDSCO से जांचें।"
+      },
+      {
+        "q": "melatonin क्यों?",
+        "a": "अंडे की गुणवत्ता के विचार से, प्रमाण सीमित।"
+      },
+      {
+        "q": "क्या नींद आती है?",
+        "a": "आ सकती है।"
+      },
+      {
+        "q": "खुद ले सकते हैं?",
+        "a": "नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Clomiphene citrate tablets (ingredient labelling)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=79f64995-7425-44c6-9f44-f7d20daeff65"
+    },
+    {
+      "title": "Medical Dialogues: 156 FDCs prohibited in August 2024 (reproduces the notifications)",
+      "url": "https://medicaldialogues.in/news/industry/pharma/156-fdcs-banned-with-immediate-effect-declared-irrational-ministry-of-health-and-family-welfare-133619"
+    },
+    {
+      "title": "CDSCO: fixed dose combination page",
+      "url": "https://cdsco.gov.in/opencms/opencms/en/Drugs/FDC/"
+    }
+  ]
+}

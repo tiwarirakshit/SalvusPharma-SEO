@@ -1,0 +1,127 @@
+{
+  "slug": "telmisartan-cilnidipine",
+  "name": "Telmisartan + Cilnidipine",
+  "therapeuticClass": "ARB + calcium channel blocker",
+  "category": "cardiovascular-hypertension",
+  "aliases": [
+    "Cilnidipine + Telmisartan"
+  ],
+  "metaTitle": "Telmisartan + Cilnidipine: Uses and Safety",
+  "metaDescription": "Telmisartan with cilnidipine for hypertension: what cilnidipine adds, side effects, pregnancy warning and Indian approval position.",
+  "components": [
+    "telmisartan",
+    "cilnidipine"
+  ],
+  "regulatoryNote": "CDSCO's 2023 approval list includes cilnidipine 20 mg with telmisartan 40 mg as an additional strength (06.01.2023). We did not find the pair in the Section 26A lists checked. Cilnidipine with both metoprolol salts is prohibited. Confirm approval of the exact strength.",
+  "description": "Telmisartan with cilnidipine is a blood pressure combination used in India, pairing an angiotensin receptor blocker with a calcium channel blocker that also acts on nerve endings. CDSCO records include approved strengths, but the drug is not FDA approved. It must not be taken in pregnancy.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Telmisartan blocks angiotensin II receptors. Cilnidipine blocks L-type calcium channels in artery walls and also N-type channels on sympathetic nerves, which lowers noradrenaline release. That second action may mean less reflex fast heart rate and less ankle swelling than amlodipine.",
+  "uses": [
+    "High blood pressure (essential hypertension) not controlled by one medicine"
+  ],
+  "sideEffects": {
+    "common": [
+      "Dizziness",
+      "Headache",
+      "Flushing",
+      "Ankle swelling",
+      "Palpitations"
+    ],
+    "serious": [
+      "Severe low blood pressure",
+      "High potassium",
+      "Kidney injury",
+      "Liver enzyme rise",
+      "Fetal injury"
+    ]
+  },
+  "precautions": [
+    "Avoid with aliskiren in diabetes",
+    "Potassium supplements and potassium-sparing diuretics raise potassium",
+    "Grapefruit juice and CYP3A4 inhibitors raise cilnidipine levels",
+    "Severe liver disease and aortic stenosis need care",
+    "Check kidney function and potassium",
+    "Pregnancy: do not take; stop as soon as pregnancy is detected and see the doctor, as it can harm the unborn baby",
+    "Breastfeeding: not recommended; ask the doctor for an alternative"
+  ],
+  "forms": "Commonly marketed in India as tablets with telmisartan 40 mg or 80 mg and cilnidipine 10 mg or 20 mg. CDSCO lists cilnidipine 20 mg with telmisartan 40 mg as approved in January 2023; check the approval of other strengths.",
+  "storage": "Store as directed on the pack, usually below 30°C, protected from moisture and light, and out of the reach of children.",
+  "tradeNote": "A widely prescribed Indian cardiology and nephrology combination from physicians, cardiologists and nephrologists. Note that cilnidipine with metoprolol has approval problems for some forms, so do not treat all cilnidipine combinations alike.",
+  "faq": [
+    {
+      "q": "What does cilnidipine add to telmisartan?",
+      "a": "A second way to widen arteries, with some action on sympathetic nerves that may limit a fast pulse."
+    },
+    {
+      "q": "Is this combination FDA approved?",
+      "a": "No. Cilnidipine is mainly marketed in Japan and India, not the United States."
+    },
+    {
+      "q": "Will it cause less swelling than amlodipine?",
+      "a": "Some studies suggest less ankle swelling, but it can still occur."
+    },
+    {
+      "q": "Can I stop when readings are normal?",
+      "a": "No. Discuss with your doctor before any change."
+    },
+    {
+      "q": "Who should avoid it?",
+      "a": "Pregnant women, people with very low blood pressure and those allergic to either ingredient."
+    }
+  ],
+  "hi": {
+    "name": "टेल्मिसार्टन + सिल्नीडिपिन",
+    "title": "टेल्मिसार्टन + सिल्नीडिपिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह भारत में इस्तेमाल होने वाला BP का संयोजन है: ARB टेल्मिसार्टन और calcium channel blocker सिल्नीडिपिन। गर्भावस्था में न लें।",
+    "uses": [
+      "एक दवा से काबू न हुआ हाई BP"
+    ],
+    "howItWorks": "दोनों रक्त नलियां ढीली करते हैं; सिल्नीडिपिन तंत्रिका पर भी असर करती है।",
+    "sideEffects": [
+      "चक्कर",
+      "सिरदर्द",
+      "चेहरा लाल",
+      "सूजन",
+      "गंभीर: पोटैशियम बढ़ना"
+    ],
+    "precautions": [
+      "grapefruit से बचें",
+      "पोटैशियम supplement पूछकर लें",
+      "लिवर रोग बताएं",
+      "गर्भावस्था: न लें; पता चलते ही रोककर डॉक्टर से मिलें, बच्चे को नुकसान हो सकता है",
+      "स्तनपान: सलाह नहीं दी जाती; डॉक्टर से विकल्प पूछें"
+    ],
+    "faq": [
+      {
+        "q": "सिल्नीडिपिन क्या जोड़ती है?",
+        "a": "दूसरा असर और कुछ कम सूजन।"
+      },
+      {
+        "q": "क्या FDA मंज़ूर है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "BP ठीक होने पर बंद करें?",
+        "a": "डॉक्टर से पूछे बिना नहीं।"
+      },
+      {
+        "q": "गर्भावस्था में?",
+        "a": "नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I) in 2023",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/FIXED%20DOSE%20COMBINATIONS%20APPROVED%20BY%20DCG(I)%20From%20January%202023%20to%20December%202023%20.pdf"
+    },
+    {
+      "title": "DailyMed: Telmisartan tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=623837fa-c63b-a492-e063-6394a90a0723"
+    },
+    {
+      "title": "CDSCO: DCGI letter of 11 April 2025 on unapproved fixed dose combinations",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadPublic_NoticesFiles/4-01-2023-DC.pdf"
+    }
+  ]
+}

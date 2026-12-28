@@ -1,0 +1,116 @@
+{
+  "slug": "bepotastine",
+  "name": "Bepotastine",
+  "therapeuticClass": "Antihistamine",
+  "category": "antihistamines-anti-allergics",
+  "aliases": [
+    "Bepotastine besilate",
+    "Bepotastine besylate"
+  ],
+  "metaTitle": "Bepotastine: Uses, Side Effects, Forms",
+  "metaDescription": "Bepotastine eye drops and tablets are used for allergic itching, rhinitis and hives. Read side effects, precautions and common forms.",
+  "description": "Bepotastine is a second-generation antihistamine. As 1.5% eye drops it is approved in the US for itching of allergic conjunctivitis. Oral bepotastine tablets, developed in Japan, are used in India and Japan for allergic rhinitis, hives and itchy skin conditions. Use it as prescribed by a registered medical practitioner.",
+  "schedule": "",
+  "mechanism": "Bepotastine blocks histamine H1 receptors and also appears to steady mast cells, reducing the release of allergy mediators. In the eye it acts locally on itch. By mouth it acts through the body on sneezing, runny nose and itchy weals.",
+  "uses": [
+    "Itching due to allergic conjunctivitis (eye drops)",
+    "Allergic rhinitis (oral, per Japanese and Indian labelling)",
+    "Urticaria or hives (oral)",
+    "Itching with eczema or other skin conditions (oral)"
+  ],
+  "sideEffects": {
+    "common": [
+      "Unpleasant or mild taste after eye drops",
+      "Eye irritation",
+      "Headache",
+      "Drowsiness with tablets",
+      "Dry mouth"
+    ],
+    "serious": [
+      "Allergic reaction with rash or swelling"
+    ]
+  },
+  "precautions": [
+    "Do not use in known allergy to bepotastine",
+    "Remove contact lenses before drops and do not use drops to treat lens irritation",
+    "Do not let the dropper tip touch the eye or any surface",
+    "Kidney impairment raises blood levels of the oral form",
+    "Check before driving if the tablet makes you sleepy",
+    "There are no human data in pregnancy, so use the eye drops or tablets only on a doctor's advice",
+    "It is not known whether it passes into breast milk, so ask the doctor before using it while breastfeeding"
+  ],
+  "forms": "Commonly marketed in India as 1.5% eye drops and 10 mg tablets.",
+  "storage": "Keep the bottle tightly closed and store as printed on the pack.",
+  "tradeNote": "Bepotastine sits in anti-allergic and ophthalmic lists. Ophthalmologists prescribe the drops; ENT specialists, dermatologists and physicians prescribe the tablets. Keep drops and tablets as separate lines, watch opened-bottle advice and sell on prescription.",
+  "faq": [
+    {
+      "q": "What are bepotastine eye drops for?",
+      "a": "They relieve itching from allergic conjunctivitis. Redness from infection or injury needs a different assessment."
+    },
+    {
+      "q": "Does bepotastine make you sleepy?",
+      "a": "Eye drops rarely do. The tablet can cause drowsiness in some people, so check your response before driving."
+    },
+    {
+      "q": "Can I wear contact lenses while using the drops?",
+      "a": "Take lenses out first and follow the leaflet on when to reinsert them. Do not use the drops if lenses are causing the irritation."
+    },
+    {
+      "q": "Why do I get a taste after putting the drops in?",
+      "a": "Drops drain from the eye into the nose and throat. A mild taste was the commonest effect in trials."
+    }
+  ],
+  "hi": {
+    "name": "बेपोटास्टीन",
+    "title": "बेपोटास्टीन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "बेपोटास्टीन एलर्जी रोकने वाली antihistamine है। आई ड्रॉप आंख की एलर्जी की खुजली में और गोली एलर्जिक नाक तथा पित्ती में दी जाती है।",
+    "uses": [
+      "आंख की एलर्जी में खुजली (आई ड्रॉप)",
+      "एलर्जिक राइनाइटिस (गोली)",
+      "पित्ती (गोली)",
+      "एक्जिमा जैसी त्वचा की खुजली (गोली)"
+    ],
+    "howItWorks": "यह histamine के H1 रिसेप्टर को रोकती है, जिससे खुजली और छींक घटती है।",
+    "sideEffects": [
+      "ड्रॉप के बाद मुंह में स्वाद",
+      "आंख में जलन",
+      "सिरदर्द",
+      "गोली से नींद आ सकती है"
+    ],
+    "precautions": [
+      "लेंस निकालकर ड्रॉप डालें",
+      "ड्रॉपर की नोक न छुएं",
+      "किडनी रोग हो तो बताएं",
+      "गर्भावस्था में मानव आंकड़े नहीं हैं, इसलिए आंख की ड्रॉप या गोली डॉक्टर की सलाह पर ही लें",
+      "यह पता नहीं कि दवा मां के दूध में जाती है या नहीं; स्तनपान में डॉक्टर से पूछकर ही लें"
+    ],
+    "faq": [
+      {
+        "q": "क्या आंख लाल होने पर हर बार डाल सकते हैं?",
+        "a": "नहीं, पहले कारण पता करें।"
+      },
+      {
+        "q": "क्या गोली से नींद आती है?",
+        "a": "कुछ लोगों को आ सकती है।"
+      },
+      {
+        "q": "क्या बच्चों को दे सकते हैं?",
+        "a": "उम्र के अनुसार डॉक्टर तय करें।"
+      },
+      {
+        "q": "बोतल कब तक चलती है?",
+        "a": "खोलने के बाद की अवधि पैक पर देखें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Bepotastine besilate ophthalmic solution prescribing information or drug label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=75178670-aa57-45f9-94d5-efcf8305e683"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Bepotastine Ophthalmic",
+      "url": "https://medlineplus.gov/druginfo/meds/a610012.html"
+    }
+  ]
+}

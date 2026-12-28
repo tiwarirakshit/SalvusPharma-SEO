@@ -1,0 +1,117 @@
+{
+  "slug": "multivitamin-lysine",
+  "name": "Multivitamin + Lysine",
+  "therapeuticClass": "Nutritional supplement",
+  "category": "vitamins-minerals-nutraceuticals",
+  "aliases": [
+    "Lysine multivitamin syrup",
+    "मल्टीविटामिन लाइसिन"
+  ],
+  "metaTitle": "Multivitamin + Lysine: Uses and Limits",
+  "metaDescription": "What multivitamin with lysine syrups contain, when doctors advise them, limits of evidence, safety and the difference from banned combinations.",
+  "regulatoryNote": "A fixed dose combination of cyproheptadine with lysine or peptone is prohibited in India (G.S.R. 170(E), 12 March 2001). That does not cover plain vitamin and lysine products, but check the exact composition, licence type and the current CDSCO list, as several vitamin combinations are restricted.",
+  "description": "Multivitamin with lysine is a nutritional product that supplies several vitamins along with lysine, an essential amino acid obtained from food. It is used to support intake when diet is inadequate. It does not treat disease, and evidence that it increases appetite or growth in healthy children is limited.",
+  "schedule": "",
+  "mechanism": "Vitamins act as helpers for enzymes that handle energy, blood formation, skin and nerve health. Lysine is needed to build proteins and cannot be made by the body. A supplement only fills gaps in intake; it does not replace food.",
+  "uses": [
+    "Supplementing diet where vitamin intake is poor"
+  ],
+  "sideEffects": {
+    "common": [
+      "Stomach upset",
+      "Nausea",
+      "Constipation or diarrhoea",
+      "Change in urine colour"
+    ],
+    "serious": [
+      "Allergic reaction",
+      "Vitamin A or D toxicity with excess use"
+    ]
+  },
+  "precautions": [
+    "Do not take more than the label states; fat-soluble vitamins accumulate",
+    "Avoid duplicate supplements",
+    "Care in kidney disease",
+    "Check sugar content of syrups for diabetes",
+    "Pregnancy and breastfeeding: take only a product a doctor advises for this stage, especially because of vitamin A",
+    "Keep away from children to avoid accidental overdose, particularly if iron is present"
+  ],
+  "forms": "Marketed in India as syrups, drops, tablets and capsules with varying vitamins and lysine content, under drug or food supplement licences.",
+  "storage": "Store as directed on the pack, usually below 25 to 30 degrees C, dry and away from light, out of the reach of children.",
+  "tradeNote": "This belongs to the nutraceutical segment, advised by paediatricians and physicians. Check whether a pack carries a drug licence or an FSSAI licence, avoid disease claims in promotion and note shorter shelf life of liquids.",
+  "faq": [
+    {
+      "q": "What is multivitamin with lysine syrup used for?",
+      "a": "To top up vitamins and lysine when diet falls short. It is not a treatment for any specific disease."
+    },
+    {
+      "q": "Does lysine increase appetite in children?",
+      "a": "Evidence is limited. A child with poor appetite or slow growth needs a check for the cause, not only a syrup."
+    },
+    {
+      "q": "Is lysine with cyproheptadine the same thing?",
+      "a": "No. A combination of cyproheptadine with lysine or peptone is prohibited in India. A plain vitamin and lysine product is different."
+    },
+    {
+      "q": "Can I take it daily for long periods?",
+      "a": "Follow the label and professional advice. Long, high intake of some vitamins can be harmful."
+    },
+    {
+      "q": "Are vitamins and lysine available in food?",
+      "a": "Yes. Pulses, dairy, eggs and meat give lysine, and varied meals give most vitamins."
+    }
+  ],
+  "hi": {
+    "name": "मल्टीविटामिन + लाइसिन",
+    "title": "मल्टीविटामिन + लाइसिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह विटामिन और लाइसिन (एक जरूरी अमीनो एसिड) वाला पोषण पूरक है। भोजन में कमी होने पर दिया जाता है; यह किसी बीमारी का इलाज नहीं है।",
+    "uses": [
+      "भोजन में विटामिन की कमी"
+    ],
+    "howItWorks": "यह आहार में रह गई कमी को पूरा करने में मदद करता है।",
+    "sideEffects": [
+      "पेट खराब, मितली",
+      "पेशाब का रंग बदलना",
+      "अधिक मात्रा में विटामिन A/D से नुकसान"
+    ],
+    "precautions": [
+      "लेबल से ज्यादा न लें",
+      "दो सप्लीमेंट साथ न लें",
+      "शुगर हो तो सिरप की चीनी देखें",
+      "बच्चों की पहुंच से दूर रखें",
+      "गर्भावस्था और स्तनपान: डॉक्टर का सुझाया product ही लें, खासकर vitamin A के कारण"
+    ],
+    "faq": [
+      {
+        "q": "क्या इससे भूख बढ़ती है?",
+        "a": "इसके प्रमाण सीमित हैं।"
+      },
+      {
+        "q": "क्या यह दवा है?",
+        "a": "यह पोषण पूरक है; लेबल पर लाइसेंस देखें।"
+      },
+      {
+        "q": "cyproheptadine वाला मिश्रण?",
+        "a": "लाइसिन के साथ वह भारत में प्रतिबंधित है।"
+      },
+      {
+        "q": "क्या रोज़ लें?",
+        "a": "सलाह और लेबल के अनुसार।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: List of drugs prohibited for manufacture and sale",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadAlertsFiles/banneddrugs.pdf"
+    },
+    {
+      "title": "MedlinePlus Encyclopedia: Lysine",
+      "url": "https://medlineplus.gov/ency/article/002222.htm"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

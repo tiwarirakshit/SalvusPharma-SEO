@@ -1,0 +1,129 @@
+{
+  "slug": "clobetasol-salicylic-acid",
+  "name": "Clobetasol + Salicylic Acid",
+  "therapeuticClass": "Superpotent topical steroid with keratolytic",
+  "category": "dermatology",
+  "aliases": [],
+  "metaTitle": "Clobetasol + Salicylic Acid: Uses and Risks",
+  "metaDescription": "Clobetasol with salicylic acid ointment for thick psoriasis and eczema plaques: skin thinning, adrenal suppression and limits on use.",
+  "regulatoryNote": "Not an FDA approved combination. CDSCO's 2020 list of combinations considered for continued marketing includes clobetasol 0.05% with salicylic acid 3% or 6% ointment. Many clobetasol mixtures with antibiotics and antifungals are prohibited under Section 26A. Confirm the exact product.",
+  "description": "Clobetasol + Salicylic Acid is a skin ointment or lotion combining a very strong corticosteroid with a scale-softening agent. Dermatologists use it for thick, scaly patches such as plaque psoriasis and lichenified eczema. It should be used on limited areas for a short time, and never on the face or as a fairness or ringworm cream.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Clobetasol suppresses local inflammation and rapid skin cell growth. Salicylic acid loosens and removes thick scale, which lets the steroid penetrate better. The added penetration also raises the chance of steroid side effects.",
+  "uses": [
+    "Thick plaque psoriasis",
+    "Lichen simplex chronicus and lichenified eczema",
+    "Hypertrophic lichen planus",
+    "Other thick, scaly steroid-responsive dermatoses chosen by a dermatologist"
+  ],
+  "sideEffects": {
+    "common": [
+      "Burning or stinging",
+      "Dryness",
+      "Itching",
+      "Redness",
+      "Folliculitis"
+    ],
+    "serious": [
+      "Skin thinning and stretch marks",
+      "Adrenal (HPA axis) suppression",
+      "Spread of hidden fungal or bacterial infection",
+      "Salicylate toxicity with large areas, especially in children",
+      "Rebound or pustular flare of psoriasis on stopping"
+    ]
+  },
+  "precautions": [
+    "Do not use on untreated infection, acne or rosacea",
+    "Avoid face, groin, armpits and broken skin",
+    "Not recommended for children under 12 per clobetasol labelling",
+    "Do not cover with bandages unless told",
+    "Short courses only with medical review",
+    "Pregnancy and breastfeeding: ask the doctor first and avoid large areas or long use; never apply where a baby may touch or feed"
+  ],
+  "forms": "Usually clobetasol propionate 0.05% with salicylic acid, often 3% or 6%, as ointment or lotion.",
+  "storage": "Keep the tube closed, at room temperature and away from flame for alcoholic lotions.",
+  "tradeNote": "A dermatology product that is often misused across the counter. Supply only on prescription, record sales, and keep clear of the many prohibited multi-ingredient steroid creams.",
+  "faq": [
+    {
+      "q": "What skin problem is this ointment for?",
+      "a": "Thick scaly patches such as psoriasis plaques or chronic eczema, as judged by a dermatologist."
+    },
+    {
+      "q": "Can I use it on ringworm?",
+      "a": "No. A strong steroid hides and spreads fungal infection."
+    },
+    {
+      "q": "Can it be applied on the face?",
+      "a": "No. It can thin the skin and cause acne-like eruptions and pigment changes."
+    },
+    {
+      "q": "How long can it be used?",
+      "a": "Clobetasol labelling limits continuous use to about two weeks before review."
+    },
+    {
+      "q": "Why is salicylic acid added?",
+      "a": "It removes scale so the steroid can reach the inflamed skin."
+    }
+  ],
+  "hi": {
+    "name": "क्लोबेटासोल + सैलिसिलिक एसिड",
+    "title": "क्लोबेटासोल + सैलिसिलिक एसिड के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह बहुत तेज steroid और पपड़ी हटाने वाले तत्व का ointment है, जो मोटे psoriasis धब्बों पर डॉक्टर की सलाह से लगता है।",
+    "uses": [
+      "मोटे psoriasis plaque",
+      "पुराना मोटा eczema (lichen simplex सहित)",
+      "lichen planus के उभार",
+      "steroid से ठीक होने वाले अन्य मोटे, पपड़ीदार त्वचा रोग"
+    ],
+    "howItWorks": "steroid सूजन घटाता है और salicylic acid पपड़ी हटाता है।",
+    "sideEffects": [
+      "जलन",
+      "सूखापन",
+      "खुजली",
+      "गंभीर: त्वचा पतली होना, संक्रमण फैलना"
+    ],
+    "precautions": [
+      "चेहरे पर न लगाएं",
+      "दाद-खाज में न लगाएं",
+      "बच्चों में बचें",
+      "लंबे समय तक न लगाएं",
+      "गर्भावस्था और स्तनपान: पहले डॉक्टर से पूछें, बड़े हिस्से पर या लंबे समय तक न लगाएं; जहां बच्चा छुए या दूध पिए वहां न लगाएं"
+    ],
+    "faq": [
+      {
+        "q": "दाद में लगा सकते हैं?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "गोरेपन के लिए?",
+        "a": "बिल्कुल नहीं।"
+      },
+      {
+        "q": "कितने दिन?",
+        "a": "डॉक्टर के अनुसार, आम तौर पर लगभग दो हफ़्ते।"
+      },
+      {
+        "q": "पूरे शरीर पर?",
+        "a": "नहीं, सीमित जगह पर।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Clobetasol propionate cream prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1917a2a1-1591-4383-8466-ae12988b209f"
+    },
+    {
+      "title": "MedlinePlus: Clobetasol Topical",
+      "url": "https://medlineplus.gov/druginfo/meds/a686008.html"
+    },
+    {
+      "title": "CDSCO: updated list of banned drugs",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadConsumer/Updated%20Banned%20Drugs%20List%20(1).pdf"
+    },
+    {
+      "title": "CDSCO: FDCs considered for continued marketing under the 18 month policy decision",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadPublic_NoticesFiles/fdcfinalclist28jan20.pdf"
+    }
+  ]
+}

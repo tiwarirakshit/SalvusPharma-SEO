@@ -1,0 +1,124 @@
+{
+  "slug": "tenofovir-alafenamide",
+  "name": "Tenofovir Alafenamide",
+  "therapeuticClass": "Nucleotide reverse transcriptase inhibitor (antiviral)",
+  "category": "antivirals-antimalarials",
+  "aliases": [
+    "TAF",
+    "Tenofovir alafenamide fumarate"
+  ],
+  "metaTitle": "Tenofovir Alafenamide (TAF): Uses and Risks",
+  "metaDescription": "Tenofovir alafenamide for chronic hepatitis B with compensated liver disease: how it differs from TDF, flare warning, interactions and forms.",
+  "description": "Tenofovir alafenamide (TAF) is a newer prodrug of tenofovir used for chronic hepatitis B in people with compensated liver disease, and inside some HIV combination tablets. It achieves antiviral levels in liver cells with a lower dose than older tenofovir. Stopping it can trigger a serious hepatitis flare. Specialist prescription only.",
+  "schedule": "",
+  "mechanism": "TAF stays more stable in blood than tenofovir disoproxil and is converted to tenofovir mainly inside target cells such as hepatocytes. The active form blocks the hepatitis B polymerase. Because far less free tenofovir circulates, markers of kidney and bone effects are usually lower.",
+  "uses": [
+    "Chronic hepatitis B with compensated liver disease, in adults and in children aged 6 and above weighing at least 25 kg",
+    "Component of certain HIV combination regimens"
+  ],
+  "sideEffects": {
+    "common": [
+      "Headache",
+      "Abdominal pain",
+      "Tiredness",
+      "Cough",
+      "Nausea",
+      "Back pain"
+    ],
+    "serious": [
+      "Severe hepatitis B flare after stopping",
+      "New or worsening kidney impairment",
+      "Lactic acidosis and severe fatty liver",
+      "Immune reconstitution syndrome"
+    ]
+  },
+  "precautions": [
+    "Boxed warning: severe acute exacerbation of hepatitis B on discontinuation",
+    "HIV testing before starting, as it is not enough alone for HIV",
+    "Not recommended in decompensated liver disease",
+    "Check kidney function, urine glucose and urine protein",
+    "Rifampicin, rifabutin, carbamazepine, oxcarbazepine, phenobarbital, phenytoin and St John's wort can lower its levels",
+    "Avoid duplicating tenofovir from another product",
+    "Ask the doctor before use in pregnancy or breastfeeding"
+  ],
+  "forms": "Commonly marketed in India as 25 mg tablets, and as part of some antiretroviral fixed-dose combinations.",
+  "storage": "Store in the original container with the cap closed; follow the temperature on the label.",
+  "tradeNote": "A specialist-led hepatology product with repeat prescriptions over years. Do not substitute TAF and TDF at the counter, since strengths and prescriptions differ; keep refill records.",
+  "faq": [
+    {
+      "q": "Why is TAF dose so much smaller than TDF?",
+      "a": "TAF delivers more of the active drug inside liver cells and less stays in the blood, so a smaller amount does the job."
+    },
+    {
+      "q": "Can TDF be switched to TAF?",
+      "a": "Specialists do switch some patients, often for kidney or bone reasons. It should not be done without a prescription."
+    },
+    {
+      "q": "Is TAF used in cirrhosis?",
+      "a": "The label covers compensated liver disease. It is not recommended when the liver disease has decompensated."
+    },
+    {
+      "q": "Which medicines clash with TAF?",
+      "a": "Strong enzyme inducers such as rifampicin, some seizure medicines and St John's wort can reduce its effect. Tell your doctor about everything you take."
+    },
+    {
+      "q": "How long is treatment?",
+      "a": "Often many years. Your specialist follows viral load and liver tests before any thought of stopping."
+    }
+  ],
+  "hi": {
+    "name": "टेनोफोविर एलाफेनामाइड",
+    "title": "टेनोफोविर एलाफेनामाइड के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "टेनोफोविर एलाफेनामाइड (TAF) क्रोनिक हेपेटाइटिस B की दवा है, जो कम मात्रा में लिवर कोशिकाओं तक अच्छी पहुंच देती है। यह compensated लिवर रोग में दी जाती है। अचानक बंद करने पर हेपेटाइटिस भड़क सकता है।",
+    "uses": [
+      "compensated लिवर रोग के साथ क्रोनिक हेपेटाइटिस B",
+      "कुछ HIV कॉम्बिनेशन में"
+    ],
+    "howItWorks": "यह हेपेटाइटिस B वायरस के polymerase को रोकती है।",
+    "sideEffects": [
+      "सिरदर्द",
+      "पेट दर्द",
+      "थकान",
+      "गंभीर: दवा बंद करने पर हेपेटाइटिस B का तेज़ी से बिगड़ना, किडनी पर असर"
+    ],
+    "precautions": [
+      "विशेषज्ञ से पूछे बिना बंद न करें",
+      "पहले HIV जांच",
+      "rifampicin या दौरे की दवा लेते हों तो बताएं",
+      "decompensated लिवर रोग में सलाह नहीं दी जाती",
+      "गर्भावस्था या स्तनपान में लेने से पहले डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "TAF और TDF में क्या फर्क है?",
+        "a": "TAF की खुराक कम होती है और किडनी-हड्डी पर असर आम तौर पर कम।"
+      },
+      {
+        "q": "क्या खुद बदल सकते हैं?",
+        "a": "नहीं, केवल डॉक्टर के पर्चे पर।"
+      },
+      {
+        "q": "इलाज कितने समय चलता है?",
+        "a": "अक्सर कई साल।"
+      },
+      {
+        "q": "दवा खत्म होने वाली हो तो?",
+        "a": "समय से पहले refill लें, बीच में रुकावट खतरनाक हो सकती है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Vemlidy (tenofovir alafenamide) prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=72e6b33c-0351-4070-9172-eeaa186c01d2"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Tenofovir",
+      "url": "https://medlineplus.gov/druginfo/meds/a602018.html"
+    },
+    {
+      "title": "DailyMed: Descovy (emtricitabine and tenofovir alafenamide) prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=06f66e98-e6ee-4538-9506-6c1282cc14c1"
+    }
+  ]
+}

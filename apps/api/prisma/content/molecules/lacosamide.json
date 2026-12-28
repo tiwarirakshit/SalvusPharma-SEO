@@ -1,0 +1,122 @@
+{
+  "slug": "lacosamide",
+  "name": "Lacosamide",
+  "therapeuticClass": "Antiepileptic",
+  "category": "neurology-neuropathic-pain",
+  "aliases": [
+    "lacosamide injection"
+  ],
+  "metaTitle": "Lacosamide: Uses, Side Effects and Forms",
+  "metaDescription": "Lacosamide is an antiseizure medicine for partial-onset and some generalised tonic-clonic seizures. Heart rhythm caution, side effects, forms.",
+  "description": "Lacosamide is an antiseizure medicine used for partial-onset (focal) seizures, and as an add-on for primary generalised tonic-clonic seizures, in adults and children from the ages stated on the label. It can affect heart conduction and causes dizziness, especially as the dose rises.",
+  "schedule": "",
+  "mechanism": "Lacosamide enhances slow inactivation of voltage-gated sodium channels in nerve cells. This calms repeatedly firing neurons while leaving normal brief signals largely intact, which differs from the fast inactivation targeted by older sodium channel drugs.",
+  "uses": [
+    "Partial-onset seizures, alone or add-on",
+    "Add-on treatment of primary generalised tonic-clonic seizures",
+    "Short-term intravenous use when oral dosing is not possible"
+  ],
+  "sideEffects": {
+    "common": [
+      "Dizziness",
+      "Headache",
+      "Double or blurred vision",
+      "Nausea and vomiting",
+      "Sleepiness and poor coordination"
+    ],
+    "serious": [
+      "PR prolongation, heart block or atrial fibrillation",
+      "Fainting",
+      "Suicidal thoughts",
+      "Multi-organ hypersensitivity reaction"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in second or third degree heart block in European labelling; caution with other conduction problems, severe heart disease or PR-prolonging medicines",
+    "An ECG may be needed before and during treatment",
+    "Do not stop suddenly because seizures can increase",
+    "Kidney or liver impairment changes dosing",
+    "Watch mood and behaviour; discuss pregnancy plans with the doctor",
+    "Avoid driving until effects are known",
+    "Pregnancy: animal data suggest possible fetal harm; do not stop on your own, ask the doctor",
+    "Passes into breast milk; watch a breastfed baby for unusual sleepiness"
+  ],
+  "forms": "Commonly marketed in India as 50 mg, 100 mg and 200 mg tablets, oral solution and injection.",
+  "storage": "Store tablets and solution at room temperature; do not freeze the syrup or injection.",
+  "tradeNote": "A neurology line with long-term repeat demand, prescribed by neurologists, physicians and paediatric neurologists. Continuity of the same brand and strength matters in epilepsy, so avoid stock gaps and supply only on prescription.",
+  "faq": [
+    {
+      "q": "What is lacosamide used for?",
+      "a": "For controlling focal seizures, and as an added medicine for some generalised tonic-clonic seizures."
+    },
+    {
+      "q": "Why might my doctor do an ECG?",
+      "a": "Lacosamide can slow electrical conduction in the heart, so an ECG helps find people at higher risk."
+    },
+    {
+      "q": "Can I switch brands of lacosamide?",
+      "a": "Discuss it with your doctor first. Changes in seizure medicines should be monitored."
+    },
+    {
+      "q": "What happens if I miss doses?",
+      "a": "Seizures may return. Ask your doctor in advance what to do, and do not double up on your own."
+    },
+    {
+      "q": "Is dizziness common?",
+      "a": "Yes, it is one of the most frequent effects, often dose related. Report falls or severe unsteadiness."
+    }
+  ],
+  "hi": {
+    "name": "लैकोसामाइड",
+    "title": "लैकोसामाइड के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "लैकोसामाइड मिर्गी के दौरे रोकने की दवा है, खासकर focal seizures में। इससे दिल की विद्युत गति पर असर और चक्कर हो सकते हैं।",
+    "uses": [
+      "focal (partial-onset) seizures",
+      "generalised tonic-clonic seizures में साथ में",
+      "मुंह से न ले पाने पर injection"
+    ],
+    "howItWorks": "यह तेज-तेज संकेत भेज रही नसों को शांत करती है।",
+    "sideEffects": [
+      "चक्कर",
+      "सिरदर्द",
+      "दोहरा दिखना",
+      "गंभीर: बेहोशी, आत्महत्या के विचार"
+    ],
+    "precautions": [
+      "heart block या दिल की बीमारी हो तो पहले बताएं",
+      "अचानक बंद न करें",
+      "वाहन चलाने में सावधानी",
+      "मूड बदलाव बताएं",
+      "गर्भावस्था: पशु अध्ययन में भ्रूण को जोखिम दिखा; खुद बंद न करें, डॉक्टर से पूछें",
+      "यह मां के दूध में जाता है; स्तनपान करने वाले शिशु में ज्यादा नींद पर ध्यान दें"
+    ],
+    "faq": [
+      {
+        "q": "यह किस लिए है?",
+        "a": "मिर्गी के दौरे रोकने के लिए।"
+      },
+      {
+        "q": "ECG क्यों कराते हैं?",
+        "a": "दिल की conduction पर असर देखने के लिए।"
+      },
+      {
+        "q": "खुराक छूट जाए तो?",
+        "a": "डॉक्टर से पूछें, खुद दोगुनी न लें।"
+      },
+      {
+        "q": "क्या brand बदल सकते हैं?",
+        "a": "डॉक्टर से पूछकर ही।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Lacosamide injection prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00203a7b-e774-45f7-ac6b-48db6d32a48a"
+    },
+    {
+      "title": "MedlinePlus: Lacosamide",
+      "url": "https://medlineplus.gov/druginfo/meds/a609028.html"
+    }
+  ]
+}

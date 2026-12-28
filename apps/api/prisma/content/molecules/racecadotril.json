@@ -1,0 +1,123 @@
+{
+  "slug": "racecadotril",
+  "name": "Racecadotril",
+  "therapeuticClass": "Intestinal antisecretory (enkephalinase inhibitor)",
+  "category": "gastroenterology-antacids",
+  "aliases": [
+    "Acetorphan"
+  ],
+  "metaTitle": "Racecadotril: Uses in Diarrhoea, Safety",
+  "metaDescription": "Racecadotril for acute diarrhoea with oral rehydration: how it works, angioedema and ACE inhibitor caution, age limits and forms.",
+  "description": "Racecadotril is an antisecretory medicine for short-term treatment of acute diarrhoea. It reduces the water the intestine pours out without stopping bowel movement. Oral rehydration salts remain the main treatment, especially in children. It can rarely cause serious swelling, particularly with ACE inhibitor blood pressure medicines. It is not FDA approved.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Enkephalins naturally reduce secretion of water and salts into the gut. Racecadotril, converted to its active form, blocks the enzyme that breaks them down, so this braking effect lasts longer. It acts mainly outside the brain and does not slow gut transit much.",
+  "uses": [
+    "Symptomatic treatment of acute diarrhoea in adults, with rehydration",
+    "Acute diarrhoea in infants over 3 months and children, with oral rehydration, where the label allows"
+  ],
+  "sideEffects": {
+    "common": [
+      "Headache",
+      "Rash",
+      "Redness of skin",
+      "Vomiting"
+    ],
+    "serious": [
+      "Angioedema of face, tongue or throat",
+      "Severe skin reactions"
+    ]
+  },
+  "precautions": [
+    "Do not use with past angioedema",
+    "Caution or avoid with ACE inhibitors such as enalapril",
+    "Not a replacement for ORS",
+    "Blood or pus in stool, or fever, needs a doctor",
+    "Avoid in kidney or liver impairment without advice",
+    "Do not use in young infants below the labelled age",
+    "Not advised in pregnancy or breastfeeding, as European labelling says there is not enough data"
+  ],
+  "forms": "Commonly marketed in India as 100 mg capsules and 10 mg, 15 mg and 30 mg sachets or dispersible tablets.",
+  "storage": "Keep in the pack, below the label temperature, away from moisture and out of the reach of children.",
+  "tradeNote": "An anti-diarrhoeal with higher demand in summer and monsoon, prescribed by paediatricians and physicians. Plan it alongside ORS, check children's strengths carefully and supply on prescription.",
+  "faq": [
+    {
+      "q": "What is racecadotril used for?",
+      "a": "Acute diarrhoea, to reduce fluid loss, together with rehydration."
+    },
+    {
+      "q": "Is racecadotril the same as loperamide?",
+      "a": "No. Loperamide slows the bowel; racecadotril reduces fluid secretion."
+    },
+    {
+      "q": "Can children take it?",
+      "a": "Some paediatric strengths are labelled for infants over 3 months with ORS, but only a doctor should decide."
+    },
+    {
+      "q": "Which medicines matter most?",
+      "a": "ACE inhibitors for blood pressure, which can raise the risk of serious swelling."
+    },
+    {
+      "q": "When is diarrhoea an emergency?",
+      "a": "Signs of dehydration, blood in stool, high fever, or a very young, old or weak patient need prompt care."
+    }
+  ],
+  "hi": {
+    "name": "रेसकाडोट्रिल",
+    "title": "रेसकाडोट्रिल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "रेसकाडोट्रिल अचानक हुए दस्त में आंत से पानी का निकलना घटाती है। ORS मुख्य इलाज है। ACE inhibitor लेने वालों में सूजन का खतरा हो सकता है।",
+    "uses": [
+      "वयस्कों में तीव्र दस्त, ORS के साथ",
+      "3 महीने से बड़े शिशु और बच्चों में तीव्र दस्त, ORS के साथ, जहां label में हो"
+    ],
+    "howItWorks": "यह enkephalin को टूटने से रोककर आंत में पानी का स्राव घटाती है।",
+    "sideEffects": [
+      "सिरदर्द",
+      "दाने",
+      "त्वचा लाल होना",
+      "गंभीर: चेहरे या गले की सूजन"
+    ],
+    "precautions": [
+      "ORS जरूर लें",
+      "पहले angioedema हुआ हो तो न लें; enalapril जैसी दवा बताएं",
+      "मल में खून या बुखार हो तो डॉक्टर को दिखाएं",
+      "छोटे शिशु में खुद से न दें",
+      "गर्भावस्था और स्तनपान में न लें, क्योंकि पर्याप्त जानकारी नहीं है"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह ORS की जगह है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "क्या बच्चों को दे सकते हैं?",
+        "a": "डॉक्टर की सलाह पर ही।"
+      },
+      {
+        "q": "गले में सूजन हो तो?",
+        "a": "तुरंत अस्पताल जाएं।"
+      },
+      {
+        "q": "क्या यह आंत रोक देती है?",
+        "a": "नहीं, स्राव घटाती है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "EMA: PRAC minutes, February 2017 (racecadotril and angioedema)",
+      "url": "https://www.ema.europa.eu/en/documents/minutes/minutes-prac-meeting-6-9-february-2017_en.pdf"
+    },
+    {
+      "title": "WHO: diarrhoeal disease fact sheet",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    },
+    {
+      "title": "HPRA Ireland: racecadotril granules Summary of Product Characteristics",
+      "url": "https://assets.hpra.ie/products/Human/29268/Licence_PA1714-001-002_16052025163706.pdf"
+    }
+  ]
+}

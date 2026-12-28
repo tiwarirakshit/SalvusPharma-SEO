@@ -1,0 +1,117 @@
+{
+  "slug": "copper",
+  "name": "Copper",
+  "therapeuticClass": "Essential trace mineral",
+  "category": "vitamins-minerals-nutraceuticals",
+  "aliases": [
+    "cupric sulphate",
+    "copper gluconate"
+  ],
+  "metaTitle": "Copper: Uses, Deficiency and Safety",
+  "metaDescription": "Copper as a trace mineral in supplements and parenteral nutrition: deficiency, overdose signs, Wilson disease caution and label checks.",
+  "description": "Copper is a trace mineral needed for blood formation, iron use, nerves, connective tissue and antioxidant enzymes. Supplements or injections are given to correct or prevent copper deficiency, for example after bariatric surgery, with malabsorption, with high zinc intake or during long intravenous feeding. Most people get enough from food.",
+  "schedule": "",
+  "mechanism": "Copper is the working part of enzymes such as ceruloplasmin, cytochrome oxidase and superoxide dismutase, which move iron, make cellular energy and crosslink collagen.",
+  "uses": [
+    "Treatment of copper deficiency",
+    "Prevention of deficiency in parenteral nutrition"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Stomach ache",
+      "Metallic taste",
+      "Diarrhoea"
+    ],
+    "serious": [
+      "Liver damage with excess",
+      "Vomiting and poisoning in overdose",
+      "Allergic reaction"
+    ]
+  },
+  "precautions": [
+    "Must be avoided in Wilson disease unless a specialist advises",
+    "Care in liver disease and cholestasis",
+    "High zinc doses reduce copper absorption",
+    "Penicillamine and other chelators interact",
+    "Injectable copper must be diluted in nutrition solutions",
+    "Do not stack several mineral supplements",
+    "Pregnancy and breastfeeding: copper is a needed nutrient, but take a supplement only in the amount a doctor advises"
+  ],
+  "forms": "Present in multimineral tablets and syrups as copper sulphate, gluconate or oxide, and in injection form for nutrition.",
+  "storage": "Store supplements dry; injections as per label.",
+  "tradeNote": "Sold mainly inside multivitamin-mineral packs. Read the elemental copper content, check the FSSAI or drug licence and avoid disease claims.",
+  "faq": [
+    {
+      "q": "What are signs of copper deficiency?",
+      "a": "Anaemia, low white cells, numbness or walking difficulty. Testing is needed because other conditions look similar."
+    },
+    {
+      "q": "Can too much zinc cause low copper?",
+      "a": "Yes. Long high-dose zinc blocks copper absorption."
+    },
+    {
+      "q": "Is copper safe in Wilson disease?",
+      "a": "No. People with Wilson disease accumulate copper and must avoid supplements."
+    },
+    {
+      "q": "Which foods provide copper?",
+      "a": "Liver, shellfish, nuts, seeds, pulses and whole grains."
+    },
+    {
+      "q": "Do healthy adults need a copper tablet?",
+      "a": "Usually not if the diet is varied."
+    }
+  ],
+  "hi": {
+    "name": "कॉपर (तांबा)",
+    "title": "कॉपर (तांबा) के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "कॉपर शरीर के लिए ज़रूरी सूक्ष्म खनिज है। कमी होने पर supplement या injection दिया जाता है, ज़्यादा मात्रा नुकसान करती है।",
+    "uses": [
+      "copper की कमी का इलाज",
+      "parenteral nutrition में कमी से बचाव"
+    ],
+    "howItWorks": "यह कई enzymes का हिस्सा है जो खून और ऊर्जा बनाने में मदद करते हैं।",
+    "sideEffects": [
+      "मतली",
+      "पेट दर्द",
+      "धातु जैसा स्वाद",
+      "गंभीर: liver को नुकसान"
+    ],
+    "precautions": [
+      "Wilson रोग में न लें",
+      "liver रोग बताएं",
+      "ज़्यादा zinc से copper घटता है",
+      "कई supplement साथ न लें",
+      "गर्भावस्था और स्तनपान: copper जरूरी पोषक है, पर supplement डॉक्टर की बताई मात्रा में ही लें"
+    ],
+    "faq": [
+      {
+        "q": "कमी के लक्षण?",
+        "a": "खून की कमी, सुन्नपन।"
+      },
+      {
+        "q": "किस भोजन में?",
+        "a": "मेवे, दालें, साबुत अनाज।"
+      },
+      {
+        "q": "क्या रोज़ लेना ज़रूरी?",
+        "a": "आम तौर पर नहीं।"
+      },
+      {
+        "q": "Wilson रोग में?",
+        "a": "नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "MedlinePlus: Copper in diet",
+      "url": "https://medlineplus.gov/ency/article/002419.htm"
+    },
+    {
+      "title": "DailyMed: Tralement (trace elements injection) prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a49ffb90-f307-433e-a86e-aaea6d6a9982"
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "slug": "apremilast",
+  "name": "Apremilast",
+  "therapeuticClass": "PDE4 inhibitor",
+  "category": "immunology-rheumatology",
+  "aliases": [],
+  "metaTitle": "Apremilast: Uses, Side Effects and Cautions",
+  "metaDescription": "Apremilast is an oral PDE4 inhibitor for psoriasis, psoriatic arthritis and Behcet mouth ulcers. Read depression and weight cautions, forms.",
+  "description": "Apremilast is an oral medicine that calms overactive immune signals by blocking the enzyme phosphodiesterase 4. It is used for plaque psoriasis, psoriatic arthritis and mouth ulcers of Behcet's disease. It usually needs no routine blood monitoring, but it can cause diarrhoea, weight loss and low mood. It is prescribed by specialists.",
+  "schedule": "",
+  "mechanism": "Inside immune cells, PDE4 breaks down cyclic AMP. Apremilast blocks this enzyme, so cyclic AMP rises. That changes the balance of chemical messengers, lowering inflammatory ones such as TNF-alpha, IL-23 and IL-17 and raising anti-inflammatory IL-10. The result is less skin plaque and joint inflammation.",
+  "uses": [
+    "Plaque psoriasis in patients who are candidates for phototherapy or systemic therapy",
+    "Active psoriatic arthritis",
+    "Oral ulcers of Behcet's disease in adults"
+  ],
+  "sideEffects": {
+    "common": [
+      "Diarrhoea",
+      "Nausea",
+      "Headache",
+      "Upper respiratory infection",
+      "Vomiting"
+    ],
+    "serious": [
+      "Severe diarrhoea and vomiting with dehydration",
+      "Depression and suicidal thoughts",
+      "Significant weight loss",
+      "Angioedema and anaphylaxis"
+    ]
+  },
+  "precautions": [
+    "Not for people allergic to apremilast",
+    "Report new low mood or thoughts of self-harm",
+    "Monitor body weight",
+    "Older people and those on diuretics are more prone to dehydration",
+    "Strong CYP450 inducers such as rifampicin can make it ineffective",
+    "Dose review in severe kidney impairment",
+    "Avoid in pregnancy, which is a contraindication in European labelling, and ask a specialist if breastfeeding"
+  ],
+  "forms": "Commonly marketed in India as 10 mg, 20 mg and 30 mg tablets and starter packs.",
+  "storage": "Store as directed on the pack, usually at room temperature, away from moisture, heat and direct light, and out of the reach of children.",
+  "tradeNote": "A specialist dermatology and rheumatology product prescribed by dermatologists and rheumatologists. Starter titration packs and maintenance strengths need separate stocking. Dispense only against a prescription.",
+  "faq": [
+    {
+      "q": "What is apremilast used for?",
+      "a": "It treats psoriasis, psoriatic arthritis and mouth ulcers linked to Behcet's disease."
+    },
+    {
+      "q": "Why is the dose increased slowly at the start?",
+      "a": "Gradual titration reduces stomach side effects such as nausea and diarrhoea. Follow the starter pack as prescribed."
+    },
+    {
+      "q": "Is apremilast a steroid?",
+      "a": "No. It is a PDE4 inhibitor and works differently from steroids."
+    },
+    {
+      "q": "Can apremilast affect mood?",
+      "a": "It can cause or worsen depression in some people. Tell your doctor about past mental health problems and any changes."
+    },
+    {
+      "q": "How soon does apremilast work?",
+      "a": "Improvement often takes several weeks to months. Continue as advised and attend reviews."
+    }
+  ],
+  "hi": {
+    "name": "एप्रेमिलास्ट",
+    "title": "एप्रेमिलास्ट के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "एप्रेमिलास्ट psoriasis, psoriatic arthritis और Behcet के मुंह के छालों की खाने वाली दवा है। इससे दस्त, वजन घटना और उदासी हो सकती है।",
+    "uses": [
+      "plaque psoriasis",
+      "psoriatic arthritis",
+      "Behcet रोग के मुंह के छाले"
+    ],
+    "howItWorks": "यह PDE4 enzyme रोककर सूजन वाले रासायनिक संकेत घटाती है।",
+    "sideEffects": [
+      "दस्त",
+      "जी मिचलाना",
+      "सिरदर्द",
+      "गंभीर: depression, तेज़ दस्त, सूजन"
+    ],
+    "precautions": [
+      "उदासी या आत्महत्या के विचार तुरंत बताएं",
+      "वजन पर नज़र रखें",
+      "rifampicin के साथ असर घटता है",
+      "गर्भावस्था में न लें, स्तनपान में डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह steroid है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "शुरू में dose धीरे क्यों बढ़ती है?",
+        "a": "पेट की तकलीफ कम करने के लिए।"
+      },
+      {
+        "q": "असर कब होता है?",
+        "a": "कई हफ्तों में।"
+      },
+      {
+        "q": "मन पर असर?",
+        "a": "हो सकता है, डॉक्टर को बताएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Otezla (apremilast) tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f6b1f516-4972-4d82-bced-113e47b41cc5"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Apremilast",
+      "url": "https://medlineplus.gov/druginfo/meds/a614022.html"
+    }
+  ]
+}

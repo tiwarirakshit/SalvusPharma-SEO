@@ -1,0 +1,135 @@
+{
+  "slug": "clopidogrel-aspirin",
+  "name": "Clopidogrel + Aspirin",
+  "therapeuticClass": "Dual antiplatelet therapy",
+  "category": "cardiovascular-hypertension",
+  "aliases": [
+    "DAPT"
+  ],
+  "metaTitle": "Clopidogrel + Aspirin: Uses and Bleeding Risk",
+  "metaDescription": "Why two antiplatelets are given after stents and heart attack, bleeding warnings, the CYP2C19 issue and common Indian strengths.",
+  "components": [
+    "clopidogrel"
+  ],
+  "regulatoryNote": "CDSCO's list of approved fixed dose combinations records clopidogrel 75 mg with aspirin 75 mg or 150 mg (2002). It was not found on the prohibited lists checked in December 2026.",
+  "description": "Clopidogrel + Aspirin is dual antiplatelet therapy, two medicines that stop platelets clumping in different ways. It is used after acute coronary syndrome and coronary stenting to lower the risk of further heart attack or stent clot, for a period set by the cardiologist. The main cost of that protection is more bleeding.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Aspirin blocks platelet cyclooxygenase and thromboxane. Clopidogrel, after activation in the liver by CYP2C19, blocks the platelet P2Y12 receptor. Both effects are irreversible for the life of the platelet, about a week to ten days.",
+  "uses": [
+    "Acute coronary syndrome without ST elevation",
+    "ST-elevation heart attack",
+    "After coronary stent placement",
+    "Short course after minor stroke or TIA when a neurologist advises it"
+  ],
+  "sideEffects": {
+    "common": [
+      "Easy bruising",
+      "Indigestion",
+      "Nose bleeds",
+      "Gum bleeding",
+      "Diarrhoea"
+    ],
+    "serious": [
+      "Stomach or brain bleeding",
+      "Thrombotic thrombocytopenic purpura",
+      "Severe allergy or asthma attack",
+      "Kidney injury"
+    ]
+  },
+  "precautions": [
+    "Not for active bleeding such as ulcer or intracranial haemorrhage, or after asthma or allergy with aspirin or NSAIDs",
+    "Poor CYP2C19 metabolisers get less clopidogrel effect (boxed warning)",
+    "Omeprazole and esomeprazole reduce clopidogrel activation",
+    "Avoid extra painkillers like ibuprofen without advice",
+    "Tell the surgeon or dentist before procedures",
+    "Do not stop early without the cardiologist, especially with a new stent",
+    "Pregnancy and breastfeeding: use only if a specialist advises; aspirin is generally avoided from about 20 weeks of pregnancy. Not for children unless a specialist advises"
+  ],
+  "forms": "Commonly capsules or tablets of clopidogrel 75 mg with aspirin 75 mg or 150 mg.",
+  "storage": "Keep in the blister, away from moisture, since aspirin degrades when damp.",
+  "tradeNote": "A steady chronic-care line prescribed by cardiologists, neurologists and physicians. Refill continuity matters for patients, so plan stock, and dispense only against a current prescription.",
+  "faq": [
+    {
+      "q": "Why are two blood thinners given after a stent?",
+      "a": "They block platelets by different routes and together cut the chance of the stent clotting."
+    },
+    {
+      "q": "How long must it be taken?",
+      "a": "It varies from weeks to a year or more depending on the event and bleeding risk. Only the cardiologist should decide."
+    },
+    {
+      "q": "Can I stop it before a tooth extraction?",
+      "a": "Do not stop on your own. The dentist should speak to your cardiologist."
+    },
+    {
+      "q": "Which acidity medicine goes with it?",
+      "a": "Doctors often avoid omeprazole and esomeprazole with clopidogrel and pick another, such as pantoprazole."
+    },
+    {
+      "q": "What bleeding is an emergency?",
+      "a": "Black stools, vomiting blood, sudden severe headache or bleeding that will not stop."
+    }
+  ],
+  "hi": {
+    "name": "क्लोपिडोग्रेल + एस्पिरिन",
+    "title": "क्लोपिडोग्रेल + एस्पिरिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह दो antiplatelet दवाएं हैं, जो heart attack या stent के बाद खून का थक्का रोकने के लिए साथ दी जाती हैं।",
+    "uses": [
+      "ST elevation के बिना acute coronary syndrome",
+      "ST-elevation heart attack",
+      "stent के बाद",
+      "कुछ छोटे stroke या TIA के बाद थोड़े समय, विशेषज्ञ की सलाह पर"
+    ],
+    "howItWorks": "दोनों अलग-अलग रास्ते से platelets को जुड़ने से रोकती हैं।",
+    "sideEffects": [
+      "आसानी से नील पड़ना",
+      "अपच",
+      "मसूड़े से खून",
+      "गंभीर: काला मल, तेज सिरदर्द"
+    ],
+    "precautions": [
+      "active bleeding में न लें",
+      "ibuprofen खुद से न लें",
+      "दांत या operation से पहले बताएं",
+      "बिना पूछे बंद न करें",
+      "aspirin या NSAID से asthma होता हो तो न लें",
+      "गर्भावस्था और स्तनपान: केवल विशेषज्ञ की सलाह पर लें; गर्भावस्था में लगभग 20 हफ़्ते के बाद aspirin से आम तौर पर बचा जाता है। बच्चों को विशेषज्ञ की सलाह के बिना न दें"
+    ],
+    "faq": [
+      {
+        "q": "कितने समय तक?",
+        "a": "cardiologist तय करते हैं।"
+      },
+      {
+        "q": "क्या अचानक बंद करें?",
+        "a": "नहीं, stent में थक्का बन सकता है।"
+      },
+      {
+        "q": "कौन सी acidity दवा?",
+        "a": "डॉक्टर से पूछें, omeprazole से अक्सर बचते हैं।"
+      },
+      {
+        "q": "आपात लक्षण?",
+        "a": "काला मल या खून की उल्टी।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Clopidogrel tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=669f0bc6-f173-484d-8efe-c006683b25d1"
+    },
+    {
+      "title": "MedlinePlus: Clopidogrel",
+      "url": "https://medlineplus.gov/druginfo/meds/a601040.html"
+    },
+    {
+      "title": "MedlinePlus: Aspirin",
+      "url": "https://medlineplus.gov/druginfo/meds/a682878.html"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to December 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/01.07.2021%20Approved%20FDC%20list%20till%2031st%20Dec%202019.pdf"
+    }
+  ]
+}

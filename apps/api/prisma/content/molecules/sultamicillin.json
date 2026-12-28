@@ -1,0 +1,122 @@
+{
+  "slug": "sultamicillin",
+  "name": "Sultamicillin",
+  "therapeuticClass": "Penicillin with beta-lactamase inhibitor (oral prodrug)",
+  "category": "antibacterials-antibiotics",
+  "aliases": [],
+  "metaTitle": "Sultamicillin: Uses, Side Effects, Forms",
+  "metaDescription": "Sultamicillin is an oral ampicillin and sulbactam prodrug for susceptible respiratory, urinary and skin infections. Allergy warnings.",
+  "description": "Sultamicillin is an oral antibiotic that joins ampicillin and sulbactam in one molecule. It is used for susceptible bacterial infections of the ears, sinuses, throat, chest, urinary tract and skin. People with penicillin allergy must not take it, and it has no effect on viral colds or flu.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "After absorption, sultamicillin splits into ampicillin and sulbactam. Ampicillin stops bacteria building their cell wall. Sulbactam blocks many beta-lactamase enzymes that bacteria use to destroy ampicillin, so some otherwise resistant organisms become treatable. It does not cover every organism, including many that make other kinds of beta-lactamase.",
+  "uses": [
+    "Upper respiratory infections including sinusitis, otitis media and tonsillitis",
+    "Lower respiratory infections including pneumonia and bronchitis",
+    "Urinary tract infections and pyelonephritis",
+    "Skin and soft tissue infections"
+  ],
+  "sideEffects": {
+    "common": [
+      "Diarrhoea",
+      "Nausea",
+      "Stomach pain",
+      "Skin rash",
+      "Loose stools"
+    ],
+    "serious": [
+      "Anaphylaxis",
+      "Severe skin reactions",
+      "C. difficile colitis",
+      "Drug-induced liver injury",
+      "Superinfection with resistant organisms or fungi"
+    ]
+  },
+  "precautions": [
+    "Contraindicated with penicillin allergy",
+    "Ask about cephalosporin reactions too",
+    "Avoid in glandular fever (mononucleosis) because rash is common",
+    "Reduced kidney function needs longer dosing intervals",
+    "Allopurinol raises rash risk and probenecid raises levels",
+    "Safety in pregnancy is not established; take it only if the doctor finds the benefit worth the risk",
+    "Not recommended while breastfeeding"
+  ],
+  "forms": "Commonly marketed in India as 375 mg tablets and oral suspension, with higher strengths in some brands.",
+  "storage": "Store as directed on the pack, usually below 30°C, protected from moisture and light, and out of the reach of children.",
+  "tradeNote": "An oral antibacterial prescribed by physicians, ENT specialists and paediatricians. It is a Schedule H antibiotic: sell only against prescription, never split a course at the counter and keep batch records.",
+  "faq": [
+    {
+      "q": "Is sultamicillin a penicillin?",
+      "a": "Yes. It releases ampicillin, a penicillin, plus sulbactam. A penicillin allergy rules it out."
+    },
+    {
+      "q": "Can it treat a viral fever?",
+      "a": "No. Antibiotics do not act on viruses and unneeded use drives resistance."
+    },
+    {
+      "q": "What if I feel better after two days?",
+      "a": "Finish the course your doctor prescribed unless told to stop."
+    },
+    {
+      "q": "Why do I have loose stools?",
+      "a": "Antibiotics disturb gut bacteria. Severe, watery or bloody diarrhoea needs prompt medical attention."
+    },
+    {
+      "q": "How should the dry syrup be handled?",
+      "a": "Mix with water as the label says, note the date, and discard after the stated period."
+    }
+  ],
+  "hi": {
+    "name": "सल्टामिसिलिन",
+    "title": "सल्टामिसिलिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "सल्टामिसिलिन ampicillin और sulbactam वाली खाने की antibiotic है, जो कान, गले, छाती, पेशाब और त्वचा के जीवाणु संक्रमण में दी जाती है।",
+    "uses": [
+      "कान, नाक, गले के संक्रमण",
+      "निमोनिया और bronchitis",
+      "पेशाब का संक्रमण",
+      "त्वचा के संक्रमण"
+    ],
+    "howItWorks": "ampicillin जीवाणु की दीवार बनना रोकती है और sulbactam उसे नष्ट होने से बचाती है।",
+    "sideEffects": [
+      "दस्त",
+      "जी मिचलाना",
+      "चकत्ते",
+      "गंभीर: तेज़ एलर्जी"
+    ],
+    "precautions": [
+      "penicillin एलर्जी हो तो न लें",
+      "किडनी रोग बताएं",
+      "पूरा कोर्स करें",
+      "allopurinol लेते हों तो बताएं",
+      "गर्भावस्था में सुरक्षा सिद्ध नहीं है; डॉक्टर फायदा जोखिम से ज्यादा माने तभी लें",
+      "स्तनपान के दौरान इसकी सलाह नहीं दी जाती"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह penicillin है?",
+        "a": "हां।"
+      },
+      {
+        "q": "वायरल बुखार में?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "कोर्स अधूरा छोड़ें?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "खूनी दस्त हो तो?",
+        "a": "तुरंत डॉक्टर को दिखाएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Pfizer labelling: Sultamicillin prescribing information",
+      "url": "https://labeling.pfizer.com/ShowLabeling.aspx?id=12271"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules H and H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "slug": "zinc-acetate",
+  "name": "Zinc Acetate",
+  "therapeuticClass": "Mineral supplement",
+  "category": "vitamins-minerals-nutraceuticals",
+  "aliases": [
+    "Zinc acetate dihydrate"
+  ],
+  "metaTitle": "Zinc Acetate: Uses, Side Effects, Forms",
+  "metaDescription": "Zinc acetate is used for zinc supplementation, with ORS in childhood diarrhoea and as maintenance therapy in Wilson disease. Cautions and forms.",
+  "description": "Zinc acetate is a zinc salt used to correct or prevent zinc shortage, given with oral rehydration solution in childhood diarrhoea, and used at higher prescribed amounts as maintenance therapy for Wilson disease, where it blocks copper absorption. The right use and amount depend on a doctor's assessment.",
+  "schedule": "",
+  "mechanism": "Zinc is needed for gut lining repair, immunity and growth. In Wilson disease it makes intestinal cells produce metallothionein, a protein that traps copper so it leaves the body in stool as the cells are shed. That action builds up over weeks.",
+  "uses": [
+    "Prevention or treatment of zinc deficiency",
+    "Adjunct to ORS in acute diarrhoea in children (WHO recommendation)",
+    "Maintenance treatment of Wilson disease after initial chelation therapy"
+  ],
+  "sideEffects": {
+    "common": [
+      "Stomach irritation",
+      "Nausea",
+      "Vomiting",
+      "Metallic taste"
+    ],
+    "serious": [
+      "Copper deficiency with anaemia and nerve damage",
+      "Low white cell count",
+      "Worsening in Wilson disease if used alone at the start"
+    ]
+  },
+  "precautions": [
+    "Not a substitute for chelation in symptomatic Wilson disease at the start",
+    "Wilson disease therapy needs urine and blood monitoring",
+    "Separate from tetracycline and quinolone antibiotics and penicillamine",
+    "Long-term high intake lowers copper",
+    "In diarrhoea, ORS remains essential and danger signs need a doctor",
+    "Do not stop Wilson treatment on your own",
+    "Pregnancy: take only on medical advice; Wilson disease treatment must not stop without the specialist",
+    "Breastfeeding: US label advises against nursing on Wilson disease doses; other use only on a doctor's advice"
+  ],
+  "forms": "Commonly marketed in India as syrups, drops and dispersible tablets for children and as capsules or tablets for adults; strengths are stated as elemental zinc.",
+  "storage": "Keep syrups capped and discard after the period on the label once opened.",
+  "tradeNote": "Paediatric syrups move in diarrhoea seasons, especially with ORS, while Wilson disease use is small and continuous. Read elemental zinc strength on each pack before substituting.",
+  "faq": [
+    {
+      "q": "What is zinc acetate used for?",
+      "a": "Zinc deficiency, childhood diarrhoea along with ORS, and long-term control in Wilson disease."
+    },
+    {
+      "q": "Why is zinc given in diarrhoea?",
+      "a": "WHO recommends it with ORS because it can shorten the illness and reduce its severity in children. ORS is still the key treatment."
+    },
+    {
+      "q": "How does zinc help in Wilson disease?",
+      "a": "It stops the gut absorbing copper. It is a maintenance treatment that needs specialist monitoring."
+    },
+    {
+      "q": "Is zinc acetate different from zinc sulphate?",
+      "a": "They are different salts with different elemental zinc content. Follow the labelled elemental amount."
+    },
+    {
+      "q": "Can it upset the stomach?",
+      "a": "Yes, nausea or vomiting can occur. Tell the doctor, who may adjust the timing."
+    }
+  ],
+  "hi": {
+    "name": "ज़िंक एसीटेट",
+    "title": "ज़िंक एसीटेट के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "ज़िंक एसीटेट ज़िंक का एक लवण है, जो ज़िंक की कमी, बच्चों के दस्त में ORS के साथ और Wilson disease के रखरखाव इलाज में दिया जाता है। मात्रा डॉक्टर तय करें।",
+    "uses": [
+      "ज़िंक की कमी",
+      "बच्चों के दस्त में ORS के साथ",
+      "शुरुआती chelation इलाज के बाद Wilson disease का रखरखाव"
+    ],
+    "howItWorks": "Wilson disease में यह आंत से तांबा सोखना घटाता है।",
+    "sideEffects": [
+      "पेट में जलन",
+      "मितली",
+      "उल्टी",
+      "गंभीर: तांबे की कमी से कमजोरी"
+    ],
+    "precautions": [
+      "लंबे समय तक बिना जांच न लें",
+      "कुछ antibiotic से अंतर रखें",
+      "दस्त में ORS जारी रखें",
+      "Wilson का इलाज खुद बंद न करें",
+      "गर्भावस्था में डॉक्टर की सलाह पर ही लें; Wilson का इलाज विशेषज्ञ के बिना बंद न करें",
+      "स्तनपान: Wilson की खुराक पर अमेरिकी लेबल स्तनपान न कराने को कहता है; अन्य उपयोग सलाह पर"
+    ],
+    "faq": [
+      {
+        "q": "क्या ORS की जगह ज़िंक काफी है?",
+        "a": "नहीं, दोनों जरूरी हैं।"
+      },
+      {
+        "q": "बच्चा दवा उलट दे तो?",
+        "a": "डॉक्टर से पूछें।"
+      },
+      {
+        "q": "Wilson disease में कितने समय तक?",
+        "a": "अक्सर जीवन भर, निगरानी के साथ।"
+      },
+      {
+        "q": "खुली syrup कब तक?",
+        "a": "लेबल पर लिखी अवधि तक।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Galzin (zinc acetate) prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2c4fb943-4b2f-273d-e063-6394a90abb47"
+    },
+    {
+      "title": "WHO eLENA: Zinc supplementation in the management of diarrhoea",
+      "url": "https://www.who.int/tools/elena/interventions/zinc-diarrhoea"
+    }
+  ]
+}

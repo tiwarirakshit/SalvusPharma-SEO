@@ -1,0 +1,128 @@
+{
+  "slug": "glibenclamide-metformin",
+  "name": "Glibenclamide + Metformin",
+  "therapeuticClass": "Sulfonylurea with biguanide",
+  "category": "antidiabetics",
+  "aliases": [
+    "glyburide and metformin"
+  ],
+  "metaTitle": "Glibenclamide + Metformin: Uses and Safety",
+  "metaDescription": "Glibenclamide with metformin lowers blood sugar in type 2 diabetes. It can cause hypoglycaemia. Read precautions and the Indian status.",
+  "components": [
+    "metformin"
+  ],
+  "regulatoryNote": "This pair is not on the CDSCO prohibited lists we checked. Glibenclamide + metformin (SR) + pioglitazone is prohibited (S.O. 822(E), 10 March 2016 list). Check the exact strength and composition.",
+  "description": "Glibenclamide (glyburide) with metformin is a two-drug tablet for adults with type 2 diabetes, used with diet and exercise. Glibenclamide increases insulin release and metformin lowers liver glucose output. It can cause significant low blood sugar, particularly in older people, and needs a doctor's supervision.",
+  "schedule": "Schedule G (to be used under medical supervision)",
+  "mechanism": "Glibenclamide closes potassium channels on pancreatic beta cells, releasing insulin whether or not sugar is high. Metformin reduces glucose made by the liver and improves insulin sensitivity. Together they attack two causes of high sugar. Glibenclamide's long action is one reason low sugar can return after first treatment.",
+  "uses": [
+    "Type 2 diabetes in adults not controlled by diet and exercise with a sulfonylurea or metformin alone"
+  ],
+  "sideEffects": {
+    "common": [
+      "Low blood sugar",
+      "Diarrhoea",
+      "Nausea or metallic taste",
+      "Stomach pain",
+      "Weight gain"
+    ],
+    "serious": [
+      "Severe or prolonged hypoglycaemia",
+      "Lactic acidosis",
+      "Vitamin B12 deficiency",
+      "Haemolytic anaemia in G6PD deficiency",
+      "Liver reaction or severe skin reaction"
+    ]
+  },
+  "precautions": [
+    "Boxed warning: metformin-associated lactic acidosis",
+    "Not for type 1 diabetes or ketoacidosis",
+    "Contraindicated in severe kidney impairment and with bosentan; avoid in liver disease",
+    "Older people and those with irregular meals are prone to hypoglycaemia",
+    "Stop around iodinated contrast imaging as the doctor directs",
+    "Alcohol raises risk of both low sugar and lactic acidosis",
+    "Discuss pregnancy early; if used, it is stopped at least two weeks before delivery because of newborn low sugar",
+    "While breastfeeding, use only on a doctor's advice and watch the baby for signs of low sugar"
+  ],
+  "forms": "Commonly marketed in India as tablets with glibenclamide 2.5 mg or 5 mg and metformin 400 mg to 500 mg.",
+  "storage": "Keep dry at room temperature; do not mix loose tablets from different strips.",
+  "tradeNote": "An older, low-cost diabetes combination prescribed by general physicians. Metformin and glibenclamide appear in Schedule G, so labels carry the medical supervision caution; keep prescription records.",
+  "faq": [
+    {
+      "q": "Why does this tablet cause low sugar?",
+      "a": "Glibenclamide releases insulin even when sugar is already low. Skipped meals, alcohol, exercise and kidney weakness raise the risk."
+    },
+    {
+      "q": "What are the signs of low blood sugar?",
+      "a": "Sweating, shaking, hunger, confusion and palpitations. Take fast sugar if awake and get help if symptoms persist."
+    },
+    {
+      "q": "Is it suitable for elderly patients?",
+      "a": "Doctors often prefer other sulfonylureas or different drugs, because glibenclamide lows can be long lasting."
+    },
+    {
+      "q": "Should it be taken with food?",
+      "a": "Usually with meals, as prescribed, to reduce stomach upset and low sugar."
+    },
+    {
+      "q": "Is it the same as the version with pioglitazone?",
+      "a": "No. Glibenclamide with sustained-release metformin and pioglitazone is prohibited in India."
+    }
+  ],
+  "hi": {
+    "name": "ग्लिबेनक्लामाइड + मेटफॉर्मिन",
+    "title": "ग्लिबेनक्लामाइड + मेटफॉर्मिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह type 2 diabetes की दो दवाओं वाली गोली है। इससे शुगर बहुत गिर सकती है, इसलिए डॉक्टर की निगरानी में लें।",
+    "uses": [
+      "वयस्कों में type 2 diabetes, जब परहेज, व्यायाम और एक दवा से शुगर काबू न हो"
+    ],
+    "howItWorks": "एक insulin बढ़ाती है, दूसरी liver से शुगर बनना घटाती है।",
+    "sideEffects": [
+      "शुगर गिरना",
+      "दस्त",
+      "मितली",
+      "वजन बढ़ना",
+      "गंभीर: lactic acidosis"
+    ],
+    "precautions": [
+      "type 1 diabetes या ketoacidosis में नहीं",
+      "गंभीर गुर्दा या liver रोग में या bosentan के साथ नहीं",
+      "खाना न छोड़ें",
+      "शराब से बचें",
+      "गर्भावस्था पर पहले ही बात करें; ली जा रही हो तो प्रसव से कम से कम 2 हफ्ते पहले बंद की जाती है",
+      "स्तनपान में डॉक्टर की सलाह पर ही लें और शिशु में कम शुगर के लक्षण देखें"
+    ],
+    "faq": [
+      {
+        "q": "शुगर गिरे तो?",
+        "a": "तुरंत मीठा लें और डॉक्टर को बताएं।"
+      },
+      {
+        "q": "बुजुर्ग ले सकते हैं?",
+        "a": "सावधानी से, अक्सर दूसरी दवा चुनी जाती है।"
+      },
+      {
+        "q": "क्या व्रत में लें?",
+        "a": "पहले डॉक्टर से पूछें।"
+      },
+      {
+        "q": "B12 जांच क्यों?",
+        "a": "metformin से कमी हो सकती है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Glyburide and metformin hydrochloride tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d2b109e4-b743-4c5b-98fa-8e1ff4491dd0"
+    },
+    {
+      "title": "CDSCO: Drugs prohibited under Section 26A, status as on 22.11.2021",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/Updated%20Banned%20Drugs%20List.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

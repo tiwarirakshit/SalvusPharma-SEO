@@ -5,6 +5,9 @@ import { breadcrumbLd, buildMetadata, faqLd, JsonLd } from '@/lib/seo';
 import Link from 'next/link';
 import { FaqList, LocationMap, PageHeader, ProductGrid, SectionHeader } from '@/components/ui';
 import { LeadForm } from '@/components/Inquiry';
+import { graph, paths } from '@/lib/graph';
+import { LocationHub, redirectAlias } from '@/components/LocationHub';
+import { LinkCloud } from '@/components/Links';
 
 export const revalidate = 300;
 type P = { params: Promise<{ state: string; district: string }> };
@@ -21,7 +24,8 @@ export async function generateMetadata({ params }: P) {
 export default async function DistrictPage({ params }: P) {
   const { state, district } = await params;
   const r = await api.district(state, district);
-  if (!r) notFound();
+  if (!r) { await redirectAlias(state, district); notFound(); }
+  const hub = await graph.location(state, district);
   const { district: d, state: s } = r;
   const path = `/pcd-pharma-franchise/${s.slug}/${d.slug}`;
   const crumbs = [{ name: 'Home', path: '/' }, { name: 'PCD Pharma Franchise', path: '/pcd-pharma-franchise' }, { name: s.name, path: `/pcd-pharma-franchise/${s.slug}` }, { name: d.name, path }];
@@ -44,7 +48,7 @@ export default async function DistrictPage({ params }: P) {
         <div className="min-w-0 space-y-16">
           {d.cities.length > 0 && (
             <section><SectionHeader eyebrow="Coverage" title="Cities *covered*" className="mb-6" />
-              <ul className="flex flex-wrap gap-2.5">{d.cities.map((c) => <li key={c.slug} className="chip cursor-default"><svg className="h-3.5 w-3.5 text-accent" viewBox="0 0 24 24" fill="currentColor" aria-hidden><circle cx="12" cy="12" r="5" /></svg>{c.name}</li>)}</ul></section>
+              <ul className="flex flex-wrap gap-2.5">{d.cities.map((c) => <li key={c.slug}><Link href={paths.city(s.slug, d.slug, c.slug)} className="chip"><svg className="h-3.5 w-3.5 text-accent" viewBox="0 0 24 24" fill="currentColor" aria-hidden><circle cx="12" cy="12" r="5" /></svg>{c.name}<span className="sr-only"> PCD pharma franchise</span></Link></li>)}</ul></section>
           )}
           {r.featuredProducts.length > 0 && <section><SectionHeader eyebrow="Best sellers" title="Popular products in *this territory*" className="mb-8" /><ProductGrid items={r.featuredProducts} className="lg:!grid-cols-2" /></section>}
           <section><SectionHeader eyebrow="Answers" title={`${d.name} franchise *FAQ*`} className="mb-6" /><FaqList faq={faq} /></section>
@@ -56,6 +60,7 @@ export default async function DistrictPage({ params }: P) {
           </div>
         </aside>
       </div>
+      {hub && <LocationHub g={hub} />}
     </>
   );
 }

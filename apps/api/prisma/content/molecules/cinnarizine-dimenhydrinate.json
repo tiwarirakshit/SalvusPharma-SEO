@@ -1,0 +1,124 @@
+{
+  "slug": "cinnarizine-dimenhydrinate",
+  "name": "Cinnarizine + Dimenhydrinate",
+  "therapeuticClass": "Anti-vertigo combination (two antihistamines)",
+  "category": "neurology-neuropathic-pain",
+  "aliases": [],
+  "metaTitle": "Cinnarizine + Dimenhydrinate: Vertigo Uses",
+  "metaDescription": "Why cinnarizine and dimenhydrinate are combined for vertigo, who should avoid the tablet, drowsiness and QT cautions, and common strength.",
+  "components": [
+    "cinnarizine"
+  ],
+  "regulatoryNote": "CDSCO's list of approved fixed dose combinations records cinnarizine 20 mg with dimenhydrinate 40 mg tablets for vertigo (2010). Also approved in several European countries, not by FDA.",
+  "description": "Cinnarizine + Dimenhydrinate is a fixed combination for vertigo symptoms of various origins in adults. It is approved in several European countries and marketed in India. Cinnarizine acts mainly on the balance organ and dimenhydrinate on brain centres for nausea, so the pair is used when one agent is not enough.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Cinnarizine reduces calcium entry into vestibular hair cells. Dimenhydrinate is an antihistamine with anticholinergic action that dampens the vestibular nuclei and vomiting centre in the brainstem. Together they act at two points in the balance pathway.",
+  "uses": [
+    "Vertigo of various origins in adults"
+  ],
+  "sideEffects": {
+    "common": [
+      "Sleepiness",
+      "Dry mouth",
+      "Headache",
+      "Abdominal pain"
+    ],
+    "serious": [
+      "Allergic skin reaction",
+      "Urine retention",
+      "Eye pressure rise",
+      "Parkinson-like movements",
+      "Seizures in overdose"
+    ]
+  },
+  "precautions": [
+    "Not for under 18 years per European labelling",
+    "Not in severe kidney or liver impairment",
+    "Avoid in pregnancy and breastfeeding",
+    "Contraindicated in epilepsy, angle-closure glaucoma, raised intracranial pressure and urine retention with prostate disease per European labelling",
+    "Avoid QT-prolonging drugs and MAO inhibitors",
+    "Alcohol and sedatives increase drowsiness"
+  ],
+  "forms": "Usually a tablet of cinnarizine 20 mg with dimenhydrinate 40 mg.",
+  "storage": "Keep in the blister at room temperature, protected from moisture.",
+  "tradeNote": "Prescribed by ENT specialists and neurologists for short courses. Supply against prescription, caution about driving, and note that the combination should not be handed over as a substitute for single cinnarizine.",
+  "faq": [
+    {
+      "q": "Why combine two vertigo medicines?",
+      "a": "They act on different parts of the balance system, which can control symptoms better than a single agent at lower individual amounts."
+    },
+    {
+      "q": "Can children take this combination?",
+      "a": "European labelling does not permit it under 18 years."
+    },
+    {
+      "q": "Is it safe with heart rhythm medicines?",
+      "a": "Labelling advises against use with drugs that lengthen the QT interval, including some anti-arrhythmics."
+    },
+    {
+      "q": "How long is it used?",
+      "a": "Usually for a few weeks. Persistent vertigo needs the doctor to reassess the cause."
+    },
+    {
+      "q": "Can I drive after taking it?",
+      "a": "Avoid driving if you feel sleepy or unsteady."
+    }
+  ],
+  "hi": {
+    "name": "सिनारिज़िन + डाइमेनहाइड्रिनेट",
+    "title": "सिनारिज़िन + डाइमेनहाइड्रिनेट के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह वयस्कों में चक्कर (vertigo) के लिए दो दवाओं का combination है, जो कान और दिमाग, दोनों स्तर पर काम करता है।",
+    "uses": [
+      "वयस्कों में अलग-अलग कारणों का vertigo"
+    ],
+    "howItWorks": "एक दवा संतुलन अंग पर और दूसरी दिमाग के उल्टी केंद्र पर असर करती है।",
+    "sideEffects": [
+      "नींद",
+      "मुंह सूखना",
+      "सिरदर्द",
+      "गंभीर: पेशाब रुकना, आंख में दबाव"
+    ],
+    "precautions": [
+      "18 साल से कम में नहीं",
+      "गर्भावस्था और स्तनपान में न लें",
+      "मिर्गी, glaucoma, prostate से पेशाब रुकने या गंभीर kidney-liver रोग में न लें",
+      "शराब से बचें"
+    ],
+    "faq": [
+      {
+        "q": "दो दवाएं क्यों?",
+        "a": "अलग-अलग जगह असर के लिए।"
+      },
+      {
+        "q": "बच्चे ले सकते हैं?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "कितने समय तक?",
+        "a": "आम तौर पर कुछ हफ़्ते।"
+      },
+      {
+        "q": "गाड़ी चला सकते हैं?",
+        "a": "नींद हो तो नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "emc: Cinnarizine/Dimenhydrinate 20 mg/40 mg tablets SmPC",
+      "url": "https://www.medicines.org.uk/emc/product/15869/smpc"
+    },
+    {
+      "title": "Netherlands MEB: Arlevert public assessment report",
+      "url": "https://www.geneesmiddeleninformatiebank.nl/Pars/h34875.pdf"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to December 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/01.07.2021%20Approved%20FDC%20list%20till%2031st%20Dec%202019.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs Rules, 1945, compiled up to July 2024 (Schedules G and H)",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/drug_rules/Drugs%20Rules%201945_2024%2009.pdf"
+    }
+  ]
+}

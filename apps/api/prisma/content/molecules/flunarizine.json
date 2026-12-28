@@ -1,0 +1,124 @@
+{
+  "slug": "flunarizine",
+  "name": "Flunarizine",
+  "therapeuticClass": "Calcium channel blocker for migraine",
+  "category": "neurology-neuropathic-pain",
+  "aliases": [
+    "flunarizine dihydrochloride"
+  ],
+  "metaTitle": "Flunarizine: Uses, Side Effects, Cautions",
+  "metaDescription": "Flunarizine prevents migraine attacks. It can cause weight gain, sleepiness, depression and Parkinson-like symptoms. Read who should avoid it.",
+  "description": "Flunarizine is a medicine used to prevent migraine attacks, and in India also prescribed for some types of vertigo. It does not stop an attack already under way. It can cause depression and Parkinson-like symptoms. It is not approved by the US FDA but is licensed in some European countries and India.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Flunarizine blocks calcium entry into nerve and blood vessel cells and has antihistamine and weak dopamine-blocking actions. These steady excitable nerves linked to migraine and dampen balance signals. The dopamine effect underlies its movement side effects. It is taken as a preventive, often at night.",
+  "uses": [
+    "Prevention of migraine attacks in adults",
+    "Vestibular vertigo where the Indian label includes it"
+  ],
+  "sideEffects": {
+    "common": [
+      "Sleepiness",
+      "Weight gain",
+      "Increased appetite",
+      "Fatigue",
+      "Blocked or runny nose"
+    ],
+    "serious": [
+      "Depression",
+      "Tremor, stiffness or slowness like Parkinson disease",
+      "Involuntary movements",
+      "Allergic reaction"
+    ]
+  },
+  "precautions": [
+    "Do not use with current or recurrent depression",
+    "Do not use with Parkinson disease or other movement disorders",
+    "Elderly people need particular care",
+    "Review mood and movement regularly and stop if problems appear",
+    "Sleepiness adds to alcohol and sedatives",
+    "Preferably avoid in pregnancy",
+    "While breastfeeding, the doctor must decide whether to stop nursing or the medicine"
+  ],
+  "forms": "Commonly marketed in India as 5 mg and 10 mg tablets or capsules, and with propranolol.",
+  "storage": "Store at room temperature, protected from moisture and light.",
+  "tradeNote": "A neurology preventive prescribed by neurologists and physicians in monthly refills. Supply only on prescription (Schedule H) and keep records; pack literature should show the depression and Parkinsonism warning.",
+  "faq": [
+    {
+      "q": "Can flunarizine stop a migraine that has started?",
+      "a": "No. It is taken regularly to reduce how often attacks happen. Ask your doctor what to take for an attack."
+    },
+    {
+      "q": "Why do people gain weight on it?",
+      "a": "It increases appetite in some users. Watch your weight and mention it at review."
+    },
+    {
+      "q": "Why does the doctor ask about mood?",
+      "a": "Depression is a known effect, more likely with a past history. Report low mood at once."
+    },
+    {
+      "q": "How long is a course?",
+      "a": "Doctors review it after a couple of months and may pause once attacks settle. It should not continue unchecked."
+    },
+    {
+      "q": "Is it approved in the USA?",
+      "a": "No. It is licensed for migraine prevention in countries such as Ireland and is used in India."
+    }
+  ],
+  "hi": {
+    "name": "फ्लुनारिज़िन",
+    "title": "फ्लुनारिज़िन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "फ्लुनारिज़िन migraine के दौरे रोकने के लिए रोज ली जाने वाली दवा है। इससे अवसाद और कंपन जैसे लक्षण हो सकते हैं।",
+    "uses": [
+      "वयस्कों में migraine के दौरे से बचाव",
+      "कान के संतुलन तंत्र से जुड़ा चक्कर, जहां भारतीय label में हो"
+    ],
+    "howItWorks": "यह नसों में calcium का प्रवेश घटाती है।",
+    "sideEffects": [
+      "नींद",
+      "वजन बढ़ना",
+      "भूख बढ़ना",
+      "थकान",
+      "गंभीर: अवसाद, हाथ कांपना"
+    ],
+    "precautions": [
+      "अवसाद या Parkinson में न लें",
+      "बुजुर्ग सावधानी रखें",
+      "शराब से बचें",
+      "नियमित जांच कराएं",
+      "गर्भावस्था में इससे बचना बेहतर है",
+      "स्तनपान में डॉक्टर तय करें कि स्तनपान रोकें या दवा"
+    ],
+    "faq": [
+      {
+        "q": "क्या दौरे के समय लें?",
+        "a": "नहीं, यह बचाव की दवा है।"
+      },
+      {
+        "q": "वजन क्यों बढ़ता है?",
+        "a": "भूख बढ़ सकती है।"
+      },
+      {
+        "q": "उदासी महसूस हो तो?",
+        "a": "तुरंत डॉक्टर को बताएं।"
+      },
+      {
+        "q": "क्या अपने आप बंद करें?",
+        "a": "डॉक्टर से सलाह लें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "HPRA Ireland: Flunarizine tablets licence and Summary of Product Characteristics",
+      "url": "https://assets.hpra.ie/products/Human/20804/Licence_PA22612-011-001_17082020174859.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs prohibited under Section 26A, status as on 22.11.2021",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/Updated%20Banned%20Drugs%20List.pdf"
+    }
+  ]
+}

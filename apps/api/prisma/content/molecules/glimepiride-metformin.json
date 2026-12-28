@@ -1,0 +1,128 @@
+{
+  "slug": "glimepiride-metformin",
+  "name": "Glimepiride + Metformin",
+  "therapeuticClass": "Sulfonylurea with biguanide",
+  "category": "antidiabetics",
+  "aliases": [
+    "metformin and glimepiride"
+  ],
+  "metaTitle": "Glimepiride + Metformin: Uses, Side Effects",
+  "metaDescription": "Glimepiride with metformin is a frequent type 2 diabetes combination. Learn what each adds, low sugar risk and Indian restrictions.",
+  "components": [
+    "glimepiride",
+    "metformin"
+  ],
+  "regulatoryNote": "The two-drug pair is not on the CDSCO prohibited lists we checked. Metformin + glimepiride + methylcobalamin and several pioglitazone triple strengths are prohibited. Confirm your strength on the current CDSCO list.",
+  "description": "Glimepiride with metformin is a fixed-dose tablet for type 2 diabetes when a single drug is not enough. Glimepiride raises insulin release and metformin reduces liver glucose output. It can cause low blood sugar, so meals, monitoring and a registered medical practitioner's prescription matter.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "The glimepiride part stimulates beta cells through the sulfonylurea receptor. The metformin part lowers glucose production in the liver and improves insulin sensitivity without itself pushing insulin out. This covers both too little insulin release and poor insulin action, the two main faults in type 2 diabetes.",
+  "uses": [
+    "Type 2 diabetes in adults not controlled by diet and exercise with metformin or glimepiride alone"
+  ],
+  "sideEffects": {
+    "common": [
+      "Hypoglycaemia",
+      "Diarrhoea",
+      "Nausea",
+      "Headache",
+      "Dizziness"
+    ],
+    "serious": [
+      "Severe hypoglycaemia",
+      "Lactic acidosis",
+      "Vitamin B12 deficiency",
+      "Haemolytic anaemia in G6PD deficiency",
+      "Serious allergic or skin reaction"
+    ]
+  },
+  "precautions": [
+    "Not for type 1 diabetes or ketoacidosis",
+    "Boxed warning (metformin): lactic acidosis; contraindicated in severe kidney impairment and metabolic acidosis",
+    "Older people, missed meals and alcohol increase lows",
+    "Allergy to sulfonamide derivatives should be disclosed",
+    "Review around surgery or contrast imaging",
+    "Check B12 and kidney function periodically",
+    "Insulin is usually preferred in pregnancy; if the doctor continues this, glimepiride is stopped well before delivery to avoid low sugar in the newborn",
+    "Take while breastfeeding only on medical advice, and watch the baby for signs of low sugar"
+  ],
+  "forms": "Commonly marketed in India as tablets with glimepiride 1 mg or 2 mg and sustained-release metformin 500 mg or 1000 mg.",
+  "storage": "Store below the labelled temperature in a dry place; do not crush sustained-release layers.",
+  "tradeNote": "One of the most dispensed diabetes combinations, with monthly refills from physicians and diabetologists. It is Schedule H; track expiry by strength and never substitute a triple combination for a double one.",
+  "faq": [
+    {
+      "q": "Why is glimepiride added to metformin?",
+      "a": "When metformin alone leaves sugar above target, glimepiride adds insulin release. The doctor balances this against low sugar and weight."
+    },
+    {
+      "q": "When should the tablet be taken?",
+      "a": "Usually with the first main meal or as prescribed. Never double a missed dose."
+    },
+    {
+      "q": "What should I do if I feel shaky and sweaty?",
+      "a": "Check sugar if you can, take quick sugar, and inform your doctor. Repeated episodes mean the plan needs change."
+    },
+    {
+      "q": "Is glimepiride with metformin and methylcobalamin allowed?",
+      "a": "No. Metformin with glimepiride and methylcobalamin is on the prohibited list in India."
+    },
+    {
+      "q": "Can the tablet be broken?",
+      "a": "Many contain sustained-release metformin and should be swallowed whole. Ask your pharmacist about your product."
+    }
+  ],
+  "hi": {
+    "name": "ग्लिमेपिराइड + मेटफॉर्मिन",
+    "title": "ग्लिमेपिराइड + मेटफॉर्मिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह type 2 diabetes में दी जाने वाली आम दो दवाओं की गोली है। शुगर गिरने का खतरा रहता है, डॉक्टर की पर्ची पर लें।",
+    "uses": [
+      "वयस्कों में type 2 diabetes, जब परहेज, व्यायाम और अकेली metformin या glimepiride काफी न हो"
+    ],
+    "howItWorks": "एक insulin बढ़ाती है, दूसरी liver की शुगर घटाती है।",
+    "sideEffects": [
+      "शुगर गिरना",
+      "दस्त",
+      "मितली",
+      "चक्कर"
+    ],
+    "precautions": [
+      "type 1 diabetes में नहीं",
+      "गंभीर गुर्दा रोग में नहीं",
+      "खाना न छोड़ें",
+      "sulfa एलर्जी बताएं",
+      "गर्भावस्था में आम तौर पर insulin बेहतर माना जाता है; डॉक्टर यह दवा जारी रखें तो नवजात की शुगर गिरने से बचाने के लिए glimepiride प्रसव से काफी पहले बंद की जाती है",
+      "स्तनपान में डॉक्टर की सलाह पर ही लें और बच्चे में शुगर कम होने के लक्षण देखें"
+    ],
+    "faq": [
+      {
+        "q": "कब लें?",
+        "a": "डॉक्टर के अनुसार, अक्सर पहले भोजन के साथ।"
+      },
+      {
+        "q": "कांपना-पसीना आए तो?",
+        "a": "मीठा लें और डॉक्टर को बताएं।"
+      },
+      {
+        "q": "methylcobalamin वाली तिहरी गोली?",
+        "a": "प्रतिबंधित है।"
+      },
+      {
+        "q": "क्या गोली तोड़ें?",
+        "a": "pharmacist से पूछें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Glimepiride tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=26cd0240-245f-554a-e063-6394a90a6919"
+    },
+    {
+      "title": "DailyMed: Metformin extended-release tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=103080cb-6381-44f6-8a31-1fc81e7c890f"
+    },
+    {
+      "title": "CDSCO: Drugs prohibited under Section 26A, status as on 22.11.2021",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/Updated%20Banned%20Drugs%20List.pdf"
+    }
+  ]
+}

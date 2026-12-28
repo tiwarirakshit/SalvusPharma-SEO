@@ -1,0 +1,130 @@
+{
+  "slug": "telmisartan-amlodipine",
+  "name": "Telmisartan + Amlodipine",
+  "therapeuticClass": "ARB + calcium channel blocker",
+  "category": "cardiovascular-hypertension",
+  "aliases": [],
+  "metaTitle": "Telmisartan + Amlodipine: Uses and Safety",
+  "metaDescription": "Telmisartan with amlodipine tablets for high blood pressure: why the two are paired, ankle swelling, pregnancy and potassium cautions.",
+  "components": [
+    "telmisartan",
+    "amlodipine"
+  ],
+  "regulatoryNote": "The DCG(I) approved FDC list includes telmisartan 40 mg or 80 mg with amlodipine 5 mg (2006 and 2009) or 10 mg (2011) for essential hypertension. We did not find this pair in the Section 26A prohibition lists checked in December 2026. Telmisartan with metformin is prohibited, so do not confuse products. Confirm approval of the exact strength.",
+  "description": "Telmisartan with amlodipine is a fixed blood pressure tablet pairing an angiotensin receptor blocker with a calcium channel blocker. It is used when one medicine is not enough, or for people who may need two from the start. It must not be taken in pregnancy.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Telmisartan blocks the angiotensin II receptor, and amlodipine relaxes artery muscle by limiting calcium entry. They lower pressure by separate routes. Telmisartan also tends to offset some of the ankle swelling amlodipine causes, by widening the small veins as well.",
+  "uses": [
+    "High blood pressure not controlled by one of the two",
+    "Initial therapy when large reductions are needed"
+  ],
+  "sideEffects": {
+    "common": [
+      "Ankle swelling",
+      "Dizziness",
+      "Flushing",
+      "Headache",
+      "Back pain"
+    ],
+    "serious": [
+      "Fetal injury",
+      "Severe low blood pressure",
+      "High potassium",
+      "Kidney injury",
+      "Angina worsening or heart attack on starting in severe coronary disease"
+    ]
+  },
+  "precautions": [
+    "Pregnancy: boxed warning; stop as soon as pregnancy is detected and see the doctor",
+    "Do not use with aliskiren in diabetes or with an ACE inhibitor routinely",
+    "Potassium supplements, spironolactone and NSAIDs raise kidney or potassium risk",
+    "Liver disease and biliary obstruction slow telmisartan clearance",
+    "Severe aortic stenosis needs care",
+    "Simvastatin strength is limited with amlodipine",
+    "Do not breastfeed during treatment"
+  ],
+  "forms": "Commonly marketed in India as tablets of telmisartan 40 mg or 80 mg with amlodipine 5 mg or 10 mg.",
+  "storage": "Store as directed on the pack, usually below 30°C, protected from moisture and light, and out of the reach of children.",
+  "tradeNote": "A core chronic cardiology line with high repeat demand, prescribed by physicians, cardiologists and diabetologists. Keep it in blister packs away from humidity, since telmisartan tablets are moisture sensitive.",
+  "faq": [
+    {
+      "q": "Why combine telmisartan and amlodipine?",
+      "a": "They lower pressure by different routes, often controlling it better than a higher dose of one."
+    },
+    {
+      "q": "Why do my ankles swell?",
+      "a": "Amlodipine can cause fluid in the lower legs. Tell your doctor if it is troublesome."
+    },
+    {
+      "q": "Can I take it at night?",
+      "a": "Take it at the time your doctor advised, and keep it consistent."
+    },
+    {
+      "q": "Is it safe in pregnancy?",
+      "a": "No, telmisartan can harm the unborn baby. Your doctor will switch you."
+    },
+    {
+      "q": "Do I need blood tests?",
+      "a": "Usually kidney function and potassium are checked from time to time."
+    }
+  ],
+  "hi": {
+    "name": "टेल्मिसार्टन + एम्लोडिपिन",
+    "title": "टेल्मिसार्टन + एम्लोडिपिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह हाई ब्लड प्रेशर की दो दवाओं की टैबलेट है: ARB टेल्मिसार्टन और calcium channel blocker एम्लोडिपिन। गर्भावस्था में न लें।",
+    "uses": [
+      "एक दवा से काबू न होने वाला BP",
+      "दो दवाओं की शुरुआती ज़रूरत"
+    ],
+    "howItWorks": "दोनों अलग तरीके से रक्त नलियां ढीली करते हैं।",
+    "sideEffects": [
+      "टखनों में सूजन",
+      "चक्कर",
+      "सिरदर्द",
+      "गंभीर: पोटैशियम बढ़ना"
+    ],
+    "precautions": [
+      "गर्भावस्था में न लें; गर्भ पता चलते ही दवा बंद कर डॉक्टर से मिलें",
+      "पोटैशियम supplement पूछकर लें",
+      "लिवर रोग बताएं",
+      "simvastatin लेते हों तो बताएं",
+      "स्तनपान: इलाज के दौरान स्तनपान न कराएं"
+    ],
+    "faq": [
+      {
+        "q": "दो दवाएं क्यों?",
+        "a": "बेहतर नियंत्रण के लिए।"
+      },
+      {
+        "q": "टखने क्यों सूजते हैं?",
+        "a": "एम्लोडिपिन के कारण।"
+      },
+      {
+        "q": "गर्भावस्था में?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "जांच?",
+        "a": "किडनी और पोटैशियम।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Telmisartan and amlodipine tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=15b438b4-4874-43f4-a50a-4e6f3e5530ac"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Amlodipine",
+      "url": "https://medlineplus.gov/druginfo/meds/a692044.html"
+    },
+    {
+      "title": "CDSCO: Fixed dose combination page (approval and prohibition lists)",
+      "url": "https://cdsco.gov.in/opencms/opencms/en/Drugs/FDC/"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to June 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalNewDrugs/dciApprovedfdc.pdf"
+    }
+  ]
+}

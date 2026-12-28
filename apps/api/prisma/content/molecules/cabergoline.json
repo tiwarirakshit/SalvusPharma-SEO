@@ -1,0 +1,117 @@
+{
+  "slug": "cabergoline",
+  "name": "Cabergoline",
+  "therapeuticClass": "Dopamine agonist",
+  "category": "endocrinology-hormones",
+  "aliases": [],
+  "metaTitle": "Cabergoline: Uses, Side Effects, Precautions",
+  "metaDescription": "Cabergoline lowers high prolactin levels. Read about heart valve checks, fibrosis, impulse control warnings and tablet strengths.",
+  "description": "Cabergoline is a long-acting dopamine agonist that lowers prolactin. It is used for high prolactin levels, whether of unknown cause or from a pituitary adenoma. Heart valve and other fibrotic reactions have been reported, so a heart assessment is needed. It should not be used simply to stop normal breast milk.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Cabergoline stimulates dopamine D2 receptors on the pituitary cells that make prolactin, switching off secretion. Its long duration allows dosing only once or twice a week, and it can shrink some prolactin-producing tumours.",
+  "uses": [
+    "Hyperprolactinaemia of unknown cause or due to a pituitary adenoma"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Headache",
+      "Dizziness",
+      "Constipation",
+      "Fatigue"
+    ],
+    "serious": [
+      "Heart valve disease and pericardial fibrosis",
+      "Lung or retroperitoneal fibrosis",
+      "Fainting from low blood pressure",
+      "Impulse control problems such as gambling or hypersexuality"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in uncontrolled hypertension",
+    "Contraindicated with a history of valve disease or fibrotic disorders",
+    "Echocardiogram before treatment and periodic review",
+    "Do not use to stop normal milk production; not recommended while breastfeeding or planning to",
+    "Do not combine with dopamine blockers such as metoclopramide or antipsychotics",
+    "Plan pregnancy with the doctor; if pregnant, contact the doctor, who will stop it unless benefit outweighs risk"
+  ],
+  "forms": "Commonly marketed in India as 0.25 mg and 0.5 mg tablets, often in small packs.",
+  "storage": "Keep in the original bottle or strip with desiccant, away from moisture and children.",
+  "tradeNote": "Cabergoline is an endocrine and gynaecology product with small, high-value packs. Endocrinologists and gynaecologists prescribe it. It is moisture sensitive and in Schedule H, so maintain sale records.",
+  "faq": [
+    {
+      "q": "Why is cabergoline taken only weekly?",
+      "a": "It stays active for a long time, so one or two doses a week usually keep prolactin controlled."
+    },
+    {
+      "q": "Why do I need a heart scan?",
+      "a": "Valve thickening has been linked with cabergoline, especially with larger or long exposure. An echocardiogram checks safety."
+    },
+    {
+      "q": "Can cabergoline be used to dry up breast milk?",
+      "a": "The US label says to avoid it for normal postpartum lactation because of serious risks. A doctor should advise."
+    },
+    {
+      "q": "Can it cause unusual urges?",
+      "a": "Yes. Compulsive gambling, shopping or sexual urges can appear. Tell your doctor or family promptly."
+    },
+    {
+      "q": "What if I become pregnant?",
+      "a": "Contact your doctor at once. Whether to continue depends on the tumour and pregnancy."
+    }
+  ],
+  "hi": {
+    "name": "कैबरगोलिन",
+    "title": "कैबरगोलिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "कैबरगोलिन prolactin घटाने वाली dopamine agonist दवा है, जो हफ्ते में एक-दो बार ली जाती है। इलाज से पहले हृदय जांच जरूरी है।",
+    "uses": [
+      "बढ़ा prolactin, कारण अज्ञात हो या पिट्यूटरी adenoma से"
+    ],
+    "howItWorks": "यह पिट्यूटरी के dopamine रिसेप्टर को सक्रिय कर prolactin का स्राव रोकती है।",
+    "sideEffects": [
+      "मितली",
+      "सिरदर्द",
+      "चक्कर",
+      "गंभीर: हृदय वाल्व पर असर, जुए जैसी तीव्र इच्छा"
+    ],
+    "precautions": [
+      "अनियंत्रित BP में न लें",
+      "हृदय वाल्व रोग या fibrosis में न लें; echocardiogram कराएं",
+      "metoclopramide के साथ न लें",
+      "गर्भावस्था की योजना डॉक्टर को बताएं; गर्भ ठहरे तो तुरंत संपर्क करें, लाभ ज्यादा न हो तो दवा बंद की जाती है",
+      "स्तनपान कराती हों या कराने वाली हों तो न लें; सामान्य दूध सुखाने के लिए नहीं"
+    ],
+    "faq": [
+      {
+        "q": "क्या इसे दूध रोकने के लिए लें?",
+        "a": "बिना जरूरत नहीं, इसमें जोखिम है।"
+      },
+      {
+        "q": "कितनी बार ली जाती है?",
+        "a": "डॉक्टर के बताए अनुसार, आम तौर पर हफ्ते में एक-दो बार।"
+      },
+      {
+        "q": "चक्कर आए तो?",
+        "a": "धीरे उठें और डॉक्टर को बताएं।"
+      },
+      {
+        "q": "क्या बांझपन में काम आती है?",
+        "a": "prolactin से जुड़े मामलों में विशेषज्ञ देते हैं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Cabergoline tablets prescribing information or drug label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=566c9972-90a1-4c9c-95a5-4ec9b5bfcffe"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Cabergoline",
+      "url": "https://medlineplus.gov/druginfo/meds/a612020.html"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules H and H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

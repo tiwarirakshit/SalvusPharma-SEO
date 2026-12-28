@@ -1,0 +1,129 @@
+{
+ "slug": "letrozole",
+ "name": "Letrozole",
+ "therapeuticClass": "Aromatase inhibitor",
+ "category": "oncology",
+ "aliases": [
+  "letrozole tablets"
+ ],
+ "metaTitle": "Letrozole: Uses, Side Effects, India Status",
+ "metaDescription": "Letrozole treats hormone receptor positive breast cancer after menopause. Side effects, cautions and the Indian notification on infertility use.",
+ "regulatoryNote": "India suspended manufacture, sale and distribution of letrozole for induction of ovulation in anovulatory infertility (G.S.R. 752(E), 12 October 2011), and the CDSCO consolidated prohibited list still showed this entry when checked in December 2026. Check for any later notification with CDSCO before acting on it.",
+ "description": "Letrozole is an aromatase inhibitor used to treat hormone receptor positive breast cancer in postmenopausal women. In India, a 2011 notification suspended its manufacture and sale for inducing ovulation. It can harm a pregnancy and weaken bones, so it needs specialist supervision.",
+ "schedule": "Schedule H (prescription only)",
+ "mechanism": "After menopause most oestrogen comes from conversion of androgens by the aromatase enzyme in fat and other tissues. Letrozole blocks this enzyme, sharply lowering oestrogen and depriving oestrogen-dependent cancer cells of a growth signal.",
+ "uses": [
+  "Adjuvant treatment of hormone receptor positive early breast cancer after menopause",
+  "Extended adjuvant therapy after tamoxifen",
+  "First or second line treatment of advanced breast cancer in postmenopausal women"
+ ],
+ "sideEffects": {
+  "common": [
+   "Hot flushes",
+   "Joint and muscle pain",
+   "Fatigue",
+   "Sweating",
+   "Raised cholesterol"
+  ],
+  "serious": [
+   "Osteoporosis and fractures",
+   "Heart disease events",
+   "Severe allergic reaction",
+   "Liver test abnormalities"
+  ]
+ },
+ "precautions": [
+  "Contraindicated in pregnancy, as it can harm the baby, and in hypersensitivity",
+  "Not for premenopausal women in cancer treatment",
+  "Check bone density and cholesterol",
+  "Severe liver impairment needs dose review",
+  "Oestrogen products and tamoxifen counter its effect",
+  "Dizziness and drowsiness can affect driving",
+  "Do not breastfeed while taking it"
+ ],
+ "forms": "Commonly marketed in India as 2.5 mg film-coated tablets.",
+ "storage": "Keep strips at room temperature, dry, and separate from other household medicines.",
+ "tradeNote": "An oncology line with long repeat courses, prescribed by medical and surgical oncologists. Supply only against specialist prescription and never for the suspended infertility use.",
+ "faq": [
+  {
+   "q": "What is letrozole used for?",
+   "a": "For hormone receptor positive breast cancer in women after menopause, both early and advanced."
+  },
+  {
+   "q": "Is letrozole banned in India?",
+   "a": "Not for breast cancer. A 2011 notification suspended it for ovulation induction in infertility. Check current CDSCO notifications for any change."
+  },
+  {
+   "q": "Why does letrozole cause joint pain?",
+   "a": "Low oestrogen is linked with joint stiffness. Tell your oncologist, who can suggest ways to manage it without stopping treatment."
+  },
+  {
+   "q": "How long is it taken?",
+   "a": "Often for several years in early breast cancer. The oncologist sets the duration."
+  },
+  {
+   "q": "Does it affect bones?",
+   "a": "Yes, it can lower bone density. Bone scans, calcium, vitamin D or other treatment may be advised."
+  }
+ ],
+ "hi": {
+  "name": "लेट्रोज़ोल",
+  "title": "लेट्रोज़ोल के उपयोग, साइड इफेक्ट और सावधानियां",
+  "description": "लेट्रोज़ोल menopause के बाद hormone receptor positive स्तन कैंसर की दवा है। भारत में 2011 की अधिसूचना से ovulation (अंडोत्सर्ग) कराने के लिए इसकी बिक्री निलंबित की गई थी। विशेषज्ञ की निगरानी जरूरी है।",
+  "uses": [
+   "शुरुआती स्तन कैंसर में सहायक इलाज",
+   "tamoxifen के बाद विस्तारित इलाज",
+   "बढ़े हुए स्तन कैंसर का इलाज"
+  ],
+  "howItWorks": "यह oestrogen बनाने वाले aromatase enzyme को रोकती है।",
+  "sideEffects": [
+   "गर्मी के झटके",
+   "जोड़ों का दर्द",
+   "थकान",
+   "गंभीर: हड्डी कमजोर होना"
+  ],
+  "precautions": [
+   "गर्भावस्था में न लें",
+   "हड्डी की जांच कराएं",
+   "cholesterol देखें",
+   "oestrogen वाली दवा बताएं",
+   "स्तनपान: यह दवा लेते हुए स्तनपान न कराएं"
+  ],
+  "faq": [
+   {
+    "q": "क्या letrozole भारत में बैन है?",
+    "a": "स्तन कैंसर के लिए नहीं; बांझपन में ovulation के उपयोग पर 2011 में रोक लगी थी।"
+   },
+   {
+    "q": "जोड़ दर्द क्यों?",
+    "a": "oestrogen घटने से।"
+   },
+   {
+    "q": "कितने समय लें?",
+    "a": "अक्सर कई साल, डॉक्टर तय करते हैं।"
+   },
+   {
+    "q": "हड्डियों पर असर?",
+    "a": "घनत्व घट सकता है।"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "title": "DailyMed: Letrozole tablets prescribing information",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=065cc89f-3a3f-4d78-b9f6-1c32a77ceb1c"
+  },
+  {
+   "title": "India Code: Notification suspending letrozole for induction of ovulation",
+   "url": "https://www.indiacode.nic.in/ViewFileUploaded?path=AC_CEN_12_13_00023_194023_1523353460112%2Fnotificationindividualfile%2F&file=58suspension_of_letrozole_for_induction_of_ovulation_sw.pdf"
+  },
+  {
+   "title": "CDSCO: Consolidated list of drugs prohibited under Section 26A",
+   "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/Updated%20Banned%20Drugs%20List.pdf"
+  },
+  {
+   "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+   "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+  }
+ ]
+}

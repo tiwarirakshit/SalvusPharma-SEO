@@ -1,0 +1,127 @@
+{
+  "slug": "carvedilol",
+  "name": "Carvedilol",
+  "therapeuticClass": "Alpha and beta blocker",
+  "category": "cardiovascular-hypertension",
+  "aliases": [],
+  "metaTitle": "Carvedilol: Uses, Side Effects, Forms",
+  "metaDescription": "Carvedilol is used in heart failure, after heart attack and for hypertension. Read contraindications, side effects and strengths.",
+  "description": "Carvedilol is a beta blocker that also blocks alpha-1 receptors. It is used for chronic heart failure, for heart function weakened after a heart attack, and for high blood pressure. It is contraindicated in asthma and some heart blocks, and it should not be stopped suddenly.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Carvedilol blocks beta-1 and beta-2 receptors, slowing the heart and reducing renin, and blocks alpha-1 receptors, widening blood vessels. In heart failure, careful long-term use improves survival and reduces hospital admission.",
+  "uses": [
+    "Mild to severe chronic heart failure, usually with other medicines",
+    "Left ventricular dysfunction after a heart attack in stable patients",
+    "High blood pressure"
+  ],
+  "sideEffects": {
+    "common": [
+      "Dizziness",
+      "Tiredness",
+      "Low blood pressure",
+      "Slow heart rate",
+      "Weight gain",
+      "Diarrhoea and raised sugar"
+    ],
+    "serious": [
+      "Worsening heart failure or fluid retention",
+      "Bronchospasm",
+      "Heart block",
+      "Rebound angina after sudden stopping",
+      "Severe allergic reaction"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in asthma, second or third degree AV block, sick sinus syndrome, marked bradycardia and severe liver impairment",
+    "Contraindicated in cardiogenic shock or decompensated failure needing IV support",
+    "Taper under supervision; do not stop abruptly",
+    "Can mask low blood sugar; take with food as directed to reduce dizziness",
+    "Tell the eye surgeon before cataract surgery (floppy iris)",
+    "Levels change with CYP2D6 inhibitors and rifampicin; digoxin levels may rise",
+    "Pregnancy: only if a doctor advises; beta blockers late in pregnancy can cause low heart rate, low sugar or breathing problems in the newborn",
+    "Breastfeeding: not recommended"
+  ],
+  "forms": "Commonly marketed in India as 3.125 mg, 6.25 mg, 12.5 mg and 25 mg tablets and extended-release capsules.",
+  "storage": "Store dry at room temperature, protected from light.",
+  "tradeNote": "Carvedilol is a chronic cardiac line with several strengths because of slow up-titration. Cardiologists and physicians prescribe it. Keep the full strength ladder in stock and sell on prescription.",
+  "faq": [
+    {
+      "q": "Why is carvedilol started at a low amount?",
+      "a": "Heart failure can briefly worsen if the dose rises too quickly. Doctors increase it in steps while checking weight and pulse."
+    },
+    {
+      "q": "Should carvedilol be taken with food?",
+      "a": "Taking it with food slows absorption and helps reduce dizziness on standing. Follow your prescription."
+    },
+    {
+      "q": "Is carvedilol safe for asthma?",
+      "a": "No. Bronchial asthma is a contraindication."
+    },
+    {
+      "q": "Why should I weigh myself?",
+      "a": "Sudden weight gain or swelling can mean fluid is building up. Tell your doctor quickly."
+    },
+    {
+      "q": "Does it affect sugar control?",
+      "a": "It can raise sugar in some and hide warning signs of low sugar, so diabetics should monitor closely."
+    }
+  ],
+  "hi": {
+    "name": "कार्वेडिलोल",
+    "title": "कार्वेडिलोल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "कार्वेडिलोल alpha और beta ब्लॉकर है, जो हार्ट फेल्योर, हार्ट अटैक के बाद कमजोर दिल और हाई BP में दी जाती है। अस्थमा में वर्जित है।",
+    "uses": [
+      "हार्ट फेल्योर",
+      "हार्ट अटैक के बाद कमजोर दिल",
+      "हाई ब्लड प्रेशर"
+    ],
+    "howItWorks": "यह धड़कन धीमी करती और नलियां फैलाती है।",
+    "sideEffects": [
+      "चक्कर",
+      "थकान",
+      "कम BP",
+      "धीमी धड़कन",
+      "गंभीर: सांस फूलना, सूजन"
+    ],
+    "precautions": [
+      "अस्थमा, heart block या गंभीर लिवर रोग में न लें",
+      "अचानक बंद न करें",
+      "शुगर पर नजर रखें",
+      "मोतियाबिंद ऑपरेशन से पहले बताएं",
+      "गर्भावस्था: केवल डॉक्टर की सलाह पर; आखिरी महीनों में beta blocker से नवजात में धीमी धड़कन, कम शुगर या सांस की दिक्कत हो सकती है",
+      "स्तनपान: सलाह नहीं दी जाती"
+    ],
+    "faq": [
+      {
+        "q": "खाने के साथ क्यों?",
+        "a": "चक्कर कम करने के लिए।"
+      },
+      {
+        "q": "वजन अचानक बढ़े तो?",
+        "a": "तुरंत डॉक्टर को बताएं।"
+      },
+      {
+        "q": "क्या अस्थमा में लें?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "क्या बीच में रोक सकते हैं?",
+        "a": "डॉक्टर की योजना के बिना नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Carvedilol tablets prescribing information or drug label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8d3937b4-e0dd-4165-9825-bbf5020d79f9"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Carvedilol",
+      "url": "https://medlineplus.gov/druginfo/meds/a697042.html"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules H and H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

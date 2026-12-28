@@ -1,0 +1,124 @@
+{
+  "slug": "zinc-gluconate",
+  "name": "Zinc Gluconate",
+  "therapeuticClass": "Mineral supplement",
+  "category": "vitamins-minerals-nutraceuticals",
+  "aliases": [
+    "Zinc (as gluconate)"
+  ],
+  "metaTitle": "Zinc Gluconate: Uses, Side Effects, Forms",
+  "metaDescription": "Zinc gluconate supplies elemental zinc for deficiency and low intake. Cold evidence, interactions, copper risk, forms and banned mixtures to check.",
+  "regulatoryNote": "Single-ingredient zinc gluconate is not the issue, but several cold, cough and skin combinations containing it are prohibited (for example paracetamol + phenylephrine + desloratadine + zinc mixtures on the Section 26A list). Check the current CDSCO list for any combination.",
+  "description": "Zinc gluconate is a zinc salt used in tablets, syrups and lozenges to make up low zinc intake or treat deficiency. Some people use lozenges early in a cold, but results from studies are mixed. Too much zinc over time can cause copper deficiency.",
+  "schedule": "",
+  "mechanism": "Gluconate is a carrier that releases zinc ions in the gut. The body uses zinc in enzymes for protein and DNA synthesis, wound repair, immune cell activity, taste and smell. Only part of the salt's weight is zinc, so labels state elemental zinc.",
+  "uses": [
+    "Prevention or correction of zinc deficiency, including low dietary intake",
+    "Zinc supplement with ORS in childhood diarrhoea, where a suitable product is prescribed"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Stomach cramps",
+      "Diarrhoea",
+      "Metallic taste",
+      "Mouth irritation with lozenges"
+    ],
+    "serious": [
+      "Copper deficiency with long high intake",
+      "Low immunity markers and low HDL cholesterol with excess",
+      "Vomiting from large amounts"
+    ]
+  },
+  "precautions": [
+    "Count zinc from all products",
+    "Separate from quinolones, tetracyclines and penicillamine",
+    "Iron taken at the same time can reduce zinc uptake",
+    "Never put zinc preparations in the nose, which has been linked to loss of smell",
+    "Kidney disease needs advice first",
+    "Long-term use should be checked by a doctor",
+    "Pregnancy: take only on a doctor's advice and count zinc from prenatal supplements",
+    "Breastfeeding: take only on a doctor's advice"
+  ],
+  "forms": "Commonly marketed in India as tablets, dispersible tablets, syrup, drops and lozenges, often mixed with vitamins.",
+  "storage": "Store dry at room temperature and keep sweet-tasting forms away from children.",
+  "tradeNote": "Sits between pharmacy and wellness shelves. Confirm whether the pack is a licensed drug or an FSSAI food supplement, and screen multi-ingredient cold mixtures against the prohibited list.",
+  "faq": [
+    {
+      "q": "What is zinc gluconate used for?",
+      "a": "Mainly to provide zinc when intake or levels are low."
+    },
+    {
+      "q": "Does zinc shorten a cold?",
+      "a": "Lozenges started early may help some people, but studies disagree and it does not prevent every cold."
+    },
+    {
+      "q": "What is elemental zinc?",
+      "a": "It is the actual amount of zinc in the salt. Compare products using this figure."
+    },
+    {
+      "q": "Should I take it on an empty stomach?",
+      "a": "It absorbs well that way, but food can reduce nausea. Follow the advice on your pack or from your doctor."
+    },
+    {
+      "q": "Can it be taken with antibiotics?",
+      "a": "Some antibiotics bind zinc. Keep a gap as your pharmacist advises."
+    }
+  ],
+  "hi": {
+    "name": "ज़िंक ग्लूकोनेट",
+    "title": "ज़िंक ग्लूकोनेट के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "ज़िंक ग्लूकोनेट ज़िंक की गोली, syrup या lozenge के रूप में कमी पूरी करने के लिए दिया जाता है। सर्दी में इसके फायदे पर अध्ययन एकमत नहीं हैं। लंबे समय तक ज्यादा लेने से तांबे की कमी हो सकती है।",
+    "uses": [
+      "ज़िंक की कमी या आहार में कम ज़िंक",
+      "बच्चों के दस्त में ORS के साथ, जब डॉक्टर उपयुक्त दवा लिखें"
+    ],
+    "howItWorks": "शरीर के कई enzyme, घाव भरने और immunity में ज़िंक जरूरी है।",
+    "sideEffects": [
+      "मितली",
+      "पेट में मरोड़",
+      "धातु जैसा स्वाद",
+      "गंभीर: तांबे की कमी"
+    ],
+    "precautions": [
+      "लेबल से ज्यादा न लें",
+      "antibiotic से अंतर रखें",
+      "नाक में ज़िंक न डालें",
+      "किडनी रोग में पूछें",
+      "गर्भावस्था: डॉक्टर की सलाह पर ही लें; prenatal supplements का ज़िंक भी गिनें",
+      "स्तनपान: डॉक्टर की सलाह पर ही लें"
+    ],
+    "faq": [
+      {
+        "q": "रोज़ ले सकते हैं?",
+        "a": "थोड़े समय या डॉक्टर की सलाह पर।"
+      },
+      {
+        "q": "क्या इससे बाल उगते हैं?",
+        "a": "कमी न हो तो फायदा साबित नहीं।"
+      },
+      {
+        "q": "भोजन के साथ लें?",
+        "a": "मितली हो तो भोजन के साथ।"
+      },
+      {
+        "q": "बच्चों के लिए?",
+        "a": "मात्रा डॉक्टर तय करें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "NIH ODS: Zinc fact sheet for health professionals",
+      "url": "https://ods.od.nih.gov/factsheets/Zinc-HealthProfessional/"
+    },
+    {
+      "title": "NIH ODS: Zinc fact sheet for consumers",
+      "url": "https://ods.od.nih.gov/factsheets/Zinc-Consumer/"
+    },
+    {
+      "title": "CDSCO: Drugs prohibited under Section 26A (status as on 22 November 2021)",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/Updated%20Banned%20Drugs%20List.pdf"
+    }
+  ]
+}

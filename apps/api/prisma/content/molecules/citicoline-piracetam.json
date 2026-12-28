@@ -1,0 +1,133 @@
+{
+  "slug": "citicoline-piracetam",
+  "name": "Citicoline + Piracetam",
+  "therapeuticClass": "Nootropic and neuroprotective combination",
+  "category": "neurology-neuropathic-pain",
+  "aliases": [],
+  "metaTitle": "Citicoline + Piracetam: Uses and Cautions",
+  "metaDescription": "What piracetam adds to citicoline, its approved stroke use, bleeding and kidney cautions, limited evidence and Indian status notes.",
+  "components": [
+    "citicoline",
+    "piracetam"
+  ],
+  "regulatoryNote": "CDSCO's list of approved fixed dose combinations records citicoline 500 mg with piracetam 400 mg tablets, and 500 mg with 400 mg per 5 ml syrup, for acute stroke (2010). Confirm any other strength. Not approved by FDA or EMA. Piracetam + ginkgo biloba + vinpocetine was prohibited in August 2024.",
+  "description": "Citicoline + Piracetam is a fixed combination approved in India as supportive treatment in acute stroke. Citicoline supplies material for nerve membranes, while piracetam is thought to improve membrane function and blood cell flow. It is not FDA or EMA approved as a combination, and evidence for added benefit is limited.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Piracetam, a cyclic GABA derivative without sedative action, alters membrane fluidity and reduces platelet stickiness. Citicoline feeds phospholipid and acetylcholine synthesis. The pairing is based on complementary actions rather than strong trial proof.",
+  "uses": [
+    "Acute stroke, as an add-on to standard care (the indication in the CDSCO approval record)"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nervousness",
+      "Sleep disturbance",
+      "Headache",
+      "Weight gain",
+      "Stomach upset"
+    ],
+    "serious": [
+      "Bleeding tendency",
+      "Agitation or depression",
+      "Seizure worsening on sudden withdrawal in myoclonus",
+      "Allergic reaction"
+    ]
+  },
+  "precautions": [
+    "Piracetam is contraindicated in brain haemorrhage, end-stage kidney disease and Huntington chorea",
+    "Reduce dose in kidney impairment under medical advice",
+    "Care with anticoagulants and antiplatelet drugs and before surgery",
+    "Do not stop abruptly without advice",
+    "Not advised in pregnancy or breastfeeding"
+  ],
+  "forms": "Tablets of citicoline 500 mg with piracetam 400 mg or 800 mg, and syrup. The CDSCO record we found covers 400 mg of piracetam, so check the approval of other strengths.",
+  "storage": "Keep at room temperature, tightly closed and away from moisture.",
+  "tradeNote": "A neurology line prescribed by neurologists, neurosurgeons and psychiatrists. Ask for the product approval, watch for syrup expiry after opening and avoid memory-booster marketing.",
+  "faq": [
+    {
+      "q": "Why are citicoline and piracetam given together?",
+      "a": "The idea is that two different actions may support recovery. Proof that the pair works better than either alone is limited."
+    },
+    {
+      "q": "Who should avoid piracetam?",
+      "a": "People with brain bleeding, severe kidney failure or Huntington disease."
+    },
+    {
+      "q": "Is it a brain tonic for students?",
+      "a": "No. It is a prescription medicine for neurological conditions, not an exam aid."
+    },
+    {
+      "q": "Does it affect bleeding?",
+      "a": "Piracetam reduces platelet clumping, so tell the doctor about blood thinners or planned surgery."
+    },
+    {
+      "q": "Is any piracetam combination banned?",
+      "a": "Piracetam with ginkgo biloba and vinpocetine was prohibited in India in 2024. Citicoline with piracetam was not on that list."
+    }
+  ],
+  "hi": {
+    "name": "सिटीकोलीन + पिरासिटाम",
+    "title": "सिटीकोलीन + पिरासिटाम के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह stroke में सहायक इलाज का combination है, जो भारत में स्वीकृत है पर FDA या EMA से नहीं। अतिरिक्त फ़ायदे के प्रमाण सीमित हैं।",
+    "uses": [
+      "acute stroke में मानक इलाज के साथ सहायक दवा (CDSCO मंज़ूरी में दर्ज उपयोग)"
+    ],
+    "howItWorks": "एक तत्व झिल्ली बनाने में मदद करता है, दूसरा झिल्ली के काम पर असर डालता है।",
+    "sideEffects": [
+      "घबराहट",
+      "नींद में बाधा",
+      "वज़न बढ़ना",
+      "गंभीर: खून बहने का खतरा"
+    ],
+    "precautions": [
+      "brain haemorrhage, Huntington रोग और गंभीर kidney रोग में न लें",
+      "blood thinner बताएं",
+      "अचानक बंद न करें",
+      "गर्भावस्था में न लें",
+      "स्तनपान में न लें"
+    ],
+    "faq": [
+      {
+        "q": "साथ में क्यों दी जाती हैं?",
+        "a": "दो अलग असर के विचार से।"
+      },
+      {
+        "q": "क्या छात्रों के लिए है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "kidney रोग में?",
+        "a": "डॉक्टर को पहले बताएं।"
+      },
+      {
+        "q": "क्या यह banned है?",
+        "a": "प्रतिबंधित सूचियों में नहीं मिली। 500 + 400 mg CDSCO की स्वीकृत सूची में दर्ज है, दूसरी strength जांचें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "AEMPS CIMA: Somazina (citicoline) oral solution ficha tecnica (ingredient)",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/69416/FichaTecnica_69416.html"
+    },
+    {
+      "title": "CDSCO: fixed dose combination page",
+      "url": "https://cdsco.gov.in/opencms/opencms/en/Drugs/FDC/"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to December 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/01.07.2021%20Approved%20FDC%20list%20till%2031st%20Dec%202019.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs Rules, 1945, compiled up to July 2024 (Schedules G and H)",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/drug_rules/Drugs%20Rules%201945_2024%2009.pdf"
+    },
+    {
+      "title": "CDSCO: List of 156 prohibited fixed dose combinations, 2 August 2024",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/List%20of%20Prohibited%20FDC%20drugs_%20156%20FDCs_%20dated%2002.08.2024.pdf"
+    },
+    {
+      "title": "emc: Nootropil (piracetam) SmPC",
+      "url": "https://www.medicines.org.uk/emc/product/101129/smpc"
+    }
+  ]
+}

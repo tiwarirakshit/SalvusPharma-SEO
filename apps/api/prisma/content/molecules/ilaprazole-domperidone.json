@@ -1,0 +1,128 @@
+{
+  "slug": "ilaprazole-domperidone",
+  "name": "Ilaprazole + Domperidone",
+  "therapeuticClass": "Proton pump inhibitor and prokinetic combination",
+  "category": "gastroenterology-antacids",
+  "aliases": [
+    "ilaprazole with domperidone",
+    "ilaprazole DSR"
+  ],
+  "metaTitle": "Ilaprazole + Domperidone: Uses and Cautions",
+  "metaDescription": "Ilaprazole with domperidone is an acid reducer plus anti-nausea prokinetic. When it is prescribed, heart rhythm cautions and approval status.",
+  "regulatoryNote": "Ilaprazole is not approved by the US FDA or EMA. This combination was not found on the CDSCO prohibited lists checked in December 2026, but we could not confirm its CDSCO fixed dose combination approval. Ask for the product's marketing permission and check current CDSCO records.",
+  "description": "This capsule pairs ilaprazole, a proton pump inhibitor that lowers stomach acid, with domperidone, which helps stomach emptying and reduces nausea. Doctors may use it when reflux or acid symptoms come with nausea or fullness. Domperidone has heart rhythm restrictions, so it is not a routine add-on. We could not confirm CDSCO approval of this combination.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Ilaprazole irreversibly blocks the acid-secreting proton pump in stomach cells and has a longer half-life than several older drugs of its class. Domperidone blocks dopamine D2 receptors in the gut and vomiting trigger zone, improving emptying and reducing nausea.",
+  "uses": [
+    "Short-term treatment of acid reflux disease not controlled by an acid-reducing medicine alone, when a doctor judges a prokinetic necessary"
+  ],
+  "sideEffects": {
+    "common": [
+      "Headache",
+      "Diarrhoea or constipation",
+      "Dry mouth",
+      "Abdominal pain",
+      "Dizziness"
+    ],
+    "serious": [
+      "Dangerous heart rhythm changes from domperidone",
+      "C. difficile diarrhoea",
+      "Low magnesium",
+      "Fracture risk with long acid suppression",
+      "Severe allergic reaction"
+    ]
+  },
+  "precautions": [
+    "Domperidone is contraindicated with heart conduction problems, heart failure, significant electrolyte disturbance and moderate or severe liver disease",
+    "Avoid with QT-prolonging medicines and strong CYP3A4 inhibitors such as some antifungals and macrolides",
+    "European limits restrict domperidone to short-term use for nausea and vomiting",
+    "Alarm signs such as weight loss or black stools need investigation",
+    "Acid suppression can affect rilpivirine and some antifungals",
+    "Take in pregnancy only if the doctor decides the benefit justifies it",
+    "Domperidone passes into breast milk and heart effects in the baby cannot be ruled out, so breastfeed on it only if a doctor advises"
+  ],
+  "forms": "Commonly marketed in India as capsules with ilaprazole 10 mg and domperidone 30 mg in sustained release form.",
+  "storage": "Keep capsules sealed in the strip, cool and dry, until the time of use.",
+  "tradeNote": "Part of the crowded acid-control segment, prescribed mainly by gastroenterologists and physicians. Before stocking a brand, verify its licence and approval papers, and supply only on prescription with proper purchase and sale records.",
+  "faq": [
+    {
+      "q": "What is ilaprazole with domperidone used for?",
+      "a": "It is used for acidity or reflux accompanied by nausea or fullness, when a doctor thinks both actions are needed."
+    },
+    {
+      "q": "Is ilaprazole approved everywhere?",
+      "a": "No. It is marketed in a few Asian countries. It does not have US FDA or EU approval."
+    },
+    {
+      "q": "Who should not take domperidone?",
+      "a": "People with heart rhythm or conduction problems, heart failure, significant liver disease or on certain interacting medicines should not take it."
+    },
+    {
+      "q": "Can this capsule be taken for months?",
+      "a": "Not without review. Domperidone is meant for short periods, and long acid suppression also has risks."
+    },
+    {
+      "q": "Is plain ilaprazole or another PPI enough?",
+      "a": "Often acid suppression alone is sufficient. The prescriber decides whether a prokinetic adds value for your symptoms."
+    }
+  ],
+  "hi": {
+    "name": "इलाप्राज़ोल + डोमपेरिडोन",
+    "title": "इलाप्राज़ोल + डोमपेरिडोन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "इस capsule में acid घटाने वाली इलाप्राज़ोल और मतली कम करने वाली domperidone होती है। एसिडिटी के साथ उल्टी या भारीपन में डॉक्टर इसे लिख सकते हैं। दिल की धड़कन की समस्या या heart failure में इसे न लें। इस मिश्रण की CDSCO मंजूरी की पुष्टि हम नहीं कर सके।",
+    "uses": [
+      "acid reflux का कम समय का इलाज, जब अकेली एसिड घटाने वाली दवा काफी न हो और डॉक्टर prokinetic जरूरी समझें"
+    ],
+    "howItWorks": "एक दवा acid बनना रोकती है, दूसरी पेट खाली होने में मदद करती है।",
+    "sideEffects": [
+      "सिरदर्द",
+      "दस्त या कब्ज",
+      "मुंह सूखना",
+      "गंभीर: धड़कन की गड़बड़ी"
+    ],
+    "precautions": [
+      "धड़कन की समस्या, heart failure या मध्यम-गंभीर liver रोग में न लें",
+      "कुछ antifungal और antibiotic के साथ न लें",
+      "लंबे समय तक खुद न लें",
+      "वजन घटे या काला मल हो तो जांच कराएं",
+      "गर्भावस्था में तभी लें जब डॉक्टर फायदा जरूरी माने",
+      "Domperidone मां के दूध में जाती है और बच्चे के दिल पर असर से इनकार नहीं किया जा सकता; डॉक्टर की सलाह पर ही स्तनपान कराते हुए लें"
+    ],
+    "faq": [
+      {
+        "q": "यह capsule किसलिए है?",
+        "a": "एसिडिटी के साथ मतली या भारीपन में।"
+      },
+      {
+        "q": "किसे नहीं लेनी चाहिए?",
+        "a": "दिल की धड़कन की समस्या, heart failure या liver रोग वाले।"
+      },
+      {
+        "q": "क्या लंबे समय तक ले सकते हैं?",
+        "a": "डॉक्टर की समीक्षा के बिना नहीं।"
+      },
+      {
+        "q": "क्या इलाप्राज़ोल अमेरिका में मंजूर है?",
+        "a": "नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "PMC: Pharmacology of ilaprazole compared with esomeprazole",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6848954"
+    },
+    {
+      "title": "EMA: Restrictions on the use of domperidone-containing medicines",
+      "url": "https://www.ema.europa.eu/en/documents/referral/domperidone-article-31-referral-restrictions-use-domperidone-containing-medicines_en.pdf"
+    },
+    {
+      "title": "CDSCO: Consolidated list of drugs prohibited under Section 26A",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/Updated%20Banned%20Drugs%20List.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

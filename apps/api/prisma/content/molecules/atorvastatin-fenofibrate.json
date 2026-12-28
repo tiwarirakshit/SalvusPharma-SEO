@@ -1,0 +1,133 @@
+{
+  "slug": "atorvastatin-fenofibrate",
+  "name": "Atorvastatin + Fenofibrate",
+  "therapeuticClass": "Statin + fibrate",
+  "category": "cardiovascular-hypertension",
+  "aliases": [
+    "Fenofibrate and atorvastatin"
+  ],
+  "metaTitle": "Atorvastatin + Fenofibrate: Uses and Safety",
+  "metaDescription": "Atorvastatin with fenofibrate targets LDL and triglycerides in mixed dyslipidaemia. Read the muscle, liver and kidney cautions and forms.",
+  "components": [
+    "atorvastatin",
+    "fenofibrate"
+  ],
+  "regulatoryNote": "CDSCO's approved fixed dose combination list records atorvastatin 10 mg + fenofibrate 160 mg film coated tablets (December 2004) and other strengths for combined hyperlipidaemia. We did not find the two-drug pair in the Section 26A prohibition lists checked in December 2026.",
+  "description": "Atorvastatin + fenofibrate is used in adults with combined, or mixed, hyperlipidaemia, where both LDL cholesterol and triglycerides are abnormal. The statin mainly lowers LDL and the fibrate mainly lowers triglycerides and raises HDL. Using both raises the chance of muscle injury, so it needs monitoring and a prescription.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Atorvastatin blocks HMG-CoA reductase and increases removal of LDL by the liver. Fenofibrate activates a nuclear receptor called PPAR-alpha, which increases the breakdown of triglyceride-rich particles and the production of HDL proteins. The two work on different parts of the lipid profile.",
+  "uses": [
+    "Combined (mixed) hyperlipidaemia in adults with normal liver and kidney function"
+  ],
+  "sideEffects": {
+    "common": [
+      "Indigestion",
+      "Nausea",
+      "Muscle aches",
+      "Raised liver enzymes",
+      "Headache",
+      "Rise in serum creatinine"
+    ],
+    "serious": [
+      "Rhabdomyolysis, a severe muscle breakdown",
+      "Liver injury",
+      "Kidney impairment",
+      "Gallstones",
+      "Pancreatitis",
+      "Blood clots in veins, reported with fibrates"
+    ]
+  },
+  "precautions": [
+    "Not in severe kidney impairment or active liver disease",
+    "Not with existing gallbladder disease",
+    "Report muscle pain, weakness or dark urine at once",
+    "Fibrates increase the effect of warfarin type blood thinners",
+    "Avoid strong interacting drugs without review",
+    "Liver, kidney, lipid and CK tests may be needed",
+    "Pregnancy: not used; stop and tell the doctor if you become pregnant",
+    "Breastfeeding: do not breastfeed while taking this combination"
+  ],
+  "forms": "Commonly marketed in India as tablets or capsules with atorvastatin 10 mg and fenofibrate 145 mg or 160 mg.",
+  "storage": "Store as directed on the pack, usually at room temperature, away from moisture, heat and direct light, and out of the reach of children.",
+  "tradeNote": "A lipid segment combination prescribed by physicians, cardiologists and diabetologists, often for patients with diabetes. Because of the safety monitoring needed, supply only against a prescription.",
+  "faq": [
+    {
+      "q": "When is fenofibrate added to atorvastatin?",
+      "a": "When triglycerides stay high along with LDL, a doctor may combine them after checking liver and kidney function."
+    },
+    {
+      "q": "Is the combination riskier than a statin alone?",
+      "a": "Yes, muscle injury is more likely. Report unusual pain or weakness promptly."
+    },
+    {
+      "q": "Should it be taken with food?",
+      "a": "Some fenofibrate forms are absorbed better with food. Follow the pack and your prescription."
+    },
+    {
+      "q": "Who should not take it?",
+      "a": "People with severe kidney disease, active liver disease or gallbladder disease, and usually pregnant or breastfeeding women."
+    },
+    {
+      "q": "Is it approved in India?",
+      "a": "CDSCO's approved list records atorvastatin 10 mg with fenofibrate 160 mg tablets from December 2004 for combined hyperlipidaemia."
+    }
+  ],
+  "hi": {
+    "name": "एटोरवास्टेटिन + फेनोफाइब्रेट",
+    "title": "एटोरवास्टेटिन + फेनोफाइब्रेट के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह mixed dyslipidaemia की दवा है, जब LDL और triglyceride दोनों बढ़े हों। मांसपेशी पर असर का खतरा रहता है, इसलिए निगरानी जरूरी है।",
+    "uses": [
+      "सामान्य लिवर और किडनी वाले वयस्कों में मिश्रित बढ़े lipids"
+    ],
+    "howItWorks": "एटोरवास्टेटिन LDL घटाती है, फेनोफाइब्रेट triglyceride का टूटना बढ़ाती है।",
+    "sideEffects": [
+      "अपच",
+      "जी मिचलाना",
+      "मांसपेशी दर्द",
+      "गंभीर: मांसपेशी टूटना, लिवर या किडनी पर असर"
+    ],
+    "precautions": [
+      "किडनी की गंभीर बीमारी, सक्रिय लिवर रोग या पित्त थैली रोग में न लें",
+      "खून पतला करने की दवा बताएं",
+      "गहरे रंग का पेशाब हो तो तुरंत बताएं",
+      "गर्भावस्था: न लें; गर्भ ठहरे तो दवा रोककर डॉक्टर को बताएं",
+      "स्तनपान: यह दवा लेते समय स्तनपान न कराएं"
+    ],
+    "faq": [
+      {
+        "q": "दोनों क्यों?",
+        "a": "LDL और triglyceride दोनों पर असर के लिए।"
+      },
+      {
+        "q": "खतरा ज़्यादा है?",
+        "a": "मांसपेशी पर असर का खतरा बढ़ता है।"
+      },
+      {
+        "q": "कौन न ले?",
+        "a": "गंभीर किडनी या लिवर रोग वाले।"
+      },
+      {
+        "q": "जांच जरूरी?",
+        "a": "हां, लिवर, किडनी और lipid जांच।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: List of approved fixed dose combinations up to December 2019",
+      "url": "https://www.cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/lApproved%20FD%20list%20till%2031st%20Dec2019.pdf"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Fenofibrate",
+      "url": "https://medlineplus.gov/druginfo/meds/a601052.html"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Atorvastatin",
+      "url": "https://medlineplus.gov/druginfo/meds/a600045.html"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "slug": "cefuroxime-clavulanic-acid",
+  "name": "Cefuroxime + Clavulanic Acid",
+  "therapeuticClass": "Cephalosporin with beta-lactamase inhibitor",
+  "category": "antibacterials-antibiotics",
+  "aliases": [],
+  "metaTitle": "Cefuroxime + Clavulanic Acid: Uses and Status",
+  "metaDescription": "Why clavulanic acid is added to cefuroxime, where the combination is used, side effects, liver cautions and Indian regulatory points to verify.",
+  "components": [
+    "cefuroxime"
+  ],
+  "regulatoryNote": "Not approved by FDA or EMA. CDSCO's list of approved fixed dose combinations records cefuroxime with clavulanic acid from 2007 for adults, in tablets of 125 mg, 250 mg and 500 mg cefuroxime. Cefuroxime combined with linezolid, ornidazole or serratiopeptidase is prohibited, so do not confuse products. Confirm the exact strength with CDSCO.",
+  "description": "Cefuroxime + Clavulanic Acid is an oral antibiotic combination marketed in India, not an FDA or EMA approved pairing. Clavulanic acid is added to protect cefuroxime from some bacterial beta-lactamase enzymes. Doctors may consider it for respiratory and urinary infections when such resistance is suspected.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Cefuroxime stops cell wall formation. Clavulanic acid has little antibacterial effect of its own but binds many beta-lactamases, including some extended-spectrum types. It does not inhibit AmpC or carbapenemase enzymes well.",
+  "uses": [
+    "Upper and lower respiratory tract infections due to susceptible bacteria",
+    "Urinary tract infections",
+    "Gonococcal urethritis"
+  ],
+  "sideEffects": {
+    "common": [
+      "Diarrhoea, often more than with cefuroxime alone",
+      "Nausea",
+      "Abdominal pain",
+      "Vomiting",
+      "Rash"
+    ],
+    "serious": [
+      "Anaphylaxis",
+      "C. difficile colitis",
+      "Liver injury or cholestatic jaundice linked to clavulanate",
+      "Severe skin reactions"
+    ]
+  },
+  "precautions": [
+    "Avoid in serious beta-lactam allergy",
+    "Do not use after past clavulanate-associated jaundice or liver injury",
+    "Tell the doctor about antacids or acid blockers",
+    "Kidney impairment needs dose review",
+    "Pregnancy and breastfeeding need a doctor to decide"
+  ],
+  "forms": "Sold in India mainly as tablets of cefuroxime 250 mg or 500 mg with clavulanic acid 125 mg, and as dry syrups.",
+  "storage": "Clavulanate is moisture sensitive, so keep tablets sealed in the blister until use and follow the label temperature.",
+  "tradeNote": "Prescribed by physicians, ENT specialists and pulmonologists as a step-up oral antibiotic. Moisture damage is the main handling risk, so avoid humid storage, rotate stock by expiry and dispense only against prescription.",
+  "faq": [
+    {
+      "q": "Why is clavulanic acid added to cefuroxime?",
+      "a": "To protect cefuroxime from some enzymes bacteria use to destroy it. Benefit depends on the organism, so sensitivity testing helps."
+    },
+    {
+      "q": "Is this combination the same as amoxicillin-clavulanate?",
+      "a": "No. The main antibiotic differs, and so do approved uses and evidence. Amoxicillin-clavulanate has far wider international approval."
+    },
+    {
+      "q": "Is cefuroxime-clavulanate approved everywhere?",
+      "a": "No. It is not an FDA or EMA approved combination. CDSCO's approved list records it from 2007, but confirm the strength you handle."
+    },
+    {
+      "q": "Which side effect is more common than with plain cefuroxime?",
+      "a": "Loose stools and stomach upset tend to be more frequent because clavulanate irritates the gut."
+    }
+  ],
+  "hi": {
+    "name": "सेफ्यूरोक्सिम + क्लैवुलैनिक एसिड",
+    "title": "सेफ्यूरोक्सिम + क्लैवुलैनिक एसिड के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह भारत में बिकने वाला antibiotic combination है। क्लैवुलैनिक एसिड cefuroxime को कुछ bacterial enzymes से बचाता है।",
+    "uses": [
+      "सांस की नली के ऊपरी और निचले हिस्से के संक्रमण",
+      "पेशाब का संक्रमण",
+      "gonococcal urethritis"
+    ],
+    "howItWorks": "cefuroxime bacteria की दीवार रोकता है और clavulanate enzymes को निष्क्रिय करता है।",
+    "sideEffects": [
+      "दस्त",
+      "मतली",
+      "पेट दर्द",
+      "गंभीर: पीलिया, तेज allergy"
+    ],
+    "precautions": [
+      "पहले clavulanate से पीलिया हुआ हो तो न लें",
+      "beta-lactam allergy बताएं",
+      "नमी से बचाकर रखें",
+      "डॉक्टर की पर्ची पर ही लें",
+      "गर्भावस्था और स्तनपान में लेना है या नहीं, डॉक्टर तय करें"
+    ],
+    "faq": [
+      {
+        "q": "क्लैवुलैनिक एसिड का क्या काम है?",
+        "a": "antibiotic को टूटने से बचाना।"
+      },
+      {
+        "q": "क्या यह amoxiclav जैसा है?",
+        "a": "नहीं, मुख्य antibiotic अलग है।"
+      },
+      {
+        "q": "पेट खराब क्यों होता है?",
+        "a": "clavulanate आंतों को परेशान कर सकता है।"
+      },
+      {
+        "q": "क्या यह FDA से मंज़ूर है?",
+        "a": "नहीं। भारत में CDSCO की स्वीकृत सूची में 2007 से दर्ज है, strength जांचें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Cefuroxime axetil tablets (ingredient labelling)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=85cdd8d9-557e-4d15-855a-027e7809cf64"
+    },
+    {
+      "title": "CDSCO: fixed dose combination page",
+      "url": "https://cdsco.gov.in/opencms/opencms/en/Drugs/FDC/"
+    },
+    {
+      "title": "CDSCO: updated list of banned drugs",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadConsumer/Updated%20Banned%20Drugs%20List%20(1).pdf"
+    },
+    {
+      "title": "Goa FDA: 16 FDCs prohibited by gazette notifications of 11 June 2026",
+      "url": "https://dfda.goa.gov.in/wp-content/uploads/2026/06/16_FDC_banned_11.06.2026.pdf"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to December 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/01.07.2021%20Approved%20FDC%20list%20till%2031st%20Dec%202019.pdf"
+    }
+  ]
+}

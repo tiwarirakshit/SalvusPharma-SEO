@@ -1,0 +1,113 @@
+{
+  "slug": "bilastine",
+  "name": "Bilastine",
+  "therapeuticClass": "Antihistamine (second generation)",
+  "category": "antihistamines-anti-allergics",
+  "aliases": [],
+  "metaTitle": "Bilastine: Uses, Side Effects, Forms",
+  "metaDescription": "Bilastine is a low-sedation antihistamine for allergic rhinitis and hives. Read food timing, interactions, side effects and common forms.",
+  "description": "Bilastine is a non-sedating second-generation antihistamine used to relieve allergic rhinitis, allergic conjunctivitis and urticaria in adults and adolescents. It is approved in Europe and India but not by the US FDA. Food and fruit juices reduce its absorption, so it is taken on an empty stomach.",
+  "schedule": "",
+  "mechanism": "Bilastine selectively blocks peripheral histamine H1 receptors, so sneezing, itching, runny nose and weals are reduced. It enters the brain very little at the labelled amount, and it is not significantly metabolised by the liver.",
+  "uses": [
+    "Seasonal and perennial allergic rhino-conjunctivitis",
+    "Urticaria (hives)"
+  ],
+  "sideEffects": {
+    "common": [
+      "Headache",
+      "Sleepiness",
+      "Dizziness",
+      "Tiredness"
+    ],
+    "serious": [
+      "ECG QT prolongation has been reported",
+      "Allergic reaction with swelling"
+    ]
+  },
+  "precautions": [
+    "Take apart from food and fruit juice, as directed",
+    "Avoid with P-glycoprotein inhibitors such as ketoconazole, erythromycin or ciclosporin in moderate or severe kidney impairment",
+    "Care in people with known QT problems",
+    "Children below 6 years should not use the adult tablet; paediatric products have their own limits",
+    "Preferably avoid in pregnancy, as there is very little data",
+    "It is not known whether it passes into breast milk; the doctor should decide between breastfeeding and the medicine"
+  ],
+  "forms": "Commonly marketed in India as 20 mg tablets, 10 mg mouth-dissolving tablets and oral solution for children.",
+  "storage": "Store as stated on the blister or bottle and keep out of children's reach.",
+  "tradeNote": "Bilastine is a growing anti-allergic line competing with cetirizine-family products. Physicians, ENT specialists, paediatricians and dermatologists prescribe it. Keep adult and child presentations distinct on the shelf.",
+  "faq": [
+    {
+      "q": "Why should bilastine be taken on an empty stomach?",
+      "a": "Food and fruit juice, including grapefruit, lower how much is absorbed. Follow the timing on the leaflet around meals."
+    },
+    {
+      "q": "Does bilastine cause sleep?",
+      "a": "Sleepiness is uncommon and was similar to placebo in trials, but some people feel drowsy. Check before driving."
+    },
+    {
+      "q": "Is bilastine stronger than cetirizine?",
+      "a": "Comparisons do not make one best for everyone. Choice depends on symptoms, sleepiness, kidney function and cost, so ask your doctor."
+    },
+    {
+      "q": "Can children take bilastine?",
+      "a": "Only with a product and amount meant for the child's age and weight, as advised by a paediatrician. It is not for children under 2."
+    },
+    {
+      "q": "Is bilastine a steroid?",
+      "a": "No. It is an antihistamine and contains no corticosteroid."
+    }
+  ],
+  "hi": {
+    "name": "बिलास्टिन",
+    "title": "बिलास्टिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "बिलास्टिन कम नींद लाने वाली antihistamine है, जो एलर्जिक नाक-आंख की तकलीफ और पित्ती में दी जाती है। इसे खाली पेट लेना होता है।",
+    "uses": [
+      "मौसमी या साल भर रहने वाली नाक-आंख की एलर्जी",
+      "पित्ती"
+    ],
+    "howItWorks": "यह H1 रिसेप्टर रोककर छींक, खुजली और नाक बहना घटाती है।",
+    "sideEffects": [
+      "सिरदर्द",
+      "नींद",
+      "चक्कर",
+      "थकान"
+    ],
+    "precautions": [
+      "भोजन और जूस से अलग लें",
+      "किडनी रोग में ketoconazole या erythromycin के साथ सावधानी",
+      "दिल की QT समस्या बताएं",
+      "बच्चों में उनकी उम्र वाला उत्पाद ही दें",
+      "गर्भावस्था में जानकारी बहुत कम है, इसलिए इसे न लेना बेहतर है",
+      "यह पता नहीं कि दवा मां के दूध में जाती है या नहीं; स्तनपान जारी रखना है या दवा, यह डॉक्टर तय करें"
+    ],
+    "faq": [
+      {
+        "q": "खाने के साथ क्यों नहीं लें?",
+        "a": "भोजन से दवा कम सोखी जाती है।"
+      },
+      {
+        "q": "क्या गाड़ी चला सकते हैं?",
+        "a": "पहले देखें कि नींद तो नहीं आती।"
+      },
+      {
+        "q": "क्या यह स्टेरॉयड है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "क्या बच्चों को दें?",
+        "a": "डॉक्टर की सलाह पर उम्र के अनुसार।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "emc: Bilastine 20 mg tablets, summary of product characteristics",
+      "url": "https://www.medicines.org.uk/emc/product/101237/smpc"
+    },
+    {
+      "title": "Swedish Medical Products Agency: Bilastine tablet summary of product characteristics",
+      "url": "https://docetp.mpa.se/LMF/Bilastine%20Uni-Pharma%20tablet%20ENG%20SmPC_09001bee848771b8.pdf"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "slug": "glimepiride",
+  "description": "Glimepiride is a sulfonylurea medicine used with diet and exercise to lower blood sugar in type 2 diabetes. It makes the pancreas release more insulin, so it can cause low blood sugar (hypoglycaemia), particularly in older people or when meals are missed. A prescription is needed.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Glimepiride acts on the beta cells of the pancreas and makes them release more insulin. It also helps the body respond to insulin. It needs working beta cells, so it is not used in type 1 diabetes. Because insulin release rises, sugar can fall too low.",
+  "uses": [
+    "Type 2 diabetes mellitus with diet and exercise",
+    "Combination therapy with metformin when one medicine is not enough",
+    "Combination with other diabetes medicines as the doctor advises",
+    "Long-term blood sugar control in adults with type 2 diabetes, with regular monitoring"
+  ],
+  "sideEffects": {
+    "common": [
+      "Dizziness",
+      "Nausea",
+      "Headache or weakness",
+      "Weight gain"
+    ],
+    "serious": [
+      "Low blood sugar with sweating, shaking, confusion or fainting",
+      "Liver problems with jaundice",
+      "Unusual bleeding, bruising or infection from low blood counts",
+      "Haemolysis in people with G6PD deficiency",
+      "Severe allergic reaction"
+    ]
+  },
+  "precautions": [
+    "Major warning: low blood sugar can be serious; carry quick sugar and do not skip meals",
+    "Tell the doctor about heart disease (a related older sulfonylurea was linked to more heart deaths in one study), G6PD deficiency and sulfa allergy",
+    "Not for type 1 diabetes or diabetic ketoacidosis",
+    "Older people and those with kidney or liver disease are at higher risk",
+    "Alcohol and several medicines, including NSAIDs and fluconazole, can change sugar levels",
+    "Pregnancy: should not be used; a doctor usually switches to insulin, ideally when pregnancy is planned",
+    "Breastfeeding: not advised, because of a risk of low blood sugar in the baby"
+  ],
+  "forms": "Commonly seen as 1 mg, 2 mg, 3 mg and 4 mg tablets and combinations with metformin, with or without pioglitazone or voglibose.",
+  "storage": "Store in a cool, dry place away from direct light, in the original pack, as directed on the label and out of reach of children.",
+  "tradeNote": "Glimepiride is a chronic diabetes product prescribed by diabetologists, endocrinologists and physicians, mostly in combination with metformin, with steady repeat demand. As a Schedule H drug, the pack carries the Rx warning and retail sale needs a registered medical practitioner's prescription; keep purchase and sale records with batch numbers as your drug licence requires.",
+  "faq": [
+    {
+      "q": "What is glimepiride used for?",
+      "a": "It lowers blood sugar in type 2 diabetes, along with diet and exercise. It does not cure diabetes, and regular monitoring is needed."
+    },
+    {
+      "q": "Can glimepiride cause low sugar?",
+      "a": "Yes. Sweating, shaking, hunger or confusion are warning signs. Take fast-acting sugar and seek medical help, especially if symptoms are severe or return."
+    },
+    {
+      "q": "What if I skip a meal after taking glimepiride?",
+      "a": "Skipping meals can drop your sugar too low. Keep regular meals and ask your doctor what to do when fasting or unwell."
+    },
+    {
+      "q": "Is glimepiride safe for kidney patients?",
+      "a": "Kidney disease raises the risk of low sugar. A doctor must decide whether it is suitable and monitor closely."
+    },
+    {
+      "q": "Can glimepiride be taken with metformin?",
+      "a": "Yes, doctors often combine them, including in one tablet. The combination and strength must be prescribed according to your sugar results."
+    }
+  ],
+  "hi": {
+    "name": "ग्लिमेपिराइड",
+    "title": "ग्लिमेपिराइड के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "ग्लिमेपिराइड टाइप 2 डायबिटीज की दवा है, जो पैंक्रियास से ज्यादा इंसुलिन निकलवाकर ब्लड शुगर घटाती है। इससे शुगर बहुत कम (low sugar) हो सकती है। इसे डॉक्टर की सलाह पर ही लें।",
+    "uses": [
+      "टाइप 2 डायबिटीज (खानपान और कसरत के साथ)",
+      "मेटफॉर्मिन या दूसरी दवाओं के साथ कॉम्बिनेशन"
+    ],
+    "howItWorks": "यह पैंक्रियास की कोशिकाओं से ज्यादा इंसुलिन निकलवाती है।",
+    "sideEffects": [
+      "चक्कर, मितली, सिर दर्द",
+      "वजन बढ़ना",
+      "गंभीर: low sugar से पसीना, कंपकंपी, भ्रम या बेहोशी",
+      "गंभीर: पीलिया, खून या इन्फेक्शन से जुड़ी दिक्कत"
+    ],
+    "precautions": [
+      "बड़ी चेतावनी: शुगर बहुत कम होना गंभीर हो सकता है; तुरंत लेने वाली मीठी चीज साथ रखें और खाना न छोड़ें",
+      "दिल की बीमारी (इसी वर्ग की एक पुरानी दवा को एक अध्ययन में दिल से ज्यादा मौतों से जोड़ा गया), G6PD की कमी और sulfa एलर्जी के बारे में बताएं",
+      "टाइप 1 डायबिटीज या diabetic ketoacidosis में न लें",
+      "बुजुर्गों और किडनी या लिवर रोग वालों में खतरा ज्यादा है",
+      "शराब और NSAID व fluconazole समेत कई दवाएं शुगर का स्तर बदल सकती हैं",
+      "गर्भावस्था: न लें; डॉक्टर आम तौर पर insulin पर बदलते हैं, बेहतर है कि गर्भ की योजना बनते ही",
+      "स्तनपान: इस दौरान यह दवा लेने की सलाह नहीं है, क्योंकि बच्चे की शुगर कम हो सकती है"
+    ],
+    "faq": [
+      {
+        "q": "ग्लिमेपिराइड किस काम आती है?",
+        "a": "टाइप 2 डायबिटीज में ब्लड शुगर घटाने के लिए।"
+      },
+      {
+        "q": "क्या इससे शुगर कम हो सकती है?",
+        "a": "हां। पसीना, कंपकंपी या घबराहट हो तो तुरंत मीठा लें और डॉक्टर से मिलें।"
+      },
+      {
+        "q": "खाना छूट जाए तो?",
+        "a": "शुगर बहुत गिर सकती है। नियमित खाना खाएं और डॉक्टर से निर्देश लें।"
+      },
+      {
+        "q": "क्या मेटफॉर्मिन के साथ ले सकते हैं?",
+        "a": "डॉक्टर अक्सर साथ देते हैं। खुद से न जोड़ें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "MedlinePlus Drug Information: Glimepiride",
+      "url": "https://medlineplus.gov/druginfo/meds/a696016.html"
+    },
+    {
+      "title": "NHS medicines guide: Glimepiride",
+      "url": "https://www.nhs.uk/medicines/glimepiride/"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act 1940 and Rules 1945 (Schedules H and H1, Rules 65 and 97)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

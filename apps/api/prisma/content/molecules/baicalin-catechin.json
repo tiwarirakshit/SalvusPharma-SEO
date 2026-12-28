@@ -1,0 +1,112 @@
+{
+  "slug": "baicalin-catechin",
+  "name": "Baicalin + Catechin",
+  "therapeuticClass": "Plant flavonoid combination",
+  "category": "orthopedics",
+  "aliases": [
+    "Flavocoxid"
+  ],
+  "metaTitle": "Baicalin and Catechin: Uses and Safety",
+  "metaDescription": "Baicalin with catechin (flavocoxid) is promoted for osteoarthritis. Read about the 2017 US recall, liver warnings and the Indian position.",
+  "regulatoryNote": "Flavocoxid was recalled in the United States in December 2017 after an FDA safety alert. We did not find this combination in the CDSCO prohibited lists checked in December 2026, but we also could not confirm a central approval for it. Check the current CDSCO list and the product licence before buying or selling.",
+  "description": "Baicalin with catechin is a blend of plant flavonoids, also called flavocoxid, promoted for osteoarthritis. In the United States it was sold as the medical food Limbrel, and in 2017 the FDA asked for a recall because of liver injury and lung reactions. Its Indian approval status should be checked before any trade decision.",
+  "schedule": "",
+  "mechanism": "Baicalin comes from Scutellaria baicalensis and catechin from Acacia catechu. Laboratory work suggests they reduce the activity of cyclo-oxygenase and lipoxygenase enzymes that make inflammatory mediators, and have antioxidant effects. Clinical benefit evidence is limited.",
+  "uses": [
+    "Promoted for dietary management of osteoarthritis; approval in India not confirmed"
+  ],
+  "sideEffects": {
+    "common": [
+      "Stomach upset",
+      "Nausea",
+      "Rash",
+      "Headache"
+    ],
+    "serious": [
+      "Drug-induced liver injury",
+      "Hypersensitivity pneumonitis (lung inflammation)",
+      "Severe allergic reaction"
+    ]
+  },
+  "precautions": [
+    "Stop and see a doctor for jaundice, dark urine, cough, fever or breathlessness",
+    "Avoid in existing liver disease",
+    "Previous reaction to flavocoxid rules out re-use",
+    "Tell the doctor about other medicines, especially ones that can affect the liver",
+    "Pregnancy and breastfeeding: safety is not established, so do not take it unless your doctor advises"
+  ],
+  "forms": "Where marketed in India it is usually a capsule or tablet; check the label for the exact strength and licence category.",
+  "storage": "Follow the storage instructions on the pack and keep it away from children.",
+  "tradeNote": "This is a niche orthopaedic product with a significant safety history. Before stocking, ask the manufacturer for the CDSCO or licensing authority approval for that exact composition. Orthopaedicians are the likely prescribers; report suspected adverse reactions to the Pharmacovigilance Programme of India.",
+  "faq": [
+    {
+      "q": "Why did the US FDA act against flavocoxid?",
+      "a": "In late 2017 the FDA advised against using Limbrel and asked for a recall after reports of liver injury and hypersensitivity pneumonitis linked to it."
+    },
+    {
+      "q": "Is baicalin and catechin a herbal supplement, so is it safe?",
+      "a": "Plant origin does not make it safe. Serious liver and lung reactions have been reported with flavocoxid."
+    },
+    {
+      "q": "Is this combination banned in India?",
+      "a": "We did not find it in the CDSCO prohibited lists checked in December 2026. That is not proof of approval. Check the current CDSCO list and product licence."
+    },
+    {
+      "q": "Can it replace painkillers in arthritis?",
+      "a": "Do not switch treatment on your own. Evidence for this blend is limited, and your doctor should plan arthritis care."
+    }
+  ],
+  "hi": {
+    "name": "बैकेलिन और कैटेचिन",
+    "title": "बैकेलिन और कैटेचिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "बैकेलिन और कैटेचिन पौधों के flavonoid का मिश्रण (flavocoxid) है, जिसे ऑस्टियोआर्थराइटिस के लिए बेचा गया है। अमेरिका में लिवर और फेफड़े की प्रतिक्रियाओं के कारण इसका उत्पाद वापस लिया गया था। भारत में मंजूरी की पुष्टि नहीं हुई।",
+    "uses": [
+      "osteoarthritis के लिए प्रचारित; भारत में मंजूरी की पुष्टि नहीं"
+    ],
+    "howItWorks": "माना जाता है कि यह सूजन पैदा करने वाले एंजाइम की गतिविधि घटाता है, पर क्लिनिकल प्रमाण सीमित हैं।",
+    "sideEffects": [
+      "पेट खराब",
+      "मितली",
+      "गंभीर: लिवर को नुकसान",
+      "गंभीर: सांस फूलना और फेफड़े में सूजन"
+    ],
+    "precautions": [
+      "पीलिया, खांसी या सांस फूलने पर दवा रोककर डॉक्टर को दिखाएं",
+      "लिवर रोग में न लें",
+      "अपनी सभी दवाएं डॉक्टर को बताएं",
+      "गर्भावस्था और स्तनपान: सुरक्षा स्थापित नहीं है, इसलिए डॉक्टर की सलाह के बिना न लें"
+    ],
+    "faq": [
+      {
+        "q": "क्या हर्बल होने से सुरक्षित है?",
+        "a": "नहीं, इससे गंभीर प्रतिक्रिया की रिपोर्ट हुई है।"
+      },
+      {
+        "q": "क्या यह भारत में प्रतिबंधित है?",
+        "a": "हमें प्रतिबंधित सूची में नहीं मिला, पर मंजूरी की पुष्टि भी नहीं हुई।"
+      },
+      {
+        "q": "कौन से लक्षण खतरनाक हैं?",
+        "a": "पीलिया, गहरा पेशाब, बुखार के साथ खांसी या सांस फूलना।"
+      },
+      {
+        "q": "क्या यह दर्द की दवा की जगह ले सकता है?",
+        "a": "डॉक्टर से पूछे बिना इलाज न बदलें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "LiverTox (NCBI Bookshelf): Flavocoxid",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK548129/"
+    },
+    {
+      "title": "Healio: FDA links Limbrel to potentially life-threatening problems",
+      "url": "https://www.healio.com/news/rheumatology/20171122/fda-limbrel-linked-to-potentially-lifethreatening-problems"
+    },
+    {
+      "title": "CDSCO: List of 156 prohibited fixed dose combinations, 2 August 2024",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/List%20of%20Prohibited%20FDC%20drugs_%20156%20FDCs_%20dated%2002.08.2024.pdf"
+    }
+  ]
+}

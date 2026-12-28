@@ -1,12 +1,13 @@
 import Link from 'next/link';
 import { api } from '@/lib/api';
 import { breadcrumbLd, buildMetadata, JsonLd } from '@/lib/seo';
+import { TOPICS } from '@/lib/topics';
 import { ArtTile, Badge, EmptyState, PageHeader, Pagination, stagger } from '@/components/ui';
 
 type SP = Promise<{ page?: string; type?: string }>;
 export async function generateMetadata({ searchParams }: { searchParams: SP }) {
   const sp = await searchParams;
-  return buildMetadata({ title: 'Pharma Guides: PCD Franchise, Molecules & Regulatory Answers', description: 'Expert guides on PCD pharma franchise, molecules, formulations and regulatory compliance in India.', path: '/blog', noindex: Boolean(sp.page || sp.type) });
+  return buildMetadata({ title: 'Pharma Guides: PCD Franchise, Molecules & Regulatory Answers', description: 'Expert guides on PCD pharma franchise, molecules, formulations and regulatory compliance in India.', path: Number(sp.page) > 1 ? `/blog?page=${Number(sp.page)}` : '/blog', noindex: Boolean(sp.type) });
 }
 const TYPES = [['', 'All'], ['ARTICLE', 'Articles'], ['MOLECULE_GUIDE', 'Molecule guides'], ['REGULATORY_FAQ', 'Regulatory']];
 const HUE: Record<string, number> = { ARTICLE: 165, MOLECULE_GUIDE: 150, REGULATORY_FAQ: 285 };
@@ -26,6 +27,7 @@ export default async function Blog({ searchParams }: { searchParams: SP }) {
       <JsonLd data={breadcrumbLd(crumbs)} />
       <PageHeader crumbs={crumbs} title="Guides and *answers*" lead="Clear, answer-first articles for pharma entrepreneurs and professionals." art="guides-hero" />
       <div className="container-x py-12 sm:py-16">
+        <nav aria-label="Guide topics" className="chips-row mb-4">{TOPICS.map((t) => <Link key={t.slug} href={`/blog/topic/${t.slug}`} className="chip">{t.name}</Link>)}<Link href="/hi" className="chip" lang="hi">हिंदी गाइड</Link></nav>
         <nav aria-label="Post type" className="chips-row mb-10">{TYPES.map(([v, l]) => <Link key={l} href={v ? `/blog?type=${v}` : '/blog'} className="chip" aria-current={(sp.type ?? '') === v ? 'true' : undefined}>{l}</Link>)}</nav>
         {feat && (
           <article className="card card-hover glow-border group relative mb-8 grid overflow-hidden lg:grid-cols-[1.1fr_1fr]">

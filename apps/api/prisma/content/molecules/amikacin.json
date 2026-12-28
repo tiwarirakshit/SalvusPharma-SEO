@@ -1,0 +1,129 @@
+{
+  "slug": "amikacin",
+  "name": "Amikacin",
+  "therapeuticClass": "Aminoglycoside antibiotic",
+  "category": "antibacterials-antibiotics",
+  "aliases": [
+    "Amikacin sulphate"
+  ],
+  "metaTitle": "Amikacin Injection: Uses, Risks and Forms",
+  "metaDescription": "Amikacin is an injectable aminoglycoside for serious Gram-negative infections. Read boxed kidney and hearing warnings, cautions and forms.",
+  "description": "Amikacin is an aminoglycoside antibiotic given by injection for serious infections caused by susceptible Gram-negative bacteria. It can permanently damage hearing and balance and can injure the kidneys, so it is used under close medical supervision, usually for a short time. It does not work against viral illness.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Amikacin enters bacteria and binds to the 30S ribosomal subunit, causing misreading of the genetic message and faulty proteins that damage the cell. It kills bacteria in a concentration dependent way. It resists many of the bacterial enzymes that inactivate older aminoglycosides, so it can work where gentamicin fails.",
+  "uses": [
+    "Serious infections due to susceptible Gram-negative bacteria, including Pseudomonas, E. coli, Klebsiella and Acinetobacter",
+    "Bacterial septicaemia, including neonatal sepsis",
+    "Serious infections of the respiratory tract, bone, joint, skin and central nervous system",
+    "Intra-abdominal, burn and post-operative infections",
+    "Complicated and recurrent urinary tract infections due to these organisms"
+  ],
+  "sideEffects": {
+    "common": [
+      "Pain at injection site",
+      "Nausea",
+      "Headache",
+      "Skin rash"
+    ],
+    "serious": [
+      "Permanent hearing loss",
+      "Balance disturbance",
+      "Kidney injury",
+      "Muscle paralysis and breathing failure",
+      "Harm to the unborn baby's hearing",
+      "Anaphylaxis"
+    ]
+  },
+  "precautions": [
+    "Kidney function, hearing and drug levels need monitoring",
+    "Dose is adjusted for kidney function, age and weight",
+    "Avoid other nephrotoxic or ototoxic drugs and strong diuretics where possible",
+    "Extra care with myasthenia gravis, Parkinson's disease and after anaesthetic muscle relaxants",
+    "Not for allergy to aminoglycosides",
+    "Pregnancy: can harm the unborn baby, including hearing, so tell the doctor; used only when clearly needed. Breastfeeding: the doctor decides whether to stop feeding or use another medicine",
+    "Some preparations contain sulphites"
+  ],
+  "forms": "Commonly marketed in India as 100 mg, 250 mg and 500 mg injection vials and ampoules.",
+  "storage": "Store as directed on the pack, usually at room temperature, away from moisture, heat and direct light, and out of the reach of children.",
+  "tradeNote": "A hospital and nursing home antibiotic prescribed by physicians, surgeons, paediatricians and intensivists. Maintain cold chain only if the label asks, protect from damage and record every sale. Never supply for self-injection.",
+  "faq": [
+    {
+      "q": "What is amikacin used for?",
+      "a": "It treats serious bacterial infections, often in hospital, usually caused by Gram-negative germs. A culture test helps guide its use."
+    },
+    {
+      "q": "Can amikacin damage hearing?",
+      "a": "Yes, and the damage can be permanent. Tell the doctor about ringing in the ears, hearing loss or dizziness at once."
+    },
+    {
+      "q": "Is amikacin available as a tablet?",
+      "a": "No. It is poorly absorbed from the gut and is given by injection or infusion."
+    },
+    {
+      "q": "Who is at higher risk of side effects?",
+      "a": "People with kidney disease, older adults, newborns and those on other kidney or ear toxic drugs need closer monitoring."
+    },
+    {
+      "q": "Why is amikacin used only for short periods?",
+      "a": "Toxic effects rise with longer treatment. The US label notes safety beyond 14 days is not established."
+    }
+  ],
+  "hi": {
+    "name": "एमिकासिन",
+    "title": "एमिकासिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "एमिकासिन गंभीर bacteria संक्रमण के लिए injection वाली aminoglycoside antibiotic है। यह सुनने की क्षमता और किडनी को नुकसान पहुंचा सकती है, इसलिए निगरानी जरूरी है।",
+    "uses": [
+      "Gram-negative bacteria के गंभीर संक्रमण",
+      "septicaemia, नवजात सहित",
+      "फेफड़े, हड्डी, त्वचा और दिमाग के संक्रमण",
+      "पेट, जलने और operation के बाद के संक्रमण",
+      "जटिल पेशाब संक्रमण"
+    ],
+    "howItWorks": "यह bacteria के ribosome से जुड़कर गलत protein बनवाती है।",
+    "sideEffects": [
+      "injection की जगह दर्द",
+      "जी मिचलाना",
+      "rash",
+      "गंभीर: बहरापन, किडनी को नुकसान, सांस रुकना"
+    ],
+    "precautions": [
+      "किडनी और सुनने की जांच कराएं",
+      "गर्भावस्था: अजन्मे बच्चे की सुनने की क्षमता को नुकसान हो सकता है; डॉक्टर को बताएं",
+      "myasthenia gravis बताएं",
+      "खुद से injection न लें",
+      "स्तनपान: डॉक्टर तय करेंगे कि दूध पिलाना रोकें या दूसरी दवा लें"
+    ],
+    "faq": [
+      {
+        "q": "यह कब दी जाती है?",
+        "a": "गंभीर संक्रमण में, डॉक्टर की निगरानी में।"
+      },
+      {
+        "q": "कान में घंटी बजे तो?",
+        "a": "तुरंत डॉक्टर को बताएं।"
+      },
+      {
+        "q": "क्या गोली आती है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "लंबे समय तक ले सकते हैं?",
+        "a": "आम तौर पर नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Amikacin sulfate injection prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a43188fa-f228-4acd-8a5d-9a3462034f4b"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Amikacin Injection",
+      "url": "https://medlineplus.gov/druginfo/meds/a682661.html"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

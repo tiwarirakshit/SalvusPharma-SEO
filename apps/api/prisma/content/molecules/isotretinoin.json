@@ -1,0 +1,128 @@
+{
+  "slug": "isotretinoin",
+  "name": "Isotretinoin",
+  "therapeuticClass": "Oral retinoid",
+  "category": "dermatology",
+  "aliases": [
+    "13-cis-retinoic acid"
+  ],
+  "metaTitle": "Isotretinoin: Uses, Pregnancy Warning, Forms",
+  "metaDescription": "Isotretinoin treats severe nodular acne and causes serious birth defects. Pregnancy prevention, side effects, interactions and supply cautions.",
+  "description": "Isotretinoin is a vitamin A derivative used for severe nodular acne that has not responded to other treatment. It causes severe birth defects, so it must never be taken during pregnancy or by anyone who may become pregnant without strict prevention. It needs dermatologist supervision and blood tests.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Isotretinoin shrinks the oil glands of the skin and sharply reduces sebum. It also normalises the shedding of cells inside hair follicles and reduces inflammation, which removes the conditions in which acne bacteria grow. Benefit often continues after a course ends.",
+  "uses": [
+    "Severe nodular acne that has not responded to standard treatment, including systemic antibiotics"
+  ],
+  "sideEffects": {
+    "common": [
+      "Dry, cracked lips",
+      "Dry skin and eyes",
+      "Nosebleeds",
+      "Muscle or back pain",
+      "Sun sensitivity"
+    ],
+    "serious": [
+      "Severe birth defects and pregnancy loss",
+      "Depression, psychosis or suicidal thoughts",
+      "Raised pressure around the brain",
+      "Pancreatitis and very high triglycerides",
+      "Liver injury",
+      "Severe skin reactions"
+    ]
+  },
+  "precautions": [
+    "Boxed warning: contraindicated in pregnancy. Do not breastfeed during treatment and for one month after",
+    "Avoid pregnancy for 1 month before, throughout and 6 months after treatment (CDSCO consent form), with effective contraception and pregnancy tests",
+    "Do not combine with tetracyclines or vitamin A supplements",
+    "Do not donate blood during treatment and for one month after",
+    "Lipid and liver tests are monitored",
+    "Report mood change, severe headache or vision problems at once",
+    "Avoid waxing and skin resurfacing during and soon after"
+  ],
+  "forms": "Commonly marketed in India as soft gelatin capsules of 5 mg, 10 mg and 20 mg, and as a topical gel.",
+  "storage": "Keep capsules in the strip, away from heat and sunlight.",
+  "tradeNote": "A dermatology product with a serious pregnancy risk, so supply strictly on prescription and keep records. Trade press reports that the DCGI limits retail sale to a dermatologist's prescription (December 2018), and CDSCO's patient consent form must be signed. Do not offer it as a cosmetic acne item, and pass on the label warnings.",
+  "faq": [
+    {
+      "q": "What is isotretinoin used for?",
+      "a": "Severe nodular acne that has not improved with other treatments, including antibiotics, under a dermatologist."
+    },
+    {
+      "q": "Can isotretinoin be taken in pregnancy?",
+      "a": "No. It can cause life-threatening birth defects even with a short exposure. India’s consent form requires no pregnancy for 1 month before, during and for 6 months after treatment."
+    },
+    {
+      "q": "Does it affect mood?",
+      "a": "Depression and suicidal thoughts have been reported. Stop and contact a doctor urgently if mood or behaviour changes."
+    },
+    {
+      "q": "Why are blood tests done?",
+      "a": "To watch triglycerides, cholesterol and liver enzymes, which can rise during a course."
+    },
+    {
+      "q": "Can I buy it without a prescription?",
+      "a": "No. It is a prescription medicine, and unsupervised use is dangerous."
+    }
+  ],
+  "hi": {
+    "name": "आइसोट्रेटिनॉइन",
+    "title": "आइसोट्रेटिनॉइन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "आइसोट्रेटिनॉइन गंभीर मुंहासों की दवा है जो दूसरे इलाज से ठीक न हों। गर्भावस्था में यह गंभीर जन्म दोष करती है, इसलिए बिल्कुल नहीं लेनी चाहिए। त्वचा विशेषज्ञ की निगरानी जरूरी है।",
+    "uses": [
+      "गंभीर nodular मुंहासे, जो antibiotic सहित सामान्य इलाज से ठीक न हुए हों"
+    ],
+    "howItWorks": "यह त्वचा में तेल बनना बहुत घटाती है।",
+    "sideEffects": [
+      "होंठ और त्वचा सूखना",
+      "नाक से खून",
+      "गंभीर: जन्म दोष, अवसाद, तेज सिरदर्द"
+    ],
+    "precautions": [
+      "गर्भावस्था में सख्त मना। इलाज के दौरान और उसके एक महीने बाद तक स्तनपान न कराएं",
+      "इलाज से 1 महीना पहले, इलाज के दौरान और बाद के 6 महीने तक गर्भ न ठहरने दें; प्रभावी गर्भनिरोधक जरूरी",
+      "tetracycline और vitamin A साथ न लें",
+      "इलाज के दौरान और उसके एक महीने बाद तक रक्तदान न करें"
+    ],
+    "faq": [
+      {
+        "q": "क्या गर्भावस्था में ले सकते हैं?",
+        "a": "बिल्कुल नहीं। इलाज से 1 महीना पहले, दौरान और 6 महीने बाद तक भी गर्भ नहीं ठहरना चाहिए।"
+      },
+      {
+        "q": "मूड पर असर होता है?",
+        "a": "कुछ लोगों में अवसाद बताया गया है, तुरंत डॉक्टर को बताएं।"
+      },
+      {
+        "q": "blood test क्यों?",
+        "a": "triglycerides और liver की निगरानी के लिए।"
+      },
+      {
+        "q": "बिना पर्ची मिलती है?",
+        "a": "नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Isotretinoin capsules prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0114567b-3bac-490d-b9eb-03a6c5d90935"
+    },
+    {
+      "title": "MedlinePlus: Isotretinoin",
+      "url": "https://medlineplus.gov/druginfo/meds/a681043.html"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    },
+    {
+      "title": "CDSCO: Isotretinoin patient information and informed consent",
+      "url": "https://www.cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadPublic_NoticesFiles/Isotretinoinlates.pdf"
+    },
+    {
+      "title": "Medical Dialogues: isotretinoin sale on dermatologist prescription only",
+      "url": "https://business.medicaldialogues.in/cdsco-tightens-safety-and-labelling-rules-for-isotretinoinprescription-of-dermatologist-mandatory"
+    }
+  ]
+}

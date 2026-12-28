@@ -1,0 +1,115 @@
+{
+  "slug": "saxagliptin",
+  "name": "Saxagliptin",
+  "therapeuticClass": "DPP-4 inhibitor",
+  "category": "antidiabetics",
+  "aliases": [],
+  "metaTitle": "Saxagliptin: Uses, Side Effects, Cautions",
+  "metaDescription": "Saxagliptin is a DPP-4 inhibitor tablet for type 2 diabetes. Uses, heart failure and pancreatitis warnings, kidney and interaction notes.",
+  "description": "Saxagliptin is a DPP-4 inhibitor used with diet and exercise to improve blood sugar in adults with type 2 diabetes. It is taken alone or with other diabetes medicines. It is not for type 1 diabetes or diabetic ketoacidosis, and people with heart failure risk need particular care.",
+  "schedule": "",
+  "mechanism": "After a meal the gut releases incretin hormones that increase insulin and lower glucagon. The enzyme DPP-4 destroys them within minutes. Saxagliptin blocks DPP-4, so incretins last longer and act mostly when glucose is raised, which keeps the risk of low sugar small when used alone.",
+  "uses": [
+    "Type 2 diabetes in adults, with diet and exercise, alone or with other diabetes medicines"
+  ],
+  "sideEffects": {
+    "common": [
+      "Upper respiratory infection",
+      "Urinary tract infection",
+      "Headache",
+      "Stuffy nose",
+      "Low sugar when combined with insulin or sulfonylurea"
+    ],
+    "serious": [
+      "Heart failure",
+      "Pancreatitis",
+      "Severe joint pain",
+      "Bullous pemphigoid",
+      "Serious allergic reactions"
+    ]
+  },
+  "precautions": [
+    "Report breathlessness, swelling or rapid weight gain",
+    "Stop and seek care for severe persistent abdominal pain",
+    "Dose adjustment is needed in moderate or severe kidney disease",
+    "Strong CYP3A4/5 inhibitors such as ketoconazole need a lower strength",
+    "Not for type 1 diabetes or ketoacidosis",
+    "In pregnancy or breastfeeding, use only if a doctor decides; safety data are lacking"
+  ],
+  "forms": "Commonly marketed in India as 2.5 mg and 5 mg film coated tablets, and in combinations with metformin and dapagliflozin.",
+  "storage": "Store as directed on the pack, usually below 30°C, protected from moisture and light, and out of the reach of children.",
+  "tradeNote": "Saxagliptin belongs to the gliptin class of diabetes products, prescribed by diabetologists and physicians. It has a smaller prescription base than some other gliptins, so stock to actual demand and check batch expiry.",
+  "faq": [
+    {
+      "q": "What is saxagliptin used for?",
+      "a": "It lowers blood sugar in adults with type 2 diabetes along with diet and exercise."
+    },
+    {
+      "q": "Is heart failure a concern with saxagliptin?",
+      "a": "Yes. A large trial found more heart failure hospital admissions, especially in people with prior heart or kidney disease. Tell your doctor about these."
+    },
+    {
+      "q": "Can saxagliptin cause low sugar?",
+      "a": "Alone it rarely does. The risk rises with insulin or a sulfonylurea."
+    },
+    {
+      "q": "Do kidney patients need changes?",
+      "a": "Yes, a lower strength is used when kidney function is moderately or severely reduced."
+    },
+    {
+      "q": "Is it a substitute for insulin?",
+      "a": "No. It does not replace insulin in people who need it."
+    }
+  ],
+  "hi": {
+    "name": "सैक्साग्लिप्टिन",
+    "title": "सैक्साग्लिप्टिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "सैक्साग्लिप्टिन DPP-4 inhibitor है, जो type 2 diabetes में आहार और व्यायाम के साथ शुगर घटाने के लिए दी जाती है।",
+    "uses": [
+      "वयस्कों में type 2 diabetes, अकेले या दूसरी शुगर की दवाओं के साथ"
+    ],
+    "howItWorks": "यह incretin हार्मोन को टिकाकर insulin बढ़ाती है।",
+    "sideEffects": [
+      "गले-नाक का संक्रमण",
+      "सिरदर्द",
+      "पेशाब का संक्रमण",
+      "गंभीर: सांस फूलना",
+      "तेज़ पेट दर्द"
+    ],
+    "precautions": [
+      "हार्ट फेल्योर हो तो बताएं",
+      "किडनी रोग में खुराक बदलती है",
+      "type 1 diabetes में न लें",
+      "तेज़ पेट दर्द पर अस्पताल जाएं",
+      "गर्भावस्था या स्तनपान में डॉक्टर तय करें तभी लें; सुरक्षा की जानकारी नहीं है"
+    ],
+    "faq": [
+      {
+        "q": "यह किस काम की है?",
+        "a": "type 2 diabetes की।"
+      },
+      {
+        "q": "दिल के मरीज़ ले सकते हैं?",
+        "a": "डॉक्टर को पहले बताएं।"
+      },
+      {
+        "q": "क्या शुगर बहुत गिर सकती है?",
+        "a": "insulin के साथ खतरा बढ़ता है।"
+      },
+      {
+        "q": "क्या यह insulin की जगह लेती है?",
+        "a": "नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Saxagliptin tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e286ffd4-c598-47fb-af06-2e15f7e6f99f"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Saxagliptin",
+      "url": "https://medlineplus.gov/druginfo/meds/a610003.html"
+    }
+  ]
+}

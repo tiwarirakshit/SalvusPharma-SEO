@@ -1,0 +1,133 @@
+{
+  "slug": "hyoscine-butylbromide-paracetamol",
+  "name": "Hyoscine Butylbromide + Paracetamol",
+  "therapeuticClass": "Antispasmodic and analgesic combination",
+  "category": "gastroenterology-antacids",
+  "aliases": [
+    "hyoscine paracetamol",
+    "scopolamine butylbromide with paracetamol",
+    "HBB + PCM"
+  ],
+  "metaTitle": "Hyoscine Butylbromide + Paracetamol: Uses",
+  "metaDescription": "What hyoscine butylbromide with paracetamol does for cramping abdominal pain, who should avoid it, side effects and the Indian FDC position.",
+  "components": [
+    "paracetamol"
+  ],
+  "regulatoryNote": "CDSCO's approved list shows hyoscine butylbromide 10 mg with paracetamol 500 mg (2005) for spasmodic pain. It was not on the prohibited lists checked in December 2026. Dicyclomine based triple combinations with paracetamol are prohibited and are different products. Confirm any other strength with CDSCO.",
+  "description": "This combination joins hyoscine butylbromide, an antispasmodic that relaxes cramping gut muscle, with paracetamol, a pain reliever. It is used for painful spasms of the stomach and intestine, and similar colicky pain, on a doctor's advice. Severe or unexplained abdominal pain needs diagnosis first.",
+  "schedule": "",
+  "mechanism": "Hyoscine butylbromide blocks muscarinic receptors on the smooth muscle of the gut, bile and urinary tracts, easing spasm. It is poorly absorbed and enters the brain very little. Paracetamol adds pain relief mainly through central actions, which the antispasmodic alone does not provide.",
+  "uses": [
+    "Cramping pain from spasm of the stomach or intestine",
+    "Spasmodic pain of the biliary, urinary or female genital tract, as diagnosed by a doctor"
+  ],
+  "sideEffects": {
+    "common": [
+      "Dry mouth",
+      "Fast heartbeat",
+      "Reduced sweating",
+      "Constipation",
+      "Skin reactions"
+    ],
+    "serious": [
+      "Severe allergic reaction including anaphylaxis",
+      "Liver injury from excess paracetamol",
+      "Urinary retention",
+      "Sudden painful red eye from raised eye pressure"
+    ]
+  },
+  "precautions": [
+    "Avoid in myasthenia gravis, megacolon, narrow angle glaucoma and mechanical bowel obstruction",
+    "Severe liver disease is a contraindication for the paracetamol part",
+    "Do not take other paracetamol products at the same time",
+    "Caution with enlarged prostate, heart rhythm problems and fever",
+    "Other anticholinergic medicines add to side effects, and alcohol raises liver risk",
+    "Pregnancy and breastfeeding: not recommended as a precaution, because hyoscine data are limited",
+    "Persistent or worsening pain needs urgent assessment"
+  ],
+  "forms": "Commonly marketed in India as film-coated tablets containing hyoscine butylbromide 10 mg with paracetamol 325 mg or 500 mg.",
+  "storage": "Store in the original blister at room temperature, away from moisture and children.",
+  "tradeNote": "It sits in the gastrointestinal antispasmodic segment, seen in prescriptions from general physicians, gastroenterologists, surgeons and gynaecologists. Check that the composition on the pack matches the licensed one, and keep batch-wise purchase and sale records.",
+  "faq": [
+    {
+      "q": "What is hyoscine butylbromide with paracetamol used for?",
+      "a": "It is used for cramp-like abdominal pain caused by spasm of the bowel or related organs. It does not treat the underlying cause."
+    },
+    {
+      "q": "Why combine it with paracetamol?",
+      "a": "The antispasmodic relaxes the muscle that is cramping, while paracetamol reduces the sensation of pain. A doctor may choose one ingredient alone if that is enough."
+    },
+    {
+      "q": "Can I take paracetamol separately along with it?",
+      "a": "Not without checking. The tablet already contains paracetamol, and adding more can exceed the safe daily total and harm the liver."
+    },
+    {
+      "q": "Can it cause blurred vision or dry mouth?",
+      "a": "Dry mouth is a known anticholinergic effect. Painful red eye with vision loss is rare but needs immediate care."
+    },
+    {
+      "q": "Is it suitable for children?",
+      "a": "Age limits differ between products. Follow the label and a paediatrician's advice."
+    }
+  ],
+  "hi": {
+    "name": "हायोसीन ब्यूटाइलब्रोमाइड + पैरासिटामोल",
+    "title": "हायोसीन ब्यूटाइलब्रोमाइड + पैरासिटामोल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह पेट की ऐंठन कम करने वाली hyoscine butylbromide और दर्द निवारक paracetamol का मिश्रण है। पेट या आंत के मरोड़ वाले दर्द में डॉक्टर की सलाह से लिया जाता है।",
+    "uses": [
+      "पेट या आंत की ऐंठन से मरोड़ वाला दर्द",
+      "पित्त, मूत्र या स्त्री जननांग मार्ग की ऐंठन का दर्द, डॉक्टर की जांच के बाद"
+    ],
+    "howItWorks": "एक घटक आंत की मांसपेशी ढीली करता है और दूसरा दर्द घटाता है।",
+    "sideEffects": [
+      "मुंह सूखना",
+      "धड़कन तेज होना",
+      "कब्ज",
+      "पेशाब रुकना (गंभीर)",
+      "एलर्जी"
+    ],
+    "precautions": [
+      "glaucoma, myasthenia या आंत रुकावट में न लें",
+      "अलग से paracetamol न लें",
+      "liver रोग बताएं",
+      "तेज या लगातार दर्द में तुरंत दिखाएं",
+      "गर्भावस्था और स्तनपान: hyoscine की जानकारी कम है, इसलिए सावधानी के तौर पर लेने की सलाह नहीं है"
+    ],
+    "faq": [
+      {
+        "q": "यह दवा किस दर्द में ली जाती है?",
+        "a": "पेट और आंत की ऐंठन वाले दर्द में।"
+      },
+      {
+        "q": "क्या साथ में अलग paracetamol ले सकते हैं?",
+        "a": "नहीं, पहले पूछें। कुल मात्रा बढ़कर liver को नुकसान कर सकती है।"
+      },
+      {
+        "q": "क्या इससे मुंह सूखता है?",
+        "a": "हां, यह आम असर है।"
+      },
+      {
+        "q": "किसे बचना चाहिए?",
+        "a": "narrow angle glaucoma, myasthenia gravis, आंत की रुकावट या गंभीर liver रोग वाले।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Sanofi India: Buscogast Plus abridged prescribing information",
+      "url": "https://www.sanofi.com/assets/countries/india/docs/consumer-healthcare/for-healthcare-professionals/products-information/Buscogast-Plus-API_April-2025-Clean.pdf"
+    },
+    {
+      "title": "emc: Buscopan 10 mg tablets (hyoscine butylbromide)",
+      "url": "https://www.medicines.org.uk/emc/product/1775/smpc"
+    },
+    {
+      "title": "CDSCO: Consolidated list of drugs prohibited under Section 26A",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/Updated%20Banned%20Drugs%20List.pdf"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to June 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalNewDrugs/dciApprovedfdc.pdf"
+    }
+  ]
+}

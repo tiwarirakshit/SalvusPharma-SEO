@@ -1,0 +1,117 @@
+{
+  "slug": "axitinib",
+  "name": "Axitinib",
+  "therapeuticClass": "VEGF receptor kinase inhibitor",
+  "category": "oncology",
+  "aliases": [],
+  "metaTitle": "Axitinib: Uses, Side Effects and Cautions",
+  "metaDescription": "Axitinib is a targeted tablet for advanced kidney cancer. Read approved uses, blood pressure, clot and bleeding warnings, and dosage forms.",
+  "description": "Axitinib is a targeted anticancer tablet for advanced renal cell carcinoma, a type of kidney cancer. It is used with avelumab or pembrolizumab as first treatment, or alone after one earlier systemic therapy has failed. It commonly raises blood pressure and needs close follow-up by an oncologist.",
+  "schedule": "",
+  "mechanism": "Tumours need new blood vessels to grow. Axitinib blocks vascular endothelial growth factor receptors 1, 2 and 3, the switches on vessel lining cells that start this growth. With less new blood supply, the tumour receives less oxygen and food. The same action on normal vessels explains the raised blood pressure.",
+  "uses": [
+    "First-line advanced renal cell carcinoma, with avelumab or pembrolizumab",
+    "Advanced renal cell carcinoma after failure of one prior systemic therapy"
+  ],
+  "sideEffects": {
+    "common": [
+      "Diarrhoea",
+      "High blood pressure",
+      "Tiredness",
+      "Reduced appetite",
+      "Nausea",
+      "Hoarse voice and hand-foot skin reaction"
+    ],
+    "serious": [
+      "Hypertensive crisis",
+      "Heart attack, stroke or venous clots",
+      "Serious bleeding",
+      "Heart failure",
+      "Gut perforation or fistula",
+      "Thyroid disturbance"
+    ]
+  },
+  "precautions": [
+    "Blood pressure should be controlled before starting and watched throughout",
+    "Tell the doctor about past clots, stroke, bleeding or brain spread",
+    "Stopped temporarily around surgery because wound healing is affected",
+    "Thyroid, liver and urine protein are monitored",
+    "Avoid strong CYP3A4/5 inhibitors and inducers",
+    "Pregnancy: can harm an unborn baby, so avoid it and use contraception. Do not breastfeed during treatment and for 2 weeks after the last dose"
+  ],
+  "forms": "Commonly marketed in India as 1 mg and 5 mg film coated tablets.",
+  "storage": "Store as directed on the pack, usually at room temperature, away from moisture, heat and direct light, and out of the reach of children.",
+  "tradeNote": "A specialist oncology product prescribed by medical oncologists and urologic oncologists. Strength-wise stocking matters because doses are adjusted often. Sell on an oncologist's prescription only.",
+  "faq": [
+    {
+      "q": "What is axitinib used for?",
+      "a": "It treats advanced kidney cancer, either with certain immunotherapy medicines or after another treatment has stopped working."
+    },
+    {
+      "q": "Why is blood pressure checked so often?",
+      "a": "Axitinib commonly raises blood pressure, sometimes sharply. Home readings and timely medicines help keep treatment safe."
+    },
+    {
+      "q": "Can axitinib be taken before surgery?",
+      "a": "Doctors usually stop it for a period before and after surgery, as it can delay healing. Tell every surgeon."
+    },
+    {
+      "q": "What foods or medicines interfere?",
+      "a": "Grapefruit and strong CYP3A4 blockers or inducers can change drug levels. Show your oncologist all medicines."
+    },
+    {
+      "q": "Is axitinib chemotherapy?",
+      "a": "It is targeted therapy that works on blood vessel growth, though it still needs specialist care."
+    }
+  ],
+  "hi": {
+    "name": "एक्सिटिनिब",
+    "title": "एक्सिटिनिब के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "एक्सिटिनिब फैले हुए किडनी cancer (renal cell carcinoma) की targeted गोली है। यह blood pressure बढ़ा सकती है, इसलिए oncologist की निगरानी जरूरी है।",
+    "uses": [
+      "advanced renal cell carcinoma का पहला इलाज, avelumab या pembrolizumab के साथ",
+      "एक पिछले इलाज के विफल होने पर advanced renal cell carcinoma में अकेले"
+    ],
+    "howItWorks": "यह VEGF receptor रोककर tumour की नई खून की नसें बनना कम करती है।",
+    "sideEffects": [
+      "दस्त",
+      "BP बढ़ना",
+      "थकान",
+      "गंभीर: थक्के, भारी खून बहना, आंत में छेद"
+    ],
+    "precautions": [
+      "BP नियमित नापें",
+      "operation से पहले बताएं",
+      "थक्के या stroke का इतिहास बताएं",
+      "गर्भावस्था: अजन्मे बच्चे को नुकसान हो सकता है, इसलिए गर्भधारण से बचें और गर्भनिरोध अपनाएं। इलाज के दौरान और आखिरी खुराक के 2 हफ़्ते बाद तक स्तनपान न कराएं"
+    ],
+    "faq": [
+      {
+        "q": "किस cancer में?",
+        "a": "advanced किडनी cancer में।"
+      },
+      {
+        "q": "BP क्यों जांचें?",
+        "a": "यह दवा BP बढ़ा सकती है।"
+      },
+      {
+        "q": "operation से पहले?",
+        "a": "डॉक्टर दवा रोक सकते हैं।"
+      },
+      {
+        "q": "गर्भावस्था में?",
+        "a": "नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Inlyta (axitinib) tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=84137882-e000-47da-bd5b-fa76ab3c76f9"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Axitinib",
+      "url": "https://medlineplus.gov/druginfo/meds/a612017.html"
+    }
+  ]
+}

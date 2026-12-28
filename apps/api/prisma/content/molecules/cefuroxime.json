@@ -1,0 +1,130 @@
+{
+  "slug": "cefuroxime",
+  "name": "Cefuroxime",
+  "therapeuticClass": "Second-generation cephalosporin",
+  "category": "antibacterials-antibiotics",
+  "aliases": [
+    "cefuroxime axetil"
+  ],
+  "metaTitle": "Cefuroxime: Uses, Side Effects, Tablets",
+  "metaDescription": "Cefuroxime axetil tablets and injection: approved infections, side effects, antacid interactions, strengths and trade notes for Indian distributors.",
+  "description": "Cefuroxime is a second-generation cephalosporin antibiotic used by mouth as cefuroxime axetil and by injection as cefuroxime sodium. It treats bacterial infections of the throat, ear, sinuses, chest, skin and urinary tract, uncomplicated gonorrhoea and early Lyme disease, and helps prevent surgical infection.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "It blocks penicillin-binding proteins needed for bacterial cell wall synthesis. The axetil ester is converted to active cefuroxime after absorption. It resists some common beta-lactamases made by Haemophilus and Moraxella, but not extended-spectrum enzymes.",
+  "uses": [
+    "Pharyngitis and tonsillitis",
+    "Middle ear infection and bacterial sinusitis",
+    "Bacterial flare of chronic bronchitis",
+    "Uncomplicated skin infections",
+    "Uncomplicated urinary tract infections",
+    "Uncomplicated gonorrhoea",
+    "Early Lyme disease"
+  ],
+  "sideEffects": {
+    "common": [
+      "Diarrhoea",
+      "Nausea or vomiting",
+      "Headache",
+      "Diaper rash in children",
+      "Vaginal yeast infection"
+    ],
+    "serious": [
+      "Anaphylaxis",
+      "Severe skin reactions",
+      "C. difficile colitis",
+      "Jarisch-Herxheimer reaction during Lyme treatment"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in serious beta-lactam allergy",
+    "Tablets and suspension are not interchangeable milligram for milligram",
+    "Acid-reducing medicines can lower absorption of the tablet",
+    "Can cause false results on some urine glucose tests",
+    "Kidney impairment needs dose adjustment by the prescriber",
+    "May lower the reliability of some oral contraceptives",
+    "Pregnancy: use when a doctor prescribes it; available data have not shown a drug-linked risk of birth defects",
+    "Breastfeeding: it passes into milk in small amounts; tell the doctor and watch the baby for diarrhoea or rash"
+  ],
+  "forms": "Common Indian forms are 125 mg, 250 mg and 500 mg tablets, dry syrup, and 750 mg and 1.5 g injection vials.",
+  "storage": "Keep tablets in the original strip in a cool dry place; follow the label for how long a mixed suspension may be used.",
+  "tradeNote": "Cefuroxime sits between first-generation and H1 cephalosporins in the oral antibiotic range, prescribed by physicians, ENT specialists, paediatricians and surgeons. Sell only against prescription and keep batch-wise purchase and sale records.",
+  "faq": [
+    {
+      "q": "What infections is cefuroxime used for?",
+      "a": "Bacterial throat, ear, sinus, bronchial, skin and urinary infections, among others. The prescriber decides based on the likely organism."
+    },
+    {
+      "q": "Should cefuroxime tablets be taken with food?",
+      "a": "Food improves absorption of cefuroxime axetil, and the suspension should be taken with food. Follow your prescription label."
+    },
+    {
+      "q": "Can tablets be crushed for children?",
+      "a": "Crushed tablets taste strongly bitter and are not advised for those who cannot swallow tablets. Ask for the suspension instead."
+    },
+    {
+      "q": "Is cefuroxime a penicillin?",
+      "a": "No, it is a cephalosporin, but people with severe penicillin allergy still need caution."
+    },
+    {
+      "q": "Is cefuroxime in Schedule H1?",
+      "a": "It is not in the Schedule H1 list we checked. It remains a prescription antibiotic."
+    }
+  ],
+  "hi": {
+    "name": "सेफ्यूरोक्सिम",
+    "title": "सेफ्यूरोक्सिम के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "सेफ्यूरोक्सिम दूसरी पीढ़ी का cephalosporin antibiotic है, जो गले, कान, साइनस, छाती, त्वचा और पेशाब के bacterial संक्रमण में दिया जाता है।",
+    "uses": [
+      "गले का संक्रमण",
+      "कान और sinus का संक्रमण",
+      "bronchitis का bacterial flare",
+      "त्वचा संक्रमण",
+      "पेशाब का संक्रमण",
+      "gonorrhoea",
+      "शुरुआती Lyme रोग"
+    ],
+    "howItWorks": "यह bacteria की कोशिका-दीवार बनने से रोकता है।",
+    "sideEffects": [
+      "दस्त",
+      "उल्टी जैसा लगना",
+      "सिरदर्द",
+      "गंभीर: तेज allergy, त्वचा पर छाले"
+    ],
+    "precautions": [
+      "beta-lactam allergy हो तो न लें",
+      "antacid दवाएं लेते हों तो बताएं",
+      "kidney रोग बताएं",
+      "पूरा course डॉक्टर के अनुसार लें",
+      "गर्भावस्था: डॉक्टर लिखें तो लें; उपलब्ध आंकड़ों में दवा से जन्मदोष का खतरा साबित नहीं हुआ",
+      "स्तनपान: थोड़ी मात्रा दूध में जाती है; डॉक्टर को बताएं और बच्चे में दस्त या rash पर नजर रखें"
+    ],
+    "faq": [
+      {
+        "q": "सेफ्यूरोक्सिम किस काम आती है?",
+        "a": "bacterial संक्रमणों में, डॉक्टर की पर्ची पर।"
+      },
+      {
+        "q": "क्या गोली पीसकर दे सकते हैं?",
+        "a": "स्वाद बहुत कड़वा होता है, बच्चों के लिए suspension बेहतर रहता है।"
+      },
+      {
+        "q": "खाने के साथ लें या खाली पेट?",
+        "a": "खाने के साथ अवशोषण बेहतर होता है।"
+      },
+      {
+        "q": "क्या यह penicillin है?",
+        "a": "नहीं, cephalosporin है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Cefuroxime axetil tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=85cdd8d9-557e-4d15-855a-027e7809cf64"
+    },
+    {
+      "title": "MedlinePlus: Cefuroxime",
+      "url": "https://medlineplus.gov/druginfo/meds/a601206.html"
+    }
+  ]
+}

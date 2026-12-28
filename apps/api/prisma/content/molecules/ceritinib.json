@@ -1,0 +1,116 @@
+{
+  "slug": "ceritinib",
+  "name": "Ceritinib",
+  "therapeuticClass": "ALK tyrosine kinase inhibitor",
+  "category": "oncology",
+  "aliases": [],
+  "metaTitle": "Ceritinib: Uses, Side Effects, Precautions",
+  "metaDescription": "Ceritinib for ALK-positive metastatic non-small cell lung cancer: testing requirement, serious side effects, interactions and handling notes.",
+  "description": "Ceritinib is an oral targeted cancer medicine, an ALK kinase inhibitor, approved for adults with metastatic non-small cell lung cancer whose tumours test ALK positive. It is started and monitored by an oncologist. A validated tumour test is needed, because it is not meant for lung cancers without the ALK change.",
+  "schedule": "",
+  "mechanism": "In ALK-positive tumours a fused ALK gene keeps sending growth signals. Ceritinib occupies the kinase site of ALK and blocks that signal, slowing tumour growth. It also acts on some resistance mutations that appear after crizotinib.",
+  "uses": [
+    "ALK-positive metastatic non-small cell lung cancer in adults, confirmed by tumour testing"
+  ],
+  "sideEffects": {
+    "common": [
+      "Diarrhoea",
+      "Nausea and vomiting",
+      "Abdominal pain",
+      "Tiredness",
+      "Reduced appetite",
+      "Raised liver enzymes"
+    ],
+    "serious": [
+      "Severe gut toxicity",
+      "Liver damage",
+      "Interstitial lung disease or pneumonitis",
+      "QT prolongation or slow heartbeat",
+      "High blood sugar",
+      "Pancreatitis"
+    ]
+  },
+  "precautions": [
+    "Liver tests, glucose, amylase or lipase and ECG need regular checks",
+    "Strong CYP3A inhibitors or inducers change levels and need review",
+    "Avoid grapefruit and its juice",
+    "Can harm an unborn baby: avoid pregnancy and use effective contraception as advised",
+    "Do not breastfeed during treatment and for the period advised",
+    "New breathlessness or cough needs urgent review"
+  ],
+  "forms": "Marketed as 150 mg capsules or tablets; the oncologist sets the schedule with food as labelled.",
+  "storage": "Keep in the original pack at room temperature as labelled, away from children.",
+  "tradeNote": "Ceritinib is a low-volume, high-value oncology medicine supplied mostly through hospital and specialty pharmacies on an oncologist prescription. Verify storage conditions, batch traceability and return rules before stocking.",
+  "faq": [
+    {
+      "q": "Who can take ceritinib?",
+      "a": "Adults with metastatic non-small cell lung cancer that tests ALK positive, when an oncologist judges it suitable."
+    },
+    {
+      "q": "Why is an ALK test needed first?",
+      "a": "The medicine targets the ALK fusion protein. Without it, benefit is not expected."
+    },
+    {
+      "q": "Why does ceritinib upset the stomach so much?",
+      "a": "Diarrhoea, nausea and vomiting are very common effects. Taking it with food as labelled and early reporting help the oncologist manage them."
+    },
+    {
+      "q": "Which foods should be avoided?",
+      "a": "Grapefruit and grapefruit juice, which raise drug levels."
+    },
+    {
+      "q": "Can ceritinib be used in pregnancy?",
+      "a": "No safe use is established; it can harm the baby. Contraception advice from the oncologist is essential."
+    }
+  ],
+  "hi": {
+    "name": "सेरिटिनिब",
+    "title": "सेरिटिनिब के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "सेरिटिनिब ALK-positive metastatic lung cancer (NSCLC) की targeted खाने वाली दवा है, जिसे cancer विशेषज्ञ ही शुरू करते हैं।",
+    "uses": [
+      "वयस्कों में जांच से पक्का हुआ ALK-positive metastatic non-small cell lung cancer"
+    ],
+    "howItWorks": "यह ALK protein से मिलने वाला cancer वृद्धि का संकेत रोकती है।",
+    "sideEffects": [
+      "दस्त",
+      "उल्टी",
+      "थकान",
+      "गंभीर: सांस फूलना, पीलिया, धड़कन धीमी"
+    ],
+    "precautions": [
+      "ALK जांच पहले ज़रूरी",
+      "grapefruit से बचें",
+      "गर्भावस्था में अजन्मे बच्चे को नुकसान हो सकता है; गर्भ से बचाव रखें",
+      "sugar और liver जांच कराते रहें",
+      "इलाज के दौरान और बताई अवधि तक स्तनपान न कराएं"
+    ],
+    "faq": [
+      {
+        "q": "क्या हर lung cancer में दी जाती है?",
+        "a": "नहीं, केवल ALK-positive में।"
+      },
+      {
+        "q": "कौन सी जांचें होती हैं?",
+        "a": "liver, sugar, lipase और ECG।"
+      },
+      {
+        "q": "क्या गर्भावस्था में ले सकते हैं?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "क्या खुद खुराक बदल सकते हैं?",
+        "a": "नहीं, oncologist ही बदलें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Zykadia (ceritinib) prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fff5d805-4ffd-4e8e-8e63-6f129697563e"
+    },
+    {
+      "title": "MedlinePlus: Ceritinib",
+      "url": "https://medlineplus.gov/druginfo/meds/a614027.html"
+    }
+  ]
+}

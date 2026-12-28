@@ -1,0 +1,121 @@
+{
+  "slug": "tolvaptan",
+  "name": "Tolvaptan",
+  "therapeuticClass": "Vasopressin V2 receptor antagonist",
+  "category": "urology-nephrology",
+  "aliases": [
+    "Tolvaptan tablets",
+    "vaptan"
+  ],
+  "metaTitle": "Tolvaptan: Uses, Liver and Sodium Warnings",
+  "metaDescription": "Tolvaptan is used for low blood sodium and to slow polycystic kidney disease. Boxed warnings on liver injury and fast sodium correction, interactions.",
+  "description": "Tolvaptan is a water-removing medicine that blocks the hormone vasopressin. It raises low blood sodium in certain patients with excess or normal body fluid, and at different doses slows kidney decline in polycystic kidney disease. Too-rapid sodium rise and liver injury are serious risks. Specialist supervision is essential.",
+  "schedule": "",
+  "mechanism": "Vasopressin acts on V2 receptors in the kidney collecting ducts to hold back water. Tolvaptan blocks these receptors, so the kidneys release free water while keeping salt. Blood sodium rises. In polycystic kidneys the same block lowers the signal that drives cyst fluid and cyst growth.",
+  "uses": [
+    "Clinically significant hypervolaemic or euvolaemic hyponatraemia, including in heart failure and SIADH",
+    "Slowing kidney function decline in adults at risk of rapidly progressing autosomal dominant polycystic kidney disease (ADPKD)"
+  ],
+  "sideEffects": {
+    "common": [
+      "Thirst",
+      "Dry mouth",
+      "Passing large volumes of urine",
+      "Constipation",
+      "Weakness",
+      "Raised blood sugar"
+    ],
+    "serious": [
+      "Osmotic demyelination from fast sodium correction",
+      "Severe liver injury",
+      "Dehydration and low blood pressure",
+      "High potassium",
+      "Gut bleeding in cirrhosis"
+    ]
+  },
+  "precautions": [
+    "Boxed warnings: start hyponatraemia treatment in hospital with sodium monitoring, and risk of serious liver injury",
+    "Never use when the patient cannot sense or respond to thirst, is volume depleted or passes no urine",
+    "Contraindicated with strong CYP3A inhibitors such as ketoconazole or clarithromycin",
+    "Liver tests on a fixed schedule in ADPKD use",
+    "Hyponatraemia courses are kept short because of liver risk",
+    "Avoid grapefruit and keep free access to water",
+    "Pregnancy: may harm the unborn baby, so use only if a specialist decides it is essential. Breastfeeding is not recommended during treatment"
+  ],
+  "forms": "Commonly marketed in India as 15 mg and 30 mg tablets. Check the label for any other strength.",
+  "storage": "Keep in the original strip at room temperature.",
+  "tradeNote": "Low-volume, high-care product for nephrologists, cardiologists and hospital physicians. Supply against specialist prescriptions and keep batch records, as hospital buyers may ask for them.",
+  "faq": [
+    {
+      "q": "What is tolvaptan used for?",
+      "a": "To raise dangerously low sodium in some patients and to slow polycystic kidney disease in selected adults."
+    },
+    {
+      "q": "Why must it be started in hospital?",
+      "a": "If sodium rises too quickly, permanent brain damage can follow. Hospitals check blood sodium repeatedly in the first day."
+    },
+    {
+      "q": "Why am I so thirsty on tolvaptan?",
+      "a": "It makes the body lose water, so thirst and frequent urination are expected. Drink as your doctor advises."
+    },
+    {
+      "q": "Can tolvaptan damage the liver?",
+      "a": "Yes, serious injury has occurred. Tiredness, loss of appetite, dark urine or jaundice need immediate review."
+    },
+    {
+      "q": "Which medicines should not be combined with it?",
+      "a": "Strong CYP3A blockers are contraindicated. Show your doctor the full list of your medicines."
+    }
+  ],
+  "hi": {
+    "name": "टोलवैप्टन",
+    "title": "टोलवैप्टन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "टोलवैप्टन पानी बाहर निकालने वाली vaptan दवा है, जो खून में कम सोडियम ठीक करने और कुछ polycystic kidney रोगियों में किडनी की गिरावट धीमी करने में दी जाती है। लिवर और तेज सोडियम बदलाव का खतरा है; विशेषज्ञ की निगरानी जरूरी।",
+    "uses": [
+      "खून में सोडियम कम होना",
+      "polycystic kidney disease"
+    ],
+    "howItWorks": "यह किडनी को पानी रोकने वाले हार्मोन का असर रोकती है।",
+    "sideEffects": [
+      "तेज प्यास",
+      "बार-बार पेशाब",
+      "मुंह सूखना",
+      "गंभीर: पीलिया, बोलने में दिक्कत"
+    ],
+    "precautions": [
+      "अस्पताल की निगरानी में शुरू हो",
+      "प्यास न समझ पाने वाले, पानी की कमी वाले या पेशाब न बनने वाले मरीज को नहीं",
+      "लिवर जांच",
+      "कुछ antifungal और antibiotic के साथ नहीं",
+      "गर्भावस्था: अजन्मे बच्चे को नुकसान हो सकता है, इसलिए विशेषज्ञ के जरूरी मानने पर ही लें। इलाज के दौरान स्तनपान की सलाह नहीं दी जाती"
+    ],
+    "faq": [
+      {
+        "q": "क्या इसे घर पर शुरू करें?",
+        "a": "सोडियम के इलाज में नहीं, अस्पताल में शुरू होती है।"
+      },
+      {
+        "q": "पानी पीना बंद कर दें?",
+        "a": "नहीं, डॉक्टर की सलाह के अनुसार पिएं।"
+      },
+      {
+        "q": "कौन से लक्षण खतरनाक हैं?",
+        "a": "पीलिया, बेहोशी, निगलने या बोलने में दिक्कत।"
+      },
+      {
+        "q": "क्या यह आम diuretic है?",
+        "a": "नहीं, यह मुख्य रूप से पानी निकालती है, नमक नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Samsca (tolvaptan) prescribing information, hyponatraemia",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5526617c-c7b9-4556-886d-729bbabbc566"
+    },
+    {
+      "title": "DailyMed: Tolvaptan prescribing information, ADPKD",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=808a9a1f-2f58-4677-9127-e749ad007094"
+    }
+  ]
+}

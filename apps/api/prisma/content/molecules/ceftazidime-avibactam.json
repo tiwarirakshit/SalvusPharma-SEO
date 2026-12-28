@@ -1,0 +1,129 @@
+{
+  "slug": "ceftazidime-avibactam",
+  "name": "Ceftazidime + Avibactam",
+  "therapeuticClass": "Cephalosporin with beta-lactamase inhibitor",
+  "category": "antibacterials-antibiotics",
+  "aliases": [
+    "Ceftazidime avibactam"
+  ],
+  "metaTitle": "Ceftazidime + Avibactam: Uses and Cautions",
+  "metaDescription": "Ceftazidime with avibactam for resistant Gram-negative infections: what each adds, kidney dosing, limits against NDM and safety.",
+  "components": [
+    "ceftazidime"
+  ],
+  "regulatoryNote": "Approved by the US FDA (Avycaz). We did not find it in the CDSCO prohibited lists checked in December 2026. Indian marketing approval is product specific, so check it with the manufacturer and CDSCO.",
+  "description": "Ceftazidime with avibactam is an intravenous antibiotic for serious Gram-negative infections, including complicated urinary and abdominal infections and hospital-acquired pneumonia. Avibactam restores ceftazidime against many resistant enzyme-producing bacteria. It is a reserve drug that should be used under specialist guidance.",
+  "schedule": "Schedule H1 (prescription only, separate sale register)",
+  "mechanism": "Ceftazidime attacks the bacterial cell wall. Avibactam, a non-beta-lactam inhibitor, blocks Ambler class A, class C and some class D beta-lactamases. It does not inhibit metallo-beta-lactamases such as NDM.",
+  "uses": [
+    "Complicated intra-abdominal infection, with metronidazole",
+    "Complicated urinary tract infection including pyelonephritis",
+    "Hospital-acquired and ventilator-associated bacterial pneumonia"
+  ],
+  "sideEffects": {
+    "common": [
+      "Diarrhoea",
+      "Nausea",
+      "Vomiting",
+      "Headache"
+    ],
+    "serious": [
+      "Anaphylaxis and serious skin reactions",
+      "C. difficile colitis",
+      "Seizures and encephalopathy, mainly with kidney impairment",
+      "Reduced response in cIAI with moderate kidney impairment"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in serious hypersensitivity to ceftazidime, avibactam or cephalosporins",
+    "Dose must match kidney function, checked often",
+    "Probenecid lowers avibactam clearance and is not advised",
+    "Does not cover metallo-beta-lactamase producers",
+    "Use only for proven or strongly suspected susceptible infections",
+    "Positive direct antiglobulin test can occur",
+    "Pregnancy: use only if a doctor judges it clearly needed; there are no adequate human studies",
+    "Breastfeeding: ceftazidime passes into milk in low amounts; the doctor weighs benefit and risk"
+  ],
+  "forms": "Commonly marketed in India as vials of 2 g ceftazidime with 0.5 g avibactam for intravenous infusion.",
+  "storage": "Store unopened vials as labelled and use diluted solution within the stated time.",
+  "tradeNote": "A high-value reserve antibiotic with Schedule H1 records. Intensivists and infectious disease specialists prescribe it, often under hospital antibiotic policy. Confirm the licence, cold-chain needs stated on the label and hospital approval before stocking.",
+  "faq": [
+    {
+      "q": "What does avibactam add to ceftazidime?",
+      "a": "It blocks many enzymes that destroy ceftazidime, restoring activity against several resistant Gram-negative bacteria."
+    },
+    {
+      "q": "Does it work against NDM bacteria?",
+      "a": "Not on its own, because avibactam does not inhibit metallo-beta-lactamases. A specialist may choose another plan."
+    },
+    {
+      "q": "Why is it called a reserve antibiotic?",
+      "a": "It is kept for difficult resistant infections to slow further resistance."
+    },
+    {
+      "q": "Is kidney function important?",
+      "a": "Yes. Doses depend on it, and errors can cause neurological toxicity or poor response."
+    },
+    {
+      "q": "Is it used with other antibiotics?",
+      "a": "For abdominal infections it is given with metronidazole, since anaerobes are not covered."
+    }
+  ],
+  "hi": {
+    "name": "सेफ्टाज़िडाइम और एविबैक्टम",
+    "title": "सेफ्टाज़िडाइम-एविबैक्टम के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह नस में दी जाने वाली reserve एंटीबायोटिक है, जो कई प्रतिरोधी Gram-negative बैक्टीरिया के गंभीर संक्रमण में विशेषज्ञ की निगरानी में दी जाती है।",
+    "uses": [
+      "जटिल पेट के अंदर का संक्रमण, metronidazole के साथ",
+      "जटिल पेशाब संक्रमण, pyelonephritis सहित",
+      "अस्पताल में या ventilator से हुआ निमोनिया"
+    ],
+    "howItWorks": "avibactam ceftazidime को कई नष्ट करने वाले एंजाइम से बचाता है।",
+    "sideEffects": [
+      "दस्त",
+      "मितली",
+      "सिरदर्द",
+      "गंभीर: एलर्जी, दौरे"
+    ],
+    "precautions": [
+      "cephalosporin एलर्जी में न दें",
+      "किडनी जांच बार-बार",
+      "NDM पर अकेले असर नहीं",
+      "अस्पताल की नीति के अनुसार ही",
+      "गर्भावस्था: डॉक्टर को साफ़ ज़रूरत लगे तभी; इंसानों पर पर्याप्त अध्ययन नहीं हैं",
+      "स्तनपान: ceftazidime थोड़ी मात्रा में दूध में जाती है; डॉक्टर फायदा-जोखिम तय करें"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह पहली पसंद की दवा है?",
+        "a": "नहीं, इसे प्रतिरोधी संक्रमण के लिए रखा जाता है।"
+      },
+      {
+        "q": "क्या anaerobes पर काम करती है?",
+        "a": "नहीं, साथ में दूसरी दवा चाहिए।"
+      },
+      {
+        "q": "क्या घर पर ले सकते हैं?",
+        "a": "नहीं, निगरानी जरूरी है।"
+      },
+      {
+        "q": "क्या पर्ची और रिकॉर्ड चाहिए?",
+        "a": "हां, Schedule H1।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Avycaz (ceftazidime and avibactam) for injection prescribing information or drug label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d9c2803f-dc9c-4b19-b4a3-8303bc8c15fd"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Ceftazidime and Avibactam Injection",
+      "url": "https://medlineplus.gov/druginfo/meds/a615018.html"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules H and H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

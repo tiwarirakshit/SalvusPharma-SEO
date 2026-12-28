@@ -1,0 +1,120 @@
+{
+  "slug": "chromium-chloride-copper-manganese-sulphate-selenious-acid",
+  "name": "Chromium Chloride + Copper + Manganese Sulphate + Selenious Acid",
+  "therapeuticClass": "Parenteral trace element additive",
+  "category": "vitamins-minerals-nutraceuticals",
+  "aliases": [
+    "trace element injection"
+  ],
+  "metaTitle": "Trace Element Injection: Cr, Cu, Mn and Se",
+  "metaDescription": "Chromium, copper, manganese and selenium injection used in parenteral nutrition: purpose, dilution warning, monitoring and liver cautions.",
+  "components": [
+    "copper"
+  ],
+  "regulatoryNote": "A mineral combination for parenteral use. Indian approval of the exact four-element formula could not be confirmed here; check the current CDSCO list and the pack licence.",
+  "description": "This is a sterile trace element concentrate containing chromium, copper, manganese and selenium, added to intravenous (parenteral) nutrition for patients who cannot feed by mouth or gut. It is never injected directly into a vein. Hospital doctors and nutrition pharmacists choose it according to age, weight and blood test results. Indian approval of this exact four-element formula could not be confirmed.",
+  "schedule": "",
+  "mechanism": "Chromium supports glucose handling, copper is part of enzymes for blood formation and connective tissue, manganese serves several metabolic enzymes, and selenium is needed for antioxidant enzymes and thyroid hormone metabolism. The mixture replaces what a normal diet would supply.",
+  "uses": [
+    "Trace element supply during parenteral nutrition, when feeding by mouth or gut is not possible or not enough"
+  ],
+  "sideEffects": {
+    "common": [
+      "Vein irritation if not well diluted",
+      "Usually few effects at replacement doses"
+    ],
+    "serious": [
+      "Manganese accumulation with nervous system effects",
+      "Copper accumulation in liver disease",
+      "Selenium toxicity",
+      "Allergic reaction",
+      "Phlebitis from undiluted injection"
+    ]
+  },
+  "precautions": [
+    "Must be diluted in the nutrition solution, never given as direct push",
+    "Liver disease or cholestasis raises manganese and copper levels",
+    "Kidney impairment can raise chromium and selenium",
+    "Check blood levels during long therapy",
+    "Contraindicated with allergy to any component",
+    "Neonates need age-specific products and aluminium exposure limits",
+    "Pregnancy and breastfeeding: given in parenteral nutrition only when the treating doctor judges it necessary, with levels monitored"
+  ],
+  "forms": "Available as ampoules or vials of concentrate; content per millilitre differs between brands and many also include zinc.",
+  "storage": "Store unopened vials at the labelled temperature and add to nutrition bags under aseptic conditions within the permitted time.",
+  "tradeNote": "A hospital-only additive used in intensive care, surgery and neonatal units. Compare element content per millilitre before substituting brands, and record batch numbers for each dispatch.",
+  "faq": [
+    {
+      "q": "Can this injection be given like a normal vitamin shot?",
+      "a": "No. It is a concentrate for dilution in parenteral nutrition and can damage veins if injected directly."
+    },
+    {
+      "q": "Why is zinc missing from this mix?",
+      "a": "Formulas differ. Zinc is often added separately or included in other combinations, so check the label."
+    },
+    {
+      "q": "Who is at risk of manganese build-up?",
+      "a": "People with cholestasis or liver disease and those on long parenteral nutrition, because manganese leaves through bile."
+    },
+    {
+      "q": "Is it a general immunity booster?",
+      "a": "No. It replaces trace elements in people fed intravenously and is not a tonic."
+    },
+    {
+      "q": "Which tests are followed?",
+      "a": "Liver function and trace element blood levels, especially in long-term therapy."
+    }
+  ],
+  "hi": {
+    "name": "ट्रेस एलिमेंट इंजेक्शन (क्रोमियम, कॉपर, मैंगनीज़, सेलेनियम)",
+    "title": "ट्रेस एलिमेंट इंजेक्शन (क्रोमियम, कॉपर, मैंगनीज़, सेलेनियम) के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह चार सूक्ष्म तत्वों का concentrate है, जिसे नस से पोषण (parenteral nutrition) में मिलाकर अस्पताल में दिया जाता है। इस चार-तत्व formula की भारतीय मंज़ूरी की पुष्टि नहीं हो सकी।",
+    "uses": [
+      "parenteral nutrition में सूक्ष्म तत्वों की पूर्ति, जब मुंह या आंत से पोषण संभव या पर्याप्त न हो"
+    ],
+    "howItWorks": "हर तत्व शरीर के कुछ enzymes के काम के लिए ज़रूरी है।",
+    "sideEffects": [
+      "नस में जलन",
+      "गंभीर: मैंगनीज़ जमा होना, liver में copper बढ़ना"
+    ],
+    "precautions": [
+      "सीधे नस में न लगाएं",
+      "liver रोग में सावधानी",
+      "खून में स्तर जांचें",
+      "नवजात के लिए उम्र वाला product",
+      "गर्भावस्था और स्तनपान: parenteral nutrition में तभी दिया जाता है जब इलाज करने वाले डॉक्टर जरूरी मानें, और स्तर की जांच के साथ"
+    ],
+    "faq": [
+      {
+        "q": "क्या इसे सीधे लगा सकते हैं?",
+        "a": "नहीं, पतला करके ही।"
+      },
+      {
+        "q": "किसके लिए है?",
+        "a": "नस से पोषण वाले मरीज़ों के लिए।"
+      },
+      {
+        "q": "क्या इसमें zinc है?",
+        "a": "इस मिश्रण में नहीं, label देखें।"
+      },
+      {
+        "q": "क्या यह tonic है?",
+        "a": "नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Tralement (trace elements injection) prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a49ffb90-f307-433e-a86e-aaea6d6a9982"
+    },
+    {
+      "title": "DailyMed: Selenious acid injection prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5a55c7ab-4db0-340c-e063-6394a90a3b31"
+    },
+    {
+      "title": "CDSCO: fixed dose combination page",
+      "url": "https://cdsco.gov.in/opencms/opencms/en/Drugs/FDC/"
+    }
+  ]
+}

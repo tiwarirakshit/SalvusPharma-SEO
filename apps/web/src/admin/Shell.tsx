@@ -13,7 +13,7 @@ const RICON: Record<string, string> = { products: I.box, molecules: I.spark, pos
 const GROUPS: { name: string; items: Item[] }[] = [
   { name: 'Overview', items: [['/admin/dashboard', 'Dashboard', I.dash]] },
   { name: 'Automation', items: [['/admin/studio', 'AI Content Studio', I.spark], ['/admin/settings', 'Claude API settings', I.key], ['/admin/seo', 'llms.txt / robots.txt', I.globe]] },
-  { name: 'Data', items: Object.entries(RESOURCES).map(([k, r]) => [`/admin/r/${k}`, r.title, RICON[k] ?? I.list] as Item) },
+  { name: 'Data', items: [...Object.entries(RESOURCES).map(([k, r]) => [`/admin/r/${k}`, r.title, RICON[k] ?? I.list] as Item), ['/admin/import', 'Bulk import', I.box] as Item] },
 ];
 const ALL = GROUPS.flatMap((g) => g.items);
 

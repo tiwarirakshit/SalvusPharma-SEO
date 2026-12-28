@@ -1,0 +1,119 @@
+{
+  "slug": "loratadine",
+  "name": "Loratadine",
+  "therapeuticClass": "Second generation antihistamine",
+  "category": "antihistamines-anti-allergics",
+  "aliases": [
+    "loratadine tablets"
+  ],
+  "metaTitle": "Loratadine: Uses, Side Effects and Forms",
+  "metaDescription": "Loratadine is a low-sedation antihistamine for allergic rhinitis symptoms and hives. How it works, side effects, liver caution and forms.",
+  "description": "Loratadine is a second generation antihistamine that relieves sneezing, runny nose, itchy eyes and throat from hay fever and other allergies, and itching from hives. It is less likely to cause drowsiness than older antihistamines. It does not treat a severe allergic emergency.",
+  "schedule": "",
+  "mechanism": "Loratadine selectively blocks peripheral H1 histamine receptors, preventing histamine from causing itching, sneezing and discharge. It enters the brain only slightly at normal doses. The liver converts it to desloratadine, which is also active.",
+  "uses": [
+    "Allergic rhinitis, including sneezing, runny nose and itchy, watery eyes",
+    "Itching and wheals of urticaria"
+  ],
+  "sideEffects": {
+    "common": [
+      "Headache",
+      "Dry mouth",
+      "Tiredness",
+      "Nervousness in children",
+      "Stomach discomfort"
+    ],
+    "serious": [
+      "Severe allergic reaction to the drug",
+      "Fast heartbeat",
+      "Fainting",
+      "Liver problems, rarely reported"
+    ]
+  },
+  "precautions": [
+    "Avoid in allergy to loratadine or desloratadine",
+    "Liver disease needs a lower frequency on medical advice",
+    "Some antifungals, macrolides and cimetidine raise levels",
+    "Stop before allergy skin tests as the testing doctor directs",
+    "Check age limits for syrups",
+    "Throat swelling or breathing difficulty needs adrenaline and emergency care",
+    "Pregnancy: better avoided as a precaution. Breastfeeding: not recommended, as it passes into milk"
+  ],
+  "forms": "Commonly marketed in India as 10 mg tablets, dispersible tablets and syrup, and in cold combinations.",
+  "storage": "Store syrup and tablets at room temperature away from dampness.",
+  "tradeNote": "An anti-allergy line with seasonal demand, used by general physicians, ENT specialists, paediatricians and dermatologists. Check children's cold combinations against age restrictions and current banned lists.",
+  "faq": [
+    {
+      "q": "What is loratadine used for?",
+      "a": "To ease allergy symptoms such as sneezing, runny nose, itchy eyes and hives."
+    },
+    {
+      "q": "Does loratadine make you sleepy?",
+      "a": "Usually less than older antihistamines, but some people still feel drowsy. See how it affects you before driving."
+    },
+    {
+      "q": "Can loratadine be taken daily?",
+      "a": "It is often used through an allergy season, on advice. Persistent symptoms deserve a check-up."
+    },
+    {
+      "q": "Is loratadine the same as desloratadine?",
+      "a": "No. Desloratadine is the active product the body makes from loratadine and is sold as a separate medicine."
+    },
+    {
+      "q": "Does it help a common cold?",
+      "a": "Not reliably. It targets histamine-driven allergy symptoms."
+    }
+  ],
+  "hi": {
+    "name": "लोराटाडीन",
+    "title": "लोराटाडीन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "लोराटाडीन कम नींद लाने वाली antihistamine है, जो allergy से छींक, बहती नाक, आंखों की खुजली और पित्ती (hives) में दी जाती है।",
+    "uses": [
+      "allergic rhinitis, जैसे छींक, बहती नाक और आंखों की खुजली",
+      "पित्ती की खुजली और चकत्ते"
+    ],
+    "howItWorks": "यह histamine के H1 receptor को रोकती है।",
+    "sideEffects": [
+      "सिरदर्द",
+      "मुंह सूखना",
+      "थकान",
+      "गंभीर: तेज एलर्जी, बेहोशी"
+    ],
+    "precautions": [
+      "liver रोग बताएं",
+      "कुछ antifungal और antibiotic बताएं",
+      "बच्चों की उम्र सीमा देखें",
+      "सांस में दिक्कत हो तो आपात इलाज लें",
+      "गर्भावस्था में सावधानी के तौर पर न लेना बेहतर है",
+      "स्तनपान में लेने की सलाह नहीं है, दवा दूध में जाती है"
+    ],
+    "faq": [
+      {
+        "q": "क्या इससे नींद आती है?",
+        "a": "आमतौर पर कम।"
+      },
+      {
+        "q": "रोज ले सकते हैं?",
+        "a": "डॉक्टर की सलाह से।"
+      },
+      {
+        "q": "क्या सर्दी में काम करती है?",
+        "a": "भरोसेमंद रूप से नहीं।"
+      },
+      {
+        "q": "desloratadine से अलग है?",
+        "a": "हां, वह इसका सक्रिय रूप है जो अलग दवा के रूप में बिकता है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Loratadine tablets drug facts",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0d74af21-3ef7-418b-a2ef-78737b0af288"
+    },
+    {
+      "title": "MedlinePlus: Loratadine",
+      "url": "https://medlineplus.gov/druginfo/meds/a697038.html"
+    }
+  ]
+}

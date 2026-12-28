@@ -1,0 +1,120 @@
+{
+  "slug": "anastrozole",
+  "name": "Anastrozole",
+  "therapeuticClass": "Non-steroidal aromatase inhibitor",
+  "category": "oncology",
+  "aliases": [],
+  "metaTitle": "Anastrozole: Uses, Side Effects and Cautions",
+  "metaDescription": "Anastrozole treats hormone receptor positive breast cancer after menopause. Read label uses, bone and heart cautions, side effects and forms.",
+  "description": "Anastrozole is an aromatase inhibitor used in postmenopausal women with hormone receptor positive breast cancer. It lowers oestrogen levels so that oestrogen-dependent cancer cells get less growth signal. It is used after primary treatment in early disease and for advanced disease, under an oncologist's care.",
+  "schedule": "",
+  "mechanism": "After menopause, most oestrogen is made outside the ovaries, when the enzyme aromatase converts androgens into oestrogens. Anastrozole binds and blocks aromatase, so blood oestradiol falls sharply. Cancer cells that carry oestrogen receptors then receive less stimulation. It does not stop oestrogen made by working ovaries.",
+  "uses": [
+    "Adjuvant treatment of hormone receptor positive early breast cancer after menopause",
+    "First-line treatment of locally advanced or metastatic breast cancer after menopause",
+    "Advanced breast cancer progressing after tamoxifen"
+  ],
+  "sideEffects": {
+    "common": [
+      "Hot flushes",
+      "Joint pain and stiffness",
+      "Weakness",
+      "Nausea",
+      "Headache",
+      "Mood changes"
+    ],
+    "serious": [
+      "Loss of bone density and fractures",
+      "Heart ischaemia in women with existing heart disease",
+      "Raised cholesterol",
+      "Severe skin or allergic reactions",
+      "Liver inflammation"
+    ]
+  },
+  "precautions": [
+    "Not for premenopausal women unless part of a specialist plan",
+    "Do not use together with tamoxifen",
+    "Oestrogen-containing products may cancel its effect",
+    "Bone density and cholesterol monitoring is advised",
+    "Tell the doctor about heart disease and osteoporosis",
+    "Pregnancy: do not take it; it can harm the unborn baby, so pregnancy must be excluded and contraception used if relevant",
+    "Breastfeeding: do not breastfeed during treatment and for 2 weeks after the last dose"
+  ],
+  "forms": "Commonly marketed in India as 1 mg film coated tablets.",
+  "storage": "Store as directed on the pack, usually at room temperature, away from moisture, heat and direct light, and out of the reach of children.",
+  "tradeNote": "An oncology hormone therapy taken for years, prescribed by medical, surgical and radiation oncologists. Uninterrupted supply matters for adherence. Dispense on a specialist's prescription and follow the pack caution.",
+  "faq": [
+    {
+      "q": "What is anastrozole used for?",
+      "a": "It treats oestrogen or progesterone receptor positive breast cancer in women after menopause."
+    },
+    {
+      "q": "How long is anastrozole taken?",
+      "a": "In early breast cancer it is usually taken for years. Your oncologist sets the duration and reviews it."
+    },
+    {
+      "q": "Why are my joints aching?",
+      "a": "Joint pain is common with aromatase inhibitors because oestrogen is very low. Tell your doctor, who can suggest ways to manage it."
+    },
+    {
+      "q": "Does anastrozole weaken bones?",
+      "a": "It can lower bone density. A bone scan, calcium, vitamin D and exercise may be advised."
+    },
+    {
+      "q": "Is anastrozole chemotherapy?",
+      "a": "No. It is hormone therapy, which works differently from chemotherapy."
+    }
+  ],
+  "hi": {
+    "name": "एनास्ट्रोज़ोल",
+    "title": "एनास्ट्रोज़ोल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "एनास्ट्रोज़ोल रजोनिवृत्ति के बाद hormone receptor positive breast cancer की दवा है। यह oestrogen घटाती है। इसे cancer विशेषज्ञ देते हैं।",
+    "uses": [
+      "रजोनिवृत्ति के बाद शुरुआती breast cancer में सहायक इलाज",
+      "रजोनिवृत्ति के बाद बढ़े या फैले breast cancer का पहला इलाज",
+      "tamoxifen के बाद बढ़ा cancer"
+    ],
+    "howItWorks": "यह aromatase enzyme रोककर oestrogen बनना घटाती है।",
+    "sideEffects": [
+      "गर्मी के झटके",
+      "जोड़ दर्द",
+      "कमजोरी",
+      "गंभीर: हड्डी कमजोर होना, दिल पर असर"
+    ],
+    "precautions": [
+      "tamoxifen के साथ न लें",
+      "हड्डी और cholesterol की जांच कराएं",
+      "दिल की बीमारी बताएं",
+      "गर्भावस्था: न लें; बच्चे को नुकसान हो सकता है, पहले गर्भ न होने की पुष्टि करें",
+      "स्तनपान: इलाज के दौरान और आखिरी खुराक के 2 हफ्ते बाद तक न कराएं"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह chemotherapy है?",
+        "a": "नहीं, hormone therapy है।"
+      },
+      {
+        "q": "कितने साल लें?",
+        "a": "oncologist के अनुसार, अक्सर कई साल।"
+      },
+      {
+        "q": "जोड़ों में दर्द?",
+        "a": "आम है, डॉक्टर को बताएं।"
+      },
+      {
+        "q": "हड्डी पर असर?",
+        "a": "घनत्व घट सकता है, जांच कराएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Anastrozole tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=19251d0b-279a-49f5-99b2-0e74d7cca479"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Anastrozole",
+      "url": "https://medlineplus.gov/druginfo/meds/a696018.html"
+    }
+  ]
+}

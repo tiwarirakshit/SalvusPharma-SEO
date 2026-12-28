@@ -1,0 +1,124 @@
+{
+  "slug": "polymyxin-b",
+  "name": "Polymyxin B",
+  "therapeuticClass": "Polypeptide antibiotic",
+  "category": "antibacterials-antibiotics",
+  "aliases": [
+    "Polymyxin B sulfate"
+  ],
+  "metaTitle": "Polymyxin B: Uses, Toxicity and Forms",
+  "metaDescription": "Polymyxin B for resistant Gram-negative infections and topical use: kidney and nerve toxicity warnings, interactions and dosage forms.",
+  "description": "Polymyxin B is an antibiotic against certain Gram-negative bacteria. As an injection it is a reserve drug for serious, often multidrug-resistant infections and can harm kidneys and nerves. It is also used in small amounts in eye, ear and skin preparations, usually with other antibiotics, where toxicity is far less of a concern.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Polymyxin B is a positively charged peptide that binds the lipopolysaccharide of the Gram-negative outer membrane and disrupts the membranes, so the cell leaks and dies. It has no useful action against most Gram-positive bacteria, viruses or fungi.",
+  "uses": [
+    "Serious infections by susceptible Gram-negative bacteria, including Pseudomonas aeruginosa, when safer antibiotics are unsuitable (injection)",
+    "Superficial eye infections (combination drops)",
+    "Minor skin infections (combination ointments)"
+  ],
+  "sideEffects": {
+    "common": [
+      "Irritation at the application or injection site",
+      "Dizziness",
+      "Tingling around the mouth",
+      "Raised creatinine"
+    ],
+    "serious": [
+      "Kidney injury",
+      "Neurotoxicity with numbness, weakness or unsteadiness",
+      "Breathing failure from neuromuscular block",
+      "Allergic reaction",
+      "C. difficile diarrhoea"
+    ]
+  },
+  "precautions": [
+    "Boxed warning: kidney and nerve toxicity with injection",
+    "Avoid other nephrotoxic or neurotoxic drugs such as aminoglycosides and colistin",
+    "Extra risk after anaesthesia or muscle relaxants",
+    "Kidney function must be checked and dose adjusted",
+    "Care in myasthenia gravis",
+    "Pregnancy: safety of the injection is not established. Breastfeeding: ask the doctor before any form, including eye or skin products"
+  ],
+  "forms": "Marketed in India as injection vials (500,000 units) and in topical, eye and ear combinations.",
+  "storage": "Store injection vials as labelled, often refrigerated both before and after reconstitution; store topical products as printed.",
+  "tradeNote": "The injection is a reserve antibiotic bought by hospitals, with cold-chain care where labelled. Supply against prescription with batch records, and follow hospital stewardship rules. Do not promote it as a routine antibiotic.",
+  "faq": [
+    {
+      "q": "When is polymyxin B injection used?",
+      "a": "For serious Gram-negative infections when safer antibiotics are unsuitable or the organism is resistant to them."
+    },
+    {
+      "q": "Why is it considered toxic?",
+      "a": "The injection can damage the kidneys and nerves, so patients are monitored in hospital."
+    },
+    {
+      "q": "Is polymyxin B the same as colistin?",
+      "a": "Both are polymyxins, but they are different drugs with different dosing. They should not be combined."
+    },
+    {
+      "q": "Are eye drops with polymyxin B risky for kidneys?",
+      "a": "Very little is absorbed from eye drops, so systemic toxicity is unlikely. Allergy can still occur."
+    },
+    {
+      "q": "Does it treat fever or cold?",
+      "a": "No. It acts only on certain bacteria."
+    }
+  ],
+  "hi": {
+    "name": "पॉलीमिक्सिन बी",
+    "title": "पॉलीमिक्सिन बी के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "पॉलीमिक्सिन बी कुछ Gram-negative बैक्टीरिया पर असर करने वाला antibiotic है। इसका इंजेक्शन गंभीर resistant संक्रमण के लिए सुरक्षित रखा जाता है और किडनी व नसों को नुकसान कर सकता है।",
+    "uses": [
+      "गंभीर resistant संक्रमण",
+      "आंख का संक्रमण (संयोजन ड्रॉप)",
+      "त्वचा का हल्का संक्रमण (संयोजन मलहम)"
+    ],
+    "howItWorks": "यह बैक्टीरिया की बाहरी झिल्ली तोड़ देता है।",
+    "sideEffects": [
+      "लगाने की जगह जलन",
+      "चक्कर",
+      "होंठ के आसपास झनझनाहट",
+      "गंभीर: किडनी खराबी",
+      "सांस रुकना"
+    ],
+    "precautions": [
+      "किडनी जांच जरूरी",
+      "aminoglycoside या colistin के साथ न दें",
+      "myasthenia हो तो बताएं",
+      "गर्भावस्था: injection की सुरक्षा साबित नहीं है, डॉक्टर से पूछें",
+      "स्तनपान: आंख या त्वचा वाली दवा समेत किसी भी रूप से पहले डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "इंजेक्शन कब दिया जाता है?",
+        "a": "जब सुरक्षित antibiotic काम न करें।"
+      },
+      {
+        "q": "सबसे बड़ा खतरा क्या है?",
+        "a": "किडनी और नसों पर विषाक्तता।"
+      },
+      {
+        "q": "क्या आई ड्रॉप भी खतरनाक है?",
+        "a": "शरीर में बहुत कम जाती है, पर एलर्जी हो सकती है।"
+      },
+      {
+        "q": "क्या वायरस पर असर है?",
+        "a": "नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: polymyxin B for injection prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a974c557-e88f-451b-a1bd-d2c656be226e"
+    },
+    {
+      "title": "DailyMed: Polymyxin B and trimethoprim ophthalmic solution prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c68818b2-d849-41d2-be07-731244afbbac"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

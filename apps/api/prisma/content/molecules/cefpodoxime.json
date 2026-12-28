@@ -1,0 +1,136 @@
+{
+  "slug": "cefpodoxime",
+  "name": "Cefpodoxime",
+  "therapeuticClass": "Third-generation cephalosporin",
+  "category": "antibacterials-antibiotics",
+  "aliases": [
+    "Cefpodoxime proxetil"
+  ],
+  "metaTitle": "Cefpodoxime: Uses, Side Effects, Forms",
+  "metaDescription": "Cefpodoxime is an oral cephalosporin for respiratory, ear, urinary and skin infections. See interactions, cautions and forms.",
+  "description": "Cefpodoxime is an oral third-generation cephalosporin antibiotic, given as the prodrug cefpodoxime proxetil. It treats susceptible respiratory, ear, throat, urinary and skin infections. It does not work against viruses. Because of resistance concerns it is a Schedule H1 medicine in India.",
+  "schedule": "Schedule H1 (prescription only, separate sale register)",
+  "mechanism": "The proxetil ester is converted to cefpodoxime in the gut wall. The drug binds penicillin-binding proteins and stops cell wall building, killing susceptible bacteria. It resists several common beta-lactamases.",
+  "uses": [
+    "Acute otitis media",
+    "Pharyngitis and tonsillitis",
+    "Community-acquired pneumonia and acute bacterial exacerbation of chronic bronchitis",
+    "Sinusitis",
+    "Uncomplicated urinary tract infection",
+    "Uncomplicated skin infection",
+    "Uncomplicated gonorrhoea, subject to local resistance advice"
+  ],
+  "sideEffects": {
+    "common": [
+      "Diarrhoea",
+      "Nausea",
+      "Abdominal pain",
+      "Vaginal thrush",
+      "Rash",
+      "Headache"
+    ],
+    "serious": [
+      "Anaphylaxis",
+      "C. difficile colitis",
+      "Severe skin reactions",
+      "Seizures with high levels in kidney impairment"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in cephalosporin allergy",
+    "Care with penicillin allergy",
+    "Antacids and H2 blockers lower absorption",
+    "Take with food as directed",
+    "Kidney impairment needs a longer dosing interval",
+    "Finish the course and do not reuse antibiotics",
+    "In pregnancy, use only if a doctor finds it clearly needed",
+    "It passes into breast milk; while breastfeeding, the doctor should decide"
+  ],
+  "forms": "Commonly marketed in India as 100 mg and 200 mg tablets, dispersible tablets and 50 mg or 100 mg per 5 ml dry syrups.",
+  "storage": "Store dry tablets at room temperature; reconstituted syrup is kept as labelled, often refrigerated, and discarded after the stated days.",
+  "tradeNote": "A leading oral antibiotic in paediatric and adult ranges. Paediatricians, physicians and ENT specialists prescribe it. Keep the separate H1 register, and rotate dry syrups by expiry.",
+  "faq": [
+    {
+      "q": "What infections does cefpodoxime treat?",
+      "a": "Bacterial ear, throat, chest, urinary and skin infections caused by susceptible germs."
+    },
+    {
+      "q": "Why take it with food?",
+      "a": "Food can help absorption of the tablets and reduce stomach upset. Follow the label."
+    },
+    {
+      "q": "Can I take acidity medicine with it?",
+      "a": "Antacids and H2 blockers reduce absorption. Tell your doctor what you take."
+    },
+    {
+      "q": "Is it safe if I am allergic to penicillin?",
+      "a": "Cross-reaction can happen. The doctor needs the details of your earlier reaction."
+    },
+    {
+      "q": "Does it work for viral fever?",
+      "a": "No. Using it for viral illness adds side effects and resistance."
+    }
+  ],
+  "hi": {
+    "name": "सेफपोडोक्साइम",
+    "title": "सेफपोडोक्साइम के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "सेफपोडोक्साइम मुंह से ली जाने वाली cephalosporin एंटीबायोटिक है, जो कान, गले, छाती, पेशाब और त्वचा के बैक्टीरिया संक्रमण में दी जाती है। वायरस पर असर नहीं।",
+    "uses": [
+      "कान का संक्रमण",
+      "गला और टॉन्सिल",
+      "निमोनिया और bronchitis",
+      "साइनस का संक्रमण",
+      "साधारण पेशाब संक्रमण",
+      "साधारण त्वचा संक्रमण",
+      "gonorrhoea, स्थानीय resistance सलाह के अनुसार"
+    ],
+    "howItWorks": "यह बैक्टीरिया की कोशिका-दीवार बनने से रोकती है।",
+    "sideEffects": [
+      "दस्त",
+      "मितली",
+      "पेट दर्द",
+      "दाने",
+      "गंभीर: एलर्जी, तेज दस्त"
+    ],
+    "precautions": [
+      "cephalosporin एलर्जी में न लें; penicillin एलर्जी बताएं",
+      "antacid लेते हों तो बताएं",
+      "किडनी रोग बताएं",
+      "पूरा कोर्स लें",
+      "गर्भावस्था में तभी लें जब डॉक्टर साफ तौर पर जरूरी मानें",
+      "यह मां के दूध में जाता है; स्तनपान में डॉक्टर तय करें"
+    ],
+    "faq": [
+      {
+        "q": "क्या सर्दी-जुकाम में काम करती है?",
+        "a": "नहीं, वायरल बीमारी में नहीं।"
+      },
+      {
+        "q": "सिरप कैसे रखें?",
+        "a": "बोतल के निर्देश के अनुसार।"
+      },
+      {
+        "q": "क्या खाने के साथ लें?",
+        "a": "लेबल के अनुसार, अक्सर हां।"
+      },
+      {
+        "q": "क्या बिना पर्ची मिलती है?",
+        "a": "नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Cefpodoxime proxetil film-coated tablets prescribing information or drug label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fb313728-09f1-aff8-e053-6394a90a30a8"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Cefpodoxime",
+      "url": "https://medlineplus.gov/druginfo/meds/a698024.html"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules H and H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

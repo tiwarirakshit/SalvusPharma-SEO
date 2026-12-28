@@ -1,0 +1,121 @@
+{
+  "slug": "donepezil",
+  "name": "Donepezil",
+  "therapeuticClass": "Acetylcholinesterase inhibitor",
+  "category": "neurology-neuropathic-pain",
+  "aliases": [
+    "Donepezil hydrochloride"
+  ],
+  "metaTitle": "Donepezil: Uses, Side Effects, Forms",
+  "metaDescription": "Donepezil is used for dementia of the Alzheimer type, from mild to severe. See side effects, heart precautions, forms and carer advice.",
+  "description": "Donepezil is an acetylcholinesterase inhibitor used for dementia of the Alzheimer type, mild to severe. It may modestly help memory and daily functioning for a time but does not stop or reverse the disease. It should be started and reviewed by a registered medical practitioner with a carer involved.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "In Alzheimer disease, nerve cells that use acetylcholine are lost. Donepezil slows the breakdown of acetylcholine, so more is available for signalling between the remaining cells. Its long half-life allows once-daily use.",
+  "uses": [
+    "Dementia of the Alzheimer type, mild to severe"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Diarrhoea",
+      "Insomnia or vivid dreams",
+      "Muscle cramps",
+      "Vomiting",
+      "Tiredness",
+      "Loss of appetite"
+    ],
+    "serious": [
+      "Slow heart rate, heart block, fainting or QT prolongation",
+      "Stomach ulcer or bleeding",
+      "Seizures",
+      "Rhabdomyolysis",
+      "Neuroleptic malignant syndrome",
+      "Worsening of asthma or COPD"
+    ]
+  },
+  "precautions": [
+    "Care in heart conduction disorders and with beta blockers or other rate-slowing drugs",
+    "Care with NSAIDs and past ulcer because of bleeding risk",
+    "Tell the anaesthetist before surgery",
+    "Asthma and COPD need monitoring",
+    "Weight and appetite should be watched in frail people",
+    "A carer should manage and check doses",
+    "Pregnancy and breastfeeding: data are inadequate, so use only if a doctor advises"
+  ],
+  "forms": "Marketed in India as tablets and mouth-dissolving tablets, usually 5 mg and 10 mg, with higher strength in some markets.",
+  "storage": "Store tablets at room temperature; keep orodispersible strips dry and unopened until use.",
+  "tradeNote": "A neurology and psychiatry product used for months or years, so steady supply matters to families. Supply on prescription and keep sales records; do not promise memory improvement.",
+  "faq": [
+    {
+      "q": "Can donepezil cure Alzheimer disease?",
+      "a": "No. It may slow the fading of symptoms for a while in some people, but the underlying disease continues."
+    },
+    {
+      "q": "When is donepezil usually taken?",
+      "a": "Labels advise an evening dose, but a doctor may move it to morning if sleep or dreams are disturbed."
+    },
+    {
+      "q": "Why should the pulse be watched?",
+      "a": "Donepezil can slow the heart. Fainting or a very slow pulse needs prompt medical attention."
+    },
+    {
+      "q": "Is it used for other memory problems?",
+      "a": "Its approved use is Alzheimer-type dementia. It is not a general memory or exam tonic."
+    },
+    {
+      "q": "What should a carer report?",
+      "a": "Black stools, fainting, seizures, muscle pain with weakness, severe vomiting or rapid weight loss."
+    }
+  ],
+  "hi": {
+    "name": "डोनेपेज़िल",
+    "title": "डोनेपेज़िल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "डोनेपेज़िल Alzheimer प्रकार के dementia में दी जाने वाली दवा है। यह कुछ समय तक लक्षणों में थोड़ी मदद कर सकती है, बीमारी नहीं रोकती। डॉक्टर और देखभाल करने वाले की निगरानी जरूरी है।",
+    "uses": [
+      "Alzheimer प्रकार का dementia, हल्के से गंभीर तक"
+    ],
+    "howItWorks": "यह acetylcholine को टूटने से रोकती है।",
+    "sideEffects": [
+      "मितली",
+      "दस्त",
+      "नींद में बाधा या सपने",
+      "ऐंठन",
+      "गंभीर: धड़कन धीमी होना या बेहोशी"
+    ],
+    "precautions": [
+      "धड़कन की बीमारी में सावधानी",
+      "अल्सर या NSAID लेते हों तो बताएं",
+      "सर्जरी से पहले बताएं",
+      "asthma में निगरानी",
+      "गर्भावस्था और स्तनपान: पर्याप्त जानकारी नहीं है, डॉक्टर की सलाह पर ही लें"
+    ],
+    "faq": [
+      {
+        "q": "क्या इससे Alzheimer ठीक होता है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "कब लें?",
+        "a": "डॉक्टर के बताए समय पर, आम तौर पर शाम को।"
+      },
+      {
+        "q": "क्या यह memory tonic है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "किन लक्षणों पर तुरंत बताएं?",
+        "a": "बेहोशी, काला मल, दौरे।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Aricept (donepezil) prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=98e451e1-e4d7-4439-a675-c5457ba20975"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Donepezil",
+      "url": "https://medlineplus.gov/druginfo/meds/a697032.html"
+    }
+  ]
+}

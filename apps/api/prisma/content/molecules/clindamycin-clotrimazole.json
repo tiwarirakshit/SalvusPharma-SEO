@@ -1,0 +1,127 @@
+{
+  "slug": "clindamycin-clotrimazole",
+  "name": "Clindamycin + Clotrimazole",
+  "therapeuticClass": "Vaginal antibacterial and antifungal combination",
+  "category": "gynaecology",
+  "aliases": [],
+  "metaTitle": "Clindamycin + Clotrimazole: Vaginal Use",
+  "metaDescription": "Vaginal clindamycin with clotrimazole for mixed infections: what each part treats, safety, condom warning and the banned lactobacillus mix.",
+  "components": [
+    "clindamycin",
+    "clotrimazole"
+  ],
+  "regulatoryNote": "Not approved by FDA or EMA. CDSCO's 2020 list of combinations considered for continued marketing includes clindamycin 100 mg with clotrimazole 200 mg vaginal capsules, and its May 2019 notice asked for Phase IV studies on the suppositories. Clindamycin + clotrimazole + lactic acid bacillus is prohibited (S.O. 4517(E), 2018). Confirm the exact product.",
+  "description": "Clindamycin + Clotrimazole is a vaginal preparation marketed in India for mixed vaginal infection, where bacterial vaginosis and yeast (candida) are both suspected. Clindamycin acts on bacteria and clotrimazole on fungi. It is not an FDA or EMA approved combination, and a doctor should confirm the cause of discharge first.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Clindamycin blocks bacterial protein synthesis, including in Gardnerella and anaerobes. Clotrimazole blocks ergosterol synthesis, weakening the fungal cell membrane. Both act mainly at the site of application.",
+  "uses": [
+    "Mixed bacterial vaginosis and vulvovaginal candidiasis, after examination by a doctor"
+  ],
+  "sideEffects": {
+    "common": [
+      "Local burning",
+      "Itching",
+      "Vaginal irritation",
+      "Headache"
+    ],
+    "serious": [
+      "Allergic reaction",
+      "Severe or bloody diarrhoea from C. difficile (rare)",
+      "Pelvic pain or fever needing review"
+    ]
+  },
+  "precautions": [
+    "Avoid with allergy to clindamycin, lincomycin or azole antifungals",
+    "History of colitis needs care",
+    "Creams and pessaries can weaken latex condoms and diaphragms",
+    "Avoid tampons and douching during the course",
+    "Recurrent symptoms need testing for diabetes and other causes",
+    "Pregnancy: use only on a doctor's advice, especially in the first three months. Breastfeeding: tell your doctor; watch the baby for diarrhoea or thrush"
+  ],
+  "forms": "Marketed as vaginal tablets, capsules, pessaries and creams, commonly clindamycin 100 mg with clotrimazole 100 mg or 200 mg.",
+  "storage": "Store below the temperature on the pack; pessaries can soften in summer heat.",
+  "tradeNote": "A gynaecology segment product. Protect heat-sensitive pessaries in transit, supply on prescription and do not stock the prohibited version with lactic acid bacillus.",
+  "faq": [
+    {
+      "q": "When is this combination used?",
+      "a": "When a doctor finds or strongly suspects both bacterial vaginosis and yeast infection."
+    },
+    {
+      "q": "Can I use it for any itching?",
+      "a": "No. Itching has many causes, and the wrong treatment delays diagnosis."
+    },
+    {
+      "q": "Is the version with lactobacillus allowed?",
+      "a": "No. Clindamycin + clotrimazole + lactic acid bacillus is prohibited in India."
+    },
+    {
+      "q": "Are condoms affected?",
+      "a": "Yes. The base can weaken latex, so follow the advice about avoiding intercourse or reliance on condoms."
+    },
+    {
+      "q": "Should the partner be treated?",
+      "a": "Routine partner treatment is not usual for these infections. Ask your doctor."
+    }
+  ],
+  "hi": {
+    "name": "क्लिंडामाइसिन + क्लोट्रिमाज़ोल",
+    "title": "क्लिंडामाइसिन + क्लोट्रिमाज़ोल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह योनि में इस्तेमाल होने वाली दवा है, जब bacterial और fungal दोनों संक्रमण का शक हो। पहले डॉक्टर से जांच कराएं।",
+    "uses": [
+      "डॉक्टर की जांच के बाद मिश्रित bacterial vaginosis और yeast संक्रमण"
+    ],
+    "howItWorks": "एक तत्व bacteria और दूसरा fungus को रोकता है।",
+    "sideEffects": [
+      "जलन",
+      "खुजली",
+      "सिरदर्द",
+      "गंभीर: allergy, तेज दस्त"
+    ],
+    "precautions": [
+      "latex condom कमजोर हो सकता है",
+      "colitis रहा हो तो बताएं",
+      "बार-बार हो तो sugar जांच",
+      "गर्भावस्था: केवल डॉक्टर की सलाह पर, खासकर पहले तीन महीनों में। स्तनपान: डॉक्टर को बताएं; बच्चे में दस्त या मुंह के छाले पर नजर रखें"
+    ],
+    "faq": [
+      {
+        "q": "कब दी जाती है?",
+        "a": "दोनों संक्रमण होने पर।"
+      },
+      {
+        "q": "हर खुजली में लगाएं?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "lactobacillus वाला रूप?",
+        "a": "वह प्रतिबंधित है।"
+      },
+      {
+        "q": "गर्मी में कैसे रखें?",
+        "a": "ठंडी जगह पर, label के अनुसार।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "MedlinePlus: Clindamycin Vaginal",
+      "url": "https://medlineplus.gov/druginfo/meds/a609006.html"
+    },
+    {
+      "title": "MedlinePlus: Clotrimazole Vaginal",
+      "url": "https://medlineplus.gov/druginfo/meds/a682753.html"
+    },
+    {
+      "title": "CDSCO: updated list of banned drugs",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadConsumer/Updated%20Banned%20Drugs%20List%20(1).pdf"
+    },
+    {
+      "title": "CDSCO: FDCs considered for continued marketing under the 18 month policy decision",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadPublic_NoticesFiles/fdcfinalclist28jan20.pdf"
+    },
+    {
+      "title": "CDSCO public notice, 22 May 2019: FDCs in category d of the Kokate Committee report",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadPublic_NoticesFiles/22.05.2019_Public%20Notice.pdf"
+    }
+  ]
+}

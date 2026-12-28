@@ -1,0 +1,126 @@
+{
+  "slug": "acebrophylline-acetylcysteine",
+  "name": "Acebrophylline + Acetylcysteine",
+  "therapeuticClass": "Bronchodilator mucoregulator + mucolytic",
+  "category": "respiratory-cold-cough",
+  "aliases": [
+    "Acebrofylline and N-acetylcysteine"
+  ],
+  "metaTitle": "Acebrophylline + Acetylcysteine: Uses, Safety",
+  "metaDescription": "Acebrophylline with acetylcysteine is used for airway disease with thick sputum. Read what each part adds, warnings and the CDSCO position.",
+  "components": [
+    "acebrophylline",
+    "acetylcysteine"
+  ],
+  "regulatoryNote": "CDSCO's public notice of 22 May 2019 lists acebrophylline 100 mg + acetylcysteine 600 mg film coated bilayer tablet among Kokate Committee category d combinations, with a condition of active post-marketing surveillance. We did not find it in the prohibition lists checked in December 2026. Confirm the current status of the exact product.",
+  "description": "Acebrophylline + acetylcysteine is a combination for adults with airway disease and thick, sticky sputum. Acebrophylline helps open the airways and regulate mucus, while acetylcysteine directly thins it. Doctors in India use it in conditions such as chronic bronchitis and COPD. It is a prescription combination that supports, and does not replace, inhaled treatment.",
+  "schedule": "",
+  "mechanism": "Acetylcysteine breaks disulphide bonds that hold mucus proteins together, which lowers the thickness of sputum. It also supplies material for glutathione, an antioxidant in the lungs. Acebrophylline releases ambroxol and a xanthine derivative, adding a mucus regulating and mild airway widening action. The aim is easier coughing and clearing of phlegm.",
+  "uses": [
+    "Chronic bronchitis or COPD with thick, sticky mucus, as add-on treatment"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Vomiting",
+      "Stomach upset",
+      "Diarrhoea"
+    ],
+    "serious": [
+      "Bronchospasm, especially in people with asthma",
+      "Severe skin reactions",
+      "Allergic swelling or breathing difficulty",
+      "Palpitations"
+    ]
+  },
+  "precautions": [
+    "Use great care in asthma, and stop if wheeze worsens",
+    "Not for people allergic to either ingredient or to xanthines",
+    "Caution with stomach ulcer, heart disease, seizures and severe liver or kidney disease",
+    "Do not combine with a cough suppressant without advice, as loosened mucus must be coughed out",
+    "Nitroglycerin with acetylcysteine can cause low blood pressure and headache",
+    "Pregnancy and breastfeeding: use this combination only if a doctor advises it, as its safety in both is not established"
+  ],
+  "forms": "Commonly marketed in India as film coated or bilayer tablets with acebrophylline 100 mg and acetylcysteine 600 mg.",
+  "storage": "Store as directed on the pack, usually at room temperature, away from moisture, heat and direct light, and out of the reach of children.",
+  "tradeNote": "This combination belongs to the chronic respiratory segment, with pulmonologists and physicians as main prescribers. Acetylcysteine is sensitive to moisture, so keep strips and tubes sealed as labelled. Sell against a prescription and confirm the approval status of the exact strength.",
+  "faq": [
+    {
+      "q": "What does acetylcysteine add to acebrophylline?",
+      "a": "Acetylcysteine chemically thins thick mucus. Acebrophylline mainly regulates mucus and eases airway narrowing. A doctor uses both when sputum is hard to clear."
+    },
+    {
+      "q": "Can people with asthma take this combination?",
+      "a": "Only with close medical advice. Acetylcysteine can trigger bronchospasm in some people with asthma. Stop and seek help if wheeze gets worse."
+    },
+    {
+      "q": "Can I take a cough syrup along with it?",
+      "a": "Do not add a cough suppressant without asking. Suppressing cough can trap the mucus that the medicine has loosened."
+    },
+    {
+      "q": "Is this combination banned in India?",
+      "a": "We did not find it in the prohibition lists we checked. CDSCO's 2019 notice listed the 100 mg and 600 mg tablet with a condition of active post-marketing surveillance. Verify the current status."
+    },
+    {
+      "q": "Why does the tablet smell like sulphur?",
+      "a": "Acetylcysteine contains sulphur and can have a characteristic smell. If the tablet looks discoloured or damaged, ask your pharmacist."
+    }
+  ],
+  "hi": {
+    "name": "एसेब्रोफिलिन + एसिटाइलसिस्टीन",
+    "title": "एसेब्रोफिलिन + एसिटाइलसिस्टीन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह गाढ़े बलगम वाली सांस की बीमारियों की संयुक्त दवा है। एसेब्रोफिलिन सांस नली को आराम देती है और एसिटाइलसिस्टीन बलगम पतला करती है। डॉक्टर की पर्ची पर ही लें।",
+    "uses": [
+      "गाढ़े बलगम वाली पुरानी bronchitis या COPD में अतिरिक्त इलाज"
+    ],
+    "howItWorks": "एसिटाइलसिस्टीन mucus के बंधन तोड़ती है और एसेब्रोफिलिन बलगम को संतुलित करके सांस नली को कुछ चौड़ा करती है।",
+    "sideEffects": [
+      "जी मिचलाना",
+      "उल्टी",
+      "दस्त",
+      "गंभीर: सांस में सीटी बढ़ना, त्वचा पर गंभीर rash"
+    ],
+    "precautions": [
+      "asthma हो तो सावधानी रखें",
+      "बिना पूछे खांसी दबाने की दवा साथ न लें",
+      "अल्सर या दिल की बीमारी बताएं",
+      "गर्भावस्था और स्तनपान: इस combination की सुरक्षा साबित नहीं है, इसलिए डॉक्टर की सलाह पर ही लें"
+    ],
+    "faq": [
+      {
+        "q": "दोनों दवाएं साथ क्यों?",
+        "a": "एक बलगम को पतला करती है, दूसरी उसका बनना संतुलित करके सांस नली को राहत देती है।"
+      },
+      {
+        "q": "asthma के मरीज़ ले सकते हैं?",
+        "a": "केवल डॉक्टर की निगरानी में, क्योंकि कुछ लोगों में सीटी बढ़ सकती है।"
+      },
+      {
+        "q": "क्या यह प्रतिबंधित है?",
+        "a": "जिन सूचियों को हमने देखा उनमें यह नहीं मिली। मौजूदा स्थिति CDSCO से जांचें।"
+      },
+      {
+        "q": "साथ में खांसी का syrup लें?",
+        "a": "डॉक्टर से पूछे बिना नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO public notice, 22 May 2019: FDCs in category d of the Kokate Committee report",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadPublic_NoticesFiles/22.05.2019_Public%20Notice.pdf"
+    },
+    {
+      "title": "DailyMed: Acetylcysteine solution prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5558a5f5-e821-473b-7d8a-5d33d09f0586"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations page (current prohibition notifications)",
+      "url": "https://cdsco.gov.in/opencms/opencms/en/Drugs/FDC/"
+    },
+    {
+      "title": "CDSCO: List of drugs prohibited under Section 26A",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadAlertsFiles/banneddrugs.pdf"
+    }
+  ]
+}

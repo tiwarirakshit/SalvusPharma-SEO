@@ -1,0 +1,139 @@
+{
+  "slug": "ofloxacin-ornidazole",
+  "name": "Ofloxacin + Ornidazole",
+  "therapeuticClass": "Fluoroquinolone and nitroimidazole combination",
+  "category": "antibacterials-antibiotics",
+  "aliases": [
+    "Ornidazole and ofloxacin",
+    "ओफ्लोक्सासिन ऑर्निडाज़ोल"
+  ],
+  "metaTitle": "Ofloxacin + Ornidazole: Uses and Status",
+  "metaDescription": "Ofloxacin with ornidazole for mixed diarrhoeal infection: the injection and suspension are banned in India. Warnings and forms.",
+  "components": [
+    "ofloxacin"
+  ],
+  "regulatoryNote": "Banned in part. Ofloxacin + Ornidazole injection is prohibited under Section 26A (S.O. 1852(E), 8 June 2017, and S.O. 4703(E), 7 September 2018). Ofloxacin + Ornidazole suspension is also prohibited (S.O. 4684(E), 7 September 2018). Ofloxacin 200 mg + Ornidazole 500 mg tablets for diarrhoea of mixed infection appears in the DCG(I) approved FDC list (20 January 2005). Several three or four drug versions are in the prohibition lists. Verify the exact composition on the current CDSCO list.",
+  "description": "Ofloxacin plus ornidazole combines an antibacterial with an antiprotozoal for infections where bacteria and parasites or anaerobes are suspected together. The injection and the oral suspension are prohibited in India. CDSCO lists the 200 mg and 500 mg tablet as approved for mixed diarrhoeal infection. It needs a registered medical practitioner’s prescription.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Ofloxacin blocks bacterial enzymes needed to copy DNA. Ornidazole is activated inside protozoa and anaerobic bacteria and damages their DNA. Together they cover aerobic bacteria plus organisms such as Entamoeba and Giardia.",
+  "uses": [
+    "Diarrhoea of mixed infection (approved Indian indication)"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Metallic taste",
+      "Dizziness",
+      "Headache",
+      "Stomach upset"
+    ],
+    "serious": [
+      "Tendon rupture",
+      "Peripheral neuropathy",
+      "Confusion or seizures",
+      "QT prolongation",
+      "Severe allergic reaction"
+    ]
+  },
+  "precautions": [
+    "The injection and suspension forms of this pair are prohibited",
+    "Avoid alcohol during treatment and for a few days after",
+    "Fluoroquinolone warnings: tendon damage (higher risk over 60, on steroids or after transplant), aortic aneurysm and blood sugar swings",
+    "Avoid in myasthenia gravis, epilepsy and nerve disease without specialist advice",
+    "Not generally for children, pregnancy or breastfeeding",
+    "Antacids, iron and zinc reduce ofloxacin absorption; replace lost fluids with ORS",
+    "Raises the effect of warfarin"
+  ],
+  "forms": "Marketed in India as tablets (ofloxacin 200 mg with ornidazole 500 mg). The injection and the oral suspension are banned.",
+  "storage": "Store as directed on the pack, usually below 25 to 30 degrees C, dry and away from light, out of the reach of children.",
+  "tradeNote": "Supply only tablets with a valid licence, against prescription. Do not stock the injection or the oral suspension of this pair, as both are prohibited. Check any product with an added third ingredient, as several such mixtures are banned or unapproved.",
+  "faq": [
+    {
+      "q": "Is ofloxacin ornidazole banned in India?",
+      "a": "Partly. The injection is prohibited by S.O. 1852(E) of 8 June 2017 and S.O. 4703(E) of 7 September 2018, and the suspension by S.O. 4684(E) of 7 September 2018. The 200 mg plus 500 mg tablet is on the DCG(I) approved list."
+    },
+    {
+      "q": "What is it used for?",
+      "a": "Mainly diarrhoea from mixed bacterial and protozoal infection, after medical assessment."
+    },
+    {
+      "q": "Can I take it for food poisoning?",
+      "a": "Many cases settle with fluids alone. A doctor decides if an antibiotic is needed."
+    },
+    {
+      "q": "Can I drink alcohol with ornidazole?",
+      "a": "Avoid it. Nitroimidazoles can react badly with alcohol and dizziness adds up."
+    },
+    {
+      "q": "Is it safe for children?",
+      "a": "Fluoroquinolones are generally avoided in children. The suspension of this pair is banned, and adult tablets should never be split for a child."
+    }
+  ],
+  "hi": {
+    "name": "ओफ्लोक्सासिन + ऑर्निडाज़ोल",
+    "title": "ओफ्लोक्सासिन + ऑर्निडाज़ोल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "भारत में इस जोड़ का इंजेक्शन और सस्पेंशन (सिरप) प्रतिबंधित हैं। 200 mg + 500 mg गोली मिश्रित संक्रमण वाले दस्त के लिए स्वीकृत सूची में है। डॉक्टर के पर्चे पर ही लें।",
+    "uses": [
+      "मिश्रित संक्रमण वाला दस्त"
+    ],
+    "howItWorks": "एक दवा बैक्टीरिया और दूसरी परजीवी तथा anaerobic जीवों पर काम करती है।",
+    "sideEffects": [
+      "मितली, धातु स्वाद",
+      "चक्कर, सिरदर्द",
+      "tendon या नस को नुकसान",
+      "धड़कन अनियमित"
+    ],
+    "precautions": [
+      "इंजेक्शन और सस्पेंशन प्रतिबंधित हैं",
+      "शराब न लें",
+      "हर दस्त में न लें",
+      "ORS लेते रहें",
+      "tendon को नुकसान (60 से ऊपर, steroid या transplant वालों में ज्यादा), aorta का aneurysm और शुगर में उतार-चढ़ाव का खतरा",
+      "बच्चों, गर्भावस्था और स्तनपान में आम तौर पर न लें"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह बैन है?",
+        "a": "इंजेक्शन और सस्पेंशन बैन हैं; गोली स्वीकृत सूची में है।"
+      },
+      {
+        "q": "क्या हर पेट खराबी में लें?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "क्या बच्चों को दें?",
+        "a": "सामान्यतः नहीं; इसका सस्पेंशन भारत में बैन है। बाल रोग विशेषज्ञ से पूछें।"
+      },
+      {
+        "q": "शराब के साथ?",
+        "a": "नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: List of drugs prohibited for manufacture and sale",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadAlertsFiles/banneddrugs.pdf"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to June 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalNewDrugs/dciApprovedfdc.pdf"
+    },
+    {
+      "title": "EMA: Fluoroquinolone and quinolone antibiotics, restrictions for disabling side effects",
+      "url": "https://www.ema.europa.eu/en/documents/referral/quinolone-and-fluoroquinolone-article-31-referral-disabling-and-potentially-permanent-side-effects-lead-suspension-or-restrictions-quinolone-and-fluoroquinolone-antibiotics_en.pdf"
+    },
+    {
+      "title": "DailyMed: Ofloxacin prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=93ed9f70-b44f-496b-bdfc-c1bd5f1c260b"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    },
+    {
+      "title": "CDSCO: Consolidated list of drugs prohibited under Section 26A",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/Updated%20Banned%20Drugs%20List.pdf"
+    }
+  ]
+}

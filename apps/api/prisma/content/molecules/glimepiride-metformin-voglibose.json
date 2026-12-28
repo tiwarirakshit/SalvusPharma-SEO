@@ -1,0 +1,127 @@
+{
+  "slug": "glimepiride-metformin-voglibose",
+  "name": "Glimepiride + Metformin + Voglibose",
+  "therapeuticClass": "Three-drug antidiabetic",
+  "category": "antidiabetics",
+  "aliases": [
+    "voglibose triple combination"
+  ],
+  "metaTitle": "Glimepiride + Metformin + Voglibose",
+  "metaDescription": "A three-drug diabetes tablet that also targets after-meal sugar. See what voglibose adds, how to treat lows and the cautions.",
+  "components": [
+    "glimepiride",
+    "metformin",
+    "voglibose"
+  ],
+  "regulatoryNote": "This three-drug mixture is not on the CDSCO prohibited lists we checked in December 2026. Voglibose + metformin + chromium picolinate and metformin ER + gliclazide MR + voglibose are prohibited. Confirm approved strengths on the CDSCO list.",
+  "description": "Glimepiride, metformin and voglibose in one tablet act on insulin release, liver sugar output and after-meal sugar absorption. Doctors use it in type 2 diabetes when two drugs are not enough. Low sugar during this treatment should be treated with glucose, since voglibose slows ordinary sugar digestion.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Glimepiride releases insulin, metformin curbs liver glucose and voglibose blocks alpha-glucosidase enzymes in the gut so starch and sucrose break down slowly. The third part mainly blunts the sugar rise after food. Voglibose itself stays mostly within the gut. It does not itself cause low sugar.",
+  "uses": [
+    "Type 2 diabetes in adults not controlled by diet, exercise and treatment with two medicines"
+  ],
+  "sideEffects": {
+    "common": [
+      "Gas and bloating",
+      "Loose stools",
+      "Low blood sugar",
+      "Nausea",
+      "Abdominal discomfort"
+    ],
+    "serious": [
+      "Severe hypoglycaemia",
+      "Lactic acidosis",
+      "Intestinal obstruction-like symptoms",
+      "Liver injury",
+      "Severe allergy"
+    ]
+  },
+  "precautions": [
+    "Use glucose, not table sugar, for a low",
+    "Avoid in bowel obstruction, inflammatory bowel disease and severe digestive disorders",
+    "Not for type 1 diabetes, ketoacidosis or severe infection",
+    "Boxed warning (metformin): lactic acidosis; avoid in severe kidney impairment",
+    "Liver tests and kidney tests need periodic checks",
+    "Care in elderly people and those with previous abdominal surgery",
+    "Pregnancy: tell your doctor, as insulin is usually preferred and glimepiride near delivery can cause low sugar in the newborn. Breastfeeding: use only on advice and watch the baby for low sugar"
+  ],
+  "forms": "Commonly marketed in India as tablets with glimepiride 1 or 2 mg, metformin 500 mg sustained release and voglibose 0.2 or 0.3 mg.",
+  "storage": "Store dry at room temperature; hygroscopic tablets should stay in the strip.",
+  "tradeNote": "A diabetology line prescribed where after-meal control is a concern. Schedule H applies. Check the composition carefully, since similar looking triple packs contain different third drugs.",
+  "faq": [
+    {
+      "q": "What does voglibose add here?",
+      "a": "It slows carbohydrate digestion, lowering the after-meal rise that the other two may not fully control."
+    },
+    {
+      "q": "Why glucose instead of sugar for a low?",
+      "a": "Voglibose delays breaking table sugar into glucose, so plain glucose works faster."
+    },
+    {
+      "q": "Why do I get so much gas?",
+      "a": "Undigested carbohydrate is fermented in the bowel. It often settles, but tell your doctor if it is severe."
+    },
+    {
+      "q": "When is it taken?",
+      "a": "Voglibose works with food, so doctors usually time it at the start of meals. Follow your prescription."
+    },
+    {
+      "q": "Is a triple tablet better than three separate ones?",
+      "a": "It reduces pill count but fixes the ratio. If one dose needs changing, separate tablets give flexibility."
+    }
+  ],
+  "hi": {
+    "name": "ग्लिमेपिराइड + मेटफॉर्मिन + वोग्लिबोज़",
+    "title": "ग्लिमेपिराइड + मेटफॉर्मिन + वोग्लिबोज़ के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "तीन दवाओं वाली यह गोली खाने के बाद की शुगर पर भी काम करती है। शुगर गिरने पर चीनी नहीं, glucose लें।",
+    "uses": [
+      "वयस्कों में type 2 diabetes, जब परहेज, व्यायाम और दो दवाओं से भी शुगर काबू न हो"
+    ],
+    "howItWorks": "insulin बढ़ाना, liver की शुगर घटाना और आंत में पाचन धीमा करना।",
+    "sideEffects": [
+      "गैस",
+      "पेट फूलना",
+      "पतला मल",
+      "शुगर गिरना"
+    ],
+    "precautions": [
+      "आंत की बीमारी में न लें",
+      "type 1 diabetes में नहीं",
+      "गंभीर गुर्दा रोग में न लें; गुर्दा-liver जांच कराएं",
+      "शुगर गिरने पर glucose लें",
+      "गर्भावस्था: डॉक्टर को बताएं; आम तौर पर इंसुलिन को प्राथमिकता दी जाती है और प्रसव के आसपास glimepiride से नवजात की शुगर गिर सकती है। स्तनपान: केवल सलाह पर लें और बच्चे में कम शुगर पर नजर रखें"
+    ],
+    "faq": [
+      {
+        "q": "गैस क्यों होती है?",
+        "a": "आंत में बचे carbohydrate से।"
+      },
+      {
+        "q": "कब खाएं?",
+        "a": "डॉक्टर के अनुसार, भोजन के साथ।"
+      },
+      {
+        "q": "शुगर गिरने पर क्या लें?",
+        "a": "glucose।"
+      },
+      {
+        "q": "क्या methylcobalamin या chromium वाला भी यही है?",
+        "a": "नहीं, संरचना अलग है और कुछ प्रतिबंधित हैं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Glimepiride tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=26cd0240-245f-554a-e063-6394a90a6919"
+    },
+    {
+      "title": "CDSCO: Drugs prohibited under Section 26A, status as on 22.11.2021",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/Updated%20Banned%20Drugs%20List.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

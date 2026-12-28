@@ -1,0 +1,121 @@
+{
+  "slug": "azathioprine",
+  "name": "Azathioprine",
+  "therapeuticClass": "Immunosuppressant",
+  "category": "immunology-rheumatology",
+  "aliases": [],
+  "metaTitle": "Azathioprine: Uses, Side Effects, Precautions",
+  "metaDescription": "Azathioprine is used after kidney transplant and in rheumatoid arthritis. Read about cancer warnings, blood tests, interactions and forms.",
+  "description": "Azathioprine is an immunosuppressant used to help prevent rejection after a kidney transplant and to treat active rheumatoid arthritis. It raises the risk of certain cancers and can sharply lower blood counts, so it needs specialist supervision and regular blood tests. It is a prescription-only medicine.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Azathioprine is converted in the body to 6-mercaptopurine and then to thioguanine nucleotides. These interfere with purine and DNA synthesis, so fast-dividing immune cells such as lymphocytes multiply less. The effect builds slowly over weeks. The enzymes TPMT and NUDT15 affect how much active compound accumulates.",
+  "uses": [
+    "Prevention of rejection in kidney transplant, along with other medicines",
+    "Active rheumatoid arthritis, to reduce signs and symptoms"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea and vomiting",
+      "Loss of appetite",
+      "Low white cell count",
+      "Infections"
+    ],
+    "serious": [
+      "Bone marrow suppression",
+      "Lymphoma, including hepatosplenic T-cell lymphoma, and skin cancer",
+      "Serious infections, including viral reactivation",
+      "Liver injury",
+      "Severe hypersensitivity reaction"
+    ]
+  },
+  "precautions": [
+    "Boxed warning: increased risk of malignancy with long-term immunosuppression",
+    "Regular blood counts and liver tests are required",
+    "Allopurinol and febuxostat raise toxicity; the doctor must know about them",
+    "People with low TPMT or NUDT15 activity can develop severe marrow toxicity",
+    "Protect skin from sun and have skin changes checked",
+    "Ask before any vaccine, especially live vaccines",
+    "Can harm the unborn baby; avoid in pregnancy whenever possible, never use it for rheumatoid arthritis in pregnancy, and tell the doctor before planning a baby",
+    "Breastfeeding is not recommended while taking it"
+  ],
+  "forms": "Commonly marketed in India as 25 mg and 50 mg tablets.",
+  "storage": "Store as directed on the pack, protected from light and moisture and out of children's reach.",
+  "tradeNote": "Azathioprine is a low-volume specialty product in transplant and rheumatology care. Prescribers are mainly nephrologists, rheumatologists, gastroenterologists and dermatologists. Supply only on prescription, keep Schedule H sale records and do not substitute strengths.",
+  "faq": [
+    {
+      "q": "Why are blood tests needed with azathioprine?",
+      "a": "It can lower white cells, red cells and platelets, sometimes without early symptoms. Scheduled blood counts and liver tests let the doctor act before the fall becomes dangerous."
+    },
+    {
+      "q": "Can azathioprine be taken with allopurinol?",
+      "a": "This combination can cause severe toxicity. It is used only if the doctor knows about both and adjusts treatment. Always list every medicine you take."
+    },
+    {
+      "q": "Does azathioprine cause cancer?",
+      "a": "It increases the risk of lymphoma and skin cancer, especially with long or combined immunosuppression. The doctor weighs this against the benefit for your condition."
+    },
+    {
+      "q": "How long does azathioprine take to work in arthritis?",
+      "a": "It acts slowly. Improvement can take several weeks to a few months, so do not judge it or stop it on your own."
+    },
+    {
+      "q": "What symptoms need urgent attention?",
+      "a": "Fever, sore throat, unusual bruising, unusual tiredness, yellow eyes, night sweats or new lumps should be reported to the doctor immediately."
+    }
+  ],
+  "hi": {
+    "name": "एज़ाथायोप्रिन",
+    "title": "एज़ाथायोप्रिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "एज़ाथायोप्रिन रोग-प्रतिरोधक तंत्र को दबाने वाली दवा है। यह किडनी ट्रांसप्लांट के बाद अंग को अस्वीकार होने से बचाने और रूमेटाइड आर्थराइटिस में दी जाती है। नियमित खून जांच जरूरी है।",
+    "uses": [
+      "किडनी ट्रांसप्लांट में अस्वीकृति की रोकथाम, दूसरी दवाओं के साथ",
+      "सक्रिय रूमेटाइड आर्थराइटिस"
+    ],
+    "howItWorks": "यह लिम्फोसाइट कोशिकाओं के बढ़ने को धीमा करती है, जिससे प्रतिरक्षा प्रतिक्रिया कम होती है।",
+    "sideEffects": [
+      "मितली और उल्टी",
+      "भूख कम लगना",
+      "सफेद रक्त कोशिकाएं घटना",
+      "गंभीर: संक्रमण, लिवर को नुकसान, कुछ कैंसर का खतरा"
+    ],
+    "precautions": [
+      "नियमित CBC और लिवर जांच कराएं",
+      "allopurinol या febuxostat ले रहे हों तो जरूर बताएं",
+      "तेज धूप से बचाव करें",
+      "गर्भस्थ शिशु को नुकसान हो सकता है; गर्भावस्था में जहां तक हो सके न लें, आर्थराइटिस के लिए बिल्कुल न लें, और गर्भ की योजना पहले बताएं",
+      "इसे लेते समय स्तनपान की सलाह नहीं दी जाती"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह दवा तुरंत असर करती है?",
+        "a": "नहीं, असर दिखने में कई हफ्ते लग सकते हैं।"
+      },
+      {
+        "q": "बुखार आए तो क्या करें?",
+        "a": "तुरंत डॉक्टर को बताएं, क्योंकि संक्रमण गंभीर हो सकता है।"
+      },
+      {
+        "q": "क्या मैं टीका लगवा सकता हूं?",
+        "a": "पहले डॉक्टर से पूछें, खासकर live vaccine के लिए।"
+      },
+      {
+        "q": "क्या खुद से दवा बंद कर सकते हैं?",
+        "a": "नहीं। बंद करने से बीमारी बढ़ सकती है या अंग अस्वीकार हो सकता है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Azathioprine tablets prescribing information or drug label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8429e025-b79d-dae7-e053-2a91aa0a7fe5"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Azathioprine",
+      "url": "https://medlineplus.gov/druginfo/meds/a682167.html"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules H and H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

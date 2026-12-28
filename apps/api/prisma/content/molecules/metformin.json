@@ -1,0 +1,126 @@
+{
+  "slug": "metformin",
+  "description": "Metformin is a biguanide medicine used with diet and exercise to control blood sugar in type 2 diabetes. It does not treat type 1 diabetes. A rare but serious risk is lactic acidosis, especially with kidney disease or heavy alcohol use. It is taken only as prescribed by a registered medical practitioner.",
+  "schedule": "Schedule G (to be taken under medical supervision)",
+  "mechanism": "Metformin lowers the amount of glucose made by the liver, reduces glucose absorption from the intestine and improves the body's sensitivity to insulin. It does not directly make the pancreas release more insulin, so it rarely causes low blood sugar when used alone. It is removed from the body by the kidneys.",
+  "uses": [
+    "Type 2 diabetes in adults, with diet and exercise",
+    "Type 2 diabetes in children aged 10 years and above",
+    "Use alone when suitable",
+    "Use with other oral antidiabetic medicines or insulin"
+  ],
+  "sideEffects": {
+    "common": [
+      "Diarrhoea",
+      "Nausea or vomiting",
+      "Gas, indigestion or stomach discomfort",
+      "Weakness",
+      "Change in taste",
+      "Headache"
+    ],
+    "serious": [
+      "Lactic acidosis",
+      "Low blood sugar, mainly with insulin or other antidiabetics or too little food",
+      "Vitamin B12 deficiency with long-term use",
+      "Allergic reaction"
+    ]
+  },
+  "precautions": [
+    "Boxed warning: lactic acidosis can be fatal; get urgent care for unusual muscle pain, weakness, breathing difficulty, drowsiness or stomach pain",
+    "Contraindicated in severe kidney impairment (eGFR below 30) and in metabolic acidosis including diabetic ketoacidosis",
+    "Test kidney function before and during treatment, and check vitamin B12 as advised",
+    "May need to be paused for scans using iodinated contrast dye, surgery, fasting or severe illness with dehydration",
+    "Heavy or binge drinking raises the risk; liver disease, heart failure and older age need caution",
+    "Pregnancy: tell the doctor; use only if the doctor advises it for your blood sugar control",
+    "Breastfeeding: it passes into breast milk; use only on a doctor's advice"
+  ],
+  "forms": "Commonly marketed in India as 500 mg, 850 mg and 1000 mg tablets and extended-release tablets, and in many fixed-dose combinations for diabetes.",
+  "storage": "Store as directed on the pack, usually at room temperature, away from moisture, heat and direct light, and out of the reach of children.",
+  "tradeNote": "Metformin is a core chronic-therapy product in the antidiabetic segment with regular repeat prescriptions. Usual prescribers include physicians, diabetologists and endocrinologists. It appears in Schedule G and may carry further prescription labelling, so check the pack label, supply against prescription and keep the records your drug licence requires.",
+  "faq": [
+    {
+      "q": "What is metformin used for?",
+      "a": "Metformin is used to control high blood sugar in type 2 diabetes, along with diet and exercise. It is not a treatment for type 1 diabetes. Doctors may sometimes use it for other conditions after their own assessment."
+    },
+    {
+      "q": "Does metformin damage the kidneys?",
+      "a": "Metformin is not known to be a usual cause of kidney damage, but poor kidneys cannot clear it well. It then builds up and raises the risk of lactic acidosis, so doctors check kidney function regularly."
+    },
+    {
+      "q": "What are the common side effects of metformin?",
+      "a": "Diarrhoea, nausea, gas and stomach discomfort are the most common, mostly early in treatment. Tell your doctor if they continue. Do not stop or change the medicine on your own."
+    },
+    {
+      "q": "Can metformin be taken with alcohol?",
+      "a": "Heavy or repeated drinking raises the risk of lactic acidosis and low blood sugar. Tell your doctor how much you drink and ask what is safe for you."
+    },
+    {
+      "q": "Is metformin stopped before a CT scan or surgery?",
+      "a": "Often it needs to be paused around iodine contrast scans, surgery or prolonged fasting. Tell the hospital that you take metformin and follow the instruction on when to restart."
+    },
+    {
+      "q": "Can long-term metformin cause vitamin B12 deficiency?",
+      "a": "Yes, long-term use can lower vitamin B12, which may cause anaemia or tingling in hands and feet. Ask your doctor whether your B12 level should be tested."
+    }
+  ],
+  "hi": {
+    "name": "मेटफॉर्मिन",
+    "title": "मेटफॉर्मिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "मेटफॉर्मिन type 2 डायबिटीज में ब्लड शुगर कंट्रोल करने की दवा है, जिसे खान-पान और व्यायाम के साथ लिया जाता है। इसे केवल डॉक्टर की सलाह पर लें।",
+    "uses": [
+      "वयस्कों में type 2 डायबिटीज",
+      "10 साल से बड़े बच्चों में type 2 डायबिटीज",
+      "अकेले",
+      "दूसरी sugar की दवाओं या insulin के साथ"
+    ],
+    "howItWorks": "यह लिवर में ग्लूकोज बनना घटाती है, आंत से उसका अवशोषण कम करती है और insulin का असर बेहतर करती है।",
+    "sideEffects": [
+      "दस्त",
+      "मतली",
+      "गैस या पेट खराब",
+      "गंभीर: lactic acidosis (बहुत कमजोरी, सांस तेज चलना, मांसपेशी दर्द)",
+      "लंबे समय में vitamin B12 की कमी"
+    ],
+    "precautions": [
+      "बॉक्स्ड चेतावनी: lactic acidosis जानलेवा हो सकता है; असामान्य मांसपेशी दर्द, कमजोरी, सांस की दिक्कत, नींद या पेट दर्द हो तो तुरंत अस्पताल जाएं",
+      "किडनी की गंभीर खराबी (eGFR 30 से कम) और diabetic ketoacidosis समेत metabolic acidosis में न लें",
+      "इलाज से पहले और दौरान किडनी की जांच कराएं और सलाह अनुसार vitamin B12 जांचें",
+      "iodine contrast वाली scan, ऑपरेशन, उपवास या पानी की कमी वाली गंभीर बीमारी में दवा रोकनी पड़ सकती है",
+      "ज्यादा शराब से खतरा बढ़ता है; लिवर रोग, हार्ट फेल्योर और बुढ़ापे में सावधानी रखें",
+      "गर्भावस्था: डॉक्टर को बताएं; शुगर नियंत्रण के लिए डॉक्टर कहें तभी लें",
+      "स्तनपान: दवा दूध में जाती है; डॉक्टर की सलाह पर ही लें"
+    ],
+    "faq": [
+      {
+        "q": "मेटफॉर्मिन किस काम आती है?",
+        "a": "type 2 डायबिटीज में शुगर कंट्रोल के लिए। डॉक्टर की सलाह पर ही लें।"
+      },
+      {
+        "q": "क्या मेटफॉर्मिन से किडनी खराब होती है?",
+        "a": "आम तौर पर यह किडनी खराब करने के लिए नहीं जानी जाती, पर कमजोर किडनी में यह जमा होकर नुकसान कर सकती है।"
+      },
+      {
+        "q": "पेट खराब हो तो क्या करें?",
+        "a": "डॉक्टर को बताएं। खुद से दवा बंद न करें।"
+      },
+      {
+        "q": "क्या इससे vitamin B12 घटता है?",
+        "a": "लंबे समय तक लेने पर घट सकता है। डॉक्टर से जांच के बारे में पूछें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Metformin hydrochloride tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=011de1a5-1ac0-4831-9e8d-26ec79ba2205"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Metformin",
+      "url": "https://medlineplus.gov/druginfo/meds/a696005.html"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

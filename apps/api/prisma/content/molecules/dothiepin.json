@@ -1,0 +1,125 @@
+{
+  "slug": "dothiepin",
+  "name": "Dothiepin",
+  "therapeuticClass": "Tricyclic antidepressant",
+  "category": "psychiatry",
+  "aliases": [
+    "Dosulepin",
+    "Dothiepin hydrochloride"
+  ],
+  "metaTitle": "Dothiepin (Dosulepin): Uses and Warnings",
+  "metaDescription": "Dothiepin, or dosulepin, is a tricyclic antidepressant with high overdose toxicity. Uses, contraindications, side effects and forms.",
+  "regulatoryNote": "Dosulepin is not FDA approved in the US. It remains licensed in the UK with strong overdose restrictions.",
+  "description": "Dothiepin, also called dosulepin, is a tricyclic antidepressant used for depression, particularly where a sedative effect is wanted and other medicines have not suited. It is highly toxic in overdose, with a narrow safety margin. It should be started only by a registered medical practitioner and dispensed in limited quantities.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "It blocks reabsorption of noradrenaline and serotonin. It also blocks histamine and acetylcholine receptors, which explains sleepiness and dry mouth, and affects the electrical conduction of the heart at high levels.",
+  "uses": [
+    "Depressive illness, especially where sedation is useful and other antidepressants have not suited"
+  ],
+  "sideEffects": {
+    "common": [
+      "Drowsiness",
+      "Dry mouth",
+      "Constipation",
+      "Dizziness on standing",
+      "Blurred vision",
+      "Weight gain",
+      "Sweating"
+    ],
+    "serious": [
+      "Dangerous heart rhythm, particularly in overdose",
+      "Seizures",
+      "Suicidal thoughts",
+      "Urine retention",
+      "Low sodium",
+      "Liver problems"
+    ]
+  },
+  "precautions": [
+    "Contraindicated after recent heart attack, in heart block or arrhythmia and in mania",
+    "Never combine with or within 14 days of an MAO inhibitor",
+    "Prescribe limited supplies where suicide risk exists",
+    "Avoid alcohol and take care driving",
+    "Care with glaucoma, prostate enlargement, epilepsy and in older people",
+    "Withdraw gradually",
+    "Severe liver disease is a contraindication",
+    "Avoid in pregnancy unless there are compelling reasons; it passes into breast milk, so discuss before breastfeeding"
+  ],
+  "forms": "Marketed in India as tablets and capsules, commonly 25 mg, 50 mg and 75 mg.",
+  "storage": "Keep locked away from children, at room temperature, in the original pack.",
+  "tradeNote": "A psychiatry line with low but steady demand. Dispense only against prescription, avoid bulk retail quantities and keep sale records given its overdose risk.",
+  "faq": [
+    {
+      "q": "Are dothiepin and dosulepin the same?",
+      "a": "Yes. They are two names for one medicine; dosulepin is the international name."
+    },
+    {
+      "q": "Why is it considered high risk?",
+      "a": "A dose not far above treatment levels can cause fatal heart rhythm disturbance or seizures. Small supplies and careful storage reduce danger."
+    },
+    {
+      "q": "Will it help me sleep?",
+      "a": "It can cause drowsiness, but it is an antidepressant, not a sleeping pill, and should not be taken for sleep alone without advice."
+    },
+    {
+      "q": "Can I drink alcohol with it?",
+      "a": "Alcohol adds to sedation and overdose risk, so avoid it."
+    },
+    {
+      "q": "What should I do after an accidental extra dose?",
+      "a": "Seek emergency care at once, even if you feel well, because symptoms can be delayed by several hours."
+    }
+  ],
+  "hi": {
+    "name": "डोथिएपिन (डोसुलेपिन)",
+    "title": "डोथिएपिन (डोसुलेपिन) के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "डोथिएपिन एक tricyclic antidepressant है, जो depression में दी जाती है। overdose में यह बहुत जहरीली है, इसलिए डॉक्टर की निगरानी और सीमित मात्रा जरूरी है।",
+    "uses": [
+      "depression, खासकर जहां नींद लाने वाला असर उपयोगी हो और अन्य दवाएं अनुकूल न रही हों"
+    ],
+    "howItWorks": "यह noradrenaline और serotonin का असर बढ़ाती है।",
+    "sideEffects": [
+      "नींद",
+      "मुंह सूखना",
+      "कब्ज",
+      "चक्कर",
+      "गंभीर: धड़कन बिगड़ना, दौरे, आत्महत्या के विचार"
+    ],
+    "precautions": [
+      "हाल के heart attack, heart block, mania या गंभीर liver रोग में न लें",
+      "MAO inhibitor के साथ न लें",
+      "शराब से बचें",
+      "बच्चों से दूर ताले में रखें",
+      "गर्भावस्था में बहुत ठोस कारण न हो तो न लें",
+      "यह थोड़ी मात्रा में मां के दूध में जाता है; स्तनपान से पहले डॉक्टर से बात करें"
+    ],
+    "faq": [
+      {
+        "q": "क्या डोथिएपिन और डोसुलेपिन एक ही हैं?",
+        "a": "हां।"
+      },
+      {
+        "q": "खतरा क्यों ज्यादा है?",
+        "a": "थोड़ी ज्यादा dose भी जानलेवा हो सकती है।"
+      },
+      {
+        "q": "क्या यह नींद की गोली है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "ज्यादा गोली ले ली तो?",
+        "a": "तुरंत अस्पताल जाएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "EMC: Dosulepin 75 mg tablets SmPC",
+      "url": "https://www.medicines.org.uk/emc/product/101606/smpc"
+    },
+    {
+      "title": "EMC: Prothiaden 75 mg SmPC",
+      "url": "https://www.medicines.org.uk/emc/product/14303/smpc"
+    }
+  ]
+}

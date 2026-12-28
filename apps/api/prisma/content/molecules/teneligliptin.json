@@ -1,0 +1,114 @@
+{
+  "slug": "teneligliptin",
+  "name": "Teneligliptin",
+  "therapeuticClass": "DPP-4 inhibitor",
+  "category": "antidiabetics",
+  "aliases": [
+    "Teneligliptin hydrobromide hydrate"
+  ],
+  "metaTitle": "Teneligliptin: Uses, Side Effects, Forms",
+  "metaDescription": "Teneligliptin is a DPP-4 inhibitor tablet for type 2 diabetes, developed in Japan and approved in India. Uses, risks, QT caution and precautions.",
+  "description": "Teneligliptin is an oral medicine of the DPP-4 inhibitor (gliptin) class that lowers blood sugar in adults with type 2 diabetes. It was developed in Japan and is approved there and in India, but not by the US FDA or the European Medicines Agency. It is used with diet and exercise on a doctor's prescription.",
+  "schedule": "",
+  "mechanism": "Teneligliptin blocks the DPP-4 enzyme, which normally destroys the gut hormones GLP-1 and GIP soon after a meal. With more of these hormones active, the pancreas releases insulin when sugar is high and releases less glucagon. Because the effect depends on glucose levels, low sugar is uncommon when it is used alone.",
+  "uses": [
+    "Type 2 diabetes in adults, with diet and exercise, alone or with other diabetes medicines"
+  ],
+  "sideEffects": {
+    "common": [
+      "Low blood sugar (mainly with sulfonylureas or insulin)",
+      "Constipation",
+      "Stomach discomfort",
+      "Rash"
+    ],
+    "serious": [
+      "Acute pancreatitis",
+      "QT prolongation on ECG in susceptible people",
+      "Severe blistering skin reaction (bullous pemphigoid, a class warning)",
+      "Intestinal obstruction",
+      "Severe allergic reaction"
+    ]
+  },
+  "precautions": [
+    "Not for type 1 diabetes or diabetic ketoacidosis",
+    "Caution with a history of QT prolongation, slow heart rate, heart failure or low potassium",
+    "Caution with antiarrhythmics such as amiodarone or sotalol",
+    "Careful use in advanced heart failure or severe liver disease",
+    "Report persistent severe abdominal pain",
+    "Use in pregnancy or breastfeeding only if a doctor decides"
+  ],
+  "forms": "Commonly marketed in India as 20 mg tablets (some 40 mg) and in combinations with metformin or other antidiabetics.",
+  "storage": "Protect from moisture and keep at room temperature as printed on the strip.",
+  "tradeNote": "A high-volume Indian diabetes segment with many brands and combinations, prescribed by physicians and diabetologists. Check the exact composition on the label when receiving stock, since plain and metformin packs look alike.",
+  "faq": [
+    {
+      "q": "What is teneligliptin used for?",
+      "a": "It helps lower blood sugar in adults with type 2 diabetes, alone or with other medicines, together with diet and exercise."
+    },
+    {
+      "q": "Is teneligliptin approved by the US FDA?",
+      "a": "No. It is approved in Japan, South Korea and India among others, but it has no FDA or EU approval, so long-term outcome evidence is thinner than for some other gliptins."
+    },
+    {
+      "q": "Can teneligliptin affect the heart rhythm?",
+      "a": "QT prolongation was seen at doses well above the usual range, and labels advise caution in people with rhythm problems, heart disease or low potassium."
+    },
+    {
+      "q": "Does teneligliptin cause low sugar?",
+      "a": "Rarely on its own. The risk rises with sulfonylureas or insulin, so know the warning signs such as sweating, shaking and confusion."
+    },
+    {
+      "q": "Can people with kidney disease take it?",
+      "a": "It is cleared by both liver and kidneys, and doctors sometimes choose it in kidney impairment. Your doctor should still review kidney tests."
+    }
+  ],
+  "hi": {
+    "name": "टेनेलिग्लिप्टिन",
+    "title": "टेनेलिग्लिप्टिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "टेनेलिग्लिप्टिन टाइप 2 डायबिटीज़ की DPP-4 inhibitor दवा है, जो भोजन के बाद बनने वाले आंत के हार्मोन का असर बढ़ाती है। यह जापान और भारत में मंजूर है, अमेरिका और यूरोप में नहीं। डॉक्टर के पर्चे पर ही लें।",
+    "uses": [
+      "वयस्कों में टाइप 2 डायबिटीज़, खान-पान और व्यायाम के साथ, अकेले या दूसरी शुगर दवाओं के साथ"
+    ],
+    "howItWorks": "यह DPP-4 enzyme रोकती है, जिससे खाने के बाद इंसुलिन बेहतर निकलता है।",
+    "sideEffects": [
+      "कब्ज",
+      "पेट में तकलीफ",
+      "दूसरी शुगर दवा के साथ शुगर गिरना",
+      "गंभीर: तेज पेट दर्द, त्वचा पर फफोले"
+    ],
+    "precautions": [
+      "टाइप 1 डायबिटीज़ में नहीं",
+      "दिल की धड़कन की बीमारी हो तो बताएं",
+      "पोटैशियम कम हो तो सावधानी",
+      "गर्भावस्था या स्तनपान में डॉक्टर तय करें तभी लें"
+    ],
+    "faq": [
+      {
+        "q": "टेनेलिग्लिप्टिन किस काम आती है?",
+        "a": "टाइप 2 डायबिटीज़ में खून की शुगर घटाने के लिए।"
+      },
+      {
+        "q": "क्या इससे शुगर बहुत गिर सकती है?",
+        "a": "अकेले कम, पर insulin या sulfonylurea के साथ खतरा बढ़ता है।"
+      },
+      {
+        "q": "तेज पेट दर्द हो तो?",
+        "a": "तुरंत डॉक्टर के पास जाएं, pancreas की जांच जरूरी हो सकती है।"
+      },
+      {
+        "q": "क्या दिल के मरीज ले सकते हैं?",
+        "a": "डॉक्टर को अपनी पूरी दिल की हिस्ट्री बताएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Dove Press: QT/QTc safety and efficacy of teneligliptin in Indian patients",
+      "url": "https://www.dovepress.com/qtqtc-safety-and-efficacy-evaluation-of-teneligliptin-in-indian-type-2-peer-reviewed-article-DMSO"
+    },
+    {
+      "title": "Torrent: Teneligliptin and metformin abbreviated prescribing information",
+      "url": "https://torrentpharma.com/assets/3021_8d43f83b16.pdf"
+    }
+  ]
+}

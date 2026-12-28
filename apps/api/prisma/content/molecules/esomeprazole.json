@@ -1,0 +1,122 @@
+{
+  "slug": "esomeprazole",
+  "description": "Esomeprazole is a proton pump inhibitor (PPI) that reduces stomach acid. It is used for acid reflux (GERD), heartburn, ulcer prevention with painkillers, H. pylori treatment and high-acid conditions. It can weaken the effect of clopidogrel. It should be taken on a doctor's advice.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Esomeprazole switches off the proton pumps in stomach lining cells, the final step in acid production. Less acid lets the food pipe and stomach lining heal. It is the S-form of omeprazole and also blocks the liver enzyme CYP2C19, which explains some interactions.",
+  "uses": [
+    "Gastro-oesophageal reflux disease and reflux oesophagitis",
+    "Heartburn",
+    "Prevention of ulcers in people taking NSAIDs",
+    "H. pylori eradication with antibiotics",
+    "Zollinger-Ellison syndrome and other high-acid conditions"
+  ],
+  "sideEffects": {
+    "common": [
+      "Headache",
+      "Nausea or diarrhoea",
+      "Gas or constipation",
+      "Dry mouth",
+      "Drowsiness"
+    ],
+    "serious": [
+      "Severe skin reactions or swelling of face and throat",
+      "Severe watery diarrhoea that does not stop",
+      "Low magnesium with cramps, seizures or irregular heartbeat",
+      "Kidney inflammation",
+      "Higher fracture risk with high or long-term use",
+      "Lupus-like rash and joint pain"
+    ]
+  },
+  "precautions": [
+    "Major interaction: can reduce the effect of clopidogrel through CYP2C19; avoid unless the doctor directs",
+    "Long-term use needs review for low magnesium, vitamin B12 deficiency and fracture risk",
+    "Warning signs such as weight loss, vomiting blood, black stools or trouble swallowing need investigation",
+    "Caution in severe liver disease; tell the doctor about iron, St John's wort and other medicines",
+    "Pregnancy: use only on a doctor's advice",
+    "Breastfeeding: it may pass into breast milk; use only on a doctor's advice"
+  ],
+  "forms": "Commonly seen as 20 mg and 40 mg gastro-resistant tablets and capsules, injection, and combinations with domperidone or levosulpiride.",
+  "storage": "Store in a cool, dry place away from direct light, in the original pack, as directed on the label and out of reach of children.",
+  "tradeNote": "Esomeprazole is an acid-suppressant in the gastrointestinal segment, prescribed by gastroenterologists, physicians and surgeons. Gastro-resistant forms must be protected from moisture. As a Schedule H drug, the pack carries the Rx warning and retail sale needs a registered medical practitioner's prescription; keep purchase and sale records with batch numbers as your drug licence requires.",
+  "faq": [
+    {
+      "q": "What is esomeprazole used for?",
+      "a": "It lowers stomach acid to treat reflux and heartburn, protect against painkiller-related ulcers and, with antibiotics, treat H. pylori."
+    },
+    {
+      "q": "Can I take esomeprazole with clopidogrel?",
+      "a": "It is generally avoided, because esomeprazole can reduce clopidogrel's effect. Your doctor can suggest another acid medicine."
+    },
+    {
+      "q": "Is it safe to take esomeprazole for a long time?",
+      "a": "Long use can be linked to low magnesium, low vitamin B12, fractures and gut infections. Take it only as long as your doctor advises, with review."
+    },
+    {
+      "q": "Should esomeprazole be taken before food?",
+      "a": "It is usually advised before a meal. Follow your prescription and do not crush or chew gastro-resistant tablets."
+    },
+    {
+      "q": "What is the difference between esomeprazole and omeprazole?",
+      "a": "Esomeprazole is one of the two mirror-image forms that make up omeprazole. Uses are similar, and both interact with clopidogrel."
+    }
+  ],
+  "hi": {
+    "name": "एसोमेप्राजोल",
+    "title": "एसोमेप्राजोल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "एसोमेप्राजोल पेट का एसिड घटाने वाली PPI दवा है, जो एसिड रिफ्लक्स, सीने में जलन और अल्सर से बचाव में दी जाती है। यह clopidogrel का असर घटा सकती है। डॉक्टर की सलाह पर ही लें।",
+    "uses": [
+      "एसिड रिफ्लक्स (GERD)",
+      "सीने में जलन",
+      "दर्द की दवाओं से अल्सर का बचाव",
+      "H. pylori का इलाज (एंटीबायोटिक के साथ)"
+    ],
+    "howItWorks": "यह पेट की कोशिकाओं के एसिड पंप बंद करती है, जिससे एसिड कम बनता है।",
+    "sideEffects": [
+      "सिर दर्द, मितली, दस्त",
+      "गैस, कब्ज, मुंह सूखना",
+      "गंभीर: त्वचा पर गंभीर रिएक्शन",
+      "गंभीर: मैग्नीशियम की कमी",
+      "लंबे समय में हड्डी टूटने का खतरा"
+    ],
+    "precautions": [
+      "बड़ा interaction: CYP2C19 के जरिए clopidogrel का असर घटा सकती है; डॉक्टर न कहें तो साथ न लें",
+      "लंबे इस्तेमाल में magnesium की कमी, vitamin B12 की कमी और फ्रैक्चर के खतरे की समीक्षा जरूरी है",
+      "वजन घटना, खून की उल्टी, काला मल या निगलने में दिक्कत हो तो जांच जरूरी है",
+      "गंभीर लिवर रोग में सावधानी; iron, St John's wort और दूसरी दवाओं के बारे में बताएं",
+      "गर्भावस्था: डॉक्टर की सलाह पर ही लें",
+      "स्तनपान: दवा दूध में जा सकती है; डॉक्टर की सलाह पर ही लें"
+    ],
+    "faq": [
+      {
+        "q": "एसोमेप्राजोल किस काम आती है?",
+        "a": "पेट का एसिड घटाकर रिफ्लक्स, जलन और अल्सर में राहत के लिए।"
+      },
+      {
+        "q": "क्या clopidogrel के साथ ले सकते हैं?",
+        "a": "आमतौर पर नहीं, यह उसका असर घटा सकती है। डॉक्टर से पूछें।"
+      },
+      {
+        "q": "क्या रोज लंबे समय तक लेना ठीक है?",
+        "a": "बिना डॉक्टर की सलाह के नहीं। मैग्नीशियम, B12 और हड्डियों पर असर हो सकता है।"
+      },
+      {
+        "q": "कब लेनी चाहिए?",
+        "a": "आमतौर पर खाने से पहले। पर्चे के अनुसार लें और गोली चबाएं नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "MedlinePlus Drug Information: Esomeprazole",
+      "url": "https://medlineplus.gov/druginfo/meds/a699054.html"
+    },
+    {
+      "title": "NHS medicines guide: Esomeprazole",
+      "url": "https://www.nhs.uk/medicines/esomeprazole/"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act 1940 and Rules 1945 (Schedules H and H1, Rules 65 and 97)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

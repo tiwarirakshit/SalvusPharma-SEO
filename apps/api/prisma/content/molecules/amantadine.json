@@ -1,0 +1,127 @@
+{
+  "slug": "amantadine",
+  "name": "Amantadine",
+  "therapeuticClass": "Antiparkinsonian and antiviral",
+  "category": "neurology-neuropathic-pain",
+  "aliases": [
+    "Amantadine hydrochloride"
+  ],
+  "metaTitle": "Amantadine: Uses, Side Effects and Cautions",
+  "metaDescription": "Amantadine is used in Parkinson's disease and drug-induced movement side effects. Read label uses, flu resistance, cautions and forms.",
+  "description": "Amantadine is used mainly for Parkinson's disease and for movement side effects caused by some psychiatric medicines. Older labels also list influenza A, but current flu strains are widely resistant, so it is not recommended for flu today. It needs care in kidney disease and must not be stopped suddenly.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "In the brain, amantadine increases dopamine release, slows its reuptake and weakly blocks NMDA glutamate receptors. These actions can reduce stiffness, slowness and some involuntary movements. Against influenza A it blocks a viral ion channel called M2, but most circulating viruses now carry changes that make this action ineffective.",
+  "uses": [
+    "Parkinson's disease",
+    "Drug-induced extrapyramidal reactions",
+    "Dyskinesia in Parkinson's disease (certain extended-release products only)"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Dizziness",
+      "Sleeplessness",
+      "Dry mouth",
+      "Constipation",
+      "Swelling of ankles and mottled skin"
+    ],
+    "serious": [
+      "Hallucinations, confusion or psychosis",
+      "Suicidal thoughts",
+      "Heart failure or rhythm problems",
+      "Impulse control problems such as compulsive gambling",
+      "Neuroleptic malignant-like syndrome on sudden withdrawal",
+      "Toxicity from build-up in kidney disease"
+    ]
+  },
+  "precautions": [
+    "Dose must be reduced in kidney impairment",
+    "Do not stop suddenly, as a serious withdrawal reaction can follow",
+    "Care with heart failure, epilepsy, low blood pressure and psychiatric illness",
+    "Alcohol and other sedatives add to side effects",
+    "Anticholinergic medicines add to confusion and dry mouth",
+    "Overdose can be fatal",
+    "Avoid in pregnancy unless a specialist decides it is essential, as animal studies show harm; breastfeeding is not recommended"
+  ],
+  "forms": "Commonly marketed in India as 100 mg capsules and tablets.",
+  "storage": "Store as directed on the pack, usually at room temperature, away from moisture, heat and direct light, and out of the reach of children.",
+  "tradeNote": "A neurology segment product prescribed by neurologists, psychiatrists and physicians. Elderly patients are the main users, so clear labelling and regular supply matter. Dispense only against a prescription.",
+  "faq": [
+    {
+      "q": "What is amantadine used for today?",
+      "a": "Mainly Parkinson's disease and drug-induced movement problems. It is no longer advised for flu because of resistance."
+    },
+    {
+      "q": "Can amantadine be stopped suddenly?",
+      "a": "No. Sudden stopping can worsen Parkinson symptoms badly and cause a serious reaction. Taper only under medical advice."
+    },
+    {
+      "q": "Why does amantadine cause patchy purple skin?",
+      "a": "This is called livedo reticularis, a known effect. Tell your doctor, who will decide whether it matters."
+    },
+    {
+      "q": "Is amantadine safe in kidney disease?",
+      "a": "It builds up when kidneys are weak, so doctors reduce the dose. Ask for a kidney check, especially in older people."
+    },
+    {
+      "q": "Can it affect sleep or mood?",
+      "a": "Yes. Sleeplessness, vivid dreams, hallucinations and mood changes can occur. Report them early."
+    }
+  ],
+  "hi": {
+    "name": "अमांटाडिन",
+    "title": "अमांटाडिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "अमांटाडिन मुख्य रूप से Parkinson रोग और कुछ मानसिक दवाओं से होने वाली हरकत संबंधी तकलीफ में दी जाती है। flu में अब इसकी सलाह नहीं दी जाती।",
+    "uses": [
+      "Parkinson रोग",
+      "दवा से होने वाले extrapyramidal लक्षण",
+      "Parkinson रोग में dyskinesia (केवल कुछ extended-release दवाएं)"
+    ],
+    "howItWorks": "यह दिमाग में dopamine का असर बढ़ाती है और glutamate receptor को हल्का रोकती है।",
+    "sideEffects": [
+      "जी मिचलाना",
+      "चक्कर",
+      "नींद न आना",
+      "गंभीर: भ्रम, आत्महत्या के विचार, दिल की तकलीफ"
+    ],
+    "precautions": [
+      "किडनी रोग बताएं",
+      "अचानक बंद न करें",
+      "शराब से बचें",
+      "दिल या मिर्गी की बीमारी बताएं",
+      "गर्भावस्था में तब तक न लें जब तक विशेषज्ञ जरूरी न मानें, क्योंकि जानवरों पर अध्ययन में नुकसान दिखा है; स्तनपान के दौरान इसकी सलाह नहीं दी जाती"
+    ],
+    "faq": [
+      {
+        "q": "आज इसका मुख्य उपयोग क्या है?",
+        "a": "Parkinson रोग में।"
+      },
+      {
+        "q": "अचानक बंद करें?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "त्वचा पर जाली जैसे निशान?",
+        "a": "डॉक्टर को बताएं।"
+      },
+      {
+        "q": "flu में लें?",
+        "a": "नहीं, virus पर असर अब कम है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Amantadine capsules prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6326d7f5-4c7c-4541-8db1-c582f1525f60"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Amantadine",
+      "url": "https://medlineplus.gov/druginfo/meds/a682064.html"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

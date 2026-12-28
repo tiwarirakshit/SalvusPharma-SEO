@@ -1,0 +1,130 @@
+{
+  "slug": "acarbose-metformin",
+  "name": "Acarbose + Metformin",
+  "therapeuticClass": "Alpha-glucosidase inhibitor + biguanide",
+  "category": "antidiabetics",
+  "aliases": [
+    "Metformin and acarbose"
+  ],
+  "metaTitle": "Acarbose + Metformin: Uses, Safety, Forms",
+  "metaDescription": "Acarbose with metformin is a type 2 diabetes combination for fasting and after-meal sugar. Read what each adds, warnings and India status.",
+  "components": [
+    "acarbose",
+    "metformin"
+  ],
+  "regulatoryNote": "CDSCO's list of approved fixed dose combinations records acarbose 25 mg or 50 mg with metformin 500 mg (approved February 2009). We did not find it in the Section 26A prohibition lists checked in December 2026. Confirm the status of the exact strength before trading.",
+  "description": "Acarbose + metformin is a two-medicine tablet for adults with type 2 diabetes. Metformin mainly lowers sugar made by the liver, while acarbose slows sugar absorption after meals. A doctor uses it when diet, exercise and one medicine have not given adequate control. It is a prescription treatment.",
+  "schedule": "Schedule G (contains metformin; take under medical supervision)",
+  "mechanism": "Metformin reduces glucose production by the liver and improves the response of body tissues to insulin. Acarbose blocks enzymes in the small intestine that release glucose from starch and sucrose, which flattens the rise after meals. The two act at different sites. Both commonly upset the gut, which affects how well people tolerate the pair.",
+  "uses": [
+    "Type 2 diabetes in adults not controlled on diet, exercise and a single medicine"
+  ],
+  "sideEffects": {
+    "common": [
+      "Flatulence and bloating",
+      "Diarrhoea",
+      "Nausea",
+      "Abdominal pain",
+      "Metallic taste"
+    ],
+    "serious": [
+      "Lactic acidosis, a rare medical emergency linked to metformin",
+      "Severe liver injury linked to acarbose",
+      "Intestinal obstruction or gas in the bowel wall",
+      "Low vitamin B12 with long use",
+      "Low blood sugar when other glucose-lowering medicines are added"
+    ]
+  },
+  "precautions": [
+    "Metformin must not be used in severe kidney impairment or acute or chronic metabolic acidosis",
+    "Tell the doctor before a scan with iodinated contrast, surgery or prolonged fasting",
+    "Heavy alcohol use raises the risk of lactic acidosis",
+    "Acarbose is unsuitable in cirrhosis, inflammatory bowel disease and intestinal obstruction",
+    "Treat low sugar with glucose, not table sugar",
+    "Kidney function, liver enzymes and vitamin B12 need periodic checks",
+    "Pregnancy and breastfeeding: tell your doctor; insulin is usually preferred in pregnancy, and the acarbose label advises against use while breastfeeding"
+  ],
+  "forms": "Commonly marketed in India as film coated tablets with acarbose 25 mg or 50 mg and metformin 500 mg.",
+  "storage": "Store as directed on the pack, usually at room temperature, away from moisture, heat and direct light, and out of the reach of children.",
+  "tradeNote": "This belongs to the antidiabetic combination segment prescribed by physicians and diabetologists. Demand is for repeat, long-term prescriptions, so batch and expiry tracking matter. Sell only against a prescription and record transactions as your drug licence requires.",
+  "faq": [
+    {
+      "q": "Why is acarbose added to metformin?",
+      "a": "Metformin works mainly on liver glucose output. Acarbose targets the sugar rise after meals. A doctor combines them when one medicine alone is not enough."
+    },
+    {
+      "q": "Who should not take this combination?",
+      "a": "People with severe kidney impairment, metabolic acidosis, cirrhosis, inflammatory bowel disease or intestinal obstruction should not. Tell your doctor about all illnesses."
+    },
+    {
+      "q": "Does this tablet cause more stomach upset?",
+      "a": "It can, because both ingredients affect the gut. Tell your doctor if diarrhoea or pain is persistent, instead of stopping on your own."
+    },
+    {
+      "q": "Is acarbose with metformin approved in India?",
+      "a": "CDSCO's list of approved combinations includes acarbose 25 mg or 50 mg with metformin 500 mg, approved in 2009. Check the current status of any particular strength."
+    },
+    {
+      "q": "What are warning signs of lactic acidosis?",
+      "a": "Unusual weakness, muscle pain, breathing difficulty, stomach pain and drowsiness need emergency care. The risk rises with kidney problems, alcohol and severe illness."
+    }
+  ],
+  "hi": {
+    "name": "एकार्बोज़ + मेटफॉर्मिन",
+    "title": "एकार्बोज़ + मेटफॉर्मिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह type 2 डायबिटीज़ की संयुक्त दवा है। मेटफॉर्मिन लिवर से बनने वाली शुगर घटाती है और एकार्बोज़ भोजन के बाद शुगर धीरे बढ़ने देती है। डॉक्टर की पर्ची पर ही लें।",
+    "uses": [
+      "वयस्कों में type 2 डायबिटीज़, जब खान-पान, व्यायाम और एक दवा से काबू न हो"
+    ],
+    "howItWorks": "मेटफॉर्मिन लिवर में glucose बनना घटाती है, एकार्बोज़ आंत में कार्बोहाइड्रेट का टूटना धीमा करती है।",
+    "sideEffects": [
+      "गैस और पेट फूलना",
+      "दस्त",
+      "जी मिचलाना",
+      "गंभीर: lactic acidosis, लिवर पर असर"
+    ],
+    "precautions": [
+      "किडनी की गंभीर बीमारी, cirrhosis, आंत की सूजन वाली बीमारी या आंत की रुकावट में न लें",
+      "contrast वाली जांच या operation से पहले बताएं",
+      "शराब से बचें",
+      "vitamin B12 और किडनी की जांच कराएं",
+      "गर्भावस्था और स्तनपान: डॉक्टर को बताएं; गर्भावस्था में आम तौर पर इंसुलिन को प्राथमिकता दी जाती है, और acarbose का लेबल स्तनपान के दौरान इसे न लेने को कहता है"
+    ],
+    "faq": [
+      {
+        "q": "दोनों को क्यों मिलाया जाता है?",
+        "a": "दोनों अलग जगह काम करती हैं, इसलिए एक दवा काफी न होने पर डॉक्टर यह जोड़ी देते हैं।"
+      },
+      {
+        "q": "क्या भारत में यह स्वीकृत है?",
+        "a": "CDSCO की सूची में 25 या 50 mg एकार्बोज़ के साथ 500 mg मेटफॉर्मिन 2009 से स्वीकृत दर्ज है।"
+      },
+      {
+        "q": "पेट खराब हो तो क्या करें?",
+        "a": "डॉक्टर को बताएं, खुद से दवा बंद न करें।"
+      },
+      {
+        "q": "कौन से लक्षण आपातकाल हैं?",
+        "a": "बहुत कमजोरी, सांस में तकलीफ, मांसपेशी दर्द और सुस्ती हो तो तुरंत अस्पताल जाएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: List of approved fixed dose combinations up to December 2019",
+      "url": "https://www.cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/lApproved%20FD%20list%20till%2031st%20Dec2019.pdf"
+    },
+    {
+      "title": "DailyMed: Metformin tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=011de1a5-1ac0-4831-9e8d-26ec79ba2205"
+    },
+    {
+      "title": "DailyMed: Acarbose tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=067c0adc-7322-489d-9baa-1d061b37be36"
+    },
+    {
+      "title": "CDSCO: List of drugs prohibited under Section 26A",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadAlertsFiles/banneddrugs.pdf"
+    }
+  ]
+}

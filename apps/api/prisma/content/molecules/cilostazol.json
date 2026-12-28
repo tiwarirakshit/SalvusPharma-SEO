@@ -1,0 +1,116 @@
+{
+  "slug": "cilostazol",
+  "name": "Cilostazol",
+  "therapeuticClass": "Phosphodiesterase III inhibitor",
+  "category": "cardiovascular-hypertension",
+  "aliases": [],
+  "metaTitle": "Cilostazol: Uses, Side Effects, Warnings",
+  "metaDescription": "Cilostazol for leg pain on walking (intermittent claudication): boxed heart failure warning, interactions, side effects and tablet strengths.",
+  "description": "Cilostazol is a medicine used to reduce leg pain on walking, called intermittent claudication, caused by narrowed leg arteries. It improves walking distance in suitable patients. It must not be used by anyone with heart failure of any severity, which is a boxed warning in its prescribing information.",
+  "schedule": "",
+  "mechanism": "It inhibits phosphodiesterase III, raising cyclic AMP in platelets and blood vessel walls. This reduces platelet clumping and widens vessels in the legs. Benefit builds gradually over several weeks.",
+  "uses": [
+    "Intermittent claudication, to increase walking distance"
+  ],
+  "sideEffects": {
+    "common": [
+      "Headache",
+      "Diarrhoea",
+      "Palpitations",
+      "Dizziness",
+      "Abnormal stools"
+    ],
+    "serious": [
+      "Fast or irregular heartbeat",
+      "Chest pain",
+      "Bleeding with other antiplatelets",
+      "Severe fall in blood counts",
+      "Low blood pressure",
+      "Allergic reaction"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in heart failure of any severity",
+    "CYP3A4 and CYP2C19 inhibitors such as ketoconazole or omeprazole raise levels",
+    "Grapefruit juice should be avoided",
+    "Report sore throat, fever or easy bruising for a blood count",
+    "Care with blood thinners and antiplatelets",
+    "Pregnancy: use only if a doctor decides it is needed, as animal studies showed harm. Breastfeeding: not advised"
+  ],
+  "forms": "Marketed as 50 mg and 100 mg tablets; labelling advises taking it away from meals.",
+  "storage": "Store at room temperature, dry and out of reach of children.",
+  "tradeNote": "A niche vascular product prescribed by cardiologists, vascular surgeons and physicians. Pharmacists should confirm the prescriber has ruled out heart failure and check the interaction list at dispensing.",
+  "faq": [
+    {
+      "q": "What is cilostazol used for?",
+      "a": "To help people with leg cramps on walking due to artery disease walk farther."
+    },
+    {
+      "q": "Why can heart failure patients not take it?",
+      "a": "Drugs of its type have reduced survival in heart failure, so labelling forbids it at every severity."
+    },
+    {
+      "q": "How soon does it work?",
+      "a": "Some improvement may appear in two to four weeks, but a full trial can take up to three months."
+    },
+    {
+      "q": "Can it be taken with omeprazole?",
+      "a": "Omeprazole raises cilostazol levels, so the doctor may adjust the dose or choose another medicine."
+    },
+    {
+      "q": "Does it replace walking exercise?",
+      "a": "No. Supervised walking, stopping smoking and controlling cholesterol remain essential."
+    }
+  ],
+  "hi": {
+    "name": "सिलोस्टाज़ोल",
+    "title": "सिलोस्टाज़ोल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "सिलोस्टाज़ोल चलने पर पैरों के दर्द (claudication) में दी जाने वाली दवा है। दिल की विफलता (heart failure) वाले मरीज़ इसे बिल्कुल न लें।",
+    "uses": [
+      "intermittent claudication (चलने पर पैर दर्द) में चलने की दूरी बढ़ाना"
+    ],
+    "howItWorks": "यह platelets का चिपकना घटाती और पैरों की नसें चौड़ी करती है।",
+    "sideEffects": [
+      "सिरदर्द",
+      "दस्त",
+      "धड़कन तेज",
+      "गंभीर: सीने में दर्द, असामान्य खून बहना"
+    ],
+    "precautions": [
+      "heart failure में न लें",
+      "ketoconazole, omeprazole आदि बताएं",
+      "grapefruit juice से बचें",
+      "बुखार-गले में खराश हो तो जांच कराएं",
+      "गर्भावस्था: जानवरों में नुकसान दिखा है, डॉक्टर जरूरी समझें तभी लें",
+      "स्तनपान के दौरान न लें"
+    ],
+    "faq": [
+      {
+        "q": "यह किस काम आती है?",
+        "a": "चलने की दूरी बढ़ाने में।"
+      },
+      {
+        "q": "दिल के मरीज़ ले सकते हैं?",
+        "a": "heart failure में नहीं।"
+      },
+      {
+        "q": "असर कब दिखता है?",
+        "a": "कुछ हफ़्तों में।"
+      },
+      {
+        "q": "कब लें?",
+        "a": "भोजन से अलग, पर्ची के अनुसार।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Cilostazol tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7c841eed-a98f-43c3-baaf-bf5502207a69"
+    },
+    {
+      "title": "MedlinePlus: Cilostazol",
+      "url": "https://medlineplus.gov/druginfo/meds/a601038.html"
+    }
+  ]
+}

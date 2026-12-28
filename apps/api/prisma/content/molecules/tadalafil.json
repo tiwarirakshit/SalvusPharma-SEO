@@ -1,0 +1,122 @@
+{
+  "slug": "tadalafil",
+  "name": "Tadalafil",
+  "therapeuticClass": "PDE5 inhibitor",
+  "category": "urology-nephrology",
+  "aliases": [],
+  "metaTitle": "Tadalafil: Uses, Side Effects, Cautions",
+  "metaDescription": "Tadalafil is a PDE5 inhibitor for erectile dysfunction, BPH symptoms and pulmonary arterial hypertension. Nitrate warning and risks.",
+  "description": "Tadalafil is a PDE5 inhibitor used for erectile dysfunction, urinary symptoms of enlarged prostate and, at specific strengths, pulmonary arterial hypertension. It must never be taken with nitrate medicines, because blood pressure can fall dangerously. It is a prescription medicine and it does not by itself create sexual arousal.",
+  "schedule": "",
+  "mechanism": "Tadalafil blocks phosphodiesterase type 5, the enzyme that breaks down cyclic GMP. More cyclic GMP relaxes smooth muscle, widening blood vessels in the penis and lungs and easing muscle around the prostate and bladder. Its action lasts long, up to about 36 hours.",
+  "uses": [
+    "Erectile dysfunction",
+    "Lower urinary tract symptoms of benign prostatic hyperplasia",
+    "Pulmonary arterial hypertension, with specific products and strengths"
+  ],
+  "sideEffects": {
+    "common": [
+      "Headache",
+      "Indigestion",
+      "Back pain and muscle aches",
+      "Flushing",
+      "Stuffy nose"
+    ],
+    "serious": [
+      "Severe low blood pressure with nitrates",
+      "Erection lasting over four hours",
+      "Sudden loss of vision",
+      "Sudden loss of hearing",
+      "Heart attack or stroke in people with heart disease"
+    ]
+  },
+  "precautions": [
+    "Never with nitrates or riociguat",
+    "Heart disease, recent stroke or uncontrolled blood pressure need assessment first",
+    "Alpha blockers can add to blood pressure fall",
+    "Strong CYP3A4 inhibitors and inducers change levels",
+    "Adjust for kidney and liver impairment",
+    "Seek emergency care for prolonged erection or sudden vision or hearing loss",
+    "Pregnancy: erection and prostate uses are for men; in women it is avoided in pregnancy unless a specialist decides otherwise",
+    "Breastfeeding: should not be used"
+  ],
+  "forms": "Commonly marketed in India as 2.5 mg, 5 mg, 10 mg and 20 mg tablets, and in combinations with tamsulosin or silodosin.",
+  "storage": "Store as directed on the pack, usually below 30°C, protected from moisture and light, and out of the reach of children.",
+  "tradeNote": "A urology and men's health product prescribed by urologists, physicians and andrologists. Handle discreetly, supply only on prescription and never recommend it to a customer who uses heart medicines.",
+  "faq": [
+    {
+      "q": "What is tadalafil used for?",
+      "a": "Erectile problems, prostate related urinary symptoms and, in particular strengths, lung artery hypertension."
+    },
+    {
+      "q": "Who must not take tadalafil?",
+      "a": "Anyone using nitrates for chest pain, and people whose doctor has advised against sexual activity for heart reasons."
+    },
+    {
+      "q": "How long does it last?",
+      "a": "Effect can last up to about 36 hours, so side effects can also persist."
+    },
+    {
+      "q": "Is it the same as sildenafil?",
+      "a": "Same class, but timing and duration differ. Do not swap or combine them."
+    },
+    {
+      "q": "What if an erection lasts hours?",
+      "a": "Go to hospital if it lasts more than four hours to avoid lasting damage."
+    }
+  ],
+  "hi": {
+    "name": "टाडालाफिल",
+    "title": "टाडालाफिल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "टाडालाफिल PDE5 inhibitor है, जो erectile dysfunction, प्रोस्टेट के पेशाब लक्षण और कुछ strength में pulmonary hypertension के लिए दी जाती है।",
+    "uses": [
+      "erectile dysfunction",
+      "BPH के लक्षण",
+      "pulmonary arterial hypertension (खास उत्पाद)"
+    ],
+    "howItWorks": "यह cGMP को बढ़ाकर रक्त नलियां और मांसपेशी ढीली करती है।",
+    "sideEffects": [
+      "सिरदर्द",
+      "अपच",
+      "कमर दर्द",
+      "चेहरा लाल",
+      "गंभीर: अचानक दिखना या सुनना बंद"
+    ],
+    "precautions": [
+      "nitrate या riociguat के साथ कभी न लें",
+      "दिल की बीमारी हो तो पहले पूछें",
+      "4 घंटे से लंबे erection पर अस्पताल जाएं",
+      "alpha blocker के साथ सावधानी",
+      "गर्भावस्था: erection और prostate के उपयोग पुरुषों के लिए हैं; महिलाएं गर्भावस्था में न लें, जब तक विशेषज्ञ न कहें",
+      "स्तनपान: इस दौरान न लें"
+    ],
+    "faq": [
+      {
+        "q": "किस काम की है?",
+        "a": "erectile dysfunction और कुछ अन्य स्थितियों में।"
+      },
+      {
+        "q": "nitrate के साथ?",
+        "a": "कभी नहीं।"
+      },
+      {
+        "q": "असर कितनी देर?",
+        "a": "लगभग 36 घंटे तक।"
+      },
+      {
+        "q": "बिना पर्चे लें?",
+        "a": "नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Tadalafil tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=13a107ba-cbbd-7760-e063-6394a90a1ee8"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Tadalafil",
+      "url": "https://medlineplus.gov/druginfo/meds/a604008.html"
+    }
+  ]
+}

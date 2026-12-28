@@ -1,0 +1,129 @@
+{
+  "slug": "donepezil-memantine",
+  "name": "Donepezil + Memantine",
+  "therapeuticClass": "Anti-dementia combination",
+  "category": "neurology-neuropathic-pain",
+  "aliases": [
+    "Memantine + Donepezil"
+  ],
+  "metaTitle": "Donepezil + Memantine: Uses and Cautions",
+  "metaDescription": "Donepezil with memantine is used in moderate to severe Alzheimer dementia after donepezil is tolerated. What each adds, risks and forms.",
+  "components": [
+    "donepezil"
+  ],
+  "regulatoryNote": "CDSCO's list of approved fixed dose combinations records donepezil 5 mg with memantine 5 mg or 10 mg (2008) and donepezil 10 mg with memantine 10 mg (2018) for moderate to severe Alzheimer disease. The US-approved product uses extended-release memantine. Confirm any other strength or release type.",
+  "description": "Donepezil with memantine combines two medicines for moderate to severe dementia of the Alzheimer type. It is meant for people already stable on donepezil. Memantine acts on a different brain signal, glutamate. Neither drug halts the disease, and a registered medical practitioner should prescribe and review the combination.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Donepezil preserves acetylcholine. Memantine is an NMDA receptor antagonist that limits excessive glutamate stimulation, which is thought to damage nerve cells, while allowing normal signalling. The pair therefore works on two separate messenger systems.",
+  "uses": [
+    "Moderate to severe Alzheimer-type dementia in patients stabilised on donepezil"
+  ],
+  "sideEffects": {
+    "common": [
+      "Headache",
+      "Diarrhoea",
+      "Dizziness",
+      "Nausea",
+      "Loss of appetite",
+      "Sleep disturbance"
+    ],
+    "serious": [
+      "Slow heart rate and fainting",
+      "Gastrointestinal bleeding",
+      "Seizures",
+      "Rhabdomyolysis",
+      "Breathing worsening in lung disease"
+    ]
+  },
+  "precautions": [
+    "Severe kidney impairment requires a lower memantine strength",
+    "Urine-alkalising drugs can raise memantine levels",
+    "Avoid other NMDA blockers such as amantadine or ketamine without advice",
+    "Heart conduction disease and ulcer history need care",
+    "Do not start the combination without prior donepezil tolerance",
+    "Carer supervision of dosing is advisable",
+    "There are no adequate data in pregnancy, so use it only if the doctor decides it is needed",
+    "It is not known whether it passes into breast milk, so ask the doctor before breastfeeding on it"
+  ],
+  "forms": "Sold in India as tablets or capsules, commonly donepezil 5 or 10 mg with memantine 5 or 10 mg, including sustained-release memantine versions.",
+  "storage": "Keep in the labelled strip at room temperature, dry and out of reach.",
+  "tradeNote": "A specialist neurology item with chronic refills. Strengths are easy to confuse, so check both figures when picking orders, and supply only against prescription.",
+  "faq": [
+    {
+      "q": "Why use two dementia medicines together?",
+      "a": "They act on different chemicals in the brain, and in moderate to severe disease the combination is an approved option."
+    },
+    {
+      "q": "Can treatment start directly with the combination?",
+      "a": "The usual label requires the person to be stable on donepezil first, and memantine is introduced step by step."
+    },
+    {
+      "q": "Does kidney disease matter?",
+      "a": "Yes. Memantine leaves mainly through the kidneys, so severe impairment changes the dose."
+    },
+    {
+      "q": "Will it calm agitation?",
+      "a": "It is not a sedative. New agitation or confusion needs a medical check for infection, pain or other causes."
+    },
+    {
+      "q": "What if a dose is missed for several days?",
+      "a": "Do not restart at the full dose on your own. Ask the prescriber how to resume."
+    }
+  ],
+  "hi": {
+    "name": "डोनेपेज़िल + मेमेंटिन",
+    "title": "डोनेपेज़िल + मेमेंटिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह मध्यम से गंभीर Alzheimer dementia के लिए दो दवाओं का संयोजन है, आम तौर पर donepezil पर स्थिर मरीजों में। बीमारी रुकती नहीं; डॉक्टर की निगरानी जरूरी है।",
+    "uses": [
+      "donepezil पर स्थिर मरीजों में मध्यम से गंभीर Alzheimer dementia"
+    ],
+    "howItWorks": "डोनेपेज़िल acetylcholine बचाती है, मेमेंटिन glutamate की अधिक उत्तेजना घटाती है।",
+    "sideEffects": [
+      "सिरदर्द",
+      "दस्त",
+      "चक्कर",
+      "भूख घटना",
+      "गंभीर: धड़कन धीमी होना"
+    ],
+    "precautions": [
+      "गुर्दे की गंभीर बीमारी बताएं",
+      "amantadine या ketamine के बारे में बताएं",
+      "पहले donepezil सहन होना चाहिए",
+      "देखभाल करने वाला dose देखे",
+      "गर्भावस्था में पर्याप्त जानकारी नहीं है, इसलिए डॉक्टर जरूरी माने तभी लें",
+      "यह पता नहीं कि दवा मां के दूध में जाती है या नहीं; स्तनपान से पहले डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "दो दवाएं क्यों?",
+        "a": "दोनों अलग रास्तों पर काम करती हैं।"
+      },
+      {
+        "q": "क्या सीधे शुरू कर सकते हैं?",
+        "a": "आम तौर पर नहीं।"
+      },
+      {
+        "q": "गुर्दे का क्या महत्व है?",
+        "a": "dose बदल सकती है।"
+      },
+      {
+        "q": "कई दिन dose छूटे तो?",
+        "a": "डॉक्टर से पूछकर ही दोबारा शुरू करें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Namzaric (memantine and donepezil) prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=90fedc32-19e5-480c-afc6-f35a5cf4b9aa"
+    },
+    {
+      "title": "CDSCO: List of 156 prohibited FDCs dated 02.08.2024",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/List%20of%20Prohibited%20FDC%20drugs_%20156%20FDCs_%20dated%2002.08.2024.pdf"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to December 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/01.07.2021%20Approved%20FDC%20list%20till%2031st%20Dec%202019.pdf"
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "slug": "pentoxifylline",
+  "name": "Pentoxifylline",
+  "therapeuticClass": "Haemorheologic agent",
+  "category": "cardiovascular-hypertension",
+  "aliases": [
+    "Oxpentifylline"
+  ],
+  "metaTitle": "Pentoxifylline: Uses, Side Effects, Cautions",
+  "metaDescription": "Pentoxifylline for intermittent claudication: how it improves blood flow, who must not take it, bleeding cautions and tablet strengths.",
+  "description": "Pentoxifylline is a medicine that helps blood flow through narrowed leg arteries. Its established labelled use is intermittent claudication, the calf pain on walking caused by peripheral artery disease. It can improve walking comfort and distance in some people but does not replace stopping smoking, exercise or surgery where those are needed.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Pentoxifylline is a xanthine derivative. It makes red blood cells more flexible, lowers blood viscosity and reduces clumping of platelets, so blood passes narrowed small vessels more easily. It does not remove the blockage in the artery.",
+  "uses": [
+    "Intermittent claudication from chronic occlusive arterial disease of the limbs"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Indigestion",
+      "Vomiting",
+      "Dizziness",
+      "Headache"
+    ],
+    "serious": [
+      "Bleeding, particularly with blood thinners",
+      "Fast or irregular heartbeat",
+      "Low blood pressure",
+      "Allergic reaction",
+      "Chest pain"
+    ]
+  },
+  "precautions": [
+    "Contraindicated after recent brain or retinal bleeding",
+    "Contraindicated with intolerance to caffeine, theophylline or theobromine",
+    "Monitor with warfarin or antiplatelet drugs",
+    "Can raise theophylline levels",
+    "Care in severe kidney disease",
+    "Leg pain at rest, ulcers or a cold pale foot need urgent care",
+    "Pregnancy: only if a doctor finds the benefit justifies the risk. Breastfeeding: it passes into milk, so the doctor decides whether to stop feeding or the medicine"
+  ],
+  "forms": "Commonly marketed in India as 400 mg extended-release tablets and injection.",
+  "storage": "Keep below the temperature stated on the pack, away from damp and sunlight, and out of the reach of children.",
+  "tradeNote": "A vascular segment product prescribed by physicians, vascular surgeons and diabetologists. Demand is steady rather than seasonal. Supply on prescription and keep extended-release and injection stock separately labelled.",
+  "faq": [
+    {
+      "q": "What is pentoxifylline used for?",
+      "a": "Mainly for leg pain on walking due to narrowed arteries. Other uses some doctors mention are outside the standard label."
+    },
+    {
+      "q": "Can it dissolve a blockage?",
+      "a": "No. It helps blood cells pass through narrowed vessels; it does not clear the artery."
+    },
+    {
+      "q": "How long before it helps?",
+      "a": "Labelled experience suggests several weeks of regular use are needed. The doctor should review benefit."
+    },
+    {
+      "q": "Who should not take it?",
+      "a": "People with recent brain or eye bleeding, or who cannot tolerate caffeine or theophylline type drugs."
+    },
+    {
+      "q": "Can it be taken with blood thinners?",
+      "a": "Only with monitoring, since bleeding risk can rise. Tell your doctor every medicine you take."
+    }
+  ],
+  "hi": {
+    "name": "पेंटोक्सीफाइलिन",
+    "title": "पेंटोक्सीफाइलिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "पेंटोक्सीफाइलिन पैरों की संकरी धमनियों में खून का बहाव सुधारती है। चलने पर पिंडली में दर्द (claudication) इसका मुख्य उपयोग है।",
+    "uses": [
+      "पैरों की धमनी रोग में चलने पर होने वाला दर्द (intermittent claudication)"
+    ],
+    "howItWorks": "यह लाल रक्त कोशिकाओं को लचीला बनाती है और खून को कम गाढ़ा करती है।",
+    "sideEffects": [
+      "मतली",
+      "अपच",
+      "चक्कर",
+      "सिरदर्द",
+      "गंभीर: खून बहना, धड़कन तेज होना"
+    ],
+    "precautions": [
+      "हाल में दिमाग या आंख में रक्तस्राव हुआ हो तो न लें",
+      "theophylline लेते हों तो बताएं",
+      "blood thinner के साथ सावधानी",
+      "पैर ठंडा या काला पड़े तो तुरंत दिखाएं",
+      "गर्भावस्था: डॉक्टर फायदा जोखिम से ज्यादा समझें तभी लें",
+      "स्तनपान: दवा दूध में जाती है; डॉक्टर तय करें कि स्तनपान रोकें या दवा"
+    ],
+    "faq": [
+      {
+        "q": "यह किस दर्द में दी जाती है?",
+        "a": "चलने पर होने वाले धमनी-जनित पैर दर्द में।"
+      },
+      {
+        "q": "क्या blockage खत्म करती है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "असर कब होगा?",
+        "a": "कई हफ्ते लग सकते हैं।"
+      },
+      {
+        "q": "धूम्रपान जारी रख सकते हैं?",
+        "a": "नहीं, छोड़ना बहुत जरूरी है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Pentoxifylline extended-release tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=84816505-9253-41cf-8894-2b2d0e4aff67"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "slug": "disulfiram",
+  "name": "Disulfiram",
+  "therapeuticClass": "Alcohol-deterrent agent",
+  "category": "psychiatry",
+  "aliases": [
+    "Tetraethylthiuram disulfide"
+  ],
+  "metaTitle": "Disulfiram: Uses, Reaction Risks, Warnings",
+  "metaDescription": "Disulfiram helps selected people stay abstinent from alcohol. It must never be given without consent. Reaction, warnings and contraindications.",
+  "description": "Disulfiram is an aid for selected people with alcohol dependence who want to stay sober. It causes an unpleasant and sometimes dangerous reaction if alcohol is taken. It does not cure dependence and must never be given to anyone without their full knowledge. It should be used only under a registered medical practitioner with counselling.",
+  "schedule": "",
+  "mechanism": "Disulfiram blocks aldehyde dehydrogenase, the enzyme that clears acetaldehyde formed from alcohol. If a person drinks, acetaldehyde builds up and causes flushing, throbbing headache, vomiting and low blood pressure. Fear of this reaction supports abstinence.",
+  "uses": [
+    "Support for abstinence in selected, consenting patients with chronic alcohol dependence, with counselling"
+  ],
+  "sideEffects": {
+    "common": [
+      "Drowsiness",
+      "Tiredness",
+      "Headache",
+      "Metallic or garlic-like taste",
+      "Skin eruptions",
+      "Impotence"
+    ],
+    "serious": [
+      "Severe alcohol reaction with collapse, arrhythmia or death",
+      "Liver failure",
+      "Peripheral or optic neuritis",
+      "Psychotic reactions"
+    ]
+  },
+  "precautions": [
+    "Never give to an intoxicated person or without the patient's knowledge",
+    "Wait at least 12 hours after the last drink before starting",
+    "Contraindicated with severe heart or coronary disease, psychosis and with metronidazole or paraldehyde",
+    "Avoid alcohol in sauces, syrups, mouthwashes and aftershaves",
+    "The reaction can occur for up to about 14 days after stopping",
+    "Check liver function before and during treatment; interacts with phenytoin, warfarin and isoniazid",
+    "Pregnancy: safety is not established; only if a doctor judges the benefit outweighs the risk",
+    "Breastfeeding: should not be taken while breastfeeding"
+  ],
+  "forms": "Available in India as tablets, commonly 250 mg.",
+  "storage": "Store in a tight, light-resistant container at room temperature, away from children.",
+  "tradeNote": "A de-addiction and psychiatry product with controlled, prescription-only demand. Do not sell to family members seeking to add it secretly to food, and record every sale with the prescriber's details.",
+  "faq": [
+    {
+      "q": "Can disulfiram be mixed into food without telling the person?",
+      "a": "No. This is dangerous and can cause a fatal reaction. The person must know about the medicine and agree to treatment."
+    },
+    {
+      "q": "What happens if I drink while taking it?",
+      "a": "Flushing, pounding headache, nausea, vomiting, chest pain and fainting can follow. Severe cases need emergency care."
+    },
+    {
+      "q": "Does it stop craving?",
+      "a": "No. It deters drinking through fear of the reaction. Counselling and other treatments address craving."
+    },
+    {
+      "q": "How long after stopping is alcohol still risky?",
+      "a": "The reaction can happen for up to two weeks after the last tablet, because the enzyme recovers slowly."
+    },
+    {
+      "q": "Which everyday products contain alcohol?",
+      "a": "Some cough syrups, tonics, mouthwashes, perfumes and food flavourings do. Check labels and ask a pharmacist."
+    }
+  ],
+  "hi": {
+    "name": "डाइसल्फिरैम",
+    "title": "डाइसल्फिरैम के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "डाइसल्फिरैम शराब छोड़ने के इच्छुक चुने हुए मरीजों के लिए सहायक दवा है। शराब के साथ खतरनाक प्रतिक्रिया होती है। मरीज की जानकारी और सहमति के बिना कभी न दें।",
+    "uses": [
+      "पुरानी शराब निर्भरता वाले चुने हुए, सहमत मरीजों में counselling के साथ परहेज बनाए रखना"
+    ],
+    "howItWorks": "यह शराब से बनने वाले acetaldehyde को साफ होने से रोकती है।",
+    "sideEffects": [
+      "नींद",
+      "थकान",
+      "सिरदर्द",
+      "गंभीर: liver खराब होना",
+      "शराब के साथ बेहोशी या धड़कन बिगड़ना"
+    ],
+    "precautions": [
+      "चुपके से खाने में न मिलाएं",
+      "आखिरी drink के 12 घंटे बाद ही शुरू करें",
+      "गंभीर हृदय रोग या psychosis में न लें",
+      "metronidazole के साथ न लें",
+      "गर्भावस्था: सुरक्षा साबित नहीं है; डॉक्टर फायदा ज़्यादा समझें तभी",
+      "स्तनपान: स्तनपान के दौरान न लें"
+    ],
+    "faq": [
+      {
+        "q": "क्या बिना बताए खिला सकते हैं?",
+        "a": "बिल्कुल नहीं, जानलेवा हो सकता है।"
+      },
+      {
+        "q": "शराब पी ली तो?",
+        "a": "तेज लक्षण हों तो तुरंत अस्पताल जाएं।"
+      },
+      {
+        "q": "क्या craving घटती है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "बंद करने के बाद कब तक परहेज?",
+        "a": "लगभग दो हफ्ते तक।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Disulfiram tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b90f8ff4-4fb3-46ab-8149-cb55f24a4044"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Disulfiram",
+      "url": "https://medlineplus.gov/druginfo/meds/a682602.html"
+    }
+  ]
+}

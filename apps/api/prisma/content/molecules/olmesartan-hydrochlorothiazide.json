@@ -1,0 +1,126 @@
+{
+  "slug": "olmesartan-hydrochlorothiazide",
+  "name": "Olmesartan + Hydrochlorothiazide",
+  "therapeuticClass": "ARB and thiazide diuretic",
+  "category": "cardiovascular-hypertension",
+  "aliases": [
+    "Olmesartan medoxomil and HCTZ",
+    "Olmesartan HCTZ"
+  ],
+  "metaTitle": "Olmesartan + HCTZ: Uses, Side Effects, Forms",
+  "metaDescription": "Olmesartan and hydrochlorothiazide tablets for hypertension: role of each drug, warnings, interactions, common strengths and Indian status.",
+  "regulatoryNote": "Not found as a two-drug combination in the CDSCO prohibited lists checked in December 2026. Olmesartan + hydrochlorothiazide + chlorthalidone is prohibited (S.O. 4455(E), 7 September 2018). Confirm approval of the exact strength before trading.",
+  "description": "Olmesartan with hydrochlorothiazide pairs an angiotensin receptor blocker with a thiazide diuretic to lower high blood pressure. Doctors usually choose it when a single medicine is not enough. It carries a boxed pregnancy warning, and people taking it need their kidney function and blood salts checked from time to time.",
+  "schedule": "",
+  "mechanism": "Olmesartan stops angiotensin II from tightening blood vessels. Hydrochlorothiazide increases salt and water loss through the kidneys, which lowers fluid volume. The body normally reacts to a diuretic by activating angiotensin, and olmesartan blunts that reaction, so the pair works better together.",
+  "uses": [
+    "High blood pressure in adults not controlled by one medicine"
+  ],
+  "sideEffects": {
+    "common": [
+      "Dizziness",
+      "Headache",
+      "Nausea",
+      "Raised uric acid",
+      "Respiratory tract infection symptoms"
+    ],
+    "serious": [
+      "Severe fall in blood pressure",
+      "Kidney function decline",
+      "Electrolyte disturbance",
+      "Acute angle-closure glaucoma",
+      "Sprue-like enteropathy",
+      "Allergic swelling"
+    ]
+  },
+  "precautions": [
+    "Pregnancy: stop as soon as pregnancy is detected and see the doctor (foetal toxicity)",
+    "Contraindicated in anuria and in allergy to either ingredient or to sulfonamide drugs",
+    "Do not use with aliskiren in diabetes",
+    "Watch diabetes control, gout and lipids",
+    "Lithium and NSAIDs need medical supervision",
+    "Thiazides add to sun sensitivity; protect the skin",
+    "Breastfeeding is not recommended during treatment"
+  ],
+  "forms": "Commonly marketed in India as film-coated tablets such as 20 mg + 12.5 mg and 40 mg + 12.5 mg.",
+  "storage": "Store at room temperature, dry and away from light, as the pack directs, and out of the reach of children.",
+  "tradeNote": "Belongs to the chronic cardiac segment with steady monthly refills. Prescribers are physicians and cardiologists. Store by strength, supply against prescription, and keep the invoices and sale records your drug licence requires.",
+  "faq": [
+    {
+      "q": "What does the hydrochlorothiazide part do?",
+      "a": "It is a water pill. It helps the kidneys remove extra salt and water, which adds to the blood pressure lowering effect of olmesartan."
+    },
+    {
+      "q": "Can this combination cause low potassium?",
+      "a": "Hydrochlorothiazide tends to lower potassium and olmesartan tends to raise it. Levels can still move either way, so blood tests are needed."
+    },
+    {
+      "q": "What should I do if I have severe diarrhoea on olmesartan?",
+      "a": "Ongoing diarrhoea with weight loss, sometimes months after starting, needs a doctor's review. Olmesartan is known to cause a sprue-like bowel problem."
+    },
+    {
+      "q": "Is it safe in pregnancy?",
+      "a": "No. It can cause injury and death to the developing baby. A doctor will switch to a different medicine."
+    },
+    {
+      "q": "Is olmesartan HCTZ allowed in India?",
+      "a": "We did not find the two-drug mix in the prohibited lists checked. Adding chlorthalidone as a third ingredient is prohibited."
+    }
+  ],
+  "hi": {
+    "name": "ओल्मेसार्टन + हाइड्रोक्लोरोथियाज़ाइड",
+    "title": "ओल्मेसार्टन + HCTZ के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह BP घटाने की दो दवाओं वाली गोली है: ओल्मेसार्टन और हाइड्रोक्लोरोथियाज़ाइड। डॉक्टर इसे तब देते हैं जब एक दवा से BP काबू न हो। गर्भावस्था में यह खतरनाक है।",
+    "uses": [
+      "एक दवा से काबू न होने वाला हाई ब्लड प्रेशर"
+    ],
+    "howItWorks": "एक दवा नसों को ढीला रखती है, दूसरी अतिरिक्त नमक और पानी पेशाब से निकालती है।",
+    "sideEffects": [
+      "चक्कर",
+      "सिरदर्द",
+      "जी मिचलाना",
+      "गंभीर: आंख में अचानक दर्द",
+      "लंबे समय का दस्त और वजन घटना"
+    ],
+    "precautions": [
+      "गर्भावस्था: गर्भ पता चलते ही दवा बंद कर डॉक्टर से मिलें, भ्रूण को नुकसान हो सकता है",
+      "पेशाब न बनता हो या sulfa दवा से एलर्जी हो तो न लें",
+      "गठिया या शुगर हो तो बताएं",
+      "धूप से त्वचा बचाएं",
+      "lithium के साथ सावधानी",
+      "स्तनपान के दौरान लेने की सलाह नहीं है"
+    ],
+    "faq": [
+      {
+        "q": "इसमें दूसरी दवा क्यों है?",
+        "a": "हाइड्रोक्लोरोथियाज़ाइड अतिरिक्त पानी-नमक निकालकर BP और घटाती है।"
+      },
+      {
+        "q": "क्या गठिया के मरीज ले सकते हैं?",
+        "a": "यूरिक एसिड बढ़ सकता है, डॉक्टर को पहले बताएं।"
+      },
+      {
+        "q": "लगातार दस्त हो तो क्या करें?",
+        "a": "तुरंत डॉक्टर को दिखाएं।"
+      },
+      {
+        "q": "क्या गर्भावस्था में सुरक्षित है?",
+        "a": "नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Olmesartan medoxomil and hydrochlorothiazide tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9c68d45d-e4c8-4f6f-9ca5-faadc056e6e7"
+    },
+    {
+      "title": "CDSCO: consolidated list of drugs prohibited under Section 26A (status as on 22.11.2021)",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/Updated%20Banned%20Drugs%20List.pdf"
+    },
+    {
+      "title": "CDSCO: list of 156 prohibited FDCs dated 02.08.2024",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/List%20of%20Prohibited%20FDC%20drugs_%20156%20FDCs_%20dated%2002.08.2024.pdf"
+    }
+  ]
+}

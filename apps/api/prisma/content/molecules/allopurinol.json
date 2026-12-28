@@ -1,0 +1,125 @@
+{
+  "slug": "allopurinol",
+  "name": "Allopurinol",
+  "therapeuticClass": "Xanthine oxidase inhibitor",
+  "category": "immunology-rheumatology",
+  "aliases": [],
+  "metaTitle": "Allopurinol: Uses, Side Effects and Cautions",
+  "metaDescription": "Allopurinol lowers uric acid in gout, some kidney stones and cancer treatment. Read serious rash warnings, interactions, uses and forms.",
+  "description": "Allopurinol is a medicine that lowers uric acid in the body. It is used for gout with symptoms, some recurrent kidney stones and high uric acid caused by cancer treatment. It prevents attacks over time and does not relieve the pain of an acute attack. Stop it and get help if a rash appears.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Allopurinol and its active form oxypurinol block xanthine oxidase, the enzyme that turns hypoxanthine and xanthine into uric acid. Less uric acid is made, so blood and urine levels fall. Over months, urate crystal deposits can dissolve. Early in treatment, moving crystals can trigger flares, which is why preventive cover is often added.",
+  "uses": [
+    "Gout with signs and symptoms, including tophi and uric acid kidney disease or stones",
+    "High uric acid during cancer treatment",
+    "Recurrent calcium oxalate stones with high uric acid excretion"
+  ],
+  "sideEffects": {
+    "common": [
+      "Gout flare in early treatment",
+      "Rash",
+      "Nausea",
+      "Diarrhoea",
+      "Drowsiness"
+    ],
+    "serious": [
+      "Severe skin reactions such as SJS, TEN and DRESS",
+      "Liver injury",
+      "Kidney impairment",
+      "Bone marrow suppression",
+      "Allergic vasculitis"
+    ]
+  },
+  "precautions": [
+    "Stop at the first sign of rash and seek care",
+    "The HLA-B*58:01 gene raises severe reaction risk and testing may be advised",
+    "Dose is adjusted in kidney impairment",
+    "Azathioprine or mercaptopurine need major dose reduction, and capecitabine should be avoided",
+    "Thiazide diuretics and amoxicillin or ampicillin raise skin reaction risk",
+    "Not for treating uric acid that is high without symptoms; can cause drowsiness, so be careful when driving",
+    "Pregnancy: it may harm the unborn baby based on animal data; use only if a doctor finds no safer option",
+    "Breastfeeding: not recommended, as it passes into breast milk"
+  ],
+  "forms": "Commonly marketed in India as 100 mg and 300 mg tablets.",
+  "storage": "Store as directed on the pack, usually at room temperature, away from moisture, heat and direct light, and out of the reach of children.",
+  "tradeNote": "A steady long-term product for gout in the rheumatology and metabolic segment, prescribed by physicians, rheumatologists, orthopaedic surgeons and nephrologists. Sell on prescription and keep routine records.",
+  "faq": [
+    {
+      "q": "Should allopurinol be started during a gout attack?",
+      "a": "The timing is the doctor's decision. It does not treat attack pain, and attacks may occur early on, so a preventive is often added."
+    },
+    {
+      "q": "What rash with allopurinol is dangerous?",
+      "a": "Any rash deserves attention. Blisters, peeling, mouth or eye sores, fever or swelling need emergency care."
+    },
+    {
+      "q": "Do I need allopurinol for high uric acid without pain?",
+      "a": "Generally not. The US label does not recommend it for symptom-free high uric acid. Your doctor will weigh your case."
+    },
+    {
+      "q": "How long is allopurinol taken?",
+      "a": "Usually long term, with uric acid checks. Stopping lets levels climb again."
+    },
+    {
+      "q": "Is drinking water important with allopurinol?",
+      "a": "Yes, unless your doctor has restricted fluids. It helps lower the chance of urate stones."
+    }
+  ],
+  "hi": {
+    "name": "एलोप्यूरिनॉल",
+    "title": "एलोप्यूरिनॉल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "एलोप्यूरिनॉल uric acid घटाने की दवा है, जो gout, कुछ किडनी पथरी और cancer इलाज के दौरान दी जाती है। rash हो तो तुरंत डॉक्टर से मिलें।",
+    "uses": [
+      "लक्षण वाला gout, tophi और uric acid की पथरी या किडनी रोग",
+      "cancer इलाज में बढ़ा uric acid",
+      "ज़्यादा uric acid निकलने के साथ बार-बार होने वाली calcium oxalate पथरी"
+    ],
+    "howItWorks": "यह xanthine oxidase enzyme को रोककर uric acid बनना घटाती है।",
+    "sideEffects": [
+      "शुरू में gout का दौरा",
+      "rash",
+      "जी मिचलाना",
+      "गंभीर: त्वचा पर छाले, लिवर या किडनी को नुकसान"
+    ],
+    "precautions": [
+      "rash दिखते ही दवा रोकें और डॉक्टर से मिलें",
+      "किडनी रोग बताएं",
+      "azathioprine या mercaptopurine लेते हों तो जरूर बताएं, गंभीर असर हो सकता है",
+      "बिना लक्षण वाले uric acid के लिए खुद न लें",
+      "गर्भावस्था: पशु अध्ययन के आधार पर बच्चे को नुकसान हो सकता है; सुरक्षित विकल्प न होने पर ही डॉक्टर की सलाह से",
+      "स्तनपान: सलाह नहीं दी जाती, क्योंकि यह दूध में जाती है"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह दर्द की दवा है?",
+        "a": "नहीं, यह uric acid घटाती है।"
+      },
+      {
+        "q": "कितने दिन लें?",
+        "a": "आम तौर पर लंबे समय तक, डॉक्टर के अनुसार।"
+      },
+      {
+        "q": "कौन सा rash खतरनाक?",
+        "a": "छाले, बुखार या मुंह के घाव वाला।"
+      },
+      {
+        "q": "पानी ज़्यादा पीना चाहिए?",
+        "a": "हां, अगर डॉक्टर ने रोका न हो।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Allopurinol tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=30529a62-f95a-40e0-b4c5-2cfc09232068"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Allopurinol",
+      "url": "https://medlineplus.gov/druginfo/meds/a682673.html"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

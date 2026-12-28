@@ -1,0 +1,130 @@
+{
+ "slug": "levosalbutamol-ipratropium",
+ "name": "Levosalbutamol + Ipratropium",
+ "therapeuticClass": "Beta agonist and anticholinergic bronchodilator combination",
+ "category": "respiratory-cold-cough",
+ "aliases": [
+  "levalbuterol ipratropium",
+  "levosalbutamol ipratropium respules"
+ ],
+ "metaTitle": "Levosalbutamol + Ipratropium: Uses, Risks",
+ "metaDescription": "Why levosalbutamol and ipratropium are nebulised together in COPD and severe wheeze, side effects, eye precautions and regulatory position.",
+ "components": [
+  "ipratropium"
+ ],
+ "regulatoryNote": "As checked in December 2026, this inhaled pairing was not found on the CDSCO prohibited lists. Older combinations pairing salbutamol with cough ingredients such as bromhexine are prohibited and are different products. US labelling covers racemic salbutamol with ipratropium, not this exact levosalbutamol pair.",
+ "description": "This inhaled combination uses two bronchodilators: levosalbutamol, the active half of salbutamol, and ipratropium. Doctors use it for airway narrowing in COPD needing more than one bronchodilator, and in acute severe wheeze under supervision. It does not treat the underlying inflammation of asthma.",
+ "schedule": "",
+ "mechanism": "Levosalbutamol stimulates beta-2 receptors to relax airway muscle quickly. Ipratropium blocks the nerve signal that tightens airways through muscarinic receptors. The two routes can open the airways more, and for longer, than either alone.",
+ "uses": [
+  "Bronchospasm in COPD needing more than one bronchodilator",
+  "Acute severe asthma or wheeze as part of emergency care"
+ ],
+ "sideEffects": {
+  "common": [
+   "Tremor",
+   "Palpitations",
+   "Headache",
+   "Dry mouth",
+   "Cough or throat irritation"
+  ],
+  "serious": [
+   "Paradoxical bronchospasm",
+   "Fast or irregular heartbeat",
+   "Low potassium",
+   "Angle-closure glaucoma if mist reaches eyes",
+   "Urinary retention"
+  ]
+ },
+ "precautions": [
+  "Contraindicated in allergy to either drug or to atropine derivatives",
+  "Caution with heart disease, hyperthyroidism, diabetes and seizures",
+  "Beta blockers oppose the effect",
+  "Some diuretics and steroids add to low potassium",
+  "Protect the eyes during nebulisation",
+  "Needing it more often signals poor control and needs review",
+  "In pregnancy, inhale it only as the doctor decides, and do not leave breathing trouble untreated",
+  "Tell the doctor if breastfeeding, so that the benefit and any risk to the baby can be weighed"
+ ],
+ "forms": "Commonly marketed in India as nebuliser respules and metered dose inhalers with strengths stated per dose or per respule.",
+ "storage": "Keep respules in the foil pouch until use and discard any left open.",
+ "tradeNote": "A respiratory line used heavily in hospitals, clinics and by chest physicians and paediatricians, with seasonal demand peaks. Supply on prescription and check respule expiry and pouch integrity.",
+ "faq": [
+  {
+   "q": "When is levosalbutamol with ipratropium used?",
+   "a": "When one bronchodilator is not enough, as in COPD flare-ups or severe wheeze, under medical advice."
+  },
+  {
+   "q": "How is levosalbutamol different from salbutamol?",
+   "a": "Levosalbutamol is the single active mirror-image form. It can still cause tremor and fast pulse."
+  },
+  {
+   "q": "Can it be used every day for asthma?",
+   "a": "Asthma control usually needs an anti-inflammatory inhaler. Relying only on bronchodilators is unsafe."
+  },
+  {
+   "q": "Why use a mouthpiece instead of a loose mask?",
+   "a": "It keeps mist out of the eyes, lowering the risk of blurred vision or glaucoma."
+  },
+  {
+   "q": "What if breathing does not improve?",
+   "a": "Seek emergency care at once. Do not keep repeating doses at home."
+  }
+ ],
+ "hi": {
+  "name": "लेवोसाल्ब्यूटामोल + इप्राट्रोपियम",
+  "title": "लेवोसाल्ब्यूटामोल + इप्राट्रोपियम के उपयोग, साइड इफेक्ट और सावधानियां",
+  "description": "यह दो bronchodilator का inhaled मिश्रण है, जो COPD और तेज घरघराहट में सांस की नलियां खोलने के लिए दिया जाता है। दमा की सूजन का इलाज यह नहीं करता।",
+  "uses": [
+   "COPD में सांस की नली सिकुड़ना",
+   "तीव्र दमा या घरघराहट में आपात इलाज"
+  ],
+  "howItWorks": "एक नली की मांसपेशी ढीली करता है, दूसरा सिकोड़ने वाला संकेत रोकता है।",
+  "sideEffects": [
+   "कंपन",
+   "धड़कन तेज",
+   "मुंह सूखना",
+   "गंभीर: सांस और बिगड़ना"
+  ],
+  "precautions": [
+   "दिल या thyroid रोग बताएं",
+   "beta blocker बताएं",
+   "आंख बचाएं",
+   "बार-बार जरूरत पड़े तो डॉक्टर से मिलें",
+   "गर्भावस्था में डॉक्टर के निर्णय के अनुसार ही inhale करें; सांस की तकलीफ का इलाज न टालें",
+   "स्तनपान करा रही हों तो डॉक्टर को बताएं, ताकि फायदा और बच्चे पर जोखिम तौला जा सके"
+  ],
+  "faq": [
+   {
+    "q": "कब दी जाती है?",
+    "a": "जब एक दवा काफी न हो।"
+   },
+   {
+    "q": "क्या रोज ले सकते हैं?",
+    "a": "केवल डॉक्टर के कहने पर।"
+   },
+   {
+    "q": "आराम न मिले तो?",
+    "a": "तुरंत अस्पताल जाएं।"
+   },
+   {
+    "q": "levosalbutamol क्या है?",
+    "a": "salbutamol का सक्रिय रूप।"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "title": "DailyMed: Ipratropium bromide and albuterol sulfate inhalation solution",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0b0587df-b4bd-4fae-9d79-c71362c0314b"
+  },
+  {
+   "title": "MedlinePlus: Levalbuterol oral inhalation",
+   "url": "https://medlineplus.gov/druginfo/meds/a603025.html"
+  },
+  {
+   "title": "CDSCO: Consolidated list of drugs prohibited under Section 26A",
+   "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/Updated%20Banned%20Drugs%20List.pdf"
+  }
+ ]
+}

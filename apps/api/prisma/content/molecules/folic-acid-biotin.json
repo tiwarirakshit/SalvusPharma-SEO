@@ -1,0 +1,119 @@
+{
+  "slug": "folic-acid-biotin",
+  "name": "Folic Acid + Biotin",
+  "therapeuticClass": "B vitamin supplement",
+  "category": "vitamins-minerals-nutraceuticals",
+  "aliases": [
+    "biotin with folic acid"
+  ],
+  "metaTitle": "Folic Acid + Biotin: Uses and Precautions",
+  "metaDescription": "Folic acid with biotin supplements two B vitamins. Evidence for hair growth is limited, and biotin can distort lab tests.",
+  "regulatoryNote": "This pair is not on the CDSCO prohibited lists we checked in December 2026. Multi-ingredient hair supplements need their own composition check.",
+  "description": "Folic acid with biotin is a supplement of two B vitamins. It is used to meet dietary shortfalls or a doctor-identified deficiency. Claims for hair and nail growth in people without deficiency rest on limited evidence. High biotin intake can give false laboratory results, so tell your doctor and lab about it.",
+  "schedule": "",
+  "mechanism": "Folate is needed to build DNA and make red blood cells. Biotin is a helper for enzymes that handle fats, carbohydrates and amino acids. Both are water soluble and excess is largely passed in urine. Neither has a proven effect on hair when levels are already normal.",
+  "uses": [
+    "Folate deficiency",
+    "Biotin deficiency, which is rare"
+  ],
+  "sideEffects": {
+    "common": [
+      "Mild nausea",
+      "Bloating",
+      "Rash in sensitive people"
+    ],
+    "serious": [
+      "False results in blood tests such as troponin and thyroid from biotin",
+      "Allergic reaction",
+      "Delayed recognition of vitamin B12 deficiency"
+    ]
+  },
+  "precautions": [
+    "Stop or declare biotin before blood tests as the doctor or lab advises",
+    "A missed heart attack can result from falsely low troponin",
+    "Folic acid can hide B12 deficiency",
+    "Some seizure medicines and methotrexate interact with folate",
+    "Pregnancy: folic acid is advised, but check the amount with a doctor. Breastfeeding: take this combination only as a doctor advises",
+    "Not a treatment for hair loss diseases"
+  ],
+  "forms": "Commonly marketed in India as tablets and capsules, often with other vitamins and minerals, with widely varying biotin strength.",
+  "storage": "Keep the container closed in a dry, cool place away from sunlight.",
+  "tradeNote": "A nutraceutical line, often dermatology-driven. Check whether the label shows an FSSAI licence or a drug licence, avoid hair growth claims in promotion, and watch expiry on slow moving stock.",
+  "faq": [
+    {
+      "q": "Does biotin with folic acid grow hair?",
+      "a": "There is little good evidence unless a true deficiency exists. Hair fall often has other causes worth checking."
+    },
+    {
+      "q": "Why should I tell the lab about biotin?",
+      "a": "It can interfere with some immunoassays and give wrong results, including troponin used to diagnose heart attack."
+    },
+    {
+      "q": "Can I take it in pregnancy?",
+      "a": "Folic acid is advised around pregnancy, but the right amount should come from your doctor, not a hair supplement."
+    },
+    {
+      "q": "Is deficiency of biotin common?",
+      "a": "No, it is rare in people eating a varied diet."
+    },
+    {
+      "q": "Can too much folic acid harm?",
+      "a": "High amounts can mask B12 deficiency. Count the folic acid in all products you take."
+    }
+  ],
+  "hi": {
+    "name": "फोलिक एसिड + बायोटिन",
+    "title": "फोलिक एसिड + बायोटिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह दो B vitamin का supplement है। बाल बढ़ाने के दावे का प्रमाण सीमित है और biotin से कुछ lab जांच गलत आ सकती हैं।",
+    "uses": [
+      "folate की कमी",
+      "biotin की कमी, जो दुर्लभ है"
+    ],
+    "howItWorks": "ये vitamin कोशिका बनाने और भोजन के उपयोग में मदद करते हैं।",
+    "sideEffects": [
+      "हल्की मितली",
+      "पेट फूलना",
+      "चकत्ते"
+    ],
+    "precautions": [
+      "lab जांच से पहले biotin बताएं",
+      "B12 की कमी जांचें",
+      "मिर्गी की दवा लेते हों तो पूछें",
+      "बाल झड़ने का कारण जांचें",
+      "गर्भावस्था: folic acid की सलाह दी जाती है, पर मात्रा डॉक्टर से तय कराएं",
+      "स्तनपान: यह combination डॉक्टर की सलाह पर ही लें"
+    ],
+    "faq": [
+      {
+        "q": "क्या बाल घने होंगे?",
+        "a": "कमी न हो तो प्रमाण कम है।"
+      },
+      {
+        "q": "जांच से पहले क्या करें?",
+        "a": "डॉक्टर और lab को बताएं।"
+      },
+      {
+        "q": "गर्भावस्था में?",
+        "a": "folic acid की मात्रा डॉक्टर से तय कराएं।"
+      },
+      {
+        "q": "क्या रोज लेना जरूरी है?",
+        "a": "कमी या सलाह हो तभी।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "FDA: Biotin interference with troponin lab tests",
+      "url": "https://www.fda.gov/medical-devices/in-vitro-diagnostics/biotin-interference-troponin-lab-tests-assays-subject-biotin-interference"
+    },
+    {
+      "title": "MedlinePlus: Biotin",
+      "url": "https://medlineplus.gov/druginfo/natural/313.html"
+    },
+    {
+      "title": "MedlinePlus: Folic acid",
+      "url": "https://medlineplus.gov/druginfo/meds/a682591.html"
+    }
+  ]
+}

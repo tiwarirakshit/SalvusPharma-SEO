@@ -1,0 +1,124 @@
+{
+  "slug": "mometasone",
+  "name": "Mometasone",
+  "therapeuticClass": "Topical and inhaled corticosteroid",
+  "category": "dermatology",
+  "aliases": [
+    "Mometasone furoate",
+    "मोमेटासोन"
+  ],
+  "metaTitle": "Mometasone: Cream and Nasal Uses, Safety",
+  "metaDescription": "Mometasone furoate is a corticosteroid used as cream for dermatitis and as nasal spray for allergy. Read safe-use cautions and forms.",
+  "description": "Mometasone furoate is a corticosteroid used on the skin for itchy, inflamed conditions such as eczema and psoriasis, and as a nasal spray for allergic rhinitis. It should not be used on fungal infections or as a fairness cream. Use it only as advised by a registered medical practitioner.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Mometasone binds glucocorticoid receptors and switches down genes that produce inflammatory chemicals. This reduces redness, swelling and itch. Overuse on the skin suppresses collagen production and local immunity.",
+  "uses": [
+    "Inflammation and itching of corticosteroid-responsive skin diseases such as eczema and psoriasis (cream and ointment)",
+    "Allergic rhinitis, seasonal and perennial (nasal spray)",
+    "Nasal polyps in adults (nasal spray)",
+    "Asthma maintenance (inhaler formulations)"
+  ],
+  "sideEffects": {
+    "common": [
+      "Burning or itching at the site",
+      "Dryness",
+      "Folliculitis",
+      "Nosebleed or sore throat with nasal spray"
+    ],
+    "serious": [
+      "Skin thinning and stretch marks",
+      "Adrenal suppression with large-area or long use",
+      "Glaucoma or cataract",
+      "Delayed growth in children"
+    ]
+  },
+  "precautions": [
+    "Do not use on ringworm, untreated infection, acne or rosacea",
+    "Avoid face, groin and underarms unless advised",
+    "Do not cover with bandages unless told",
+    "Children 2 years and above for the cream per US labelling",
+    "Use the smallest area for the shortest time",
+    "Not a cosmetic product",
+    "In pregnancy, use any form only if the doctor finds the benefit worth the risk",
+    "While breastfeeding, ask a doctor first and do not apply cream on the breast or nipple"
+  ],
+  "forms": "Marketed in India as 0.1% cream and ointment, lotion, nasal spray and inhalers, and in creams combined with fusidic acid or other agents.",
+  "storage": "Store as directed on the pack, usually below 25 to 30 degrees C, dry and away from light, out of the reach of children.",
+  "tradeNote": "Mometasone is prescribed by dermatologists, ENT doctors and paediatricians. Topical steroids are widely misused, so supply strictly against prescription and check that a combination cream holds valid approval.",
+  "faq": [
+    {
+      "q": "What is mometasone cream used for?",
+      "a": "It calms itching and inflammation in conditions such as eczema, dermatitis and psoriasis."
+    },
+    {
+      "q": "Can mometasone be used for ringworm?",
+      "a": "No. A steroid can spread a fungal infection and change how it looks, making it harder to treat."
+    },
+    {
+      "q": "Is mometasone safe on the face?",
+      "a": "Only if a doctor advises, for a short time. Facial skin thins and develops acne-like rashes easily."
+    },
+    {
+      "q": "Can it be used to lighten skin?",
+      "a": "No. That misuse causes lasting damage, including thinning, visible veins and dependence."
+    },
+    {
+      "q": "Is the nasal spray a decongestant?",
+      "a": "No. It reduces allergic inflammation and takes some days of regular use to work, unlike quick-acting decongestant drops."
+    }
+  ],
+  "hi": {
+    "name": "मोमेटासोन",
+    "title": "मोमेटासोन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "मोमेटासोन एक स्टेरॉयड है, जो एक्ज़िमा जैसी त्वचा की सूजन में क्रीम और एलर्जी वाली नाक में स्प्रे के रूप में दिया जाता है। दाद या गोरेपन के लिए न लगाएं।",
+    "uses": [
+      "एक्ज़िमा, डर्मेटाइटिस, सोरायसिस",
+      "एलर्जिक राइनाइटिस (स्प्रे)",
+      "नाक के पॉलिप",
+      "दमा की नियमित रोकथाम (इनहेलर)"
+    ],
+    "howItWorks": "यह सूजन पैदा करने वाले रसायन घटाती है।",
+    "sideEffects": [
+      "जलन, रूखापन",
+      "नाक से खून (स्प्रे)",
+      "त्वचा पतली होना (गंभीर)",
+      "लंबे उपयोग में हार्मोन दबना"
+    ],
+    "precautions": [
+      "दाद या संक्रमण पर न लगाएं",
+      "चेहरे पर डॉक्टर के बिना न लगाएं",
+      "गोरेपन के लिए न लगाएं",
+      "बच्चों में सावधानी",
+      "गर्भावस्था में कोई भी रूप तभी इस्तेमाल करें जब डॉक्टर फायदा जोखिम से ज्यादा माने",
+      "स्तनपान में पहले डॉक्टर से पूछें और स्तन या निप्पल पर क्रीम न लगाएं"
+    ],
+    "faq": [
+      {
+        "q": "क्या दाद में लगाएं?",
+        "a": "नहीं, संक्रमण फैल सकता है।"
+      },
+      {
+        "q": "चेहरे पर लगा सकते हैं?",
+        "a": "केवल डॉक्टर की सलाह पर, थोड़े समय।"
+      },
+      {
+        "q": "नाक का स्प्रे कब असर करता है?",
+        "a": "कुछ दिन के नियमित उपयोग में।"
+      },
+      {
+        "q": "क्या लंबे समय तक लगाएं?",
+        "a": "नहीं, त्वचा को नुकसान हो सकता है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Mometasone furoate prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=831f7694-8153-4a79-a453-48020b26f035"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

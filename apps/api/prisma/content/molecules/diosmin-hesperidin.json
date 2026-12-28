@@ -1,0 +1,120 @@
+{
+  "slug": "diosmin-hesperidin",
+  "name": "Diosmin + Hesperidin",
+  "therapeuticClass": "Flavonoid venoactive agent",
+  "category": "cardiovascular-hypertension",
+  "aliases": [
+    "Micronised purified flavonoid fraction",
+    "MPFF"
+  ],
+  "metaTitle": "Diosmin + Hesperidin: Uses, Side Effects",
+  "metaDescription": "Diosmin with hesperidin is a flavonoid fraction used for chronic venous disease and acute haemorrhoid attacks. Uses, cautions and forms.",
+  "regulatoryNote": "Found neither on the CDSCO prohibition lists nor on the CDSCO approved combination list (1961 to 2019) checked in December 2026, so its approval is unconfirmed. It is a plant-derived flavonoid fraction, so check whether a given product is licensed as a drug or sold as a supplement before trading it.",
+  "description": "Diosmin with hesperidin is a purified flavonoid mixture used to ease symptoms of chronic venous disease in the legs and of acute haemorrhoid attacks. It relieves symptoms and does not remove varicose veins or piles. It is used as advised by a registered medical practitioner, especially if symptoms persist or bleeding occurs. Its CDSCO approval status could not be confirmed.",
+  "schedule": "",
+  "mechanism": "The flavonoids are thought to improve the tone of veins, reduce leakage from small blood vessels and help lymph drainage, and to lower inflammatory signals in vein walls. Micronisation makes the particles smaller to aid absorption.",
+  "uses": [
+    "Heaviness, pain, swelling and night cramps of chronic venous disease of the legs",
+    "Acute haemorrhoid attack, short term"
+  ],
+  "sideEffects": {
+    "common": [
+      "Diarrhoea",
+      "Indigestion",
+      "Nausea",
+      "Vomiting"
+    ],
+    "serious": [
+      "Swelling of face, lips or eyelids (angioedema)",
+      "Severe rash or itching",
+      "Delay in diagnosing rectal bleeding if symptoms are self-treated"
+    ]
+  },
+  "precautions": [
+    "Avoid with known allergy to the ingredients",
+    "Rectal bleeding or change in bowel habit needs examination",
+    "Haemorrhoid treatment should be short; review if not settling",
+    "In pregnancy take only on a doctor's advice; breastfeeding data are limited, so avoid unless advised",
+    "A sudden painful swollen leg needs urgent care for possible clot",
+    "Tell the doctor about all other medicines"
+  ],
+  "forms": "Marketed as film-coated tablets of 500 mg (diosmin 450 mg with hesperidin 50 mg) and 1000 mg (900 mg with 100 mg).",
+  "storage": "Store in the original pack at room temperature, away from moisture.",
+  "tradeNote": "Prescribed by general and vascular surgeons and proctologists. Demand follows surgical practice; record the exact strength and confirm the product licence category before stocking.",
+  "faq": [
+    {
+      "q": "What is the 450 and 50 mg in the tablet?",
+      "a": "The 500 mg tablet is mostly diosmin with a small amount of flavonoids expressed as hesperidin, in a fixed ratio."
+    },
+    {
+      "q": "Does it cure varicose veins?",
+      "a": "No. It may ease heaviness and swelling, but visible veins need assessment for other treatment."
+    },
+    {
+      "q": "Can it be used for bleeding piles?",
+      "a": "It is used for acute haemorrhoid symptoms, but any rectal bleeding should be examined first, as other disease can look similar."
+    },
+    {
+      "q": "Should compression stockings still be worn?",
+      "a": "Yes, if advised. Tablets do not replace compression, walking or leg elevation."
+    },
+    {
+      "q": "Can pregnant women take it?",
+      "a": "Only when a doctor advises it, since safety information in pregnancy and breastfeeding is limited."
+    }
+  ],
+  "hi": {
+    "name": "डायोस्मिन + हेस्पेरिडिन",
+    "title": "डायोस्मिन + हेस्पेरिडिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह flavonoid मिश्रण पैरों की नसों की कमजोरी और बवासीर के तेज दौर के लक्षण घटाने में दिया जाता है। यह varicose veins या piles को खत्म नहीं करता। इसकी CDSCO मंज़ूरी की पुष्टि नहीं हो सकी।",
+    "uses": [
+      "पैरों की नसों की पुरानी बीमारी में भारीपन, दर्द, सूजन और रात की ऐंठन",
+      "बवासीर का तेज दौर, थोड़े समय के लिए"
+    ],
+    "howItWorks": "यह नसों का तनाव सुधारता और रिसाव घटाता माना जाता है।",
+    "sideEffects": [
+      "दस्त",
+      "अपच",
+      "मितली",
+      "गंभीर: चेहरे या होंठ पर सूजन"
+    ],
+    "precautions": [
+      "allergy हो तो न लें",
+      "मल में खून हो तो जांच कराएं",
+      "अचानक सूजा पैर हो तो तुरंत अस्पताल जाएं",
+      "गर्भावस्था में डॉक्टर की सलाह पर ही लें; स्तनपान में जानकारी सीमित है, सलाह के बिना न लें"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह varicose veins ठीक करता है?",
+        "a": "नहीं, लक्षण घटा सकता है।"
+      },
+      {
+        "q": "खूनी बवासीर में ले सकते हैं?",
+        "a": "पहले जांच कराएं।"
+      },
+      {
+        "q": "क्या stockings छोड़ सकते हैं?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "गर्भावस्था में?",
+        "a": "केवल डॉक्टर की सलाह पर।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "PMC: Review of diosmin and micronised flavonoid fraction in venous disease",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8455100"
+    },
+    {
+      "title": "Rwanda FDA: Micronised purified flavonoid fraction 1000 mg SmPC",
+      "url": "https://rwandafda.gov.rw/wp-content/uploads/2024/06/Daflon_1000mg%20Micronised%20purified%20flavonoid%20fraction_1000mg%20%20film%20coated%20tablet_SmPC.pdf"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to December 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/01.07.2021%20Approved%20FDC%20list%20till%2031st%20Dec%202019.pdf"
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "slug": "desvenlafaxine",
+  "name": "Desvenlafaxine",
+  "therapeuticClass": "SNRI antidepressant",
+  "category": "psychiatry",
+  "aliases": [
+    "Desvenlafaxine succinate",
+    "O-desmethylvenlafaxine"
+  ],
+  "metaTitle": "Desvenlafaxine: Uses, Side Effects, Forms",
+  "metaDescription": "Desvenlafaxine is an SNRI antidepressant for major depressive disorder in adults. Read about uses, side effects, warnings and forms.",
+  "description": "Desvenlafaxine is a serotonin and noradrenaline reuptake inhibitor (SNRI) used to treat major depressive disorder in adults. It is the main active metabolite of venlafaxine. It carries a boxed warning about suicidal thoughts in young people and must be taken only under medical supervision, as prescribed by a registered medical practitioner.",
+  "schedule": "",
+  "mechanism": "Desvenlafaxine blocks the reabsorption of serotonin and noradrenaline by nerve cells, so more of both stays in the gaps between them. Mood improves gradually over weeks, not hours. It does not depend much on liver CYP2D6 for activation, unlike several related medicines.",
+  "uses": [
+    "Major depressive disorder in adults"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Dizziness",
+      "Sleeplessness or sleepiness",
+      "Sweating",
+      "Constipation",
+      "Reduced appetite",
+      "Sexual side effects"
+    ],
+    "serious": [
+      "Suicidal thoughts and behaviour, especially early in treatment",
+      "Serotonin syndrome",
+      "Raised blood pressure",
+      "Bleeding risk, more with NSAIDs or blood thinners",
+      "Low sodium, mainly in older people",
+      "Seizures or switch to mania",
+      "Angle-closure glaucoma"
+    ]
+  },
+  "precautions": [
+    "Do not use with or within 14 days of an MAO inhibitor (leave a 7-day gap after stopping desvenlafaxine before starting one)",
+    "Check blood pressure before and during treatment",
+    "Stop gradually under advice to limit discontinuation symptoms",
+    "Kidney impairment changes how the dose is chosen",
+    "Screen for bipolar disorder before starting",
+    "Not approved for use in children",
+    "Discuss pregnancy with the doctor and do not stop on your own; use late in pregnancy can affect the newborn and raise bleeding after delivery",
+    "It passes into breast milk in low amounts, so the doctor should weigh breastfeeding"
+  ],
+  "forms": "Sold in India mainly as extended-release tablets of 50 mg and 100 mg; some combinations with clonazepam are marketed and their approval status should be checked separately.",
+  "storage": "Store at room temperature in the original pack, away from moisture and out of the reach of children.",
+  "tradeNote": "Desvenlafaxine belongs to the psychiatry segment, with psychiatrists and physicians as usual prescribers. Supply only on a valid prescription, check expiry rotation on slow-moving strengths, and keep the records your licence requires.",
+  "faq": [
+    {
+      "q": "How long does desvenlafaxine take to work?",
+      "a": "Some sleep and energy changes may appear early, but the effect on mood usually takes a few weeks. Do not stop early without speaking to your doctor."
+    },
+    {
+      "q": "Is desvenlafaxine the same as venlafaxine?",
+      "a": "No. Desvenlafaxine is the active form that venlafaxine is partly turned into by the body. Dose and interactions differ, so do not swap them yourself."
+    },
+    {
+      "q": "Can I stop desvenlafaxine suddenly?",
+      "a": "Stopping abruptly can cause dizziness, irritability, electric shock sensations and nausea. A doctor will reduce the dose step by step."
+    },
+    {
+      "q": "Does desvenlafaxine raise blood pressure?",
+      "a": "It can. Blood pressure should be checked before treatment and at intervals during it."
+    },
+    {
+      "q": "Which painkillers need caution with it?",
+      "a": "NSAIDs and aspirin add to the bleeding risk. Tramadol and triptans add to the serotonin risk. Tell your doctor before combining."
+    }
+  ],
+  "hi": {
+    "name": "डेसवेनलाफैक्सिन",
+    "title": "डेसवेनलाफैक्सिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "डेसवेनलाफैक्सिन वयस्कों के major depression में दी जाने वाली SNRI antidepressant दवा है। युवाओं में आत्महत्या के विचारों की चेतावनी जुड़ी है, इसलिए डॉक्टर की निगरानी में ही लें।",
+    "uses": [
+      "वयस्कों में major depressive disorder"
+    ],
+    "howItWorks": "यह दिमाग में serotonin और noradrenaline की मात्रा बढ़ाती है।",
+    "sideEffects": [
+      "मितली",
+      "चक्कर",
+      "पसीना",
+      "नींद में बदलाव",
+      "गंभीर: आत्महत्या के विचार, serotonin syndrome"
+    ],
+    "precautions": [
+      "MAO inhibitor के साथ न लें",
+      "blood pressure जांचते रहें",
+      "अचानक बंद न करें",
+      "गुर्दे की बीमारी हो तो बताएं",
+      "गर्भावस्था पर डॉक्टर से बात करें और खुद बंद न करें; आखिरी महीनों में लेने से नवजात पर असर और प्रसव के बाद रक्तस्राव बढ़ सकता है",
+      "यह कम मात्रा में मां के दूध में जाती है, इसलिए स्तनपान पर डॉक्टर से सलाह लें"
+    ],
+    "faq": [
+      {
+        "q": "असर कब दिखता है?",
+        "a": "आम तौर पर कुछ हफ्तों में।"
+      },
+      {
+        "q": "क्या यह venlafaxine जैसी ही है?",
+        "a": "मिलती-जुलती है पर dose अलग है, खुद से न बदलें।"
+      },
+      {
+        "q": "क्या अचानक बंद कर सकते हैं?",
+        "a": "नहीं, डॉक्टर धीरे-धीरे घटाते हैं।"
+      },
+      {
+        "q": "क्या BP बढ़ सकता है?",
+        "a": "हां, इसलिए जांच जरूरी है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Desvenlafaxine extended-release tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=643bfe62-7885-4db4-9fff-5d8552b53d14"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Desvenlafaxine",
+      "url": "https://medlineplus.gov/druginfo/meds/a608022.html"
+    }
+  ]
+}

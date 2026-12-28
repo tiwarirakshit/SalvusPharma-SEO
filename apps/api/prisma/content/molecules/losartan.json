@@ -1,0 +1,122 @@
+{
+  "slug": "losartan",
+  "description": "Losartan is an angiotensin II receptor blocker (ARB) used to treat high blood pressure, to lower stroke risk in some patients with an enlarged heart, and to protect the kidneys in certain people with type 2 diabetes. It must not be taken during pregnancy. It is used as prescribed by a registered medical practitioner.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Losartan blocks the AT1 receptor for angiotensin II, a hormone that tightens blood vessels and promotes salt and water retention through aldosterone. Blocking it relaxes the vessels and lowers blood pressure. It also reduces pressure inside the kidney filters, which helps in diabetic kidney disease. It can raise blood potassium.",
+  "uses": [
+    "High blood pressure",
+    "Reducing stroke risk in people with high blood pressure and left ventricular hypertrophy",
+    "Kidney disease in type 2 diabetes with protein in urine and high blood pressure"
+  ],
+  "sideEffects": {
+    "common": [
+      "Dizziness",
+      "Muscle cramps or weakness",
+      "Back or leg pain",
+      "Diarrhoea",
+      "Heartburn",
+      "Cold-like upper respiratory symptoms"
+    ],
+    "serious": [
+      "Injury or death of the unborn baby",
+      "Swelling of face, lips or throat (angioedema)",
+      "High blood potassium",
+      "Worsening kidney function",
+      "Very low blood pressure or fainting",
+      "Chest pain"
+    ]
+  },
+  "precautions": [
+    "Pregnancy: boxed warning. Stop as soon as pregnancy is detected and contact the doctor, as it can injure or kill the unborn baby",
+    "Not to be combined with aliskiren in people with diabetes",
+    "Kidney function and potassium need monitoring; potassium supplements, salt substitutes and potassium-sparing diuretics can raise potassium",
+    "NSAIDs can reduce the effect and harm the kidneys",
+    "Dehydration, vomiting or diarrhoea can cause low blood pressure",
+    "Liver disease needs a doctor's review",
+    "Breastfeeding: not advised together; the doctor should decide whether to stop breastfeeding or change the medicine"
+  ],
+  "forms": "Commonly marketed in India as 25 mg, 50 mg and 100 mg tablets, and in combinations with hydrochlorothiazide or amlodipine.",
+  "storage": "Store as directed on the pack, usually at room temperature, away from moisture, heat and direct light, and out of the reach of children.",
+  "tradeNote": "Losartan is a chronic-therapy product in the cardiac and antihypertensive segment with repeat demand. Usual prescribers include physicians, cardiologists, nephrologists and diabetologists. It is a Schedule H medicine, so supply only against a valid prescription and keep the purchase and sale records that your drug licence requires.",
+  "faq": [
+    {
+      "q": "What is losartan used for?",
+      "a": "Losartan is used for high blood pressure, to reduce stroke risk in certain patients with an enlarged left heart, and for kidney disease in some people with type 2 diabetes. Your doctor decides which applies to you."
+    },
+    {
+      "q": "Can losartan be taken in pregnancy?",
+      "a": "No. Losartan can seriously injure or kill the unborn baby, especially in the last six months. If you become pregnant, contact your doctor immediately so the medicine can be changed."
+    },
+    {
+      "q": "Can I stop losartan when my blood pressure becomes normal?",
+      "a": "Do not stop on your own. High blood pressure usually has no symptoms and can rise again after stopping. Discuss any change with your doctor."
+    },
+    {
+      "q": "Which food or supplements should be avoided with losartan?",
+      "a": "Avoid potassium supplements and potassium-containing salt substitutes unless your doctor approves them, because potassium in the blood can rise dangerously."
+    },
+    {
+      "q": "Does losartan damage the kidneys?",
+      "a": "It protects kidneys in some patients but can worsen kidney function in others, such as those who are dehydrated or taking NSAIDs. Periodic blood tests help the doctor check this."
+    }
+  ],
+  "hi": {
+    "name": "लोसार्टन",
+    "title": "लोसार्टन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "लोसार्टन हाई ब्लड प्रेशर की ARB दवा है। कुछ मरीजों में स्ट्रोक और डायबिटीज से किडनी खराब होने का खतरा घटाने में भी दी जाती है। गर्भावस्था में न लें। डॉक्टर की सलाह पर ही लें।",
+    "uses": [
+      "हाई ब्लड प्रेशर",
+      "दिल बढ़ा हो तो स्ट्रोक का खतरा घटाना",
+      "type 2 डायबिटीज में किडनी की बीमारी"
+    ],
+    "howItWorks": "यह angiotensin II हार्मोन का असर रोकती है, जिससे खून की नलियां ढीली होती हैं और BP घटता है।",
+    "sideEffects": [
+      "चक्कर",
+      "मांसपेशियों में ऐंठन",
+      "पीठ या पैर दर्द",
+      "गंभीर: चेहरे या गले में सूजन",
+      "खून में potassium बढ़ना"
+    ],
+    "precautions": [
+      "गर्भावस्था: बॉक्स्ड चेतावनी। गर्भ का पता चलते ही बंद करें और डॉक्टर से मिलें, क्योंकि इससे अजन्मे बच्चे को चोट या मौत हो सकती है",
+      "डायबिटीज वाले लोग aliskiren के साथ न लें",
+      "किडनी और potassium की जांच जरूरी है; potassium supplement, नमक के विकल्प और potassium बचाने वाली पेशाब की दवाएं potassium बढ़ा सकती हैं",
+      "NSAID दर्द की दवाएं असर घटा सकती हैं और किडनी को नुकसान पहुंचा सकती हैं",
+      "पानी की कमी, उल्टी या दस्त से BP कम हो सकता है",
+      "लिवर की बीमारी में डॉक्टर की समीक्षा जरूरी है",
+      "स्तनपान: दोनों साथ चलाने की सलाह नहीं है; स्तनपान रोकना है या दवा बदलनी है, यह डॉक्टर तय करें"
+    ],
+    "faq": [
+      {
+        "q": "लोसार्टन किस काम आती है?",
+        "a": "मुख्य रूप से हाई ब्लड प्रेशर में। इसे डॉक्टर की सलाह पर ही लें।"
+      },
+      {
+        "q": "क्या BP ठीक होने पर दवा बंद कर सकते हैं?",
+        "a": "खुद से बंद न करें, BP फिर बढ़ सकता है।"
+      },
+      {
+        "q": "क्या गर्भावस्था में ले सकते हैं?",
+        "a": "नहीं, इससे बच्चे को गंभीर नुकसान हो सकता है। तुरंत डॉक्टर से मिलें।"
+      },
+      {
+        "q": "क्या इसके साथ कम नमक वाला salt substitute ले सकते हैं?",
+        "a": "उसमें potassium हो सकता है, पहले डॉक्टर से पूछें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Losartan potassium tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=021cd76a-b093-4704-8410-5e7d01e20a54"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Losartan",
+      "url": "https://medlineplus.gov/druginfo/meds/a695008.html"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

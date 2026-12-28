@@ -1,0 +1,124 @@
+{
+  "slug": "dorzolamide-timolol",
+  "name": "Dorzolamide + Timolol",
+  "therapeuticClass": "Antiglaucoma eye drop combination",
+  "category": "ophthalmology",
+  "aliases": [
+    "Dorzolamide hydrochloride + Timolol maleate"
+  ],
+  "metaTitle": "Dorzolamide + Timolol Eye Drops: Uses",
+  "metaDescription": "Dorzolamide with timolol eye drops lower eye pressure in open-angle glaucoma and ocular hypertension. Side effects, beta blocker cautions.",
+  "regulatoryNote": "CDSCO's list of approved fixed dose combinations records dorzolamide 2% with timolol 0.5% eye drops (2004). Also approved by the US FDA.",
+  "description": "Dorzolamide with timolol is an eye drop combination that lowers pressure inside the eye in open-angle glaucoma or ocular hypertension, usually when a beta blocker alone is not enough. Because timolol can be absorbed into the body, it is unsafe in asthma and some heart conditions. Use only as prescribed.",
+  "schedule": "",
+  "mechanism": "Dorzolamide is a carbonic anhydrase inhibitor and timolol is a beta blocker. Both reduce the production of fluid inside the eye, by different routes, so together they lower pressure more than either alone.",
+  "uses": [
+    "Raised eye pressure in open-angle glaucoma or ocular hypertension not controlled by a beta blocker alone"
+  ],
+  "sideEffects": {
+    "common": [
+      "Burning or stinging on instillation",
+      "Bitter taste",
+      "Blurred vision",
+      "Redness of the eye",
+      "Superficial punctate keratitis",
+      "Itching"
+    ],
+    "serious": [
+      "Severe bronchospasm",
+      "Slow heart rate or heart failure",
+      "Severe sulfonamide-type skin reactions",
+      "Corneal oedema",
+      "Masking of low blood sugar symptoms"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in asthma, severe COPD, sinus bradycardia, significant heart block and overt heart failure",
+    "Care in people with sulfonamide allergy",
+    "Not advised with severe kidney impairment",
+    "Remove contact lenses before use if the product has benzalkonium chloride",
+    "Space other eye drops by some minutes",
+    "Press the inner corner of the eye after instilling to limit absorption",
+    "Tell doctors before surgery, and ask before use in pregnancy or breastfeeding"
+  ],
+  "forms": "Marketed as eye drops containing dorzolamide 2% with timolol 0.5%, some preservative free.",
+  "storage": "Keep the bottle capped at room temperature, do not freeze, and discard after the in-use period on the label.",
+  "tradeNote": "An ophthalmology chronic therapy, so patients need refills without gaps. Check the seal and expiry, record batches and supply on prescription.",
+  "faq": [
+    {
+      "q": "Why are two medicines put in one bottle?",
+      "a": "They lower eye fluid production by different routes and one bottle reduces the number of drops a day."
+    },
+    {
+      "q": "Can a person with asthma use these drops?",
+      "a": "No. Timolol can trigger a serious attack even from eye drops. Tell the eye doctor about any breathing disease."
+    },
+    {
+      "q": "Do these drops cure glaucoma?",
+      "a": "No. They control pressure while used. Stopping lets pressure rise again, so follow-up is needed."
+    },
+    {
+      "q": "Why do I taste the drops?",
+      "a": "Fluid drains through the tear duct into the throat. Closing the eye and pressing the inner corner reduces this."
+    },
+    {
+      "q": "What if the bottle tip touches the eye?",
+      "a": "Contamination can cause infection. Avoid touching the tip and replace a contaminated bottle after advice."
+    }
+  ],
+  "hi": {
+    "name": "डोरज़ोलामाइड + टिमोलोल",
+    "title": "डोरज़ोलामाइड + टिमोलोल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह आंख के drops का संयोजन है, जो glaucoma और आंख का दबाव घटाने में काम आता है। asthma और कुछ हृदय रोगों में यह खतरनाक हो सकता है।",
+    "uses": [
+      "open-angle glaucoma या ocular hypertension में बढ़ा दबाव, जब अकेला beta blocker काफी न हो"
+    ],
+    "howItWorks": "दोनों दवाएं आंख के अंदर तरल बनना घटाती हैं।",
+    "sideEffects": [
+      "आंख में जलन",
+      "कड़वा स्वाद",
+      "धुंधलापन",
+      "गंभीर: सांस की तेज तकलीफ",
+      "धड़कन धीमी"
+    ],
+    "precautions": [
+      "asthma, गंभीर COPD, धीमी धड़कन, heart block या heart failure में न डालें",
+      "sulfa allergy बताएं",
+      "lens निकालकर डालें",
+      "दूसरी drops के बीच अंतर रखें",
+      "गर्भावस्था या स्तनपान में लेने से पहले डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "एक bottle में दो दवा क्यों?",
+        "a": "अलग तरीके से दबाव घटाती हैं।"
+      },
+      {
+        "q": "asthma में ले सकते हैं?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "क्या glaucoma ठीक होता है?",
+        "a": "नहीं, दबाव नियंत्रित रहता है।"
+      },
+      {
+        "q": "स्वाद क्यों आता है?",
+        "a": "आंसू नली से गले तक दवा पहुंचती है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Cosopt PF prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=535fc801-8c3f-4974-a120-3eff1d5a5062"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Dorzolamide and timolol ophthalmic",
+      "url": "https://medlineplus.gov/druginfo/meds/a602022.html"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to December 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/01.07.2021%20Approved%20FDC%20list%20till%2031st%20Dec%202019.pdf"
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "slug": "albendazole-ivermectin",
+  "name": "Albendazole + Ivermectin",
+  "therapeuticClass": "Anthelmintic combination",
+  "category": "anthelmintics",
+  "aliases": [
+    "Ivermectin and albendazole"
+  ],
+  "metaTitle": "Albendazole + Ivermectin: Uses and Safety",
+  "metaDescription": "Albendazole with ivermectin treats several intestinal worms and filarial infection. Read approved uses, pregnancy and Loa loa cautions, forms.",
+  "components": [
+    "albendazole",
+    "ivermectin"
+  ],
+  "regulatoryNote": "CDSCO's approved fixed dose combination list records albendazole 400 mg + ivermectin 6 mg tablet (April 2009). We did not find it in the Section 26A prohibition lists checked in December 2026.",
+  "description": "Albendazole + ivermectin is a deworming combination that covers a wider range of parasites than either alone. It is used for soil-transmitted worms and, in filarial areas, to clear microfilariae in lymphatic filariasis. It is approved in India, and the EMA gave a positive opinion in 2025 for use outside the EU.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Albendazole binds to parasite tubulin and stops microtubules from forming, so the worm cannot take up glucose and slowly dies. Ivermectin opens glutamate-gated chloride channels in parasite nerve and muscle, causing paralysis. Using two different targets improves the effect, particularly against whipworm, which responds poorly to albendazole alone.",
+  "uses": [
+    "Intestinal worm infections, including roundworm, hookworm, whipworm and Strongyloides",
+    "Suppression of microfilaraemia in lymphatic filariasis caused by Wuchereria bancrofti"
+  ],
+  "sideEffects": {
+    "common": [
+      "Headache",
+      "Dizziness",
+      "Nausea",
+      "Abdominal pain",
+      "Diarrhoea"
+    ],
+    "serious": [
+      "Severe reaction in people heavily infected with Loa loa, including brain injury",
+      "Liver injury",
+      "Low blood counts",
+      "Eye or nervous symptoms from hidden neurocysticercosis",
+      "Severe skin or allergic reaction"
+    ]
+  },
+  "precautions": [
+    "People from Loa loa endemic areas need special assessment first",
+    "Tell the doctor about seizures or known cysticercosis",
+    "Caution with liver disease and blood disorders",
+    "Ivermectin is generally not used in children under 15 kg, so a paediatrician must decide",
+    "Interacting medicines, including some anti-seizure drugs, can change levels",
+    "Do not take in pregnancy, and rule out pregnancy before treatment",
+    "Both medicines can pass into breast milk, so take it while breastfeeding only if a doctor decides the benefit outweighs the risk"
+  ],
+  "forms": "Commonly marketed in India as chewable or dispersible tablets and suspension with albendazole 400 mg and ivermectin 6 mg or lower paediatric strengths.",
+  "storage": "Store as directed on the pack, usually at room temperature, away from moisture, heat and direct light, and out of the reach of children.",
+  "tradeNote": "A high-volume anthelmintic combination prescribed by physicians and paediatricians and used in public health programmes. Verify each strength against CDSCO approval before listing it. Supply on prescription with standard sale records.",
+  "faq": [
+    {
+      "q": "Why is ivermectin added to albendazole?",
+      "a": "Ivermectin acts differently and improves cover against whipworm and Strongyloides, and helps clear filarial microfilariae."
+    },
+    {
+      "q": "Is one dose enough?",
+      "a": "It depends on the parasite. Some programmes use a single dose and some infections need more days. Follow the doctor's instruction."
+    },
+    {
+      "q": "Can pregnant women take this deworming tablet?",
+      "a": "No. It is not used in pregnancy. Tell the doctor if you might be pregnant."
+    },
+    {
+      "q": "Is this combination approved in India?",
+      "a": "CDSCO's approved list records albendazole 400 mg with ivermectin 6 mg tablets from April 2009."
+    },
+    {
+      "q": "Why does the doctor ask about travel to Africa?",
+      "a": "Ivermectin can cause serious reactions in people with a heavy Loa loa infection, which occurs in parts of Africa."
+    }
+  ],
+  "hi": {
+    "name": "एल्बेंडाज़ोल + आइवरमेक्टिन",
+    "title": "एल्बेंडाज़ोल + आइवरमेक्टिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह कीड़े की दवा का combination है, जो कई तरह के आंत के कीड़ों और filaria के microfilariae पर काम करता है। गर्भावस्था में न लें।",
+    "uses": [
+      "आंत के कीड़े, जैसे गोल कृमि, hookworm, whipworm और Strongyloides",
+      "lymphatic filariasis में खून के microfilariae घटाना"
+    ],
+    "howItWorks": "एक दवा कीड़े का भोजन लेना रोकती है और दूसरी उसे लकवाग्रस्त करती है।",
+    "sideEffects": [
+      "सिरदर्द",
+      "चक्कर",
+      "पेट दर्द",
+      "गंभीर: लिवर पर असर, खून की कोशिकाएं घटना"
+    ],
+    "precautions": [
+      "दौरे या cysticercosis हो तो बताएं",
+      "अफ्रीका यात्रा का इतिहास बताएं",
+      "15 kg से कम वजन के बच्चों को आम तौर पर नहीं दी जाती, डॉक्टर से पूछें",
+      "गर्भावस्था में न लें; इलाज से पहले गर्भ न होने की पुष्टि करें",
+      "दोनों दवाएं मां के दूध में जा सकती हैं, इसलिए स्तनपान में तभी लें जब डॉक्टर फायदा जोखिम से ज्यादा माने"
+    ],
+    "faq": [
+      {
+        "q": "दो दवाएं क्यों?",
+        "a": "असर का दायरा और ताकत बढ़ाने के लिए।"
+      },
+      {
+        "q": "क्या एक खुराक काफी है?",
+        "a": "कीड़े के प्रकार पर निर्भर करता है।"
+      },
+      {
+        "q": "गर्भावस्था में?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "क्या भारत में स्वीकृत है?",
+        "a": "हां, CDSCO सूची में 2009 से दर्ज है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: List of approved fixed dose combinations up to December 2019",
+      "url": "https://www.cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/lApproved%20FD%20list%20till%2031st%20Dec2019.pdf"
+    },
+    {
+      "title": "EMA: Ivermectin/Albendazole, opinion on medicine for use outside the EU",
+      "url": "https://www.ema.europa.eu/en/opinion-medicine-use-outside-EU/human/ivermectin-albendazole"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Albendazole",
+      "url": "https://medlineplus.gov/druginfo/meds/a610019.html"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

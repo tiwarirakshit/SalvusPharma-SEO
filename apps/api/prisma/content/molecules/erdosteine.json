@@ -1,0 +1,116 @@
+{
+  "slug": "erdosteine",
+  "name": "Erdosteine",
+  "therapeuticClass": "Mucolytic (thiol)",
+  "category": "respiratory-cold-cough",
+  "aliases": [],
+  "metaTitle": "Erdosteine: Uses, Side Effects, Forms",
+  "metaDescription": "Erdosteine is a mucolytic for flare-ups of chronic bronchitis in adults. Ulcer, kidney and liver cautions, forms and storage.",
+  "regulatoryNote": "Erdosteine is not approved by the US FDA. It is licensed in the UK, Ireland and other countries and marketed in India.",
+  "description": "Erdosteine is a mucolytic that thins sticky sputum. UK labelling covers symptomatic treatment of acute flare-ups of chronic bronchitis in adults, for short courses. It does not treat infection or open the airways by itself. Use it only as advised by a registered medical practitioner.",
+  "schedule": "",
+  "mechanism": "Erdosteine is a prodrug. The liver converts it to active metabolites with free sulfhydryl groups that break bonds in mucus proteins, making phlegm thinner and easier to cough out. It also has some antioxidant action.",
+  "uses": [
+    "Symptomatic treatment of acute exacerbations of chronic bronchitis in adults"
+  ],
+  "sideEffects": {
+    "common": [
+      "Heartburn",
+      "Nausea",
+      "Diarrhoea",
+      "Altered taste",
+      "Headache"
+    ],
+    "serious": [
+      "Allergic reaction",
+      "Severe skin reaction",
+      "Shortness of breath",
+      "Gastric irritation in people with ulcer"
+    ]
+  },
+  "precautions": [
+    "Do not use with active peptic ulcer",
+    "Not recommended with severe liver failure or creatinine clearance below 25 ml per minute",
+    "UK label is for adults; children need a doctor's decision",
+    "Avoid with cough suppressants that stop clearance",
+    "Short course, usually no more than 10 days",
+    "People with homocystinuria should avoid this class",
+    "Pregnancy: not recommended, as there is no experience of use",
+    "Breastfeeding: not recommended"
+  ],
+  "forms": "Marketed in India as 300 mg capsules or tablets, dry syrups, and combinations.",
+  "storage": "Do not store capsules above 25 degrees Celsius; keep syrup as the label says after mixing.",
+  "tradeNote": "A respiratory prescription line with seasonal peaks, used by chest physicians and general practitioners. Check combination approval and keep dry syrup stock well rotated.",
+  "faq": [
+    {
+      "q": "Is erdosteine a cough suppressant?",
+      "a": "No. It loosens mucus so it can be coughed up."
+    },
+    {
+      "q": "How long can it be taken?",
+      "a": "The UK label limits treatment to 10 days. A doctor may advise otherwise for specific cases."
+    },
+    {
+      "q": "Can I swallow it with a sedating cough syrup?",
+      "a": "Avoid cough suppressants with a mucolytic unless your doctor advises, as loosened mucus must be cleared."
+    },
+    {
+      "q": "Does it treat chest infection?",
+      "a": "No. Fever or coloured sputum may need other assessment and treatment."
+    },
+    {
+      "q": "Is it safe with a stomach ulcer?",
+      "a": "No. Active peptic ulcer is a reason not to use it."
+    }
+  ],
+  "hi": {
+    "name": "एर्डोस्टीन",
+    "title": "एर्डोस्टीन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "एर्डोस्टीन बलगम पतला करने वाली mucolytic दवा है, जो वयस्कों में chronic bronchitis के flare में थोड़े दिनों के लिए दी जाती है।",
+    "uses": [
+      "वयस्कों में chronic bronchitis के तेज दौर के लक्षणों का इलाज"
+    ],
+    "howItWorks": "यह बलगम के बंधन तोड़कर उसे पतला करती है।",
+    "sideEffects": [
+      "सीने में जलन",
+      "मितली",
+      "दस्त",
+      "गंभीर: allergy, सांस फूलना"
+    ],
+    "precautions": [
+      "active अल्सर में न लें",
+      "गंभीर liver या गुर्दा रोग में न लें",
+      "कफ दबाने वाली दवा साथ न लें",
+      "गर्भावस्था: न लें; इसके उपयोग का अनुभव नहीं है",
+      "स्तनपान: इस दौरान न लें"
+    ],
+    "faq": [
+      {
+        "q": "क्या खांसी रोकती है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "कितने दिन?",
+        "a": "आम तौर पर 10 दिन तक।"
+      },
+      {
+        "q": "क्या infection ठीक करती है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "अल्सर में?",
+        "a": "नहीं लें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "EMC: Erdotin 300 mg capsules SmPC",
+      "url": "https://www.medicines.org.uk/emc/product/287/smpc"
+    },
+    {
+      "title": "HPRA: Erdotin authorised medicine record",
+      "url": "https://www.hpra.ie/find-a-medicine/for-human-use/authorised-medicines/details/26188"
+    }
+  ]
+}

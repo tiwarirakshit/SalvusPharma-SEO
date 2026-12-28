@@ -1,0 +1,118 @@
+{
+  "slug": "moxonidine",
+  "name": "Moxonidine",
+  "therapeuticClass": "Centrally acting antihypertensive (imidazoline receptor agonist)",
+  "category": "cardiovascular-hypertension",
+  "aliases": [
+    "Moxonidine tablets",
+    "मोक्सोनिडीन"
+  ],
+  "metaTitle": "Moxonidine: Uses, Side Effects, Cautions",
+  "metaDescription": "Moxonidine is a centrally acting blood pressure medicine used mostly as add-on therapy. Read contraindications and stopping advice.",
+  "description": "Moxonidine is a blood pressure medicine that acts on the brain to lower sympathetic nerve activity. It is used for mild to moderate essential hypertension, often when other medicines are not enough. It is avoided in several heart conditions and needs a registered medical practitioner’s prescription.",
+  "schedule": "",
+  "mechanism": "Moxonidine stimulates imidazoline I1 receptors in the brainstem, reducing the nerve signals that tighten blood vessels and speed the heart. Vascular resistance falls and pressure drops. It has less alpha-2 activity than older drugs such as clonidine.",
+  "uses": [
+    "Mild to moderate essential hypertension, alone or added to other antihypertensives"
+  ],
+  "sideEffects": {
+    "common": [
+      "Dry mouth",
+      "Headache",
+      "Dizziness",
+      "Sleepiness or insomnia",
+      "Tiredness"
+    ],
+    "serious": [
+      "Very slow heartbeat",
+      "Fainting",
+      "Marked fall in pressure",
+      "Angioedema"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in sick sinus syndrome, significant bradycardia, second or third degree heart block and severe heart failure (product information)",
+    "Dose limits apply in kidney impairment",
+    "Alcohol and sedatives add to drowsiness",
+    "With a beta-blocker, the beta-blocker is withdrawn first if stopping both",
+    "Stop gradually under advice",
+    "Do not use in pregnancy unless clearly necessary",
+    "Do not use while breastfeeding, as it passes into breast milk"
+  ],
+  "forms": "Marketed in India as tablets, commonly 0.2 mg and 0.3 mg.",
+  "storage": "Store as directed on the pack, usually below 25 to 30 degrees C, dry and away from light, out of the reach of children.",
+  "tradeNote": "Moxonidine is an add-on cardiac segment product used by cardiologists, nephrologists and physicians. Volumes are lower than first-line medicines. Supply against prescription and watch expiry on slower stock.",
+  "faq": [
+    {
+      "q": "What is moxonidine used for?",
+      "a": "It lowers high blood pressure, usually as an additional medicine when others do not give enough control."
+    },
+    {
+      "q": "How is moxonidine different from clonidine?",
+      "a": "Both act centrally, but moxonidine targets imidazoline receptors more and tends to cause less sedation. Do not swap them."
+    },
+    {
+      "q": "Why does it cause dry mouth?",
+      "a": "Central action on nerve signals reduces saliva. It often eases over time; mention it if troublesome."
+    },
+    {
+      "q": "Who should not take moxonidine?",
+      "a": "People with very slow heart rate, sick sinus syndrome, advanced heart block or severe heart failure."
+    },
+    {
+      "q": "Can I stop it suddenly?",
+      "a": "Do not stop on your own. The prescriber reduces it gradually and monitors pressure."
+    }
+  ],
+  "hi": {
+    "name": "मोक्सोनिडीन",
+    "title": "मोक्सोनिडीन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "मोक्सोनिडीन दिमाग के ज़रिए काम करने वाली BP की दवा है, जो अक्सर दूसरी दवाओं के साथ दी जाती है। कुछ दिल की बीमारियों में इसे नहीं देते।",
+    "uses": [
+      "हल्का से मध्यम हाई BP, अकेले या दूसरी BP दवा के साथ"
+    ],
+    "howItWorks": "यह नसों के ज़रिए रक्त वाहिकाओं पर पड़ने वाला तनाव घटाती है।",
+    "sideEffects": [
+      "मुंह सूखना",
+      "चक्कर, नींद",
+      "धड़कन बहुत धीमी (गंभीर)",
+      "बेहोशी"
+    ],
+    "precautions": [
+      "धीमी धड़कन या heart block में न लें",
+      "गंभीर हार्ट फेल्योर में न लें",
+      "अचानक बंद न करें",
+      "शराब से बचें",
+      "गर्भावस्था में बहुत जरूरी न हो तो न लें",
+      "स्तनपान के दौरान न लें, क्योंकि यह मां के दूध में जाती है"
+    ],
+    "faq": [
+      {
+        "q": "यह कब दी जाती है?",
+        "a": "जब दूसरी BP दवाएं काफी न हों।"
+      },
+      {
+        "q": "क्या अचानक बंद करें?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "मुंह सूखे तो?",
+        "a": "डॉक्टर को बताएं।"
+      },
+      {
+        "q": "गुर्दे की बीमारी में?",
+        "a": "डॉक्टर खुराक तय करते हैं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "emc: Moxonidine (Physiotens) 200 micrograms SmPC",
+      "url": "https://www.medicines.org.uk/emc/product/1170/smpc"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

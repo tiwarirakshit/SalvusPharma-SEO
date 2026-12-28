@@ -1,0 +1,120 @@
+{
+  "slug": "granisetron",
+  "name": "Granisetron",
+  "therapeuticClass": "5-HT3 antagonist antiemetic",
+  "category": "gastroenterology-antacids",
+  "aliases": [
+    "granisetron hydrochloride"
+  ],
+  "metaTitle": "Granisetron: Uses, Side Effects, Forms",
+  "metaDescription": "Granisetron prevents nausea and vomiting from chemotherapy, radiotherapy and surgery. See QT, serotonin and bowel cautions.",
+  "description": "Granisetron is an antiemetic that blocks serotonin 5-HT3 receptors. It is used to prevent and treat nausea and vomiting caused by cancer chemotherapy, radiotherapy and surgery. Constipation and headache are common. A registered medical practitioner should prescribe it, with care in heart rhythm problems.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Chemotherapy and radiation release serotonin from gut cells, which signals the vomiting centre through 5-HT3 receptors. Granisetron blocks these receptors in the gut and brain. It does little for motion sickness. It is often paired with dexamethasone and other antiemetics for stronger chemotherapy.",
+  "uses": [
+    "Prevention of nausea and vomiting from emetogenic chemotherapy, including high-dose cisplatin",
+    "Radiotherapy-induced nausea and vomiting, for oral forms",
+    "Prevention and treatment of postoperative nausea and vomiting, injection"
+  ],
+  "sideEffects": {
+    "common": [
+      "Headache",
+      "Constipation",
+      "Weakness",
+      "Sleepiness",
+      "Diarrhoea"
+    ],
+    "serious": [
+      "QT prolongation and rhythm disturbance",
+      "Serotonin syndrome",
+      "Severe allergic reaction",
+      "Masking of bowel obstruction"
+    ]
+  },
+  "precautions": [
+    "Care with QT prolongation, electrolyte disturbance and heart disease",
+    "Risk of serotonin syndrome with SSRIs, SNRIs, fentanyl, tramadol and MAO inhibitors",
+    "Watch bowel function after abdominal surgery or with constipation",
+    "Allergy to other 5-HT3 blockers matters",
+    "Use in children needs specialist judgement",
+    "Use in pregnancy only if a doctor finds it clearly needed",
+    "It is not known whether it passes into breast milk, so use it with caution and tell the doctor"
+  ],
+  "forms": "Commonly marketed in India as 1 mg and 2 mg tablets, injection ampoules and oral solution.",
+  "storage": "Protect ampoules from light and do not freeze; keep tablets at room temperature.",
+  "tradeNote": "Mainly used in oncology and anaesthesia, so hospital and cancer-centre supply is typical. Schedule H; maintain batch records and protect injectables from light.",
+  "faq": [
+    {
+      "q": "When is granisetron taken for chemotherapy?",
+      "a": "Before the session, on the timing the oncology team sets. It is mainly preventive."
+    },
+    {
+      "q": "How is it different from ondansetron?",
+      "a": "Both block the same receptor. They differ in duration and approved uses, and the doctor picks one."
+    },
+    {
+      "q": "Does granisetron cause constipation?",
+      "a": "Often. Drink fluids and report severe or painful constipation."
+    },
+    {
+      "q": "Is it useful for travel sickness?",
+      "a": "No, motion sickness works through different pathways."
+    },
+    {
+      "q": "Can it affect the heart?",
+      "a": "It can lengthen the QT interval. Tell the doctor about rhythm problems and your other medicines."
+    }
+  ],
+  "hi": {
+    "name": "ग्रैनिसेट्रॉन",
+    "title": "ग्रैनिसेट्रॉन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "ग्रैनिसेट्रॉन chemotherapy, radiotherapy और ऑपरेशन से होने वाली मितली-उल्टी रोकने की दवा है।",
+    "uses": [
+      "chemotherapy की उल्टी",
+      "radiotherapy की मितली",
+      "ऑपरेशन के बाद की उल्टी"
+    ],
+    "howItWorks": "यह serotonin के 5-HT3 receptor को रोकती है।",
+    "sideEffects": [
+      "सिरदर्द",
+      "कब्ज",
+      "कमजोरी",
+      "नींद"
+    ],
+    "precautions": [
+      "दिल की धड़कन की समस्या बताएं",
+      "अवसाद की दवा, tramadol या fentanyl लेते हों तो बताएं",
+      "पेट फूले या मल रुके तो बताएं",
+      "गर्भावस्था में डॉक्टर साफ जरूरी माने तभी लें",
+      "स्तनपान: पता नहीं कि दवा मां के दूध में जाती है या नहीं; सावधानी रखें और डॉक्टर को बताएं"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह यात्रा की उल्टी में काम करती है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "कब लें?",
+        "a": "chemotherapy से पहले, टीम के अनुसार।"
+      },
+      {
+        "q": "कब्ज हो तो?",
+        "a": "पानी लें और बताएं।"
+      },
+      {
+        "q": "ondansetron साथ लें?",
+        "a": "खुद से नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Granisetron hydrochloride injection prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8d88adba-7f5e-4e97-84b3-6ca8ec98c023"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

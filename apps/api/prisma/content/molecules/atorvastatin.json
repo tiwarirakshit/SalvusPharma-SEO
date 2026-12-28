@@ -1,0 +1,115 @@
+{
+  "slug": "atorvastatin",
+  "description": "Atorvastatin is a statin that lowers cholesterol and reduces the risk of heart attack and stroke in people who need it. It works alongside a healthy diet and exercise. It is usually a long-term medicine, taken on a doctor's prescription with periodic review.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Atorvastatin blocks HMG-CoA reductase, an enzyme the liver uses to make cholesterol. The liver then removes more LDL (bad) cholesterol from the blood. Over time this slows the build-up of fatty deposits in artery walls that can lead to heart attack and stroke.",
+  "uses": [
+    "Raised LDL cholesterol and mixed dyslipidaemia",
+    "Raised triglycerides",
+    "Inherited high cholesterol",
+    "Reducing risk of heart attack and stroke in people at risk",
+    "Secondary prevention in established heart disease"
+  ],
+  "sideEffects": {
+    "common": [
+      "Diarrhoea",
+      "Heartburn or gas",
+      "Joint pain",
+      "Muscle aches",
+      "Forgetfulness or confusion"
+    ],
+    "serious": [
+      "Muscle damage (myopathy or rhabdomyolysis) with pain, weakness or dark urine",
+      "Liver injury with jaundice or upper right abdominal pain",
+      "Severe allergic reaction with swelling or breathing difficulty"
+    ]
+  },
+  "precautions": [
+    "Must not be taken in pregnancy or while breastfeeding unless a specialist advises otherwise; the label information warns it may harm the fetus",
+    "Usually not used in active liver disease",
+    "Report unexplained muscle pain or weakness promptly",
+    "Higher muscle risk with age over 65, kidney disease, hypothyroidism or heavy alcohol use",
+    "Tell the doctor about all medicines, including niacin, cimetidine and some antibiotics and antifungals",
+    "Ask about limits on grapefruit juice and alcohol"
+  ],
+  "forms": "Commonly seen as 5, 10, 20, 40 and 80 mg tablets, and in combinations with aspirin, clopidogrel or fenofibrate.",
+  "storage": "Store in a cool, dry place away from direct light, in the original pack, as directed on the label and out of reach of children.",
+  "tradeNote": "Atorvastatin is a high-repeat cardiac and lipid therapy product prescribed by cardiologists, diabetologists and physicians. As a Schedule H drug, the pack carries the Rx warning and retail sale needs a registered medical practitioner's prescription; keep purchase and sale records with batch numbers as your drug licence requires.",
+  "faq": [
+    {
+      "q": "What is atorvastatin used for?",
+      "a": "It lowers LDL cholesterol and triglycerides and reduces the risk of heart attack and stroke in people at risk. It works best with diet changes and exercise."
+    },
+    {
+      "q": "Is muscle pain a side effect of atorvastatin?",
+      "a": "Yes, muscle aches can occur. Severe or unexplained pain, weakness, fever or dark urine needs prompt medical attention because it can signal serious muscle damage."
+    },
+    {
+      "q": "Do I need to take atorvastatin for life?",
+      "a": "Many people take it long term because cholesterol usually rises again after stopping. Do not stop on your own; ask your doctor to review your risk and test results."
+    },
+    {
+      "q": "Can atorvastatin affect the liver?",
+      "a": "It can raise liver enzymes and rarely causes liver injury. Doctors may order liver tests. Yellow eyes, dark urine or unusual tiredness should be reported."
+    },
+    {
+      "q": "Can I take atorvastatin in pregnancy?",
+      "a": "No, it is generally stopped in pregnancy and not used while breastfeeding. Tell your doctor if you are pregnant or planning a pregnancy."
+    }
+  ],
+  "hi": {
+    "name": "एटोरवास्टेटिन",
+    "title": "एटोरवास्टेटिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "एटोरवास्टेटिन स्टैटिन वर्ग की दवा है जो कोलेस्ट्रॉल घटाती है और जरूरत वाले मरीजों में हार्ट अटैक और स्ट्रोक का खतरा कम करती है। इसके साथ खानपान और कसरत भी जरूरी है। डॉक्टर की सलाह पर ही लें।",
+    "uses": [
+      "बढ़ा हुआ LDL कोलेस्ट्रॉल",
+      "बढ़े हुए ट्राइग्लिसराइड",
+      "हार्ट अटैक और स्ट्रोक का खतरा घटाना"
+    ],
+    "howItWorks": "यह लिवर में कोलेस्ट्रॉल बनाने वाले एंजाइम को रोकती है, जिससे खून से खराब कोलेस्ट्रॉल ज्यादा हटता है।",
+    "sideEffects": [
+      "दस्त, गैस, जलन",
+      "जोड़ों और मांसपेशियों में दर्द",
+      "गंभीर: तेज मांसपेशी दर्द, कमजोरी, गहरे रंग का पेशाब",
+      "गंभीर: पीलिया या लिवर पर असर"
+    ],
+    "precautions": [
+      "गर्भावस्था और स्तनपान में न लें",
+      "लिवर की बीमारी हो तो डॉक्टर को बताएं",
+      "बिना वजह मांसपेशी दर्द हो तो तुरंत बताएं",
+      "दूसरी सभी दवाओं की जानकारी दें"
+    ],
+    "faq": [
+      {
+        "q": "एटोरवास्टेटिन क्यों दी जाती है?",
+        "a": "कोलेस्ट्रॉल घटाने और हार्ट अटैक व स्ट्रोक का खतरा कम करने के लिए।"
+      },
+      {
+        "q": "क्या इससे मांसपेशियों में दर्द होता है?",
+        "a": "हो सकता है। तेज दर्द, कमजोरी या गहरा पेशाब हो तो तुरंत डॉक्टर को दिखाएं।"
+      },
+      {
+        "q": "क्या यह दवा जिंदगी भर लेनी पड़ती है?",
+        "a": "कई लोग लंबे समय तक लेते हैं। खुद बंद न करें, डॉक्टर से पूछें।"
+      },
+      {
+        "q": "क्या प्रेगनेंसी में ले सकते हैं?",
+        "a": "आमतौर पर नहीं। गर्भ हो या योजना हो तो डॉक्टर को बताएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "MedlinePlus Drug Information: Atorvastatin",
+      "url": "https://medlineplus.gov/druginfo/meds/a600045.html"
+    },
+    {
+      "title": "NHS medicines guide: Atorvastatin",
+      "url": "https://www.nhs.uk/medicines/atorvastatin/"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act 1940 and Rules 1945 (Schedules H and H1, Rules 65 and 97)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

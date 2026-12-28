@@ -1,0 +1,131 @@
+{
+  "slug": "aceclofenac-paracetamol-serratiopeptidase",
+  "name": "Aceclofenac + Paracetamol + Serratiopeptidase",
+  "therapeuticClass": "NSAID + analgesic + proteolytic enzyme",
+  "category": "analgesics-nsaids",
+  "aliases": [
+    "Aceclofenac paracetamol serrapeptase"
+  ],
+  "metaTitle": "Aceclofenac, Paracetamol, Serratiopeptidase Use",
+  "metaDescription": "Aceclofenac, paracetamol and serratiopeptidase is used for pain with swelling in India. Read the evidence limits, safety cautions and status.",
+  "components": [
+    "aceclofenac",
+    "paracetamol",
+    "serratiopeptidase"
+  ],
+  "regulatoryNote": "We did not find aceclofenac + paracetamol + serratiopeptidase in the Section 26A prohibition lists checked in December 2026, and could not confirm a CDSCO approval entry for it. Related combinations are prohibited, including aceclofenac 50 mg + paracetamol 125 mg, etodolac + paracetamol + serratiopeptidase and nimesulide + serratiopeptidase. Check the approval and current CDSCO list for the exact strength.",
+  "description": "Aceclofenac + paracetamol + serratiopeptidase is a three-ingredient tablet used in India for pain with inflammation and swelling, for example after dental work, injury or minor surgery. Aceclofenac and paracetamol relieve pain. Evidence for serratiopeptidase is limited, and we could not confirm a CDSCO approval for this combination. It should be taken only on prescription.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Aceclofenac is an NSAID that lowers prostaglandins at the site of inflammation. Paracetamol relieves pain and fever mainly through action in the central nervous system. Serratiopeptidase is a protein-digesting enzyme of bacterial origin, proposed to help reduce swelling by breaking down inflammatory proteins. A systematic review found the clinical proof for this small and weak.",
+  "uses": [
+    "Short-term relief of pain with inflammation and swelling after injury, dental procedures or surgery"
+  ],
+  "sideEffects": {
+    "common": [
+      "Indigestion and stomach pain",
+      "Nausea",
+      "Diarrhoea",
+      "Dizziness"
+    ],
+    "serious": [
+      "Liver damage from paracetamol overdose",
+      "Stomach bleeding or ulcer",
+      "Kidney injury",
+      "Heart attack or stroke risk with NSAIDs",
+      "Severe skin or allergic reaction",
+      "Bleeding tendency, with enzyme and NSAID together"
+    ]
+  },
+  "precautions": [
+    "Do not take another paracetamol-containing medicine at the same time",
+    "Not with active ulcer, stomach bleeding or aspirin-triggered asthma",
+    "Not in severe liver, kidney or heart disease",
+    "Tell the doctor about warfarin and other blood thinners or clotting disorders",
+    "Heavy alcohol use raises liver and stomach risk",
+    "Do not take in the last three months of pregnancy; from 20 weeks and earlier, only if a doctor finds it clearly necessary",
+    "Avoid while breastfeeding unless a doctor decides it is needed"
+  ],
+  "forms": "Commonly marketed in India as tablets with aceclofenac 100 mg, paracetamol 325 mg and serratiopeptidase 10 mg or 15 mg.",
+  "storage": "Store as directed on the pack, usually at room temperature, away from moisture, heat and direct light, and out of the reach of children.",
+  "tradeNote": "A very common pain segment combination, prescribed by dentists, orthopaedic surgeons and physicians. Protect stock from heat and moisture as the label says, because enzyme activity can fall. Sell only on prescription and check CDSCO updates, as several serratiopeptidase combinations have been prohibited.",
+  "faq": [
+    {
+      "q": "What is aceclofenac paracetamol serratiopeptidase used for?",
+      "a": "It is used for short-term relief of pain with swelling, such as after dental work or injury, on a doctor's prescription."
+    },
+    {
+      "q": "Does serratiopeptidase really reduce swelling?",
+      "a": "The evidence is limited. A published systematic review concluded that studies were small and weak, so its added benefit is uncertain."
+    },
+    {
+      "q": "Is this combination banned in India?",
+      "a": "We did not find this exact three-drug combination in the prohibition lists we checked in December 2026, but could not confirm its approval either. Several other serratiopeptidase combinations are banned, so verify current notifications."
+    },
+    {
+      "q": "Can I take a separate paracetamol with it?",
+      "a": "No, not without advice. The tablet already has paracetamol, and doubling up can damage the liver."
+    },
+    {
+      "q": "Is it safe for the stomach?",
+      "a": "Aceclofenac can cause ulcers and bleeding. People with past stomach problems or on blood thinners should tell the doctor before taking it."
+    }
+  ],
+  "hi": {
+    "name": "एसिक्लोफेनाक + पैरासिटामोल + सेराशियोपेप्टिडेज़",
+    "title": "एसिक्लोफेनाक + पैरासिटामोल + सेराशियोपेप्टिडेज़ के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह दर्द और सूजन के लिए तीन दवाओं का combination है। सेराशियोपेप्टिडेज़ के फायदे के प्रमाण सीमित हैं और इस combination की CDSCO approval की पुष्टि हम नहीं कर सके। डॉक्टर की पर्ची पर ही लें।",
+    "uses": [
+      "चोट, दांत के इलाज या operation के बाद दर्द और सूजन में थोड़े समय की राहत"
+    ],
+    "howItWorks": "दो दवाएं दर्द घटाती हैं। enzyme वाला घटक सूजन के protein तोड़ने के लिए जोड़ा जाता है, पर इसके प्रमाण कमजोर हैं।",
+    "sideEffects": [
+      "अपच",
+      "जी मिचलाना",
+      "दस्त",
+      "गंभीर: लिवर को नुकसान, पेट से खून"
+    ],
+    "precautions": [
+      "अलग से पैरासिटामोल न लें",
+      "अल्सर या लिवर, किडनी, दिल की गंभीर बीमारी में न लें",
+      "खून पतला करने वाली दवा हो तो बताएं",
+      "गर्भावस्था के आखिरी तीन महीनों में न लें; 20 हफ्ते के बाद और उससे पहले भी तभी लें जब डॉक्टर बहुत जरूरी माने",
+      "स्तनपान में न लें, जब तक डॉक्टर जरूरी न माने"
+    ],
+    "faq": [
+      {
+        "q": "यह किस काम आती है?",
+        "a": "दर्द के साथ सूजन में, थोड़े समय के लिए।"
+      },
+      {
+        "q": "क्या सेराशियोपेप्टिडेज़ से फायदा होता है?",
+        "a": "प्रमाण सीमित हैं।"
+      },
+      {
+        "q": "क्या साथ में बुखार की गोली लें?",
+        "a": "बिना पूछे नहीं, इसमें पहले से पैरासिटामोल है।"
+      },
+      {
+        "q": "क्या यह बैन है?",
+        "a": "यह तीन दवाओं वाला रूप हमारी जांची सूचियों में नहीं मिला। कुछ अन्य सेराशियोपेप्टिडेज़ combination बैन हैं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Serratiopeptidase: a systematic review of the existing evidence",
+      "url": "https://www.researchgate.net/publication/235400237_Serratiopeptidase_A_systematic_review_of_the_existing_evidence"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations page (current prohibition notifications)",
+      "url": "https://cdsco.gov.in/opencms/opencms/en/Drugs/FDC/"
+    },
+    {
+      "title": "CDSCO: List of drugs prohibited under Section 26A",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadAlertsFiles/banneddrugs.pdf"
+    }
+  ]
+}

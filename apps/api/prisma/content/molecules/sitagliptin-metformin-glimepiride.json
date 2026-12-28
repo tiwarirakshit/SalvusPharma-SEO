@@ -1,0 +1,129 @@
+{
+  "slug": "sitagliptin-metformin-glimepiride",
+  "name": "Sitagliptin + Metformin + Glimepiride",
+  "therapeuticClass": "Triple oral antidiabetic",
+  "category": "antidiabetics",
+  "aliases": [],
+  "metaTitle": "Sitagliptin, Metformin, Glimepiride: Uses",
+  "metaDescription": "A triple diabetes tablet of sitagliptin, metformin and glimepiride: when doctors use it, low sugar and lactic acidosis warnings, CDSCO status.",
+  "components": [
+    "sitagliptin",
+    "metformin",
+    "glimepiride"
+  ],
+  "regulatoryNote": "CDSCO's 2024 approval list includes sitagliptin 50 mg + metformin 500 mg + glimepiride 1 mg or 2 mg film coated tablets (29.04.2024). Confirm approval for any other strength or release form. We did not find the combination in the Section 26A lists checked.",
+  "description": "This triple combination tablet joins sitagliptin, metformin and glimepiride for adults with type 2 diabetes who need all three medicines, usually after two drugs have not reached the sugar target. CDSCO listed certain strengths as approved in April 2024. It can cause low blood sugar and needs kidney monitoring.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Each acts on a different problem. Metformin reduces glucose made by the liver, glimepiride makes the pancreas release insulin regardless of the sugar level, and sitagliptin prolongs incretin hormones that raise insulin and lower glucagon when glucose is high. The glimepiride part is the main source of low sugar.",
+  "uses": [
+    "Type 2 diabetes in adults not controlled on two of these medicines"
+  ],
+  "sideEffects": {
+    "common": [
+      "Low blood sugar",
+      "Nausea and diarrhoea",
+      "Weight gain",
+      "Headache",
+      "Metallic taste"
+    ],
+    "serious": [
+      "Lactic acidosis",
+      "Severe hypoglycaemia",
+      "Pancreatitis",
+      "Severe joint pain or blistering skin",
+      "Haemolysis in G6PD deficiency"
+    ]
+  },
+  "precautions": [
+    "Boxed warning for metformin: lactic acidosis, higher risk with kidney, liver or heart disease and alcohol",
+    "Contraindicated in severe kidney impairment and metabolic acidosis",
+    "Pause around iodinated contrast scans as advised",
+    "Elderly people and missed meals raise low sugar risk",
+    "Vitamin B12 can fall with long metformin use; not for type 1 diabetes",
+    "Pregnancy: usually replaced by insulin, so tell your doctor. Breastfeeding: take only on advice and watch the baby for low sugar"
+  ],
+  "forms": "CDSCO lists film coated tablets of sitagliptin 50 mg, metformin 500 mg and glimepiride 1 mg or 2 mg (April 2024). Other strengths seen in the market should be checked individually.",
+  "storage": "Store as directed on the pack, usually below 30°C, protected from moisture and light, and out of the reach of children.",
+  "tradeNote": "Triple therapy is a fast-growing prescribing habit among diabetologists and physicians in India, though each strength needs its own approval. Ask the manufacturer for the permission letter for the exact composition, and counsel nothing beyond referring the patient to the prescriber.",
+  "faq": [
+    {
+      "q": "Why three medicines in one tablet?",
+      "a": "People whose sugar stays high on two drugs may need a third mechanism. One tablet is easier to take."
+    },
+    {
+      "q": "Is it approved in India?",
+      "a": "CDSCO listed sitagliptin 50 mg, metformin 500 mg and glimepiride 1 mg or 2 mg on 29 April 2024. Check other strengths."
+    },
+    {
+      "q": "What if my sugar falls?",
+      "a": "Sweating, shakiness, hunger or confusion suggest low sugar. Take fast-acting sugar and tell your doctor the same day."
+    },
+    {
+      "q": "Can I skip meals while on it?",
+      "a": "Avoid skipping meals because glimepiride keeps releasing insulin."
+    },
+    {
+      "q": "Who should not take it?",
+      "a": "People with severe kidney disease, acidosis, type 1 diabetes or a serious allergy to any ingredient."
+    }
+  ],
+  "hi": {
+    "name": "सिटाग्लिप्टिन + मेटफॉर्मिन + ग्लिमेपिराइड",
+    "title": "सिटाग्लिप्टिन + मेटफॉर्मिन + ग्लिमेपिराइड के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह type 2 diabetes की तीन दवाओं वाली टैबलेट है, जो दो दवाओं से शुगर काबू न हो तो दी जाती है। इससे शुगर बहुत गिर भी सकती है।",
+    "uses": [
+      "वयस्कों में type 2 diabetes, जब दो दवाओं से शुगर काबू न हो"
+    ],
+    "howItWorks": "एक लिवर से शुगर बनना घटाती है, एक insulin निकलवाती है और एक incretin को टिकाती है।",
+    "sideEffects": [
+      "शुगर कम होना",
+      "दस्त",
+      "जी मिचलाना",
+      "वज़न बढ़ना",
+      "गंभीर: lactic acidosis"
+    ],
+    "precautions": [
+      "गंभीर किडनी रोग या metabolic acidosis में न लें",
+      "भोजन न छोड़ें",
+      "scan के contrast से पहले बताएं",
+      "शराब से बचें",
+      "गर्भावस्था: आम तौर पर इसकी जगह इंसुलिन दी जाती है, इसलिए डॉक्टर को बताएं। स्तनपान: सलाह पर ही लें और बच्चे में कम शुगर पर नजर रखें"
+    ],
+    "faq": [
+      {
+        "q": "तीन दवाएं क्यों?",
+        "a": "जब दो से शुगर काबू न हो।"
+      },
+      {
+        "q": "क्या यह मंज़ूर है?",
+        "a": "50 + 500 + 1/2 mg strength CDSCO सूची में है।"
+      },
+      {
+        "q": "शुगर गिर जाए तो?",
+        "a": "तुरंत मीठा लें और डॉक्टर को बताएं।"
+      },
+      {
+        "q": "भोजन छोड़ सकते हैं?",
+        "a": "नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), January to October 2024",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/FIXED%20DOSE%20COMBINATIONS%20APPROVED%20BY%20DCG(I)%20From%20January%202024%20to%20Oct2024.pdf"
+    },
+    {
+      "title": "DailyMed: Sitagliptin and metformin tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=58f0e875-5d9b-be0b-e063-6394a90a5345"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Glimepiride",
+      "url": "https://medlineplus.gov/druginfo/meds/a696016.html"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules H and H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

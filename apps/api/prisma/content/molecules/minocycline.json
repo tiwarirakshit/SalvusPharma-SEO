@@ -1,0 +1,127 @@
+{
+  "slug": "minocycline",
+  "name": "Minocycline",
+  "therapeuticClass": "Tetracycline antibacterial",
+  "category": "antibacterials-antibiotics",
+  "aliases": [
+    "Minocycline hydrochloride",
+    "मिनोसाइक्लिन"
+  ],
+  "metaTitle": "Minocycline: Uses, Side Effects, Precautions",
+  "metaDescription": "Minocycline is a tetracycline antibiotic for respiratory, skin and other susceptible infections. Read warnings, interactions and forms.",
+  "description": "Minocycline is a tetracycline antibiotic used for a range of susceptible bacterial infections, including some respiratory, skin, urinary and sexually transmitted infections, and as add-on treatment in severe acne. It is not for young children or pregnancy. It needs a registered medical practitioner’s prescription.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Minocycline binds the 30S part of the bacterial ribosome and stops protein production, which halts bacterial growth. It dissolves well in fat and reaches skin oil glands. It also has anti-inflammatory activity relevant to acne.",
+  "uses": [
+    "Respiratory tract infections caused by susceptible organisms",
+    "Skin and skin structure infections",
+    "Severe acne as adjunctive therapy",
+    "Certain urinary, genital and eye infections",
+    "Rickettsial infections"
+  ],
+  "sideEffects": {
+    "common": [
+      "Dizziness or vertigo",
+      "Nausea",
+      "Headache",
+      "Skin darkening",
+      "Sun sensitivity"
+    ],
+    "serious": [
+      "Raised pressure in the skull with headache and vision change",
+      "Drug reaction with fever and organ involvement",
+      "Liver injury",
+      "Lupus-like illness",
+      "C. difficile diarrhoea"
+    ]
+  },
+  "precautions": [
+    "Avoid in pregnancy and in children under 8 years because of tooth and bone effects",
+    "Do not combine with isotretinoin",
+    "Antacids, iron, calcium and zinc reduce absorption",
+    "May raise the effect of blood thinners",
+    "Avoid driving if dizzy",
+    "Care in kidney and liver disease",
+    "Swallow with water and stay upright",
+    "Oral minocycline passes into breast milk: avoid it while breastfeeding; use the gel only on advice"
+  ],
+  "forms": "Marketed in India as capsules and tablets (commonly 50 mg and 100 mg), extended-release tablets and topical gel.",
+  "storage": "Store as directed on the pack, usually below 25 to 30 degrees C, dry and away from light, out of the reach of children.",
+  "tradeNote": "Minocycline is prescribed by dermatologists and physicians. It is a Schedule H antibiotic, so supply on prescription and record it. Protect from light and moisture.",
+  "faq": [
+    {
+      "q": "What is minocycline used for?",
+      "a": "It treats certain bacterial infections and is added for severe or inflammatory acne. It does not treat viral infections."
+    },
+    {
+      "q": "Is minocycline different from doxycycline?",
+      "a": "Both are tetracyclines. Minocycline causes more dizziness and pigmentation, and the choice depends on the infection and the patient."
+    },
+    {
+      "q": "Why does minocycline cause dizziness?",
+      "a": "It enters the nervous system readily, so light-headedness and vertigo occur. They often settle after stopping, but tell your doctor."
+    },
+    {
+      "q": "Can it be taken with milk or antacids?",
+      "a": "Calcium, magnesium, aluminium and iron products can reduce absorption. Ask your pharmacist how far apart to keep them."
+    },
+    {
+      "q": "Who should not take minocycline?",
+      "a": "Pregnant women, children under 8 and people allergic to tetracyclines should generally not take it."
+    }
+  ],
+  "hi": {
+    "name": "मिनोसाइक्लिन",
+    "title": "मिनोसाइक्लिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "मिनोसाइक्लिन tetracycline वर्ग का एंटीबायोटिक है, जो कुछ बैक्टीरियल संक्रमण और गंभीर मुंहासों में डॉक्टर के पर्चे पर दिया जाता है।",
+    "uses": [
+      "सांस और त्वचा के संक्रमण",
+      "गंभीर मुंहासे (सहायक)",
+      "कुछ मूत्र और जननांग संक्रमण",
+      "आंख के कुछ संक्रमण",
+      "रिकेट्सिया संक्रमण"
+    ],
+    "howItWorks": "यह बैक्टीरिया का प्रोटीन बनना रोकती है।",
+    "sideEffects": [
+      "चक्कर, मितली",
+      "त्वचा का रंग गहरा होना",
+      "तेज सिरदर्द और धुंधलापन (गंभीर)",
+      "लिवर पर असर"
+    ],
+    "precautions": [
+      "गर्भावस्था और 8 साल से कम में न दें",
+      "isotretinoin के साथ न लें",
+      "एंटासिड, आयरन से दूरी रखें",
+      "धूप से बचें",
+      "खाने वाली minocycline मां के दूध में जाती है, स्तनपान में न लें; gel सलाह पर ही"
+    ],
+    "faq": [
+      {
+        "q": "क्या मुंहासों में ली जाती है?",
+        "a": "हां, पर डॉक्टर के अनुसार सीमित समय के लिए।"
+      },
+      {
+        "q": "चक्कर आएं तो?",
+        "a": "गाड़ी न चलाएं और डॉक्टर को बताएं।"
+      },
+      {
+        "q": "क्या बच्चों को दें?",
+        "a": "8 साल से छोटे बच्चों को नहीं।"
+      },
+      {
+        "q": "दूध या एंटासिड के साथ?",
+        "a": "अंतर रखें, असर घट सकता है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Minocycline prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0becbde8-6ec5-4830-a0d9-cfdb7b15eb84"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

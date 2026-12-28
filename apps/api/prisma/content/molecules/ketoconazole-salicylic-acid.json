@@ -1,0 +1,141 @@
+{
+  "slug": "ketoconazole-salicylic-acid",
+  "name": "Ketoconazole + Salicylic Acid",
+  "therapeuticClass": "Topical antifungal and keratolytic combination",
+  "category": "dermatology",
+  "aliases": [
+    "ketoconazole salicylic acid shampoo",
+    "anti-dandruff shampoo with keratolytic"
+  ],
+  "metaTitle": "Ketoconazole + Salicylic Acid Shampoo: Uses",
+  "metaDescription": "What salicylic acid adds to ketoconazole for scaly dandruff, how the shampoo or lotion is used, skin cautions and the Indian FDC position.",
+  "components": [
+    "ketoconazole"
+  ],
+  "regulatoryNote": "We did not find this pair in the CDSCO approved combination lists we checked, so its approval is unconfirmed. It was also not on the prohibited lists checked in December 2026. Several other topical ketoconazole mixtures, for example with zinc pyrithione and additional ingredients, are prohibited. Ask for the licence and read the full composition.",
+  "description": "This topical pairing adds salicylic acid, which loosens thick scale, to the antifungal ketoconazole. It is used on the scalp for dandruff or seborrhoeic dermatitis with heavy flaking, when a doctor wants both actions. It is for external use only and can irritate inflamed or broken skin. We could not confirm its CDSCO approval.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Salicylic acid softens the keratin that holds scale together, so flakes shed more easily and the antifungal reaches the skin better. Ketoconazole lowers the Malassezia yeast linked with seborrhoeic dermatitis and dandruff by blocking ergosterol synthesis.",
+  "uses": [
+    "Dandruff and seborrhoeic dermatitis of the scalp with thick scale"
+  ],
+  "sideEffects": {
+    "common": [
+      "Stinging or burning",
+      "Scalp dryness",
+      "Redness",
+      "Itching",
+      "Change in hair feel"
+    ],
+    "serious": [
+      "Allergic contact dermatitis",
+      "Chemical irritation or peeling",
+      "Salicylate absorption with use over large or damaged areas",
+      "Eye injury on contact"
+    ]
+  },
+  "precautions": [
+    "External use only",
+    "Avoid on broken, raw or infected skin",
+    "Do not use with other peeling or keratolytic products without advice",
+    "Salicylate or ketoconazole allergy rules it out",
+    "Caution in young children and in pregnancy over large areas; ask the doctor before use while breastfeeding",
+    "Rinse well from eyes",
+    "See a doctor if scaling spreads or patches of hair are lost"
+  ],
+  "forms": "Commonly marketed in India as shampoo or lotion with ketoconazole 2% and salicylic acid in varying low percentages.",
+  "storage": "Close the bottle after each wash and keep it out of direct sun.",
+  "tradeNote": "A dermatology and hair care line recommended by dermatologists and general physicians. Cosmetic anti-dandruff items and licensed medicated shampoos are regulated differently, so confirm the licence on the pack before distribution.",
+  "faq": [
+    {
+      "q": "Why is salicylic acid added to ketoconazole shampoo?",
+      "a": "It breaks up thick scale so the antifungal can act on the scalp. Ketoconazole alone may be enough when flaking is light."
+    },
+    {
+      "q": "How long should the shampoo stay on the hair?",
+      "a": "Contact time is given on the pack or by your doctor. Longer contact can increase irritation."
+    },
+    {
+      "q": "Can it be used on the face or body?",
+      "a": "Only if a doctor advises. These areas irritate more easily."
+    },
+    {
+      "q": "Can it treat psoriasis of the scalp?",
+      "a": "Scalp psoriasis needs its own treatment. Thick silvery plaques should be examined rather than treated as dandruff."
+    },
+    {
+      "q": "Is daily use required?",
+      "a": "Usually not. Medicated washes are often used a few times a week, then less often, as advised."
+    }
+  ],
+  "hi": {
+    "name": "कीटोकोनाज़ोल + सैलिसिलिक एसिड",
+    "title": "कीटोकोनाज़ोल + सैलिसिलिक एसिड के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "इस shampoo या lotion में fungus की दवा कीटोकोनाज़ोल और पपड़ी ढीली करने वाला salicylic acid होता है। मोटी पपड़ी वाली रूसी और seborrhoeic dermatitis में डॉक्टर इसे देते हैं। इसकी CDSCO मंजूरी की पुष्टि हम नहीं कर सके।",
+    "uses": [
+      "मोटी पपड़ी वाली रूसी और सिर की seborrhoeic dermatitis"
+    ],
+    "howItWorks": "एक पपड़ी हटाता है, दूसरा yeast घटाता है।",
+    "sideEffects": [
+      "जलन",
+      "रूखापन",
+      "लालिमा",
+      "गंभीर: एलर्जी वाली त्वचा सूजन"
+    ],
+    "precautions": [
+      "केवल बाहरी उपयोग",
+      "कटी या घाव वाली त्वचा पर न लगाएं",
+      "आंख से बचाएं",
+      "बच्चों और गर्भावस्था में पूछें",
+      "स्तनपान में लेने से पहले डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "salicylic acid क्यों?",
+        "a": "मोटी पपड़ी हटाने के लिए।"
+      },
+      {
+        "q": "कितनी देर लगाकर रखें?",
+        "a": "pack या डॉक्टर के निर्देश से।"
+      },
+      {
+        "q": "क्या रोज लगाना जरूरी है?",
+        "a": "आमतौर पर नहीं।"
+      },
+      {
+        "q": "क्या psoriasis में भी चलेगा?",
+        "a": "उसके लिए अलग इलाज होता है, जांच कराएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: List of 156 prohibited fixed dose combinations, 2 August 2024",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/List%20of%20Prohibited%20FDC%20drugs_%20156%20FDCs_%20dated%2002.08.2024.pdf"
+    },
+    {
+      "title": "DailyMed: Ketoconazole shampoo 2% label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00c1cac8-a865-4583-aaba-3a0f21fb31e6"
+    },
+    {
+      "title": "MedlinePlus: Salicylic acid topical",
+      "url": "https://medlineplus.gov/druginfo/meds/a607072.html"
+    },
+    {
+      "title": "CDSCO: Consolidated list of drugs prohibited under Section 26A",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/Updated%20Banned%20Drugs%20List.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to June 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalNewDrugs/dciApprovedfdc.pdf"
+    },
+    {
+      "title": "DailyMed: Ketoconazole cream 2% label (seborrhoeic dermatitis)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=51363e79-8681-4b68-aebf-09323c95809b"
+    }
+  ]
+}

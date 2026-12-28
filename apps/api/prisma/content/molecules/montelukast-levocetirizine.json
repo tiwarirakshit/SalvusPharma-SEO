@@ -1,0 +1,132 @@
+{
+  "slug": "montelukast-levocetirizine",
+  "name": "Montelukast + Levocetirizine",
+  "therapeuticClass": "Leukotriene antagonist and antihistamine combination",
+  "category": "antihistamines-anti-allergics",
+  "aliases": [
+    "Levocetirizine and montelukast",
+    "मोंटेलुकास्ट लेवोसेटिरिज़िन"
+  ],
+  "metaTitle": "Montelukast + Levocetirizine: Uses, Safety",
+  "metaDescription": "Montelukast with levocetirizine for allergic rhinitis: what each adds, the mental health warning, drowsiness and dosage forms in India.",
+  "components": [
+    "montelukast",
+    "levocetirizine"
+  ],
+  "regulatoryNote": "Montelukast with Levocetirizine is an approved combination in India; the DCG(I) list includes strengths approved between January 2008 and January 2010. No prohibition of the two-drug pair was found in the lists checked in December 2026. Some three-drug versions, such as with acebrophylline, are in the 2016 prohibition list, so check the exact composition.",
+  "description": "Montelukast plus levocetirizine combines a leukotriene blocker and an antihistamine, mainly for allergic rhinitis with sneezing, runny or blocked nose. Montelukast carries a boxed warning about mood and behaviour changes. Use it only when a registered medical practitioner prescribes it.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Levocetirizine blocks H1 receptors and quickly reduces sneezing, itching and runny nose. Montelukast blocks leukotrienes, which contribute more to blockage and airway inflammation. Together they cover two chemical pathways of the allergic reaction.",
+  "uses": [
+    "Allergic rhinitis, seasonal or perennial, where other treatment is not enough or not tolerated"
+  ],
+  "sideEffects": {
+    "common": [
+      "Sleepiness",
+      "Dry mouth",
+      "Headache",
+      "Tiredness",
+      "Abdominal pain"
+    ],
+    "serious": [
+      "Agitation, aggression, depression or suicidal thoughts",
+      "Severe allergic reaction",
+      "Urinary retention",
+      "Seizures"
+    ]
+  },
+  "precautions": [
+    "Boxed warning: reserve montelukast for allergic rhinitis where other treatment is not enough or not tolerated",
+    "Contraindicated in severe kidney failure (levocetirizine)",
+    "Avoid alcohol and sedatives; care when driving",
+    "Not for acute asthma attacks",
+    "Watch children for sleep and behaviour changes",
+    "Care in prostate enlargement and epilepsy",
+    "In pregnancy, use only if a doctor advises",
+    "In pregnancy or breastfeeding, use only if a doctor advises; both ingredients may reach breast milk"
+  ],
+  "forms": "Marketed in India as tablets (montelukast 10 mg with levocetirizine 5 mg), paediatric syrups and dispersible tablets in lower strengths.",
+  "storage": "Store as directed on the pack, usually below 25 to 30 degrees C, dry and away from light, out of the reach of children.",
+  "tradeNote": "This is a high-volume anti-allergy product for physicians, ENT specialists, paediatricians and chest doctors. Demand rises with seasonal allergy. Supply on prescription and check the pack strength, especially for children.",
+  "faq": [
+    {
+      "q": "What is montelukast and levocetirizine used for?",
+      "a": "Mainly allergic rhinitis. It is not an antibiotic and does not treat the common cold virus."
+    },
+    {
+      "q": "What is the boxed warning on montelukast?",
+      "a": "Serious mental health effects such as agitation, depression and suicidal thinking have been reported, so it should be reserved for allergic rhinitis not controlled by other options."
+    },
+    {
+      "q": "Will it make me sleepy?",
+      "a": "It can. Levocetirizine causes drowsiness in some people, so avoid driving until you know your response."
+    },
+    {
+      "q": "Why is it often taken at night?",
+      "a": "Night dosing is common because of drowsiness and night symptoms. Follow your prescription."
+    },
+    {
+      "q": "Can children take it?",
+      "a": "Only in the strength and age group a paediatrician prescribes. Never give an adult tablet to a child."
+    }
+  ],
+  "hi": {
+    "name": "मोंटेलुकास्ट + लेवोसेटिरिज़िन",
+    "title": "मोंटेलुकास्ट + लेवोसेटिरिज़िन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह एलर्जी वाली नाक (छींक, बहती या बंद नाक) की संयुक्त दवा है। मोंटेलुकास्ट से मूड-व्यवहार बदल सकता है; डॉक्टर के पर्चे पर ही लें।",
+    "uses": [
+      "एलर्जिक राइनाइटिस, जब दूसरा इलाज काफी न हो या सहन न हो"
+    ],
+    "howItWorks": "लेवोसेटिरिज़िन histamine रोकती है और मोंटेलुकास्ट leukotriene रोकती है।",
+    "sideEffects": [
+      "नींद, थकान",
+      "मुंह सूखना, सिरदर्द",
+      "बेचैनी, उदासी (गंभीर)",
+      "पेशाब रुकना"
+    ],
+    "precautions": [
+      "गंभीर गुर्दे की बीमारी में न लें",
+      "शराब से बचें",
+      "मूड, नींद या व्यवहार बदले, खासकर बच्चों में, तो तुरंत डॉक्टर को बताएं",
+      "दूसरी एलर्जी दवा साथ न लें",
+      "गर्भावस्था में डॉक्टर की सलाह पर ही लें",
+      "दोनों दवाएं मां के दूध में जा सकती हैं; स्तनपान में पहले डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "यह किस काम आती है?",
+        "a": "एलर्जी से होने वाली छींक और नाक की तकलीफ में।"
+      },
+      {
+        "q": "क्या जुकाम में काम करती है?",
+        "a": "वायरल जुकाम का इलाज नहीं है।"
+      },
+      {
+        "q": "क्या नींद आती है?",
+        "a": "कुछ लोगों को आती है।"
+      },
+      {
+        "q": "व्यवहार बदले तो?",
+        "a": "दवा के बारे में तुरंत डॉक्टर से बात करें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Montelukast prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1ee9f233-1406-4c70-a9b0-e7432bff165e"
+    },
+    {
+      "title": "DailyMed: Levocetirizine prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e885f084-9ce2-4e0c-aadb-c9d651224e5b"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to June 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalNewDrugs/dciApprovedfdc.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

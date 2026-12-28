@@ -1,0 +1,128 @@
+{
+  "slug": "mesalazine",
+  "name": "Mesalazine",
+  "therapeuticClass": "Aminosalicylate (5-ASA)",
+  "category": "gastroenterology-antacids",
+  "aliases": [
+    "Mesalamine",
+    "5-aminosalicylic acid",
+    "5-ASA",
+    "मेसालाज़ीन"
+  ],
+  "metaTitle": "Mesalazine: Uses in Ulcerative Colitis",
+  "metaDescription": "Mesalazine (mesalamine) treats mild to moderate ulcerative colitis. Read approved uses, side effects, kidney monitoring and dosage forms.",
+  "description": "Mesalazine, also called mesalamine or 5-ASA, is an anti-inflammatory medicine for ulcerative colitis. It is used to bring mild to moderate disease under control and to keep it in remission. It needs kidney monitoring and a registered medical practitioner’s prescription.",
+  "schedule": "",
+  "mechanism": "Mesalazine acts locally on the lining of the bowel, lowering inflammatory chemicals made from arachidonic acid. Coatings and formulations release it at different points in the gut, so products are not freely interchangeable. Suppositories and enemas treat the lower bowel directly.",
+  "uses": [
+    "Inducing remission in mild to moderate ulcerative colitis",
+    "Maintaining remission of ulcerative colitis",
+    "Ulcerative proctitis and distal colitis with rectal forms"
+  ],
+  "sideEffects": {
+    "common": [
+      "Headache",
+      "Nausea",
+      "Abdominal pain",
+      "Diarrhoea",
+      "Sore throat",
+      "Rash"
+    ],
+    "serious": [
+      "Kidney damage and kidney stones",
+      "Acute intolerance syndrome that looks like a colitis flare",
+      "Liver injury",
+      "Severe skin reactions",
+      "Blood disorders",
+      "Myocarditis or pericarditis"
+    ]
+  },
+  "precautions": [
+    "Check kidney function before and during treatment",
+    "Not for people allergic to salicylates or aminosalicylates",
+    "Care in liver disease, and drink enough fluid",
+    "NSAIDs and azathioprine or mercaptopurine need monitoring for kidney and blood effects",
+    "Sunlight sensitivity in some skin conditions",
+    "Do not switch formulations without advice",
+    "Tell the doctor if pregnant or planning; do not stop on your own, as the doctor weighs the drug against active bowel disease",
+    "Small amounts pass into breast milk; breastfeed on it only with medical advice and watch the baby for diarrhoea"
+  ],
+  "forms": "Marketed in India as delayed-release tablets, sachets or granules, suppositories and enemas in several strengths.",
+  "storage": "Store as directed on the pack, usually below 25 to 30 degrees C, dry and away from light, out of the reach of children.",
+  "tradeNote": "Mesalazine is a long-term gastroenterology product, prescribed mainly by gastroenterologists. Patients refill regularly, so continuity of the same formulation matters. Keep it away from moisture and record batch and expiry.",
+  "faq": [
+    {
+      "q": "What is mesalazine used for?",
+      "a": "It treats mild to moderate ulcerative colitis and helps keep it in remission. It is not a painkiller or an antibiotic."
+    },
+    {
+      "q": "Is mesalazine the same as mesalamine?",
+      "a": "Yes. Mesalazine is the British and Indian usage, and mesalamine is the American name for the same drug."
+    },
+    {
+      "q": "Why are kidney tests needed with mesalazine?",
+      "a": "It can rarely injure the kidneys or cause stones. Tests before and during treatment pick up problems early."
+    },
+    {
+      "q": "Can mesalazine tablets be broken?",
+      "a": "Delayed-release tablets should usually be swallowed whole, otherwise the drug is released in the wrong part of the gut. Check the leaflet of your product."
+    },
+    {
+      "q": "What if colitis symptoms worsen after starting it?",
+      "a": "Rarely it causes an intolerance reaction with cramps, bloody diarrhoea and fever. Contact your doctor promptly."
+    }
+  ],
+  "hi": {
+    "name": "मेसालाज़ीन",
+    "title": "मेसालाज़ीन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "मेसालाज़ीन (mesalamine) अल्सरेटिव कोलाइटिस में आंत की सूजन घटाने वाली दवा है। यह रोग को काबू में लाने और बनाए रखने में दी जाती है। डॉक्टर के पर्चे पर लें।",
+    "uses": [
+      "हल्की से मध्यम अल्सरेटिव कोलाइटिस",
+      "रोग को शांत बनाए रखना",
+      "निचली आंत की सूजन"
+    ],
+    "howItWorks": "यह आंत की परत पर स्थानीय रूप से सूजन घटाती है।",
+    "sideEffects": [
+      "सिरदर्द",
+      "पेट दर्द, दस्त",
+      "गुर्दे को नुकसान (दुर्लभ)",
+      "तेज त्वचा प्रतिक्रिया"
+    ],
+    "precautions": [
+      "गुर्दे की जांच कराते रहें",
+      "salicylate से एलर्जी हो तो न लें",
+      "दूसरी formulation में खुद न बदलें",
+      "पर्याप्त पानी पिएं",
+      "गर्भावस्था या उसकी योजना बताएं; खुद बंद न करें, डॉक्टर दवा और बीमारी दोनों का जोखिम तौलते हैं",
+      "थोड़ी मात्रा मां के दूध में जाती है; डॉक्टर की सलाह से स्तनपान कराएं और बच्चे में दस्त पर नज़र रखें"
+    ],
+    "faq": [
+      {
+        "q": "मेसालाज़ीन किस बीमारी में दी जाती है?",
+        "a": "अल्सरेटिव कोलाइटिस में।"
+      },
+      {
+        "q": "क्या गोली तोड़ सकते हैं?",
+        "a": "आम तौर पर पूरी निगलें; पर्चा देखें।"
+      },
+      {
+        "q": "किस जांच की जरूरत होती है?",
+        "a": "गुर्दे की कार्यक्षमता की जांच।"
+      },
+      {
+        "q": "लक्षण बिगड़ें तो?",
+        "a": "तुरंत डॉक्टर से मिलें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Mesalamine prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=324e8a4b-510a-4c3c-9d2f-1d86624aae6a"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

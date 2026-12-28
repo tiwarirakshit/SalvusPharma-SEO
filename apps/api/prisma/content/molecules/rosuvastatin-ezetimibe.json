@@ -1,0 +1,131 @@
+{
+  "slug": "rosuvastatin-ezetimibe",
+  "name": "Rosuvastatin + Ezetimibe",
+  "therapeuticClass": "Statin + cholesterol absorption inhibitor",
+  "category": "cardiovascular-hypertension",
+  "aliases": [],
+  "metaTitle": "Rosuvastatin + Ezetimibe: Uses and Safety",
+  "metaDescription": "Rosuvastatin with ezetimibe lowers LDL by cutting both production and gut absorption of cholesterol. When it is used and key warnings.",
+  "components": [
+    "rosuvastatin",
+    "ezetimibe"
+  ],
+  "description": "Rosuvastatin with ezetimibe lowers LDL cholesterol in two ways: the statin reduces production in the liver and ezetimibe reduces absorption from the intestine. Doctors use it when a statin alone does not reach the LDL goal, when a high statin dose is not tolerated, or in inherited high cholesterol.",
+  "schedule": "",
+  "mechanism": "Ezetimibe blocks the NPC1L1 transporter in the lining of the small intestine, so less cholesterol from food and bile enters the body. The liver then draws more LDL from blood. Rosuvastatin stops the liver from simply making more to compensate, so the effects add up.",
+  "uses": [
+    "Primary hypercholesterolaemia not controlled on a statin alone",
+    "Mixed dyslipidaemia",
+    "Homozygous familial hypercholesterolaemia with other therapy"
+  ],
+  "sideEffects": {
+    "common": [
+      "Upper respiratory infection symptoms",
+      "Diarrhoea",
+      "Joint pain",
+      "Muscle aches",
+      "Headache"
+    ],
+    "serious": [
+      "Muscle injury including rhabdomyolysis",
+      "Liver enzyme rise or liver injury",
+      "Severe allergy",
+      "Gallbladder disease",
+      "Raised blood sugar"
+    ]
+  },
+  "precautions": [
+    "Not for active liver failure or decompensated cirrhosis",
+    "Generally avoided in pregnancy and breastfeeding: stop if pregnant and do not breastfeed during treatment",
+    "Bile acid sequestrants lower ezetimibe absorption if not spaced",
+    "Ciclosporin and fibrates need caution",
+    "Report muscle pain or weakness",
+    "Kidney impairment and Asian ancestry call for lower statin strengths"
+  ],
+  "forms": "Commonly marketed in India as tablets with rosuvastatin 5 mg, 10 mg, 20 mg or 40 mg and ezetimibe 10 mg. CDSCO lists ezetimibe 10 mg with rosuvastatin 40 mg as an approved additional strength (February 2023).",
+  "storage": "Store as directed on the pack, usually below 30°C, protected from moisture and light, and out of the reach of children.",
+  "tradeNote": "This combination is a step-up lipid product prescribed mostly by cardiologists and diabetologists for high-risk patients. It has lower volume than plain statins, so order strengths according to actual prescriptions in your territory.",
+  "faq": [
+    {
+      "q": "When is ezetimibe added to a statin?",
+      "a": "When LDL stays above the target despite a statin, or when the statin dose cannot be raised."
+    },
+    {
+      "q": "Does ezetimibe replace a low-fat diet?",
+      "a": "No. Diet, activity and stopping tobacco still matter. The medicine works alongside them."
+    },
+    {
+      "q": "Is muscle risk higher with the combination?",
+      "a": "Muscle problems can occur with either. Report unexplained pain or weakness, especially with fever or dark urine."
+    },
+    {
+      "q": "Which tests are followed up?",
+      "a": "Usually a lipid profile after some weeks, and liver enzymes or CK when symptoms or risk suggest."
+    },
+    {
+      "q": "Can it be used in pregnancy?",
+      "a": "It is generally not used in pregnancy. Speak to your doctor before planning one."
+    }
+  ],
+  "hi": {
+    "name": "रोसुवास्टेटिन + एज़ेटिमाइब",
+    "title": "रोसुवास्टेटिन + एज़ेटिमाइब के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह दो तरह से LDL कोलेस्ट्रॉल घटाती है: लिवर में बनना और आंत से सोखना दोनों कम करके। अकेली statin काफ़ी न हो तो दी जाती है।",
+    "uses": [
+      "statin से काबू न हुआ हाई कोलेस्ट्रॉल",
+      "mixed dyslipidaemia",
+      "आनुवंशिक हाई कोलेस्ट्रॉल (homozygous), दूसरे इलाज के साथ"
+    ],
+    "howItWorks": "एक दवा बनना घटाती है, दूसरी आंत से सोखना।",
+    "sideEffects": [
+      "दस्त",
+      "जोड़ों में दर्द",
+      "मांसपेशी दर्द",
+      "गंभीर: मांसपेशियों का टूटना"
+    ],
+    "precautions": [
+      "गंभीर लिवर रोग में न लें",
+      "गर्भावस्था में न लें; गर्भ ठहरे तो बंद करें",
+      "मांसपेशी दर्द बताएं",
+      "fibrate या ciclosporin लेते हों तो बताएं",
+      "इस दवा के दौरान स्तनपान न कराएं"
+    ],
+    "faq": [
+      {
+        "q": "ezetimibe कब जोड़ते हैं?",
+        "a": "जब LDL लक्ष्य तक न पहुंचे।"
+      },
+      {
+        "q": "क्या परहेज़ ज़रूरी है?",
+        "a": "हां।"
+      },
+      {
+        "q": "कौन सी जांच होती है?",
+        "a": "lipid profile और ज़रूरत पर लिवर जांच।"
+      },
+      {
+        "q": "गर्भावस्था में?",
+        "a": "आम तौर पर नहीं दी जाती।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "MedlinePlus Drug Information: Ezetimibe",
+      "url": "https://medlineplus.gov/druginfo/meds/a603015.html"
+    },
+    {
+      "title": "DailyMed: Rosuvastatin calcium tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1c97c9da-687b-47c1-9b9e-61f9a37bb9c4"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I) in 2023",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/FIXED%20DOSE%20COMBINATIONS%20APPROVED%20BY%20DCG(I)%20From%20January%202023%20to%20December%202023%20.pdf"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to June 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalNewDrugs/dciApprovedfdc.pdf"
+    }
+  ],
+  "regulatoryNote": "The DCG(I) approved FDC lists include ezetimibe 10 mg with rosuvastatin 10 mg (23 February 2007), 5 mg (5 December 2011) and 40 mg (6 February 2023) for primary hypercholesterolaemia. Confirm any other strength with CDSCO."
+}

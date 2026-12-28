@@ -1,0 +1,132 @@
+{
+  "slug": "lornoxicam-thiocolchicoside",
+  "name": "Lornoxicam + Thiocolchicoside",
+  "therapeuticClass": "NSAID and muscle relaxant combination",
+  "category": "orthopedics",
+  "aliases": [
+    "lornoxicam thiocolchicoside tablet"
+  ],
+  "metaTitle": "Lornoxicam + Thiocolchicoside: Uses, Cautions",
+  "metaDescription": "This pain and muscle spasm combination carries EU limits on thiocolchicoside and pregnancy. Uses, NSAID risks and Indian status checks.",
+  "regulatoryNote": "CDSCO's approved list shows lornoxicam 4 mg or 8 mg with thiocolchicoside 4 mg or 8 mg (2010) for acute painful musculoskeletal conditions. The tablet was not on the prohibited lists checked in December 2026. A topical mix of lornoxicam, thiocolchicoside, linseed oil and menthol was prohibited in August 2024. EU rules limit oral thiocolchicoside to 7 days and bar it in pregnancy.",
+  "description": "This combination joins lornoxicam, an NSAID, with thiocolchicoside, a muscle relaxant, for short-term painful muscle spasm, usually of the back or neck. Thiocolchicoside is restricted in the EU because a breakdown product may damage chromosomes, so it must not be used in pregnancy or breastfeeding.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Lornoxicam blocks cyclo-oxygenase and lowers prostaglandins, easing pain and inflammation. Thiocolchicoside acts on GABA and glycine receptors to reduce muscle contracture. The NSAID addresses pain at its source while the relaxant targets the spasm that accompanies it.",
+  "uses": [
+    "Short-term treatment of acute painful muscle spasm, such as low back or neck pain, in adults"
+  ],
+  "sideEffects": {
+    "common": [
+      "Stomach pain and heartburn",
+      "Nausea",
+      "Diarrhoea",
+      "Drowsiness",
+      "Dizziness"
+    ],
+    "serious": [
+      "Stomach bleeding or ulcer",
+      "Kidney injury",
+      "Heart attack and stroke risk",
+      "Seizures in predisposed people",
+      "Severe skin or allergic reaction",
+      "Liver injury"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in pregnancy, breastfeeding and in women who may conceive without contraception",
+    "Not for children under 16",
+    "Follow the short duration limit, about 7 days orally in the EU",
+    "Contraindicated in active ulcer, bleeding, severe kidney, liver or heart failure and NSAID allergy",
+    "History of epilepsy raises seizure risk",
+    "Blood thinners, other NSAIDs, lithium and methotrexate interact"
+  ],
+  "forms": "Commonly marketed in India as tablets with lornoxicam 8 mg and thiocolchicoside 4 mg, among other strengths.",
+  "storage": "Keep the blister intact until use and store below the labelled temperature.",
+  "tradeNote": "An orthopaedic and pain line. Since thiocolchicoside has duration and pregnancy limits, supply only on prescription, avoid repeat over-the-counter sales and check that the strength matches the approved list.",
+  "faq": [
+    {
+      "q": "What is lornoxicam with thiocolchicoside used for?",
+      "a": "For short-term relief of painful muscle spasm, mainly in the back or neck."
+    },
+    {
+      "q": "How long can it be taken?",
+      "a": "Only briefly. European limits cap oral thiocolchicoside at seven days. Longer use needs to be avoided."
+    },
+    {
+      "q": "Can it be used in pregnancy?",
+      "a": "No. Both ingredients raise concerns, and thiocolchicoside is contraindicated."
+    },
+    {
+      "q": "Is it banned in India?",
+      "a": "The plain two-drug tablet was not on the lists we checked. A topical multi-ingredient version was banned in 2024."
+    },
+    {
+      "q": "Who should avoid it?",
+      "a": "People with ulcer, bleeding, kidney or heart disease, epilepsy, those under 16 and anyone pregnant or breastfeeding."
+    }
+  ],
+  "hi": {
+    "name": "लोर्नोक्सिकैम + थायोकोलचिकोसाइड",
+    "title": "लोर्नोक्सिकैम + थायोकोलचिकोसाइड के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह दर्द निवारक NSAID और muscle relaxant का मिश्रण है, जो कम समय के मांसपेशी ऐंठन वाले दर्द में दिया जाता है। गर्भावस्था और स्तनपान में इसे न लें।",
+    "uses": [
+      "वयस्कों में मांसपेशी की ऐंठन वाला अचानक दर्द, जैसे कमर या गर्दन दर्द, थोड़े दिनों के लिए"
+    ],
+    "howItWorks": "एक सूजन घटाता है, दूसरा मांसपेशी की ऐंठन।",
+    "sideEffects": [
+      "पेट में जलन",
+      "मतली",
+      "नींद",
+      "गंभीर: पेट से खून, दौरे"
+    ],
+    "precautions": [
+      "गर्भावस्था और स्तनपान में न लें",
+      "कुछ ही दिन लें",
+      "अल्सर, गुर्दा, liver या दिल के गंभीर रोग या मिर्गी में न लें",
+      "blood thinner बताएं"
+    ],
+    "faq": [
+      {
+        "q": "कितने दिन ले सकते हैं?",
+        "a": "बहुत कम समय, यूरोप में अधिकतम सात दिन।"
+      },
+      {
+        "q": "गर्भावस्था में?",
+        "a": "बिल्कुल नहीं।"
+      },
+      {
+        "q": "क्या यह बैन है?",
+        "a": "साधारण दो-दवा गोली जांची सूची में नहीं मिली।"
+      },
+      {
+        "q": "बच्चों को दें?",
+        "a": "16 साल से कम को नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "EMA: Thiocolchicoside-containing medicines referral",
+      "url": "https://www.ema.europa.eu/ga/medicines/human/referrals/thiocolchicoside-containing-medicines"
+    },
+    {
+      "title": "HPRA (Ireland): Lornoxicam summary of product characteristics",
+      "url": "https://assets.hpra.ie/products/Human/28640/LicenseSPC_PA1547-005-002_21042015115057.pdf"
+    },
+    {
+      "title": "CDSCO: List of 156 prohibited fixed dose combinations, 2 August 2024",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/List%20of%20Prohibited%20FDC%20drugs_%20156%20FDCs_%20dated%2002.08.2024.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to June 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalNewDrugs/dciApprovedfdc.pdf"
+    }
+  ],
+  "components": [
+    "thiocolchicoside"
+  ]
+}

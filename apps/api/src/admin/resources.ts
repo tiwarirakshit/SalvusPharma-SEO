@@ -6,6 +6,8 @@ export interface ResourceDef {
   fields: string[];
   required: string[];
   numbers?: string[];
+  arrays?: string[]; // String[] columns; accepts array or comma-separated string
+  nullable?: string[]; // empty string -> null
   booleans?: string[];
   include?: object;
   orderBy: object;
@@ -22,11 +24,12 @@ export const RESOURCES: Record<string, ResourceDef> = {
   products: {
     delegate: 'product',
     search: ['name', 'composition', 'slug'],
-    fields: ['name', 'slug', 'divisionId', 'dosageFormId', 'composition', 'packing', 'mrp', 'indications', 'whoGmpNotes', 'imageUrl', 'metaTitle', 'metaDescription', 'published'],
+    fields: ['name', 'slug', 'divisionId', 'dosageFormId', 'therapeuticCategoryId', 'composition', 'strength', 'packing', 'mrp', 'indications', 'whoGmpNotes', 'imageUrl', 'metaTitle', 'metaDescription', 'published', 'featured', 'sortOrder', 'faq'],
     required: ['name', 'divisionId', 'dosageFormId', 'composition'],
-    numbers: ['mrp'],
-    booleans: ['published'],
-    include: { division: { select: { slug: true, name: true } }, dosageForm: { select: { slug: true, name: true } }, molecules: { select: { id: true, slug: true, name: true } } },
+    numbers: ['mrp', 'sortOrder'],
+    booleans: ['published', 'featured'],
+    nullable: ['therapeuticCategoryId'],
+    include: { division: { select: { slug: true, name: true } }, dosageForm: { select: { slug: true, name: true } }, therapeuticCategory: { select: { slug: true, name: true } }, molecules: { select: { id: true, slug: true, name: true } } },
     orderBy: { updatedAt: 'desc' },
     roles: ED,
     slugFrom: 'name',
@@ -34,7 +37,9 @@ export const RESOURCES: Record<string, ResourceDef> = {
   molecules: {
     delegate: 'molecule',
     search: ['name', 'slug'],
-    fields: ['name', 'slug', 'letter', 'description', 'therapeuticClass', 'faq'],
+    fields: ['name', 'slug', 'letter', 'description', 'therapeuticClass', 'therapeuticCategoryId', 'aliases', 'metaTitle', 'metaDescription', 'faq', 'monograph'],
+        arrays: ['aliases'],
+    nullable: ['therapeuticCategoryId'],
     required: ['name'],
     orderBy: { name: 'asc' },
     roles: ED,
@@ -43,7 +48,8 @@ export const RESOURCES: Record<string, ResourceDef> = {
   divisions: {
     delegate: 'division',
     search: ['name', 'slug'],
-    fields: ['name', 'slug', 'description', 'icon', 'sortOrder'],
+    fields: ['name', 'slug', 'description', 'icon', 'sortOrder', 'aliases', 'metaTitle', 'metaDescription', 'faq'],
+        arrays: ['aliases'],
     required: ['name'],
     numbers: ['sortOrder'],
     orderBy: { sortOrder: 'asc' },
@@ -53,7 +59,8 @@ export const RESOURCES: Record<string, ResourceDef> = {
   'dosage-forms': {
     delegate: 'dosageForm',
     search: ['name', 'slug'],
-    fields: ['name', 'slug'],
+    fields: ['name', 'slug', 'description', 'aliases', 'metaTitle', 'metaDescription', 'faq'],
+        arrays: ['aliases'],
     required: ['name'],
     orderBy: { name: 'asc' },
     roles: ED,
@@ -62,7 +69,8 @@ export const RESOURCES: Record<string, ResourceDef> = {
   states: {
     delegate: 'state',
     search: ['name', 'slug'],
-    fields: ['name', 'slug', 'intro'],
+    fields: ['name', 'slug', 'abbr', 'aliases', 'intro', 'metaTitle', 'metaDescription', 'faq'],
+        arrays: ['aliases'],
     required: ['name'],
     orderBy: { name: 'asc' },
     roles: ED,
@@ -71,7 +79,8 @@ export const RESOURCES: Record<string, ResourceDef> = {
   districts: {
     delegate: 'district',
     search: ['name', 'slug'],
-    fields: ['name', 'slug', 'intro', 'availability', 'faq', 'stateId'],
+    fields: ['name', 'slug', 'aliases', 'intro', 'availability', 'faq', 'metaTitle', 'metaDescription', 'stateId'],
+        arrays: ['aliases'],
     required: ['name', 'stateId'],
     include: { state: { select: { slug: true, name: true } } },
     orderBy: { name: 'asc' },
@@ -81,10 +90,22 @@ export const RESOURCES: Record<string, ResourceDef> = {
   cities: {
     delegate: 'city',
     search: ['name', 'slug'],
-    fields: ['name', 'slug', 'districtId'],
+    fields: ['name', 'slug', 'aliases', 'intro', 'districtId'],
+        arrays: ['aliases'],
     required: ['name', 'districtId'],
     include: { district: { select: { slug: true, name: true } } },
     orderBy: { name: 'asc' },
+    roles: ED,
+    slugFrom: 'name',
+  },
+  'therapeutic-categories': {
+    delegate: 'therapeuticCategory',
+    search: ['name', 'slug'],
+    fields: ['name', 'slug', 'description', 'aliases', 'metaTitle', 'metaDescription', 'faq', 'sortOrder'],
+    required: ['name'],
+    numbers: ['sortOrder'],
+    arrays: ['aliases'],
+    orderBy: { sortOrder: 'asc' },
     roles: ED,
     slugFrom: 'name',
   },
@@ -109,7 +130,7 @@ export const RESOURCES: Record<string, ResourceDef> = {
   posts: {
     delegate: 'post',
     search: ['title', 'slug', 'keyword'],
-    fields: ['title', 'slug', 'excerpt', 'type', 'status', 'keyword', 'answerSummary', 'bodyMarkdown', 'faq', 'metaTitle', 'metaDescription', 'canonicalUrl', 'ogImage', 'jsonLd', 'moleculeId', 'publishedAt'],
+    fields: ['title', 'slug', 'excerpt', 'type', 'status', 'keyword', 'answerSummary', 'bodyMarkdown', 'faq', 'metaTitle', 'metaDescription', 'canonicalUrl', 'ogImage', 'jsonLd', 'moleculeId', 'publishedAt', 'topic', 'lang', 'translationOf', 'sources'],
     required: ['title'],
     orderBy: { updatedAt: 'desc' },
     roles: [...ED, 'SEO_MANAGER'],

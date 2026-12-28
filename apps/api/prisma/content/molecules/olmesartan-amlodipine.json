@@ -1,0 +1,130 @@
+{
+  "slug": "olmesartan-amlodipine",
+  "name": "Olmesartan + Amlodipine",
+  "therapeuticClass": "ARB and calcium channel blocker combination",
+  "category": "cardiovascular-hypertension",
+  "aliases": [
+    "Amlodipine and olmesartan",
+    "ओल्मेसार्टन एम्लोडिपिन"
+  ],
+  "metaTitle": "Olmesartan + Amlodipine: Uses and Safety",
+  "metaDescription": "Olmesartan with amlodipine for high blood pressure: what each adds, ankle swelling, pregnancy warning and available strengths.",
+  "components": [
+    "olmesartan",
+    "amlodipine"
+  ],
+  "regulatoryNote": "Olmesartan medoxomil 20 mg with Amlodipine 5 mg appears in the CDSCO list of FDCs approved by DCG(I), dated 15 October 2007. No prohibition of this pair was found in the CDSCO lists checked in December 2026.",
+  "description": "Olmesartan plus amlodipine combines two blood pressure medicines in one tablet: an ARB and a calcium channel blocker. It is used when one medicine is not enough, or when a doctor expects that two will be needed. It must not be taken in pregnancy and needs a registered medical practitioner’s prescription.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Olmesartan blocks angiotensin II, and amlodipine blocks calcium entry into artery muscle. Acting on different pathways, they lower pressure more than either alone, and the ARB can lessen the ankle swelling amlodipine causes.",
+  "uses": [
+    "Hypertension not adequately controlled on one medicine",
+    "Initial therapy for people likely to need several medicines, per labelling"
+  ],
+  "sideEffects": {
+    "common": [
+      "Ankle swelling",
+      "Dizziness",
+      "Flushing",
+      "Headache",
+      "Tiredness"
+    ],
+    "serious": [
+      "Fetal harm",
+      "Low blood pressure, especially if dehydrated",
+      "Kidney impairment or high potassium",
+      "Severe chronic diarrhoea",
+      "Angioedema",
+      "Worsening angina at start in severe coronary disease"
+    ]
+  },
+  "precautions": [
+    "Not for starting treatment in liver impairment or age 75 and above (US labelling)",
+    "Do not use with aliskiren in diabetes",
+    "Care in severe aortic stenosis",
+    "Simvastatin dose limits apply with amlodipine",
+    "Check potassium and creatinine, and do not stop without advice unless pregnant",
+    "Can harm the unborn baby: do not take in pregnancy, and stop and contact the doctor as soon as pregnancy is detected",
+    "Breastfeeding is not recommended during treatment"
+  ],
+  "forms": "Marketed in India as tablets such as olmesartan 20 mg or 40 mg with amlodipine 5 mg.",
+  "storage": "Store as directed on the pack, usually below 25 to 30 degrees C, dry and away from light, out of the reach of children.",
+  "tradeNote": "This is a fixed dose cardiac line with steady chronic demand, prescribed by physicians and cardiologists. Keep strengths separate and dispense only the composition written on the prescription.",
+  "faq": [
+    {
+      "q": "Why combine olmesartan and amlodipine?",
+      "a": "They lower pressure by different routes, giving greater effect in one tablet and fewer pills to remember."
+    },
+    {
+      "q": "Is this combination approved in India?",
+      "a": "Yes, the DCG(I) list includes olmesartan 20 mg with amlodipine 5 mg, approved in October 2007 for mild to moderate hypertension."
+    },
+    {
+      "q": "Why are my ankles swollen?",
+      "a": "Amlodipine can cause swelling. Tell your doctor rather than taking a water pill on your own."
+    },
+    {
+      "q": "Can it be taken in pregnancy?",
+      "a": "No. Olmesartan can harm the baby. Speak to your doctor urgently about alternatives."
+    },
+    {
+      "q": "What if my blood pressure is now normal?",
+      "a": "Normal readings often mean the medicine is working. Do not stop without your doctor’s advice."
+    }
+  ],
+  "hi": {
+    "name": "ओल्मेसार्टन + एम्लोडिपिन",
+    "title": "ओल्मेसार्टन + एम्लोडिपिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह हाई BP की दो दवाओं वाली एक गोली है, जब एक दवा काफी न हो। गर्भावस्था में न लें; डॉक्टर के पर्चे पर ही लें।",
+    "uses": [
+      "एक दवा से काबू न होने वाला हाई BP",
+      "जिन्हें शुरू से एक से ज्यादा दवा की जरूरत होने की संभावना हो"
+    ],
+    "howItWorks": "एक दवा angiotensin का असर और दूसरी calcium का प्रवेश रोकती है।",
+    "sideEffects": [
+      "टखनों में सूजन",
+      "चक्कर, सिरदर्द",
+      "BP बहुत गिरना",
+      "गुर्दे या पोटैशियम पर असर"
+    ],
+    "precautions": [
+      "खून की जांच कराएं",
+      "डिहाइड्रेशन में डॉक्टर को बताएं",
+      "अपने आप बंद न करें",
+      "गर्भस्थ शिशु को नुकसान हो सकता है: गर्भावस्था में न लें; गर्भ पता चलते ही बंद कर डॉक्टर से मिलें",
+      "इलाज के दौरान स्तनपान की सलाह नहीं दी जाती"
+    ],
+    "faq": [
+      {
+        "q": "दो दवाएं एक साथ क्यों?",
+        "a": "बेहतर BP नियंत्रण के लिए।"
+      },
+      {
+        "q": "पैर में सूजन क्यों?",
+        "a": "एम्लोडिपिन से हो सकती है।"
+      },
+      {
+        "q": "क्या गर्भावस्था में लें?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "BP ठीक हो तो बंद करें?",
+        "a": "डॉक्टर से पूछे बिना नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to June 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalNewDrugs/dciApprovedfdc.pdf"
+    },
+    {
+      "title": "DailyMed: Amlodipine and olmesartan medoxomil prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c5535406-b63b-49aa-88b9-169aaf0ed08e"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

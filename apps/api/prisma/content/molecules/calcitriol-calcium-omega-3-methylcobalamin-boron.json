@@ -1,0 +1,124 @@
+{
+  "slug": "calcitriol-calcium-omega-3-methylcobalamin-boron",
+  "name": "Calcitriol + Calcium + Omega-3 + Methylcobalamin + Boron",
+  "therapeuticClass": "Bone and nerve nutritional combination",
+  "category": "orthopedics",
+  "aliases": [
+    "Calcitriol calcium omega 3 capsule"
+  ],
+  "metaTitle": "Calcitriol, Calcium and Omega-3 Capsule Guide",
+  "metaDescription": "A calcitriol, calcium, omega-3, methylcobalamin and boron capsule: what each does, evidence limits, calcium risks and trade checks.",
+  "components": [
+    "calcitriol",
+    "methylcobalamin"
+  ],
+  "regulatoryNote": "We did not find this exact combination in the CDSCO prohibited lists or in the FDC approval list to December 2019 that we checked. Status depends on the product's licence. Check the current CDSCO list before buying or selling.",
+  "description": "This capsule joins calcitriol, a calcium salt, omega-3 fatty acids, methylcobalamin and boron, and is sold for bone, joint and nerve support. Evidence for the combination as a whole is limited. Because calcitriol is potent, it needs a doctor's supervision and calcium monitoring. Confirm the product's approval before trade.",
+  "schedule": "",
+  "mechanism": "Calcitriol increases calcium absorption from the gut. Calcium supplies the mineral for bone. Methylcobalamin is an active form of vitamin B12 used by nerves and blood cells. Omega-3 acids and boron are added for claimed anti-inflammatory and bone effects, which are less established.",
+  "uses": [
+    "Supplementing calcium with active vitamin D where a doctor finds a need, for example in low bone mass"
+  ],
+  "sideEffects": {
+    "common": [
+      "Constipation",
+      "Nausea or bloating",
+      "Fishy aftertaste",
+      "Loose stools"
+    ],
+    "serious": [
+      "Hypercalcaemia",
+      "Kidney stones",
+      "Allergic reaction to fish-derived oil or other ingredients"
+    ]
+  },
+  "precautions": [
+    "Avoid in high calcium, vitamin D toxicity or calcium kidney stones",
+    "Do not add other vitamin D or calcium products without advice",
+    "Omega-3 with blood thinners may raise bleeding tendency",
+    "Calcium reduces absorption of thyroid medicine and some antibiotics; space them",
+    "Kidney disease and digoxin use need monitoring; with fish allergy, check the oil source",
+    "Take in pregnancy only if a doctor prescribes it, and do not add extra vitamin D or calcium on your own",
+    "Calcitriol can pass into breast milk; its US label advises not to breastfeed while taking it"
+  ],
+  "forms": "Commonly marketed in India as soft gelatin capsules; strengths differ between brands.",
+  "storage": "Keep soft gelatin capsules cool, dry and away from sunlight.",
+  "tradeNote": "This is a common orthopaedic prescription format. Orthopaedicians and physicians prescribe it. Check the licence category and the approved composition, store away from heat to prevent capsules sticking, and avoid disease claims.",
+  "faq": [
+    {
+      "q": "Who is this capsule meant for?",
+      "a": "It is usually prescribed to people needing calcium with active vitamin D, often with bone complaints. A doctor should confirm the need."
+    },
+    {
+      "q": "What does boron do?",
+      "a": "Boron is a trace element linked in research to bone metabolism, but proof of benefit in people is limited."
+    },
+    {
+      "q": "Can it be taken with thyroid tablets?",
+      "a": "Calcium can lower absorption of thyroid hormone. Keep the gap your doctor or pharmacist advises."
+    },
+    {
+      "q": "Is blood testing needed?",
+      "a": "Yes, with long use. Calcitriol can raise calcium without early symptoms."
+    },
+    {
+      "q": "Can it treat joint pain?",
+      "a": "It is not a painkiller and is not a proven arthritis treatment."
+    }
+  ],
+  "hi": {
+    "name": "कैल्सिट्रिओल, कैल्शियम, ओमेगा-3, मिथाइलकोबालामिन और बोरॉन",
+    "title": "कैल्सिट्रिओल-कैल्शियम-ओमेगा-3 कैप्सूल के उपयोग और सावधानियां",
+    "description": "यह हड्डी, जोड़ और नस के सहारे के लिए बेचा जाने वाला संयोजन है। पूरे मिश्रण के लाभ के प्रमाण सीमित हैं और calcitriol के कारण डॉक्टर की निगरानी जरूरी है।",
+    "uses": [
+      "डॉक्टर की जांच में जरूरत होने पर कैल्शियम और सक्रिय vitamin D का पूरक, जैसे कमजोर हड्डी में"
+    ],
+    "howItWorks": "calcitriol आंत से कैल्शियम सोखना बढ़ाता है और कैल्शियम हड्डी को खनिज देता है।",
+    "sideEffects": [
+      "कब्ज",
+      "मितली",
+      "मछली जैसी डकार",
+      "गंभीर: कैल्शियम बढ़ना, पथरी"
+    ],
+    "precautions": [
+      "पथरी या ज्यादा कैल्शियम में न लें",
+      "खून पतला करने की दवा बताएं",
+      "thyroid की गोली से अंतर रखें",
+      "लंबे उपयोग में जांच",
+      "गर्भावस्था में डॉक्टर लिखे तभी लें; खुद से अतिरिक्त विटामिन D या कैल्शियम न लें",
+      "Calcitriol मां के दूध में जा सकता है; इसका US label इसे लेते समय स्तनपान न कराने की सलाह देता है"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह जोड़ दर्द की दवा है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "क्या रोज ले सकते हैं?",
+        "a": "डॉक्टर की सलाह पर।"
+      },
+      {
+        "q": "मछली से एलर्जी हो तो?",
+        "a": "तेल का स्रोत जांचें।"
+      },
+      {
+        "q": "क्या अकेले कैल्शियम काफी है?",
+        "a": "यह आपकी जांच पर निर्भर है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Calcitriol capsules prescribing information or drug label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ff8aa12c-e6de-4d9c-aaa8-f9528a578c35"
+    },
+    {
+      "title": "NIH Office of Dietary Supplements: fact sheet list (calcium, vitamin D, minerals)",
+      "url": "https://ods.od.nih.gov/factsheets/list-all/"
+    },
+    {
+      "title": "MedlinePlus: Calcium and bones",
+      "url": "https://medlineplus.gov/ency/article/002062.htm"
+    }
+  ]
+}

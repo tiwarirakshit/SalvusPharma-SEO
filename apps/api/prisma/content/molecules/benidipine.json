@@ -1,0 +1,125 @@
+{
+  "slug": "benidipine",
+  "name": "Benidipine",
+  "therapeuticClass": "Calcium channel blocker",
+  "category": "cardiovascular-hypertension",
+  "aliases": [
+    "Benidipine hydrochloride"
+  ],
+  "metaTitle": "Benidipine: Uses, Side Effects, Forms",
+  "metaDescription": "Benidipine is a calcium channel blocker for hypertension and angina. See contraindications, interactions, side effects and tablet strengths.",
+  "description": "Benidipine is a dihydropyridine calcium channel blocker used for high blood pressure, including kidney-related hypertension, and for angina. It was developed in Japan. It is not approved by the US FDA or as an EU-wide medicine, and is used in India on prescription. It is contraindicated in pregnancy and cardiogenic shock.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Benidipine blocks calcium entry through L-type channels, and laboratory data also show action on N-type and T-type channels. Arteries, including coronary arteries, relax and peripheral resistance falls. It binds to the cell membrane and acts for a long time.",
+  "uses": [
+    "High blood pressure",
+    "Hypertension associated with kidney disease (renal parenchymal hypertension)",
+    "Angina pectoris"
+  ],
+  "sideEffects": {
+    "common": [
+      "Headache",
+      "Flushing",
+      "Palpitation",
+      "Dizziness",
+      "Ankle or face swelling",
+      "Gum overgrowth"
+    ],
+    "serious": [
+      "Liver injury and jaundice",
+      "Marked fall in blood pressure",
+      "Slow or fast heart rate, or chest discomfort"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in cardiogenic shock",
+    "Contraindicated in pregnancy or possible pregnancy; discuss breastfeeding with the doctor",
+    "Do not stop suddenly; symptoms can worsen",
+    "Itraconazole and cimetidine can raise its effect; rifampicin reduces it",
+    "It can raise digoxin levels",
+    "Grapefruit can affect CYP3A4-metabolised calcium blockers; ask the doctor",
+    "Care with driving if dizzy"
+  ],
+  "forms": "Commonly marketed in India as 4 mg and 8 mg tablets.",
+  "storage": "Keep in the blister at the temperature stated on the pack, away from moisture and children.",
+  "tradeNote": "Benidipine is a smaller-volume antihypertensive used by physicians, cardiologists and nephrologists. It sits in the chronic therapy basket where refills are regular. It is listed in Schedule H, so sell against prescription and maintain records.",
+  "faq": [
+    {
+      "q": "What is benidipine used for?",
+      "a": "It is used for high blood pressure, hypertension linked to kidney disease, and angina, following the Japanese product labelling."
+    },
+    {
+      "q": "Is benidipine the same as amlodipine?",
+      "a": "Both are dihydropyridine calcium channel blockers, but they are different drugs with different strengths and evidence. Do not swap them yourself."
+    },
+    {
+      "q": "Is benidipine approved by the FDA?",
+      "a": "No. It is mainly a Japanese-origin medicine also used in India and some other Asian markets. It is not a US-approved drug."
+    },
+    {
+      "q": "Can pregnant women take benidipine?",
+      "a": "No. The Japanese label contraindicates it in pregnant or possibly pregnant women."
+    },
+    {
+      "q": "Why are my ankles swelling?",
+      "a": "Calcium channel blockers can cause swelling. Tell your doctor, who may review the medicine or check for other causes."
+    }
+  ],
+  "hi": {
+    "name": "बेनिडिपिन",
+    "title": "बेनिडिपिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "बेनिडिपिन कैल्शियम चैनल ब्लॉकर है जो हाई ब्लड प्रेशर, किडनी से जुड़े BP और एंजाइना में दी जाती है। गर्भावस्था में इसका प्रयोग वर्जित है।",
+    "uses": [
+      "हाई ब्लड प्रेशर",
+      "किडनी रोग से जुड़ा BP",
+      "एंजाइना (सीने का दर्द)"
+    ],
+    "howItWorks": "यह कोशिकाओं में कैल्शियम का प्रवेश रोककर धमनियां फैलाती है।",
+    "sideEffects": [
+      "सिरदर्द",
+      "चेहरा लाल होना",
+      "धड़कन तेज लगना",
+      "पैरों में सूजन",
+      "गंभीर: पीलिया या BP बहुत गिरना"
+    ],
+    "precautions": [
+      "गर्भावस्था या cardiogenic shock में न लें",
+      "अचानक बंद न करें",
+      "itraconazole, rifampicin या digoxin हो तो बताएं",
+      "चक्कर आए तो गाड़ी न चलाएं",
+      "स्तनपान कराती हों तो डॉक्टर को बताएं"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह amlodipine जैसी है?",
+        "a": "एक ही वर्ग की है पर अलग दवा है।"
+      },
+      {
+        "q": "क्या एंजाइना के अचानक दर्द में काम आती है?",
+        "a": "अचानक तेज सीने के दर्द में तुरंत अस्पताल जाएं।"
+      },
+      {
+        "q": "क्या मसूड़े सूज सकते हैं?",
+        "a": "हां, ऐसा हो सकता है। डॉक्टर को बताएं।"
+      },
+      {
+        "q": "क्या FDA ने इसे मंजूरी दी है?",
+        "a": "नहीं, यह मुख्य रूप से जापान मूल की दवा है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "KEGG/JAPIC: Benidipine hydrochloride tablets, Japanese package insert",
+      "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00005939"
+    },
+    {
+      "title": "KEGG DRUG: Benidipine hydrochloride (D02045)",
+      "url": "https://www.kegg.jp/entry/D02045"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules H and H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

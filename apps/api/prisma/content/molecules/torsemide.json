@@ -1,0 +1,123 @@
+{
+  "slug": "torsemide",
+  "name": "Torsemide",
+  "therapeuticClass": "Loop diuretic",
+  "category": "cardiovascular-hypertension",
+  "aliases": [
+    "Torasemide"
+  ],
+  "metaTitle": "Torsemide (Torasemide): Uses and Side Effects",
+  "metaDescription": "Torsemide is a loop diuretic for swelling from heart, kidney or liver disease and for high blood pressure. Salt imbalance, hearing and kidney cautions.",
+  "description": "Torsemide, also spelt torasemide, is a loop diuretic (water pill) used to remove excess fluid in heart failure, kidney disease and liver disease, and to treat high blood pressure. It can disturb salt and water balance, so blood tests and monitoring are part of treatment. Prescription only.",
+  "schedule": "",
+  "mechanism": "Torsemide blocks the sodium, potassium and chloride carrier in the thick ascending limb of the kidney loop of Henle. Salt and water pass into urine in large amounts. It is well absorbed by mouth and acts longer than furosemide, which many doctors find convenient.",
+  "uses": [
+    "Fluid overload (oedema) in heart failure",
+    "Oedema of kidney disease",
+    "Oedema of liver disease, usually with an aldosterone blocker",
+    "High blood pressure"
+  ],
+  "sideEffects": {
+    "common": [
+      "Increased urination",
+      "Dizziness",
+      "Headache",
+      "Low potassium",
+      "Thirst"
+    ],
+    "serious": [
+      "Severe dehydration and low blood pressure",
+      "Low sodium or potassium with rhythm problems",
+      "Worsening kidney function",
+      "Hearing loss or ringing",
+      "Hepatic coma in cirrhosis"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in anuria and hepatic coma, and in allergy to torsemide or povidone",
+    "Monitor electrolytes, kidney function, sugar and uric acid",
+    "NSAID painkillers reduce its effect and can injure the kidneys",
+    "Hearing risk rises with aminoglycosides",
+    "Lithium levels can rise",
+    "Interacts with some CYP2C9 drugs",
+    "Elderly people are prone to falls from low blood pressure",
+    "Pregnancy and breastfeeding: there are no human data, and diuretics can reduce milk supply, so use only if a doctor advises"
+  ],
+  "forms": "Commonly marketed in India as 5 mg, 10 mg, 20 mg, 40 mg and 100 mg tablets, injection, and combinations with spironolactone.",
+  "storage": "Store tablets at room temperature; inspect injection ampoules and keep them away from light.",
+  "tradeNote": "Regular repeat line for cardiologists, nephrologists and physicians. Keep the many strengths clearly separated on shelves to avoid dispensing errors, with prescription records maintained.",
+  "faq": [
+    {
+      "q": "What is torsemide used for?",
+      "a": "To reduce swelling and fluid load from heart, kidney or liver disease, and to lower blood pressure."
+    },
+    {
+      "q": "Is torsemide the same as furosemide?",
+      "a": "Both are loop diuretics. Torsemide lasts longer and is absorbed more predictably, but the doses are not interchangeable."
+    },
+    {
+      "q": "When should I take it?",
+      "a": "Doctors usually suggest daytime so that urination does not disturb sleep. Follow your prescription."
+    },
+    {
+      "q": "What are signs of losing too much fluid?",
+      "a": "Dizziness, great thirst, cramps, weakness or very little urine. Contact your doctor promptly."
+    },
+    {
+      "q": "Does torsemide affect diabetes or gout?",
+      "a": "It can raise sugar and uric acid in some people, so tell your doctor about either condition."
+    }
+  ],
+  "hi": {
+    "name": "टॉर्सेमाइड",
+    "title": "टॉर्सेमाइड के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "टॉर्सेमाइड (torasemide) एक loop diuretic है, जो दिल, किडनी या लिवर की बीमारी से आई सूजन और हाई BP में दी जाती है। नमक-पानी का संतुलन बिगड़ सकता है, इसलिए जांच जरूरी है।",
+    "uses": [
+      "हार्ट फेल्योर की सूजन",
+      "किडनी या लिवर रोग की सूजन",
+      "हाई BP"
+    ],
+    "howItWorks": "यह किडनी से नमक और पानी ज्यादा निकलवाती है।",
+    "sideEffects": [
+      "बार-बार पेशाब",
+      "चक्कर",
+      "ऐंठन",
+      "गंभीर: बेहोशी, सुनने में कमी"
+    ],
+    "precautions": [
+      "पेशाब बंद हो या hepatic coma हो तो न लें",
+      "पोटैशियम की जांच",
+      "NSAID से बचें",
+      "बुजुर्ग धीरे उठें",
+      "गर्भावस्था और स्तनपान: इंसानी जानकारी नहीं है, और पेशाब बढ़ाने वाली दवा से दूध घट सकता है; डॉक्टर की सलाह पर ही लें"
+    ],
+    "faq": [
+      {
+        "q": "रात को लें या दिन में?",
+        "a": "आम तौर पर दिन में, पर्चे के अनुसार।"
+      },
+      {
+        "q": "क्या खुद खुराक बढ़ा सकते हैं?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "कमजोरी और ऐंठन क्यों?",
+        "a": "नमक-पोटैशियम घट सकता है, जांच कराएं।"
+      },
+      {
+        "q": "क्या वजन रोज़ देखना चाहिए?",
+        "a": "हार्ट फेल्योर में डॉक्टर अक्सर ऐसा कहते हैं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Torsemide tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a3d68763-95e0-4ad6-89c2-c4b1c0b43948"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Torsemide",
+      "url": "https://medlineplus.gov/druginfo/meds/a601212.html"
+    }
+  ]
+}

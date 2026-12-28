@@ -1,0 +1,123 @@
+{
+  "slug": "alectinib",
+  "name": "Alectinib",
+  "therapeuticClass": "ALK kinase inhibitor",
+  "category": "oncology",
+  "aliases": [
+    "Alectinib hydrochloride"
+  ],
+  "metaTitle": "Alectinib: Uses, Side Effects and Warnings",
+  "metaDescription": "Alectinib treats ALK-positive non-small cell lung cancer. Read approved uses, liver, lung and muscle warnings, monitoring needs and forms.",
+  "description": "Alectinib is a targeted oral medicine for non-small cell lung cancer that carries an ALK gene rearrangement. US labelling covers adults after surgical removal of certain tumours and those with metastatic disease. A validated ALK test is required, and treatment is managed by an oncologist.",
+  "schedule": "",
+  "mechanism": "In ALK-positive lung cancer, a fused gene produces an always-active ALK protein that drives tumour growth. Alectinib blocks the kinase activity of this protein, which cuts off growth and survival signals. It also reaches the central nervous system, which matters because this cancer often spreads to the brain.",
+  "uses": [
+    "Adjuvant treatment after resection of ALK-positive NSCLC that is 4 cm or larger or node positive (US labelling)",
+    "ALK-positive metastatic NSCLC in adults"
+  ],
+  "sideEffects": {
+    "common": [
+      "Tiredness",
+      "Constipation",
+      "Swelling",
+      "Muscle pain",
+      "Anaemia and rash"
+    ],
+    "serious": [
+      "Liver toxicity",
+      "Interstitial lung disease or pneumonitis",
+      "Kidney impairment",
+      "Slow heart rate",
+      "Severe muscle injury with raised CK",
+      "Haemolytic anaemia"
+    ]
+  },
+  "precautions": [
+    "Liver tests every two weeks in the first three months, then monthly and as needed",
+    "Report muscle pain or weakness, dizziness or breathlessness",
+    "Heart rate and blood pressure are checked",
+    "Protect skin from sun during treatment and shortly after",
+    "Can harm an unborn baby, so avoid pregnancy and use effective contraception",
+    "Breastfeeding is not advised during treatment"
+  ],
+  "forms": "Commonly marketed in India as 150 mg capsules.",
+  "storage": "Store as directed on the pack, usually at room temperature, away from moisture, heat and direct light, and out of the reach of children.",
+  "tradeNote": "A high-value oncology item prescribed by medical oncologists and supplied through specialised channels. Track batch and expiry closely and store exactly as the label states. CDSCO's 2018 approval limits retail sale to an oncologist's prescription.",
+  "faq": [
+    {
+      "q": "What is alectinib used for?",
+      "a": "It treats lung cancer that is ALK-positive, either after surgery for some stages or when the disease has spread."
+    },
+    {
+      "q": "How do doctors know if a tumour is ALK-positive?",
+      "a": "A laboratory test on tumour or blood samples checks for the ALK change. Without it, alectinib is not used."
+    },
+    {
+      "q": "Is alectinib taken with food?",
+      "a": "Yes, labelling directs it with food. Follow the schedule your oncologist sets."
+    },
+    {
+      "q": "What tests are needed during alectinib treatment?",
+      "a": "Liver tests, muscle enzyme CK, kidney function, blood counts and heart rate are commonly monitored."
+    },
+    {
+      "q": "Can alectinib cause sunburn?",
+      "a": "It can make skin more sensitive. Use sun protection during treatment and for a short time after stopping."
+    }
+  ],
+  "hi": {
+    "name": "एलेक्टिनिब",
+    "title": "एलेक्टिनिब के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "एलेक्टिनिब ALK-positive non-small cell lung cancer की targeted दवा है। इसे जांच के बाद cancer विशेषज्ञ देते हैं।",
+    "uses": [
+      "operation के बाद कुछ ALK-positive फेफड़े के cancer",
+      "फैल चुका ALK-positive NSCLC"
+    ],
+    "howItWorks": "यह ALK नाम के असामान्य protein को रोकती है जो tumour को बढ़ाता है।",
+    "sideEffects": [
+      "थकान",
+      "कब्ज",
+      "मांसपेशी दर्द",
+      "गंभीर: लिवर को नुकसान, फेफड़े में सूजन, धीमी धड़कन"
+    ],
+    "precautions": [
+      "लिवर की नियमित जांच कराएं",
+      "मांसपेशी कमजोरी बताएं",
+      "धूप से बचें",
+      "गर्भधारण से बचें",
+      "इलाज के दौरान स्तनपान की सलाह नहीं है"
+    ],
+    "faq": [
+      {
+        "q": "कौन सी जांच जरूरी है?",
+        "a": "पहले ALK test, फिर लिवर और CK की निगरानी।"
+      },
+      {
+        "q": "खाली पेट लें?",
+        "a": "नहीं, आम तौर पर भोजन के साथ।"
+      },
+      {
+        "q": "धूप से बचना क्यों?",
+        "a": "त्वचा संवेदनशील हो सकती है।"
+      },
+      {
+        "q": "गर्भावस्था में?",
+        "a": "नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Alecensa (alectinib) capsules prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=42c49deb-713b-427a-9670-08af08adcffb"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Alectinib",
+      "url": "https://medlineplus.gov/druginfo/meds/a616007.html"
+    },
+    {
+      "title": "CDSCO: new drugs approved, January to July 2018",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/SND%20Approval%20Janury%20to%20July%202018.pdf"
+    }
+  ]
+}

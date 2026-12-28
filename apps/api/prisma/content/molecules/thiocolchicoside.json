@@ -1,0 +1,124 @@
+{
+  "slug": "thiocolchicoside",
+  "name": "Thiocolchicoside",
+  "therapeuticClass": "Muscle relaxant",
+  "category": "orthopedics",
+  "aliases": [
+    "Thiocolchicosid"
+  ],
+  "metaTitle": "Thiocolchicoside: Uses, Side Effects, Limits",
+  "metaDescription": "Thiocolchicoside is a muscle relaxant for short-term use in painful muscle spasm. EU age, duration and pregnancy limits, side effects and Indian FDC bans.",
+  "regulatoryNote": "Thiocolchicoside is marketed in India, but some combinations are prohibited: diclofenac sodium with thiocolchicoside injection, and lornoxicam with thiocolchicoside, oleum lini, menthol and methyl salicylate (August 2024 list of 156). Combinations such as aceclofenac with thiocolchicoside appear on the approved list. Check the current CDSCO list for each product.",
+  "description": "Thiocolchicoside is a muscle relaxant used for a short time, along with other treatment, for painful muscle spasm in spine disorders. Because a breakdown product may damage chromosomes, European regulators restrict tablets and injections to short courses, and bar them in pregnancy, breastfeeding and young children. Prescription only.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Thiocolchicoside is a semi-synthetic derivative of a compound from the Gloriosa or autumn crocus family. It acts mainly on inhibitory GABA-A and glycine receptors in the nervous system, reducing reflex muscle contracture. It is not a painkiller by itself, which is why it is often prescribed beside one.",
+  "uses": [
+    "Short-term add-on treatment of acute painful muscle contracture with spinal disorders, in people aged 16 and above"
+  ],
+  "sideEffects": {
+    "common": [
+      "Drowsiness",
+      "Diarrhoea",
+      "Stomach pain",
+      "Nausea",
+      "Allergic skin rash"
+    ],
+    "serious": [
+      "Severe allergic reaction including anaphylaxis",
+      "Liver injury",
+      "Seizures in people prone to them",
+      "Fainting after injection",
+      "Possible harm to chromosomes, with fertility and fetal risk"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in pregnancy, breastfeeding and in women of childbearing potential not using contraception (EU)",
+    "Not for children under 16 in the EU restriction",
+    "Oral use no longer than 7 days and injection no longer than 5 days",
+    "Not for long-term or chronic conditions",
+    "Caution in epilepsy",
+    "Stop if diarrhoea is marked or rash appears"
+  ],
+  "forms": "Commonly marketed in India as 4 mg and 8 mg capsules or tablets, injection, gel, and combinations with aceclofenac, ketoprofen or etoricoxib.",
+  "storage": "Store capsules and ampoules away from light at the labelled temperature.",
+  "tradeNote": "Sold mostly to orthopaedic and general practice, often as a painkiller combination. Verify each combination against the prohibited list before ordering, and keep Schedule H sale records.",
+  "faq": [
+    {
+      "q": "What is thiocolchicoside used for?",
+      "a": "Short-term relief of painful muscle spasm, usually linked to back or neck problems, along with other treatment."
+    },
+    {
+      "q": "How long can thiocolchicoside be taken?",
+      "a": "European limits are 7 days by mouth and 5 days by injection. Do not repeat courses on your own."
+    },
+    {
+      "q": "Is it safe in pregnancy?",
+      "a": "No. It should not be used in pregnancy or breastfeeding, or without contraception in women who could conceive."
+    },
+    {
+      "q": "Does the warning apply to gels?",
+      "a": "The EU restriction was for oral and injectable forms. It did not extend to skin preparations."
+    },
+    {
+      "q": "Are thiocolchicoside combinations banned in India?",
+      "a": "Some are. The August 2024 list prohibits diclofenac with thiocolchicoside injection and a lornoxicam, thiocolchicoside and oil-based mixture. Others are on the approved list."
+    }
+  ],
+  "hi": {
+    "name": "थायोकोलचिकोसाइड",
+    "title": "थायोकोलचिकोसाइड के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "थायोकोलचिकोसाइड मांसपेशी की अकड़न कम करने वाली दवा है, जो कमर-गर्दन की समस्या में थोड़े दिनों के लिए दी जाती है। क्रोमोसोम पर असर की आशंका के कारण यूरोप में गर्भावस्था, स्तनपान और बच्चों में गोली-इंजेक्शन मना है।",
+    "uses": [
+      "रीढ़ की समस्या में दर्द वाली मांसपेशी अकड़न, कम समय के लिए, 16 साल या अधिक उम्र में"
+    ],
+    "howItWorks": "यह नर्वस सिस्टम पर असर कर मांसपेशी का खिंचाव घटाती है।",
+    "sideEffects": [
+      "नींद आना",
+      "दस्त",
+      "पेट दर्द",
+      "गंभीर: तेज एलर्जी, दौरा"
+    ],
+    "precautions": [
+      "गर्भावस्था, स्तनपान या बिना गर्भनिरोध के गर्भधारण की संभावना हो तो न लें",
+      "16 साल से कम में गोली नहीं",
+      "कुछ दिनों से ज्यादा न लें",
+      "मिर्गी हो तो बताएं"
+    ],
+    "faq": [
+      {
+        "q": "क्या इसे महीनों तक ले सकते हैं?",
+        "a": "नहीं, केवल कुछ दिन।"
+      },
+      {
+        "q": "क्या इससे नींद आती है?",
+        "a": "कुछ लोगों को आती है, गाड़ी चलाते समय सावधान रहें।"
+      },
+      {
+        "q": "क्या भारत में इसके कुछ कॉम्बिनेशन बंद हैं?",
+        "a": "हां, जैसे diclofenac + thiocolchicoside इंजेक्शन।"
+      },
+      {
+        "q": "क्या यह दर्द की दवा है?",
+        "a": "नहीं, यह मांसपेशी ढीली करती है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "EMA: restricting use of thiocolchicoside by mouth or injection",
+      "url": "https://www.ema.europa.eu/en/news/european-medicines-agency-recommends-restricting-use-thiocolchicoside-mouth-or-injection"
+    },
+    {
+      "title": "CDSCO: List of prohibited FDCs (156), dated 2 August 2024",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/List%20of%20Prohibited%20FDC%20drugs_%20156%20FDCs_%20dated%2002.08.2024.pdf"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/01.07.2021%20Approved%20FDC%20list%20till%2031st%20Dec%202019.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (schedules)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

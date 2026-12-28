@@ -1,0 +1,729 @@
+[
+ {
+  "slug": "abc-analysis",
+  "term": "ABC analysis",
+  "fullForm": "",
+  "definition": "A stock control method that ranks products by sales value. A items are few but earn most of the revenue and need close watch, while B and C items can be reviewed less often and ordered in smaller quantities.",
+  "hi": "बिक्री के मूल्य के आधार पर स्टॉक को A, B, C वर्गों में बाँटने का तरीका।"
+ },
+ {
+  "slug": "active-ingredient",
+  "term": "Active ingredient",
+  "fullForm": "",
+  "definition": "The substance in a medicine that produces the intended therapeutic effect. A product may contain one or several, each named on the label with its strength, alongside excipients that help make and deliver the dosage form.",
+  "hi": "दवा का वह तत्व जो असल इलाज का असर करता है।",
+  "link": "/molecules"
+ },
+ {
+  "slug": "alu-alu",
+  "term": "Alu-Alu",
+  "fullForm": "Aluminium-aluminium blister",
+  "definition": "A blister pack with formed aluminium film on the base and aluminium foil as the lid. It gives a strong barrier against moisture, light and oxygen, so it is chosen for sensitive tablets and capsules, usually at a higher packing cost.",
+  "hi": "दोनों तरफ एल्युमिनियम वाली पैकिंग, जो नमी और रोशनी से बचाती है।",
+  "link": "/blog/blister-vs-alu-alu-packaging"
+ },
+ {
+  "slug": "ampoule",
+  "term": "Ampoule",
+  "fullForm": "",
+  "definition": "A small sealed glass or plastic container holding a single dose of a sterile liquid, usually for injection. It is opened by breaking or twisting the neck, and any unused contents are discarded rather than stored.",
+  "hi": "इंजेक्शन की एक खुराक वाली सीलबंद छोटी शीशी।"
+ },
+ {
+  "slug": "api",
+  "term": "API",
+  "fullForm": "Active Pharmaceutical Ingredient",
+  "definition": "The drug substance, also called bulk drug, that a manufacturer converts into a finished formulation such as a tablet or syrup. Its quality is described by a pharmacopoeial or in-house specification and checked against a certificate of analysis.",
+  "hi": "दवा बनाने का मुख्य सक्रिय कच्चा पदार्थ।",
+  "link": "/blog/how-to-read-certificate-of-analysis"
+ },
+ {
+  "slug": "batch-number",
+  "term": "Batch number",
+  "fullForm": "",
+  "definition": "A code that identifies one manufacturing lot made under the same conditions. It appears on the pack and invoices, lets a problem be traced or recalled, and must be recorded by wholesalers in their purchase and sale records.",
+  "hi": "एक बार में बनी दवा की पहचान का नंबर।",
+  "link": "/blog/drug-label-rules-96-97"
+ },
+ {
+  "slug": "bioavailability",
+  "term": "Bioavailability",
+  "fullForm": "",
+  "definition": "The rate and extent to which the active ingredient of a medicine reaches the bloodstream and becomes available at its site of action. It depends on the drug, the formulation and how the medicine is taken.",
+  "hi": "दवा की कितनी मात्रा और कितनी तेज़ी से खून तक पहुँचती है।"
+ },
+ {
+  "slug": "bioequivalence",
+  "term": "Bioequivalence",
+  "fullForm": "",
+  "definition": "Evidence that two products with the same active ingredient give comparable rate and extent of absorption under similar conditions. Regulators use bioequivalence studies to judge whether a generic can be expected to perform like the reference product.",
+  "hi": "दो दवाओं का शरीर में एक जैसा अवशोषण होने का प्रमाण।"
+ },
+ {
+  "slug": "blister-pack",
+  "term": "Blister pack",
+  "fullForm": "",
+  "definition": "A strip pack with formed pockets, usually of plastic film or aluminium, each holding a tablet or capsule and sealed with foil. It protects individual units and lets a chemist count and dispense them easily.",
+  "hi": "खाँचों वाली पत्ती जिसमें गोली या कैप्सूल बंद रहते हैं।",
+  "link": "/blog/blister-vs-alu-alu-packaging"
+ },
+ {
+  "slug": "bmr",
+  "term": "BMR",
+  "fullForm": "Batch Manufacturing Record",
+  "definition": "The written record of how a specific batch was made, including materials, quantities, equipment, process steps, checks and signatures. It is a core GMP document and allows a batch to be reconstructed if a complaint or recall arises.",
+  "hi": "किसी बैच के निर्माण का पूरा लिखित रिकॉर्ड।",
+  "link": "/blog/revised-schedule-m-gmp"
+ },
+ {
+  "slug": "brand-name",
+  "term": "Brand name",
+  "fullForm": "",
+  "definition": "The trade name under which a medicine is marketed, as distinct from its generic or proper name. Several companies may sell the same molecule under different brand names, so buyers should always read the composition.",
+  "hi": "वह व्यापारिक नाम जिससे दवा बाज़ार में बिकती है।",
+  "link": "/blog/pharma-brand-name-trademark-class-5"
+ },
+ {
+  "slug": "bulk-drug",
+  "term": "Bulk drug",
+  "fullForm": "",
+  "definition": "A trade and legal term for the active substance before it is made into a finished dosage form. It is bought by formulators in quantity and is different from the packed medicine that reaches a chemist.",
+  "hi": "तैयार दवा बनने से पहले का सक्रिय पदार्थ।"
+ },
+ {
+  "slug": "cf-agent",
+  "term": "C&F agent",
+  "fullForm": "Carrying and Forwarding Agent",
+  "definition": "A business that receives, stores and dispatches goods on behalf of a pharma company, usually for a state or region. It typically supplies stockists and works for commission or fee, and needs a suitable drug licence for the premises.",
+  "hi": "कंपनी की ओर से माल रखने और स्टॉकिस्ट तक भेजने वाला एजेंट।",
+  "link": "/blog/pcd-vs-stockist-vs-distributor"
+ },
+ {
+  "slug": "capa",
+  "term": "CAPA",
+  "fullForm": "Corrective and Preventive Action",
+  "definition": "A quality system process to fix a problem that has occurred and stop it, or a similar one, from happening again. It follows deviations, complaints, audits and failed tests, with root cause analysis, assigned actions and follow-up checks.",
+  "hi": "गलती सुधारने और दोबारा होने से रोकने की प्रक्रिया।"
+ },
+ {
+  "slug": "capsule",
+  "term": "Capsule",
+  "fullForm": "",
+  "definition": "A solid dosage form in which the medicine is enclosed in a hard or soft shell, commonly gelatin or a plant-based material. Hard capsules usually hold powder or pellets, while soft capsules hold liquids or oily fills.",
+  "hi": "खोल के अंदर भरी दवा।"
+ },
+ {
+  "slug": "cdsco",
+  "term": "CDSCO",
+  "fullForm": "Central Drugs Standard Control Organisation",
+  "definition": "India's national drug regulator under the Ministry of Health and Family Welfare. It handles new drug approvals, clinical trials, import control and standards, while state licensing authorities license most manufacture and sale.",
+  "hi": "भारत की केंद्रीय दवा नियामक संस्था।",
+  "link": "/regulatory"
+ },
+ {
+  "slug": "ceiling-price",
+  "term": "Ceiling price",
+  "fullForm": "",
+  "definition": "The highest price, before GST, that NPPA notifies for a scheduled formulation of a given strength and dosage form under DPCO 2013. A manufacturer's MRP cannot exceed this price plus applicable local taxes.",
+  "hi": "सरकार द्वारा तय अधिकतम कीमत (GST अलग)।",
+  "link": "/blog/dpco-nppa-price-control"
+ },
+ {
+  "slug": "coa",
+  "term": "CoA",
+  "fullForm": "Certificate of Analysis",
+  "definition": "A quality document reporting the tests done on a specific batch, the specification limits, the results and the release decision. Buyers check that the batch number, dates and composition match the goods supplied.",
+  "hi": "किसी बैच की जाँच रिपोर्ट।",
+  "link": "/blog/how-to-read-certificate-of-analysis"
+ },
+ {
+  "slug": "cold-chain",
+  "term": "Cold chain",
+  "fullForm": "",
+  "definition": "The unbroken system of storage and transport that keeps temperature-sensitive products, such as many vaccines and insulins, within the label range from factory to patient. It needs suitable refrigeration, packing and temperature records.",
+  "hi": "दवा को तय ठंडे तापमान पर रखने की पूरी व्यवस्था।",
+  "link": "/blog/schedule-c-c1-drugs-storage"
+ },
+ {
+  "slug": "composition",
+  "term": "Composition",
+  "fullForm": "",
+  "definition": "The list of active ingredients and their quantities per unit or per volume in a medicine, as approved and printed on the label. It is the reliable way to compare brands, because names alone can mislead.",
+  "hi": "दवा में मौजूद तत्व और उनकी मात्रा।",
+  "link": "/molecules"
+ },
+ {
+  "slug": "copp",
+  "term": "COPP",
+  "fullForm": "Certificate of Pharmaceutical Product",
+  "definition": "A certificate issued under the WHO certification scheme by the exporting country's regulator. It states the marketing status of a product and the GMP position of its manufacturer, and importing authorities often ask for it at registration.",
+  "hi": "निर्यात के लिए उत्पाद और निर्माता की स्थिति बताने वाला प्रमाणपत्र।",
+  "link": "/blog/copp-certificate-pharmaceutical-product"
+ },
+ {
+  "slug": "cr",
+  "term": "CR",
+  "fullForm": "Controlled Release",
+  "definition": "A formulation designed to release its medicine at a planned rate over a period, aiming for steadier levels than an immediate release product. Such tablets are generally not crushed or chewed unless the label allows it.",
+  "hi": "तय गति से धीरे-धीरे दवा छोड़ने वाला रूप।"
+ },
+ {
+  "slug": "credit-note",
+  "term": "Credit note",
+  "fullForm": "",
+  "definition": "A document a supplier issues to reduce the amount owed by a buyer, for example for returned, expired or damaged goods, or a price difference. Under GST it can adjust tax only if statutory conditions and time limits are met.",
+  "hi": "वापसी या कीमत के अंतर पर बकाया घटाने वाला दस्तावेज़।",
+  "link": "/blog/expiry-breakage-returns-pharma"
+ },
+ {
+  "slug": "dcgi",
+  "term": "DCGI",
+  "fullForm": "Drugs Controller General of India",
+  "definition": "The head of CDSCO and the central licensing authority for matters such as new drugs, clinical trials and certain categories of products. The term is often used in the trade to mean central approval.",
+  "hi": "भारत के औषधि महानियंत्रक, CDSCO के प्रमुख।",
+  "link": "/regulatory"
+ },
+ {
+  "slug": "dosage-form",
+  "term": "Dosage form",
+  "fullForm": "",
+  "definition": "The physical form in which a medicine is supplied, such as tablet, capsule, syrup, injection, cream or drops. The form affects route, handling, storage, pack choice and how quickly the medicine acts.",
+  "hi": "दवा का रूप, जैसे गोली, सिरप या इंजेक्शन।",
+  "link": "/products"
+ },
+ {
+  "slug": "dpco",
+  "term": "DPCO",
+  "fullForm": "Drugs (Prices Control) Order",
+  "definition": "The 2013 order under the Essential Commodities Act through which the government controls medicine prices. It sets ceiling prices for scheduled formulations, limits yearly MRP increases on others and places price list duties on dealers.",
+  "hi": "दवाओं की कीमत नियंत्रित करने वाला सरकारी आदेश।",
+  "link": "/blog/dpco-nppa-price-control"
+ },
+ {
+  "slug": "drops",
+  "term": "Drop",
+  "fullForm": "",
+  "definition": "A liquid medicine measured in drops, commonly for eyes, ears, nose or for children's oral doses. Eye preparations must be sterile, and many multidose bottles carry a limited use period after opening.",
+  "hi": "बूंदों में दी जाने वाली तरल दवा।"
+ },
+ {
+  "slug": "drug-licence",
+  "term": "Drug licence",
+  "fullForm": "",
+  "definition": "The permission from a licensing authority to manufacture, stock or sell drugs at specified premises. The form depends on the activity and drug category, and the licence conditions govern storage, records, supervision and supply.",
+  "hi": "दवा बनाने या बेचने का सरकारी लाइसेंस।",
+  "link": "/blog/wholesale-drug-licence-form-20b-21b"
+ },
+ {
+  "slug": "dt",
+  "term": "DT",
+  "fullForm": "Dispersible Tablet",
+  "definition": "A tablet meant to disperse in a small quantity of water before swallowing. It helps people who find tablets hard to swallow, including some children, and is used as directed on the label and by the prescriber.",
+  "hi": "पानी में घुलकर ली जाने वाली गोली।"
+ },
+ {
+  "slug": "er",
+  "term": "ER",
+  "fullForm": "Extended Release",
+  "definition": "A label suffix for a formulation that releases its medicine over an extended period. Do not substitute it for an immediate release product of the same molecule without the prescriber's advice.",
+  "hi": "लंबे समय तक दवा छोड़ने वाला रूप।"
+ },
+ {
+  "slug": "excipient",
+  "term": "Excipient",
+  "fullForm": "",
+  "definition": "An ingredient other than the active substance, such as a filler, binder, preservative, sweetener or coating material. Excipients help make the product stable and usable, and some can matter to patients with allergies or specific conditions.",
+  "hi": "सक्रिय तत्व के अलावा दवा में मिले सहायक पदार्थ।"
+ },
+ {
+  "slug": "expiry-date",
+  "term": "Expiry date",
+  "fullForm": "",
+  "definition": "The date up to which a medicine is expected to meet its specification when stored as directed. A licensee cannot sell it afterwards, and expired stock awaiting return must be kept apart and marked not for sale.",
+  "hi": "वह तारीख जिसके बाद दवा नहीं बेचनी चाहिए।",
+  "link": "/blog/expiry-breakage-returns-pharma"
+ },
+ {
+  "slug": "fda",
+  "term": "FDA",
+  "fullForm": "Food and Drug Administration",
+  "definition": "Commonly refers to the United States regulator. In India, several states also call their drug and food control department FDA, so check which authority a certificate or notice actually comes from.",
+  "hi": "खाद्य एवं औषधि प्रशासन।"
+ },
+ {
+  "slug": "fdc",
+  "term": "FDC",
+  "fullForm": "Fixed Dose Combination",
+  "definition": "A product containing two or more active ingredients in a fixed ratio in one dosage form. New combinations need regulatory approval, and the central government has prohibited many irrational combinations by notification.",
+  "hi": "एक ही दवा में तय मात्रा में दो या अधिक सक्रिय तत्व।",
+  "link": "/blog/banned-fdc-list-how-to-check"
+ },
+ {
+  "slug": "fefo",
+  "term": "FEFO",
+  "fullForm": "First Expiry, First Out",
+  "definition": "A stock rotation rule under which the batch with the earliest expiry date is sold first, even if it arrived later. It reduces expiry losses and is a standard good distribution practice for pharmacies and stockists.",
+  "hi": "पहले एक्सपायर होने वाला माल पहले बेचें।",
+  "link": "/blog/expiry-breakage-returns-pharma"
+ },
+ {
+  "slug": "form-20",
+  "term": "Form 20",
+  "fullForm": "",
+  "definition": "The licence form under the Drugs Rules, 1945 for retail sale of drugs other than those in Schedules C, C(1) and X. Most retail chemists hold it, usually together with Form 21.",
+  "hi": "खुदरा दवा बिक्री लाइसेंस (C, C1, X को छोड़कर)।",
+  "link": "/blog/retail-drug-licence-form-20-21"
+ },
+ {
+  "slug": "form-20b",
+  "term": "Form 20B",
+  "fullForm": "",
+  "definition": "The wholesale licence form for drugs other than those specified in Schedules C, C(1) and X. A distributor or stockist usually holds it along with Form 21B, subject to premises and competent person conditions.",
+  "hi": "थोक दवा लाइसेंस (C, C1, X को छोड़कर)।",
+  "link": "/blog/wholesale-drug-licence-form-20b-21b"
+ },
+ {
+  "slug": "form-21",
+  "term": "Form 21",
+  "fullForm": "",
+  "definition": "The retail sale licence form for drugs specified in Schedules C and C(1), which include many biological and injectable products. Retailers need suitable storage, including refrigeration where the labels require it.",
+  "hi": "Schedule C और C1 दवाओं का खुदरा लाइसेंस।",
+  "link": "/blog/retail-drug-licence-form-20-21"
+ },
+ {
+  "slug": "form-21b",
+  "term": "Form 21B",
+  "fullForm": "",
+  "definition": "The wholesale licence form for drugs specified in Schedules C and C(1). It is normally obtained together with Form 20B, and the premises must have storage that preserves the properties of these products.",
+  "hi": "Schedule C और C1 दवाओं का थोक लाइसेंस।",
+  "link": "/blog/wholesale-drug-licence-form-20b-21b"
+ },
+ {
+  "slug": "formulation",
+  "term": "Formulation",
+  "fullForm": "",
+  "definition": "A finished medicine made by processing active ingredients with excipients into a usable dosage form. It also refers to the recipe of that product. Price control under DPCO applies to formulations of notified strengths and forms.",
+  "hi": "तैयार दवा या उसका बनाने का नुस्खा।",
+  "link": "/products"
+ },
+ {
+  "slug": "franchise",
+  "term": "Franchise",
+  "fullForm": "",
+  "definition": "In the pharma trade, an arrangement where a company lets a partner promote and sell its brands in an agreed area. Terms such as territory, supply, payment, promotional material and termination should be written down.",
+  "hi": "कंपनी के ब्रांड तय इलाके में बेचने का अनुबंध।",
+  "link": "/blog/what-is-pcd-pharma-franchise"
+ },
+ {
+  "slug": "fssai",
+  "term": "FSSAI",
+  "fullForm": "Food Safety and Standards Authority of India",
+  "definition": "The national food regulator. Many nutraceuticals and health supplements are sold under food rules, so their manufacturers and distributors need FSSAI registration or licence instead of, or besides, a drug licence.",
+  "hi": "भारत की खाद्य सुरक्षा नियामक संस्था।",
+  "link": "/blog/fssai-licence-nutraceutical-distribution"
+ },
+ {
+  "slug": "gdp",
+  "term": "GDP",
+  "fullForm": "Good Distribution Practices",
+  "definition": "Practices that keep medicine quality and identity intact through storage and transport. They cover premises, temperature, stock rotation, traceable records, returns, recalls and protection against spurious goods entering the supply chain.",
+  "hi": "भंडारण और वितरण की अच्छी पद्धतियाँ।",
+  "link": "/blog/drug-inspection-checklist-wholesaler"
+ },
+ {
+  "slug": "generic-medicine",
+  "term": "Generic medicine",
+  "fullForm": "",
+  "definition": "A medicine identified by its active ingredient, or sold as an equivalent of an earlier product with the same ingredient, strength and form. It may carry only the proper name or a company's brand name.",
+  "hi": "सक्रिय तत्व के नाम वाली या समतुल्य दवा।"
+ },
+ {
+  "slug": "gmp",
+  "term": "GMP",
+  "fullForm": "Good Manufacturing Practices",
+  "definition": "Rules that ensure medicines are consistently made and controlled to quality standards, covering premises, equipment, staff, documentation, testing and complaints. In India, the requirements are set out in Schedule M of the Drugs Rules.",
+  "hi": "दवा निर्माण की अच्छी पद्धतियाँ।",
+  "link": "/blog/revised-schedule-m-gmp"
+ },
+ {
+  "slug": "gstin",
+  "term": "GSTIN",
+  "fullForm": "Goods and Services Tax Identification Number",
+  "definition": "The registration number given to a taxpayer under GST. It appears on tax invoices and is needed to claim and pass input tax credit correctly, so buyers and sellers should verify it.",
+  "hi": "GST पंजीकरण नंबर।",
+  "link": "/blog/gst-on-medicines"
+ },
+ {
+  "slug": "hsn",
+  "term": "HSN",
+  "fullForm": "Harmonised System of Nomenclature",
+  "definition": "A numbering system used to classify goods for tax and trade. Most packed medicines fall under heading 3004, and the code on an invoice determines which GST rate entry applies.",
+  "hi": "टैक्स के लिए वस्तुओं का वर्गीकरण कोड।",
+  "link": "/blog/hsn-codes-for-medicines"
+ },
+ {
+  "slug": "injection",
+  "term": "Injection",
+  "fullForm": "",
+  "definition": "A sterile preparation given into the body with a needle, such as into a muscle, vein or under the skin. It is supplied in ampoules, vials or prefilled syringes and is administered by trained persons.",
+  "hi": "सुई से दी जाने वाली रोगाणुरहित दवा।"
+ },
+ {
+  "slug": "inn",
+  "term": "INN",
+  "fullForm": "International Nonproprietary Name",
+  "definition": "The globally recognised generic name of a pharmaceutical substance, assigned through the World Health Organisation. It helps identify the molecule across brands and countries and cannot be registered as a trade mark in India when notified.",
+  "hi": "दवा के तत्व का अंतरराष्ट्रीय सामान्य नाम।",
+  "link": "/blog/pharma-brand-name-trademark-class-5"
+ },
+ {
+  "slug": "ip",
+  "term": "IP",
+  "fullForm": "Indian Pharmacopoeia",
+  "definition": "The official book of drug standards for India, published by the Indian Pharmacopoeia Commission. When a label carries IP after a drug name, the product is expected to meet that monograph's tests and limits.",
+  "hi": "भारत की आधिकारिक दवा मानक पुस्तक।",
+  "link": "/blog/drug-label-rules-96-97"
+ },
+ {
+  "slug": "lbl",
+  "term": "LBL",
+  "fullForm": "Leave Behind Literature",
+  "definition": "A printed leaflet or card that a medical representative gives a doctor after a product discussion, giving composition, indications and pack details. Its claims should match approved information and follow the marketing code.",
+  "hi": "डॉक्टर के पास छोड़ा जाने वाला प्रचार पर्चा।",
+  "link": "/blog/how-to-promote-pcd-products-ethically"
+ },
+ {
+  "slug": "loan-licence",
+  "term": "Loan licence",
+  "fullForm": "",
+  "definition": "A manufacturing licence that lets an applicant without its own factory make drugs using the facilities of another licensed manufacturer. The applicant remains a licensee with its own quality responsibilities, unlike a simple purchase from a third party.",
+  "hi": "दूसरे की फैक्ट्री में अपने लाइसेंस पर दवा बनवाना।",
+  "link": "/blog/loan-licence-vs-third-party-manufacturing"
+ },
+ {
+  "slug": "mat",
+  "term": "MAT",
+  "fullForm": "Moving Annual Turnover",
+  "definition": "The sales value of a product over the latest twelve months, updated as each month passes. It is used in market analysis, and DPCO uses it to decide which brands count when calculating ceiling prices.",
+  "hi": "पिछले बारह महीनों की चालू बिक्री।",
+  "link": "/blog/dpco-nppa-price-control"
+ },
+ {
+  "slug": "md",
+  "term": "MD",
+  "fullForm": "Mouth Dissolving",
+  "definition": "A tablet that disintegrates quickly in the mouth, usually without water. The abbreviation may appear on packs with a brand name, so confirm the dosage form from the label rather than the suffix alone.",
+  "hi": "मुँह में घुलने वाली गोली।"
+ },
+ {
+  "slug": "monopoly-rights",
+  "term": "Monopoly rights",
+  "fullForm": "",
+  "definition": "A company's contractual promise that only one franchise partner will be supplied or allowed to promote its brands in a defined area. Its value depends on the written territory, products covered, conditions and remedies.",
+  "hi": "तय इलाके में अकेले बेचने का अधिकार।",
+  "link": "/blog/monopoly-rights-pcd-pharma-franchise"
+ },
+ {
+  "slug": "moq",
+  "term": "MOQ",
+  "fullForm": "Minimum Order Quantity",
+  "definition": "The smallest quantity a supplier will produce or sell in one order. In third-party manufacturing it depends on batch size, packing material runs and the product, so ask for it in writing for each item.",
+  "hi": "एक बार में मंगाने की न्यूनतम मात्रा।",
+  "link": "/blog/third-party-manufacturing-moq"
+ },
+ {
+  "slug": "mr",
+  "term": "MR",
+  "fullForm": "Medical Representative",
+  "definition": "A field person who informs doctors and chemists about a company's products, collects feedback and supports orders. Their promotion must stay within approved information and the pharmaceutical marketing code.",
+  "hi": "कंपनी का वह प्रतिनिधि जो डॉक्टर और केमिस्ट से मिलता है।",
+  "link": "/blog/pcd-franchise-for-medical-representatives"
+ },
+ {
+  "slug": "mrp",
+  "term": "MRP",
+  "fullForm": "Maximum Retail Price",
+  "definition": "The highest price at which a pack may be sold to a consumer, inclusive of all taxes. A medicine cannot be sold above the label or current price list figure, whichever is lower.",
+  "hi": "सभी टैक्स सहित अधिकतम खुदरा मूल्य।",
+  "link": "/tools/ptr-pts-calculator"
+ },
+ {
+  "slug": "msds",
+  "term": "MSDS",
+  "fullForm": "Material Safety Data Sheet",
+  "definition": "A document, now often called a Safety Data Sheet, describing hazards of a chemical substance and how to handle, store and dispose of it. It is used by manufacturers, warehouses and transporters of raw materials.",
+  "hi": "रसायन के खतरे और सँभालने की जानकारी वाला पत्रक।"
+ },
+ {
+  "slug": "near-expiry",
+  "term": "Near expiry",
+  "fullForm": "",
+  "definition": "Stock that is still within its expiry date but has little shelf life left. Each company or distributor defines the window, often in months, and it affects acceptance, discounts, returns and stock rotation.",
+  "hi": "जल्द एक्सपायर होने वाला माल।",
+  "link": "/blog/expiry-breakage-returns-pharma"
+ },
+ {
+  "slug": "net-rate",
+  "term": "Net rate",
+  "fullForm": "",
+  "definition": "The price a company quotes to a franchise partner or distributor, often as a per unit or per pack figure. Always confirm whether GST, freight and scheme goods are included before comparing two rate lists.",
+  "hi": "पार्टनर को दिया जाने वाला शुद्ध खरीद रेट।",
+  "link": "/tools/ptr-pts-calculator"
+ },
+ {
+  "slug": "nlem",
+  "term": "NLEM",
+  "fullForm": "National List of Essential Medicines",
+  "definition": "A list issued by the Health Ministry of medicines considered essential for the country's health needs. It informs the First Schedule of DPCO, so listed formulations can come under ceiling price control.",
+  "hi": "आवश्यक दवाओं की राष्ट्रीय सूची।",
+  "link": "/blog/dpco-nppa-price-control"
+ },
+ {
+  "slug": "nppa",
+  "term": "NPPA",
+  "fullForm": "National Pharmaceutical Pricing Authority",
+  "definition": "The government body that fixes and revises medicine prices under DPCO, monitors compliance, recovers overcharged amounts and watches availability. It revises ceiling prices each April using the wholesale price index.",
+  "hi": "दवा की कीमत तय करने और निगरानी करने वाली संस्था।",
+  "link": "/blog/dpco-nppa-price-control"
+ },
+ {
+  "slug": "nutraceutical",
+  "term": "Nutraceutical",
+  "fullForm": "",
+  "definition": "A trade term for products such as vitamin, mineral or herbal supplements taken to support nutrition. Indian law treats many as health supplements under food rules, so they cannot claim to cure disease.",
+  "hi": "पोषण के लिए लिया जाने वाला पूरक उत्पाद।",
+  "link": "/blog/fssai-licence-nutraceutical-distribution"
+ },
+ {
+  "slug": "otc",
+  "term": "OTC",
+  "fullForm": "Over the Counter",
+  "definition": "A common term for medicines sold without a prescription. India has no single comprehensive OTC schedule, so a chemist should check the label and applicable schedule warnings rather than assume a product is freely saleable.",
+  "hi": "बिना पर्चे के मिलने वाली दवा (आम बोलचाल)।",
+  "link": "/blog/schedule-h-drugs"
+ },
+ {
+  "slug": "pcd",
+  "term": "PCD",
+  "fullForm": "Propaganda Cum Distribution",
+  "definition": "A trade model in which a pharma company allots its brands to a partner who promotes them to doctors and distributes them in an agreed area, often with promotional material. It is commonly called a PCD pharma franchise.",
+  "hi": "प्रचार और वितरण वाला फार्मा फ्रेंचाइज़ी मॉडल।",
+  "link": "/blog/what-is-pcd-pharma-franchise"
+ },
+ {
+  "slug": "pr",
+  "term": "PR",
+  "fullForm": "Prolonged Release",
+  "definition": "A formulation that releases medicine slowly over an extended time, also described as modified or extended release on some labels. It should be swallowed as directed, since crushing may release the dose too quickly.",
+  "hi": "लंबे समय तक धीरे दवा छोड़ने वाला रूप।"
+ },
+ {
+  "slug": "prescription-drug",
+  "term": "Prescription drug",
+  "fullForm": "",
+  "definition": "A medicine that may be sold by retail only on the prescription of a registered medical practitioner, including those in Schedules H, H1 and X. The retailer must follow the supply and record conditions for each.",
+  "hi": "केवल डॉक्टर के पर्चे पर मिलने वाली दवा।",
+  "link": "/blog/schedule-h-drugs"
+ },
+ {
+  "slug": "ptr",
+  "term": "PTR",
+  "fullForm": "Price to Retailer",
+  "definition": "The price at which a retail chemist buys a medicine from a stockist, usually quoted before GST. It is derived from MRP after removing tax and the retailer's margin agreed for that product.",
+  "hi": "खुदरा दुकानदार का खरीद मूल्य।",
+  "link": "/blog/ptr-pts-meaning-margin-calculation"
+ },
+ {
+  "slug": "pts",
+  "term": "PTS",
+  "fullForm": "Price to Stockist",
+  "definition": "The price at which a stockist or distributor buys from the company or its C&F agent, usually quoted before GST. It equals PTR less the stockist margin agreed between the parties.",
+  "hi": "स्टॉकिस्ट का खरीद मूल्य।",
+  "link": "/blog/ptr-pts-meaning-margin-calculation"
+ },
+ {
+  "slug": "recall",
+  "term": "Recall",
+  "fullForm": "",
+  "definition": "The removal of a specific product or batch from the supply chain because of a quality, safety or labelling problem. Batch-wise sale records let distributors trace customers quickly and return or quarantine affected stock.",
+  "hi": "खराब या जोखिम वाले बैच को बाज़ार से वापस लेना।"
+ },
+ {
+  "slug": "retailer-margin",
+  "term": "Retailer margin",
+  "fullForm": "",
+  "definition": "The difference between what a chemist pays and the selling price, usually expressed as a percentage of the price before GST. Under DPCO ceiling price calculation it is taken as 16% of the price to retailer.",
+  "hi": "खुदरा दुकानदार का मुनाफ़ा।",
+  "link": "/blog/ptr-pts-meaning-margin-calculation"
+ },
+ {
+  "slug": "schedule-c",
+  "term": "Schedule C",
+  "fullForm": "",
+  "definition": "A schedule to the Drugs Rules covering biological and special products such as sera, vaccines and many parenteral preparations. These need specific licences and storage conditions, often including refrigeration.",
+  "hi": "जैविक और विशेष दवाओं की अनुसूची।",
+  "link": "/blog/schedule-c-c1-drugs-storage"
+ },
+ {
+  "slug": "schedule-g",
+  "term": "Schedule G",
+  "fullForm": "",
+  "definition": "A list of drugs whose labels must carry a caution that it is dangerous to take the preparation except under medical supervision. Chemists should notice this warning when dispensing and storing them.",
+  "hi": "डॉक्टरी निगरानी की चेतावनी वाली दवाओं की अनुसूची।",
+  "link": "/blog/schedule-g-drugs"
+ },
+ {
+  "slug": "schedule-h",
+  "term": "Schedule H",
+  "fullForm": "",
+  "definition": "A list of prescription drugs that a retailer may supply only against a registered medical practitioner's prescription. Labels carry the Rx symbol and a prescribed caution, and supply records must be kept.",
+  "hi": "पर्चे पर ही बिकने वाली दवाओं की अनुसूची।",
+  "link": "/blog/schedule-h-drugs"
+ },
+ {
+  "slug": "schedule-h1",
+  "term": "Schedule H1",
+  "fullForm": "",
+  "definition": "A list of prescription drugs, including certain antibiotics and habit-forming medicines, with extra controls. Each retail supply is recorded in a separate register with prescriber, patient, drug and quantity, kept for three years.",
+  "hi": "अतिरिक्त रजिस्टर वाली पर्चे की दवाएँ।",
+  "link": "/blog/schedule-h1-drugs-register"
+ },
+ {
+  "slug": "schedule-m",
+  "term": "Schedule M",
+  "fullForm": "",
+  "definition": "The part of the Drugs Rules, 1945 that sets Good Manufacturing Practices and requirements for premises, plant and quality systems. It was substantially revised by notification in late 2023, with compliance phased in.",
+  "hi": "दवा निर्माण के GMP नियमों की अनुसूची।",
+  "link": "/blog/revised-schedule-m-gmp"
+ },
+ {
+  "slug": "schedule-x",
+  "term": "Schedule X",
+  "fullForm": "",
+  "definition": "A schedule of drugs with strict controls because of misuse risk. Retail supply needs a prescription in duplicate with one copy kept for two years, and separate licences, storage and records apply.",
+  "hi": "सख्त नियंत्रण वाली दवाओं की अनुसूची।",
+  "link": "/blog/schedule-x-drugs"
+ },
+ {
+  "slug": "scheduled-formulation",
+  "term": "Scheduled formulation",
+  "fullForm": "",
+  "definition": "A formulation listed in the First Schedule of DPCO 2013, with a government-notified ceiling price for its strength and dosage form. Products outside that list are non-scheduled but still face a limit on MRP increases.",
+  "hi": "मूल्य नियंत्रण सूची वाली दवा।",
+  "link": "/blog/dpco-nppa-price-control"
+ },
+ {
+  "slug": "scheme",
+  "term": "Scheme",
+  "fullForm": "",
+  "definition": "A trade offer on a product, such as free units on a quantity purchase or an extra discount. It changes the effective purchase price, so compare the billed terms, tax treatment and expiry risk before ordering.",
+  "hi": "खरीद पर मिलने वाला ऑफर, जैसे फ्री माल।",
+  "link": "/blog/ptr-pts-meaning-margin-calculation"
+ },
+ {
+  "slug": "shelf-life",
+  "term": "Shelf life",
+  "fullForm": "",
+  "definition": "The period from manufacture during which a product is expected to stay within specification under stated storage conditions. It sets the expiry date and is supported by stability data.",
+  "hi": "दवा के उपयोग लायक रहने की अवधि।"
+ },
+ {
+  "slug": "sop",
+  "term": "SOP",
+  "fullForm": "Standard Operating Procedure",
+  "definition": "A written, approved instruction describing how a routine task is carried out, by whom and what record is made. SOPs help staff work consistently in manufacturing, warehousing and returns handling.",
+  "hi": "काम करने की लिखित मानक प्रक्रिया।",
+  "link": "/blog/revised-schedule-m-gmp"
+ },
+ {
+  "slug": "sr",
+  "term": "SR",
+  "fullForm": "Sustained Release",
+  "definition": "A formulation designed to release its medicine gradually so that the effect lasts longer than with immediate release. It should not be split, crushed or chewed unless the product information permits it.",
+  "hi": "धीरे-धीरे दवा छोड़ने वाला रूप।"
+ },
+ {
+  "slug": "stability-study",
+  "term": "Stability study",
+  "fullForm": "",
+  "definition": "Testing that shows how the quality of a drug substance or product changes over time under set temperature and humidity. Results support the shelf life, storage instruction and choice of packing.",
+  "hi": "समय के साथ दवा की गुणवत्ता की जाँच।"
+ },
+ {
+  "slug": "stockist",
+  "term": "Stockist",
+  "fullForm": "",
+  "definition": "A licensed wholesaler who keeps a company's stock and supplies retailers, hospitals or sub-distributors in an area. The stockist buys at PTS and sells at PTR under the company's terms.",
+  "hi": "कंपनी का माल रखकर दुकानों को देने वाला थोक विक्रेता।",
+  "link": "/blog/pcd-vs-stockist-vs-distributor"
+ },
+ {
+  "slug": "suspension",
+  "term": "Suspension",
+  "fullForm": "",
+  "definition": "A liquid in which fine solid particles of medicine are dispersed rather than dissolved. It needs shaking before use so each measure holds a uniform amount, and some are supplied as dry powder for reconstitution.",
+  "hi": "घोल जिसमें दवा के कण तैरते हैं, हिलाकर लें।"
+ },
+ {
+  "slug": "syrup",
+  "term": "Syrup",
+  "fullForm": "",
+  "definition": "A sweetened liquid oral preparation in which medicine is dissolved or dispersed, often used when swallowing tablets is difficult. Use the measure supplied and follow label storage and after-opening directions.",
+  "hi": "मीठी तरल दवा।",
+  "link": "/products"
+ },
+ {
+  "slug": "tablet",
+  "term": "Tablet",
+  "fullForm": "",
+  "definition": "A solid unit dose made by compressing or moulding active ingredients with excipients. Tablets may be uncoated, film coated, enteric coated, dispersible, chewable or modified release, each with its own handling instructions.",
+  "hi": "दबाकर बनाई गई ठोस खुराक।",
+  "link": "/products"
+ },
+ {
+  "slug": "third-party-manufacturing",
+  "term": "Third-party manufacturing",
+  "fullForm": "",
+  "definition": "An arrangement in which a licensed manufacturer makes products for another company that markets them under its own brand. The agreement should cover specifications, quality release, artwork, brand ownership, quantities and liability.",
+  "hi": "दूसरी कंपनी के ब्रांड के लिए दवा बनाना।",
+  "link": "/third-party-manufacturing"
+ },
+ {
+  "slug": "ucpmp",
+  "term": "UCPMP",
+  "fullForm": "Uniform Code for Pharmaceutical Marketing Practices",
+  "definition": "The Department of Pharmaceuticals code on how medicines are promoted, including claims, literature, samples and dealings with healthcare professionals. The 2024 version replaced the earlier voluntary text.",
+  "hi": "दवा प्रचार के लिए समान आचार संहिता।",
+  "link": "/blog/ucpmp-2024-pharma-marketing-code"
+ },
+ {
+  "slug": "vial",
+  "term": "Vial",
+  "fullForm": "",
+  "definition": "A small glass or plastic container closed with a rubber stopper and seal, holding liquid or powder for injection. Powders are reconstituted with a specified diluent before use by trained persons.",
+  "hi": "रबर ढक्कन वाली इंजेक्शन की शीशी।"
+ },
+ {
+  "slug": "visual-aid",
+  "term": "Visual aid",
+  "fullForm": "",
+  "definition": "A printed or digital presentation a medical representative uses to explain products to doctors, showing composition, indications and pack information. Content must be accurate, balanced and consistent with approved information.",
+  "hi": "डॉक्टर को उत्पाद समझाने की चित्र-पुस्तिका।",
+  "link": "/blog/how-to-promote-pcd-products-ethically"
+ },
+ {
+  "slug": "who-gmp",
+  "term": "WHO-GMP",
+  "fullForm": "World Health Organization Good Manufacturing Practices",
+  "definition": "GMP guidance published by WHO. In India, a WHO-GMP certificate is issued through regulators after inspection for stated products, often for export or tenders. Check the validity, site address and product coverage.",
+  "hi": "WHO मानकों के अनुसार निर्माण प्रमाणन।",
+  "link": "/blog/revised-schedule-m-gmp"
+ },
+ {
+  "slug": "xr",
+  "term": "XR",
+  "fullForm": "Extended Release",
+  "definition": "A formulation that releases medicine over a longer period than an immediate release product, which can allow less frequent dosing as prescribed. It is normally swallowed whole.",
+  "hi": "लंबे समय तक असर के लिए धीरे निकलने वाला रूप।"
+ }
+]

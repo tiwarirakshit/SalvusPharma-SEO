@@ -1,0 +1,120 @@
+{
+  "slug": "fenofibrate",
+  "name": "Fenofibrate",
+  "therapeuticClass": "Fibrate lipid lowering agent",
+  "category": "cardiovascular-hypertension",
+  "aliases": [],
+  "metaTitle": "Fenofibrate: Uses, Side Effects, Forms",
+  "metaDescription": "Fenofibrate lowers high triglycerides along with diet. Know its kidney, liver and gallbladder contraindications and statin cautions.",
+  "description": "Fenofibrate is a fibrate medicine used with diet mainly to lower very high triglycerides, and also for some mixed cholesterol disorders. It has not been shown to reduce death or heart events when added to statins in trials of diabetic patients. It needs a prescription and kidney, liver and lipid monitoring.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Fenofibrate activates PPAR-alpha in the liver and muscle. This increases the breakdown of triglyceride-rich particles, reduces their production and raises HDL modestly. It is converted to fenofibric acid, which the kidneys remove. The effect is checked by repeating a lipid profile after some weeks.",
+  "uses": [
+    "Severe hypertriglyceridaemia, with diet",
+    "Primary high cholesterol or mixed dyslipidaemia when a statin is unsuitable or not tolerated"
+  ],
+  "sideEffects": {
+    "common": [
+      "Abdominal pain",
+      "Back pain",
+      "Headache",
+      "Raised liver enzymes",
+      "Nausea or constipation"
+    ],
+    "serious": [
+      "Muscle breakdown",
+      "Liver injury",
+      "Gallstones",
+      "Pancreatitis",
+      "Clots in legs or lungs",
+      "Fall in blood counts"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in severe kidney disease or dialysis, active liver disease and gallbladder disease",
+    "Muscle risk rises with statins, older age, kidney impairment and low thyroid",
+    "It increases the effect of warfarin-type blood thinners",
+    "Creatinine may rise and needs checking",
+    "Report muscle pain or dark urine",
+    "Use in pregnancy only if the doctor judges it necessary",
+    "Do not breastfeed during treatment and for a few days after the last dose"
+  ],
+  "forms": "Commonly marketed in India as 145 mg and 160 mg tablets, 200 mg capsules and combinations with atorvastatin or rosuvastatin.",
+  "storage": "Store in a dry place at room temperature; keep in the original container.",
+  "tradeNote": "Fenofibrate is a chronic lipid product for cardiologists, diabetologists and physicians, often as a statin combination. It is sold on prescription; note that different formulations are not interchangeable strength for strength.",
+  "faq": [
+    {
+      "q": "What is fenofibrate mainly for?",
+      "a": "Lowering high triglycerides, especially very high levels that can trigger pancreatitis. Diet, weight and alcohol control remain essential."
+    },
+    {
+      "q": "Can fenofibrate be taken with a statin?",
+      "a": "Some doctors combine them, but muscle injury risk rises, so it needs monitoring. It is not automatically needed."
+    },
+    {
+      "q": "Why does the doctor check creatinine?",
+      "a": "Fenofibrate is cleared by the kidneys and can raise creatinine. Significant kidney disease rules it out or changes the plan."
+    },
+    {
+      "q": "Are 145 mg and 160 mg products the same?",
+      "a": "They are different formulations. Do not swap brands or strengths without the pharmacist or doctor confirming."
+    },
+    {
+      "q": "Does it interact with blood thinners?",
+      "a": "Yes, it can strengthen warfarin and increase bleeding risk. INR needs closer checks."
+    }
+  ],
+  "hi": {
+    "name": "फेनोफाइब्रेट",
+    "title": "फेनोफाइब्रेट के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "फेनोफाइब्रेट triglyceride घटाने की दवा है, जिसे परहेज के साथ डॉक्टर की पर्ची पर लिया जाता है।",
+    "uses": [
+      "बहुत अधिक triglyceride, परहेज के साथ",
+      "ज्यादा cholesterol या मिश्रित lipid रोग, जब statin ठीक न हो या सहन न हो"
+    ],
+    "howItWorks": "यह PPAR-alpha को सक्रिय करके triglyceride का टूटना बढ़ाती है।",
+    "sideEffects": [
+      "पेट दर्द",
+      "पीठ दर्द",
+      "सिरदर्द",
+      "liver enzyme बढ़ना",
+      "गंभीर: मांसपेशी टूटना"
+    ],
+    "precautions": [
+      "गंभीर गुर्दा या liver रोग में न लें",
+      "पित्ताशय की बीमारी में न लें",
+      "warfarin लेते हों तो बताएं",
+      "गहरा पेशाब या मांसपेशी दर्द बताएं",
+      "गर्भावस्था में डॉक्टर जरूरी माने तभी लें",
+      "इलाज के दौरान और आखिरी खुराक के कुछ दिन बाद तक स्तनपान न कराएं"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह cholesterol की गोली है?",
+        "a": "मुख्य रूप से triglyceride के लिए।"
+      },
+      {
+        "q": "क्या statin के साथ ले सकते हैं?",
+        "a": "डॉक्टर की निगरानी में।"
+      },
+      {
+        "q": "स्तनपान में?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "क्या शराब से फर्क पड़ता है?",
+        "a": "हां, triglyceride बढ़ते हैं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Fenofibrate tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2e6711e9-782d-46bd-9447-6612fe7d0fe7"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

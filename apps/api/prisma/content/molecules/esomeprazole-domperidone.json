@@ -1,0 +1,129 @@
+{
+  "slug": "esomeprazole-domperidone",
+  "name": "Esomeprazole + Domperidone",
+  "therapeuticClass": "Proton pump inhibitor and prokinetic combination",
+  "category": "gastroenterology-antacids",
+  "aliases": [],
+  "metaTitle": "Esomeprazole + Domperidone: Uses, Risks",
+  "metaDescription": "Esomeprazole with domperidone for reflux with nausea: what each adds, domperidone heart rhythm cautions, contraindications and status.",
+  "components": [
+    "esomeprazole",
+    "domperidone"
+  ],
+  "regulatoryNote": "CDSCO's list of approved fixed dose combinations records esomeprazole 20 mg or 40 mg with domperidone 30 mg sustained release for adults with reflux disease not responding to esomeprazole alone (2004). Domperidone is not approved by the US FDA and is restricted in the EU to short-term use for nausea and vomiting because of heart risks.",
+  "description": "Esomeprazole with domperidone combines an acid reducer with a medicine that helps the stomach empty and eases nausea. Doctors use it for reflux disease in adults when esomeprazole alone is not enough. Domperidone can disturb heart rhythm, so the pair should not be taken casually or for long. Use only as prescribed by a registered medical practitioner.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Esomeprazole blocks the proton pump and lowers acid. Domperidone blocks dopamine receptors in the gut and vomiting centre area, improving emptying and reducing nausea. The second drug adds nothing to acid control.",
+  "uses": [
+    "Gastro-oesophageal reflux disease in adults not responding to esomeprazole alone"
+  ],
+  "sideEffects": {
+    "common": [
+      "Headache",
+      "Diarrhoea",
+      "Dry mouth",
+      "Abdominal pain",
+      "Flatulence"
+    ],
+    "serious": [
+      "QT prolongation and dangerous arrhythmia",
+      "Sudden cardiac death risk in susceptible people",
+      "Raised prolactin with breast discharge or swelling",
+      "Low magnesium, fracture and kidney inflammation with long use",
+      "C. difficile diarrhoea"
+    ]
+  },
+  "precautions": [
+    "Do not use with known QT prolongation, significant heart disease or electrolyte disturbance",
+    "Avoid with ketoconazole, erythromycin, clarithromycin and other strong CYP3A4 inhibitors",
+    "Contraindicated with moderate to severe liver impairment for domperidone",
+    "Not with pituitary prolactin tumour or gut obstruction",
+    "Care with clopidogrel",
+    "Keep the course short and reviewed; older people carry higher heart risk",
+    "Pregnancy: use only if your doctor judges it necessary. Breastfeeding: domperidone passes into milk, so do not take it unless your doctor advises"
+  ],
+  "forms": "Marketed in India as capsules, commonly esomeprazole 40 mg with domperidone 30 mg sustained release, or 20 mg with 30 mg.",
+  "storage": "Store capsules dry at room temperature, protected from light.",
+  "tradeNote": "A frequently prescribed gastro combination. Note the Schedule H status, supply only on prescription, and check that strengths match approved combinations.",
+  "faq": [
+    {
+      "q": "Why add domperidone to esomeprazole?",
+      "a": "To ease nausea and help stomach emptying, which an acid reducer does not do."
+    },
+    {
+      "q": "Is domperidone safe for the heart?",
+      "a": "It can lengthen the QT interval. Risk rises with higher doses, older age, heart disease and interacting drugs."
+    },
+    {
+      "q": "Can I take this every day for months?",
+      "a": "Not without review. Long use of both parts has risks, and European limits on domperidone are short-term."
+    },
+    {
+      "q": "Does it interact with antibiotics?",
+      "a": "Yes, macrolides like erythromycin and clarithromycin are a serious concern with domperidone."
+    },
+    {
+      "q": "What symptoms need urgent care?",
+      "a": "Palpitations, fainting, seizures or severe persistent diarrhoea."
+    }
+  ],
+  "hi": {
+    "name": "एसोमेप्राज़ोल + डोमपेरिडोन",
+    "title": "एसोमेप्राज़ोल + डोमपेरिडोन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह एसिड घटाने और मितली-पेट खाली होने में मदद करने वाली दवाओं का संयोजन है। डोमपेरिडोन से धड़कन पर खतरा हो सकता है। डॉक्टर की पर्ची पर, थोड़े समय के लिए लें।",
+    "uses": [
+      "वयस्कों में reflux रोग (GERD), जब अकेली esomeprazole से आराम न मिले"
+    ],
+    "howItWorks": "एसोमेप्राज़ोल एसिड घटाती है, डोमपेरिडोन पेट को जल्दी खाली करती है।",
+    "sideEffects": [
+      "सिरदर्द",
+      "दस्त",
+      "मुंह सूखना",
+      "गंभीर: धड़कन अनियमित होना",
+      "prolactin बढ़ना"
+    ],
+    "precautions": [
+      "QT की समस्या, हृदय रोग, आंत की रुकावट या prolactin वाले pituitary tumour में न लें",
+      "erythromycin, clarithromycin या ketoconazole के साथ न लें",
+      "मध्यम या गंभीर liver रोग में न लें",
+      "लंबे समय तक खुद न लें",
+      "गर्भावस्था: तभी लें जब डॉक्टर जरूरी मानें। स्तनपान: domperidone दूध में जाती है, इसलिए डॉक्टर की सलाह के बिना न लें"
+    ],
+    "faq": [
+      {
+        "q": "डोमपेरिडोन क्यों?",
+        "a": "मितली घटाने के लिए।"
+      },
+      {
+        "q": "क्या हृदय के लिए सुरक्षित है?",
+        "a": "कुछ लोगों में खतरा है।"
+      },
+      {
+        "q": "महीनों ले सकते हैं?",
+        "a": "डॉक्टर की समीक्षा के बिना नहीं।"
+      },
+      {
+        "q": "antibiotic के साथ?",
+        "a": "कुछ antibiotic खतरनाक हैं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "EMA: Domperidone-containing medicines referral",
+      "url": "https://www.ema.europa.eu/en/medicines/human/referrals/domperidone-containing-medicines"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Esomeprazole",
+      "url": "https://medlineplus.gov/druginfo/meds/a699054.html"
+    },
+    {
+      "title": "CDSCO: Updated list of banned drugs and prohibited combinations",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/Updated%20Banned%20Drugs%20List.pdf"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to December 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/01.07.2021%20Approved%20FDC%20list%20till%2031st%20Dec%202019.pdf"
+    }
+  ]
+}

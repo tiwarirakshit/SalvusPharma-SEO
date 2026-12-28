@@ -1,0 +1,118 @@
+{
+  "slug": "midodrine",
+  "name": "Midodrine",
+  "therapeuticClass": "Alpha-1 agonist",
+  "category": "cardiovascular-hypertension",
+  "aliases": [
+    "Midodrine hydrochloride",
+    "मिडोड्रीन"
+  ],
+  "metaTitle": "Midodrine: Uses for Low Blood Pressure",
+  "metaDescription": "Midodrine raises standing blood pressure in symptomatic orthostatic hypotension. Read the supine hypertension warning and precautions.",
+  "description": "Midodrine is a medicine that tightens blood vessels and raises blood pressure. It is used for symptomatic orthostatic hypotension, a fall in pressure on standing that seriously affects daily life. It can cause high pressure when lying down, so it needs close supervision by a registered medical practitioner.",
+  "schedule": "",
+  "mechanism": "Midodrine is converted in the body to desglymidodrine, which stimulates alpha-1 receptors in arteries and veins. This increases vascular tone and pushes standing systolic pressure up. It does not act as a brain stimulant.",
+  "uses": [
+    "Symptomatic orthostatic hypotension, when life is considerably impaired despite standard care"
+  ],
+  "sideEffects": {
+    "common": [
+      "Scalp tingling or itching",
+      "Goose bumps",
+      "Chills",
+      "Urinary urgency or retention",
+      "Headache"
+    ],
+    "serious": [
+      "Marked high blood pressure lying down",
+      "Slow heartbeat",
+      "Severe headache or blurred vision",
+      "Allergic reaction"
+    ]
+  },
+  "precautions": [
+    "Boxed warning for supine hypertension; avoid doses close to bedtime",
+    "Contraindicated in severe heart disease, acute kidney disease, urinary retention, phaeochromocytoma and thyrotoxicosis",
+    "Monitor lying and standing pressure",
+    "Care with other vasoconstrictors, decongestants, digoxin and beta-blockers",
+    "Care in diabetes, liver and kidney impairment",
+    "Stop and report slow pulse, fainting or pounding head",
+    "Pregnancy: only if a doctor finds the benefit justifies the risk. Breastfeeding: not known if it passes into milk, so use with caution on advice"
+  ],
+  "forms": "Marketed in India as tablets, commonly 2.5 mg, 5 mg and 10 mg.",
+  "storage": "Store as directed on the pack, usually below 25 to 30 degrees C, dry and away from light, out of the reach of children.",
+  "tradeNote": "Midodrine is a low-volume specialist product prescribed by cardiologists, neurologists and nephrologists. Stock on confirmed demand, keep strengths separate and supply against a prescription.",
+  "faq": [
+    {
+      "q": "What is midodrine used for?",
+      "a": "It treats symptomatic orthostatic hypotension, where blood pressure drops on standing and causes dizziness or fainting."
+    },
+    {
+      "q": "Why should midodrine not be taken before bed?",
+      "a": "Lying flat can push pressure very high. Prescribers time the last dose well before sleep."
+    },
+    {
+      "q": "Is midodrine for ordinary low BP?",
+      "a": "A low reading without symptoms usually needs no medicine. Midodrine is reserved for disabling postural hypotension."
+    },
+    {
+      "q": "What symptoms need urgent attention?",
+      "a": "Pounding in the ears, severe headache, blurred vision, chest pain or a very slow pulse."
+    },
+    {
+      "q": "Can it be taken with cold medicines?",
+      "a": "Decongestants can add to the rise in pressure. Show your doctor or pharmacist any cough and cold product first."
+    }
+  ],
+  "hi": {
+    "name": "मिडोड्रीन",
+    "title": "मिडोड्रीन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "मिडोड्रीन खड़े होने पर BP गिरने (orthostatic hypotension) की दवा है। लेटने पर BP बहुत बढ़ सकता है, इसलिए डॉक्टर की कड़ी निगरानी में लें।",
+    "uses": [
+      "खड़े होने पर BP गिरने के गंभीर लक्षण"
+    ],
+    "howItWorks": "यह रक्त वाहिकाओं को सिकोड़कर BP बढ़ाती है।",
+    "sideEffects": [
+      "सिर की त्वचा में झनझनाहट",
+      "पेशाब में रुकावट",
+      "लेटने पर हाई BP (गंभीर)",
+      "धीमी धड़कन"
+    ],
+    "precautions": [
+      "सोने से पहले न लें",
+      "गंभीर दिल की बीमारी, अचानक गुर्दे की बीमारी, पेशाब रुकने, phaeochromocytoma या बढ़े थायरॉइड में न लें",
+      "BP की नियमित जांच करें",
+      "सर्दी की दवा लेने से पहले पूछें",
+      "गर्भावस्था: डॉक्टर फायदा जोखिम से ज्यादा समझें तभी लें",
+      "स्तनपान: दूध में जाती है या नहीं पता नहीं, डॉक्टर की सलाह से ही"
+    ],
+    "faq": [
+      {
+        "q": "यह कब दी जाती है?",
+        "a": "जब खड़े होने पर BP गिरने से रोज़मर्रा के काम बाधित हों।"
+      },
+      {
+        "q": "रात को क्यों नहीं?",
+        "a": "लेटने पर BP बहुत बढ़ सकता है।"
+      },
+      {
+        "q": "क्या हर low BP में लें?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "तेज सिरदर्द हो तो?",
+        "a": "BP जांचें और तुरंत डॉक्टर से मिलें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Midodrine prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2cb4b70f-70c1-42ec-aa94-09c803094cb3"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

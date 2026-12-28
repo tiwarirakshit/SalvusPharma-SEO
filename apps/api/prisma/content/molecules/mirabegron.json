@@ -1,0 +1,115 @@
+{
+  "slug": "mirabegron",
+  "name": "Mirabegron",
+  "therapeuticClass": "Beta-3 adrenergic agonist",
+  "category": "urology-nephrology",
+  "aliases": [
+    "Mirabegron ER",
+    "मिराबेग्रोन"
+  ],
+  "metaTitle": "Mirabegron: Uses for Overactive Bladder",
+  "metaDescription": "Mirabegron relaxes the bladder to treat overactive bladder symptoms. Read blood pressure cautions, interactions and tablet forms.",
+  "description": "Mirabegron is a medicine for overactive bladder, where there is urgency, frequent urination and sometimes leakage. It relaxes the bladder muscle through beta-3 receptors. It can raise blood pressure, so it needs a registered medical practitioner’s prescription and follow-up.",
+  "schedule": "",
+  "mechanism": "Mirabegron stimulates beta-3 receptors in the detrusor muscle, relaxing the bladder while it fills so it holds more urine. It is not an antimuscarinic, so dry mouth and constipation are less of a problem than with older bladder medicines.",
+  "uses": [
+    "Overactive bladder with urge incontinence, urgency and frequency in adults"
+  ],
+  "sideEffects": {
+    "common": [
+      "Raised blood pressure",
+      "Cold-like symptoms",
+      "Urinary tract infection",
+      "Headache",
+      "Constipation"
+    ],
+    "serious": [
+      "Severe uncontrolled hypertension",
+      "Urinary retention",
+      "Angioedema of face or throat"
+    ]
+  },
+  "precautions": [
+    "Not advised in severe uncontrolled hypertension; monitor pressure",
+    "Care with bladder outlet obstruction or antimuscarinic drugs because of retention",
+    "Inhibits CYP2D6, raising levels of metoprolol, desipramine and some others",
+    "Digoxin levels can rise",
+    "Dose limits apply in kidney or liver impairment; do not crush extended-release tablets",
+    "Pregnancy and breastfeeding: human data are lacking, so take only if your doctor advises"
+  ],
+  "forms": "Marketed in India as extended-release tablets, commonly 25 mg and 50 mg, also with solifenacin.",
+  "storage": "Store as directed on the pack, usually below 25 to 30 degrees C, dry and away from light, out of the reach of children.",
+  "tradeNote": "Mirabegron is prescribed by urologists, gynaecologists and physicians in the bladder care segment. It is usually long term, so steady supply helps patients. Record batch and expiry and supply against prescription.",
+  "faq": [
+    {
+      "q": "What is mirabegron used for?",
+      "a": "It reduces urgency, frequent urination and urge leakage in overactive bladder."
+    },
+    {
+      "q": "How is mirabegron different from solifenacin?",
+      "a": "Mirabegron acts on beta-3 receptors, while solifenacin blocks muscarinic receptors and causes more dry mouth. Sometimes doctors use both."
+    },
+    {
+      "q": "Does mirabegron raise blood pressure?",
+      "a": "It can, so blood pressure should be checked before and during treatment, especially if you already have hypertension."
+    },
+    {
+      "q": "Can men with prostate enlargement take it?",
+      "a": "Only with a urologist’s assessment, because retention can occur with outlet obstruction."
+    },
+    {
+      "q": "How soon does it work?",
+      "a": "Improvement builds over several weeks. Keep a bladder diary and review with the prescriber."
+    }
+  ],
+  "hi": {
+    "name": "मिराबेग्रोन",
+    "title": "मिराबेग्रोन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "मिराबेग्रोन overactive bladder (बार-बार और अचानक पेशाब लगना) की दवा है। यह BP बढ़ा सकती है, इसलिए डॉक्टर की निगरानी में लें।",
+    "uses": [
+      "वयस्कों में overactive bladder: अचानक तलब, बार-बार पेशाब और तलब के साथ रिसाव"
+    ],
+    "howItWorks": "यह मूत्राशय की मांसपेशी को ढीला करके ज्यादा पेशाब रोकने में मदद करती है।",
+    "sideEffects": [
+      "BP बढ़ना",
+      "सिरदर्द, कब्ज",
+      "पेशाब संक्रमण",
+      "चेहरे या गले में सूजन (गंभीर)"
+    ],
+    "precautions": [
+      "बेकाबू हाई BP में न लें",
+      "metoprolol या digoxin लेते हों तो बताएं",
+      "गोली न कुचलें",
+      "गुर्दे-लिवर की बीमारी बताएं",
+      "गर्भावस्था और स्तनपान: इंसानों पर आंकड़े नहीं हैं, इसलिए केवल डॉक्टर की सलाह पर लें"
+    ],
+    "faq": [
+      {
+        "q": "यह किस समस्या में है?",
+        "a": "overactive bladder में।"
+      },
+      {
+        "q": "क्या BP जांचना चाहिए?",
+        "a": "हां, नियमित।"
+      },
+      {
+        "q": "असर कब होगा?",
+        "a": "कुछ हफ्तों में।"
+      },
+      {
+        "q": "क्या इससे मुंह सूखता है?",
+        "a": "पुरानी antimuscarinic दवाओं की तुलना में कम।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Mirabegron prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0562af5d-1a1a-4174-be46-ca37f9d2bdbe"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

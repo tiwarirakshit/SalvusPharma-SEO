@@ -1,0 +1,121 @@
+{
+  "slug": "fosfomycin",
+  "name": "Fosfomycin",
+  "therapeuticClass": "Phosphonic acid antibiotic",
+  "category": "antibacterials-antibiotics",
+  "aliases": [
+    "fosfomycin trometamol",
+    "fosfomycin tromethamine"
+  ],
+  "metaTitle": "Fosfomycin: Uses, Side Effects, Forms",
+  "metaDescription": "Oral fosfomycin treats uncomplicated bladder infection in women. Learn its limits, side effects, precautions and forms in India.",
+  "description": "Fosfomycin is an antibiotic. The oral form, fosfomycin trometamol, is labelled for uncomplicated urinary tract infection (acute cystitis) in women caused by susceptible bacteria. It is not for kidney infection. An injectable form is kept for serious infections in hospital. Both need a registered medical practitioner's prescription.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Fosfomycin blocks MurA, an enzyme used in the first step of building the bacterial cell wall. Because this target differs from other antibiotics, cross-resistance is limited, though resistance can still emerge. The oral salt is absorbed and passed largely unchanged into urine.",
+  "uses": [
+    "Uncomplicated acute cystitis in women due to susceptible Escherichia coli or Enterococcus faecalis (oral)",
+    "Serious infections by susceptible bacteria in hospital when other antibiotics are unsuitable (injection, per local label)"
+  ],
+  "sideEffects": {
+    "common": [
+      "Diarrhoea",
+      "Headache",
+      "Nausea",
+      "Vaginitis",
+      "Indigestion"
+    ],
+    "serious": [
+      "Severe allergic reaction",
+      "Antibiotic-associated colitis",
+      "Liver test disturbance",
+      "Low potassium or high sodium load with the injection"
+    ]
+  },
+  "precautions": [
+    "Do not use for pyelonephritis or kidney abscess with the oral form",
+    "Avoid if allergic to fosfomycin",
+    "Metoclopramide lowers its urine levels",
+    "Repeat doses do not improve cystitis cure and add side effects unless prescribed",
+    "Return if symptoms persist after a few days",
+    "Injection needs caution in heart failure and kidney disease",
+    "In pregnancy, use only if a doctor finds it clearly needed",
+    "While breastfeeding, take only on a doctor's advice, who decides between nursing and the medicine"
+  ],
+  "forms": "Commonly marketed in India as 3 g oral granules in sachets and as injection vials.",
+  "storage": "Keep sachets sealed at room temperature; mix only just before drinking.",
+  "tradeNote": "Sachets are prescribed by urologists, gynaecologists and physicians; vials go to hospitals. It is an antibiotic under Schedule H, so supply strictly on prescription and keep records.",
+  "faq": [
+    {
+      "q": "Why is fosfomycin given as a single sachet?",
+      "a": "It reaches high levels in urine that last long enough for simple bladder infection. Take exactly what the doctor writes."
+    },
+    {
+      "q": "Can men take fosfomycin?",
+      "a": "The oral label covers women with simple cystitis. Urine infection in men is often complicated, so a doctor may choose differently."
+    },
+    {
+      "q": "When should symptoms improve?",
+      "a": "Usually within two to three days. Fever, flank pain or no improvement needs review and a urine test."
+    },
+    {
+      "q": "Should it be mixed with hot water?",
+      "a": "No. Dissolve it in cool water and drink soon after, as the leaflet says."
+    },
+    {
+      "q": "Is it safe with antacids or other medicines?",
+      "a": "Tell your pharmacist what you take. Metoclopramide in particular reduces its effect."
+    }
+  ],
+  "hi": {
+    "name": "फॉस्फोमाइसिन",
+    "title": "फॉस्फोमाइसिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "फॉस्फोमाइसिन antibiotic की पाउडर खुराक महिलाओं के साधारण मूत्राशय संक्रमण में दी जाती है। गुर्दे के संक्रमण में यह पाउडर नहीं दिया जाता।",
+    "uses": [
+      "महिलाओं का साधारण cystitis (मुंह से ली जाने वाली दवा)",
+      "अस्पताल में गंभीर संक्रमण, जब दूसरी antibiotic ठीक न हो (injection)"
+    ],
+    "howItWorks": "यह बैक्टीरिया की दीवार बनने का पहला कदम रोकती है।",
+    "sideEffects": [
+      "दस्त",
+      "सिरदर्द",
+      "मितली",
+      "योनि में जलन"
+    ],
+    "precautions": [
+      "पर्ची के बिना न लें",
+      "बुखार या कमर दर्द हो तो डॉक्टर को दिखाएं",
+      "metoclopramide बताएं",
+      "ठंडे पानी में घोलें",
+      "गर्भावस्था में तभी लें जब डॉक्टर साफ तौर पर जरूरी मानें",
+      "स्तनपान में सिर्फ डॉक्टर की सलाह पर लें"
+    ],
+    "faq": [
+      {
+        "q": "क्या एक ही खुराक काफी है?",
+        "a": "साधारण मामलों में डॉक्टर ऐसा लिखते हैं।"
+      },
+      {
+        "q": "क्या पुरुष ले सकते हैं?",
+        "a": "डॉक्टर तय करें।"
+      },
+      {
+        "q": "आराम न मिले तो?",
+        "a": "urine जांच कराएं।"
+      },
+      {
+        "q": "गर्म पानी में घोलें?",
+        "a": "नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Fosfomycin tromethamine oral solution prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=36bca22f-49ea-42ce-926b-035c42eb6038"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

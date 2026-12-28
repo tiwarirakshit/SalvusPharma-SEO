@@ -1,0 +1,135 @@
+{
+  "slug": "dienogest-ethinylestradiol",
+  "name": "Dienogest + Ethinylestradiol",
+  "therapeuticClass": "Combined oral contraceptive",
+  "category": "gynaecology",
+  "aliases": [
+    "Dienogest + Ethinyl estradiol"
+  ],
+  "metaTitle": "Dienogest + Ethinylestradiol: Uses, Risks",
+  "metaDescription": "Dienogest with ethinylestradiol is a combined pill used for contraception and in some countries acne. Clot risk, contraindications and forms.",
+  "components": [
+    "dienogest"
+  ],
+  "regulatoryNote": "CDSCO's list of approved fixed dose combinations records dienogest 2 mg with ethinylestradiol 30 micrograms for oral contraception and for mild to moderate acne in women who want it (October 2018). Confirm any other strength.",
+  "description": "Dienogest with ethinylestradiol is a combined oral contraceptive pill. In some countries it is also approved for moderate acne in women who want contraception. Like all combined pills it raises the risk of blood clots, and smoking over 35 makes it unsafe. Use it only as prescribed by a registered medical practitioner.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "The two hormones stop ovulation, thicken cervical mucus and thin the womb lining. Ethinylestradiol also helps keep cycles regular. Dienogest has anti-androgen activity, which is why the pair can improve acne.",
+  "uses": [
+    "Prevention of pregnancy",
+    "Mild to moderate acne in women who also want oral contraception"
+  ],
+  "sideEffects": {
+    "common": [
+      "Headache",
+      "Nausea",
+      "Breast tenderness",
+      "Spotting between periods",
+      "Mood changes"
+    ],
+    "serious": [
+      "Venous thromboembolism, with an estimated risk higher than levonorgestrel pills",
+      "Heart attack or stroke",
+      "Raised blood pressure",
+      "Liver tumours",
+      "Severe depression"
+    ]
+  },
+  "precautions": [
+    "Do not use after age 35 if you smoke",
+    "Contraindicated with history of clots, migraine with aura, severe hypertension, diabetes with vascular disease, breast cancer or serious liver disease",
+    "Stop before major surgery or long immobility as advised",
+    "Enzyme inducers such as rifampicin and some seizure medicines cut effectiveness",
+    "Not for use in pregnancy or early after childbirth; ask the doctor before use while breastfeeding",
+    "Does not protect against sexually transmitted infections"
+  ],
+  "forms": "Sold as film-coated tablets, typically dienogest 2 mg with ethinylestradiol 0.03 mg (0.02 mg in some products), in cycle packs.",
+  "storage": "Keep the cycle pack dry, at room temperature, in its carton.",
+  "tradeNote": "A gynaecology and dermatology item that must be supplied as whole cycle packs. Keep prescription and batch records and avoid breaking packs.",
+  "faq": [
+    {
+      "q": "Is the clot risk higher than with other pills?",
+      "a": "Safety reviews suggest dienogest pills carry a somewhat higher clot risk than levonorgestrel pills. The absolute risk remains small but is real."
+    },
+    {
+      "q": "Which warning signs need urgent care?",
+      "a": "Painful swollen calf, sudden breathlessness, chest pain, sudden severe headache or vision loss need emergency attention."
+    },
+    {
+      "q": "Can it be used only for acne?",
+      "a": "Where approved for acne it is meant for women who also need contraception, usually after other acne treatments."
+    },
+    {
+      "q": "How is it different from dienogest alone?",
+      "a": "Dienogest alone is used continuously for endometriosis. This pill adds an oestrogen and is a contraceptive. They are not substitutes."
+    },
+    {
+      "q": "What if I miss a tablet?",
+      "a": "Protection may drop. Follow the pack leaflet and ask a pharmacist or doctor about backup contraception."
+    }
+  ],
+  "hi": {
+    "name": "डायनोजेस्ट + एथिनिलएस्ट्राडियोल",
+    "title": "डायनोजेस्ट + एथिनिलएस्ट्राडियोल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह मिश्रित गर्भनिरोधक गोली है, जो कुछ देशों में मुंहासों के लिए भी स्वीकृत है। इससे खून के थक्के का खतरा बढ़ता है। 35 साल के बाद धूम्रपान करने वाली महिलाएं न लें।",
+    "uses": [
+      "गर्भनिरोध",
+      "गर्भनिरोधक गोली चाहने वाली महिलाओं में हल्के से मध्यम मुंहासे"
+    ],
+    "howItWorks": "यह ovulation रोकती है और गर्भाशय की परत पतली रखती है।",
+    "sideEffects": [
+      "सिरदर्द",
+      "मितली",
+      "बीच में spotting",
+      "गंभीर: नस में खून का थक्का, stroke"
+    ],
+    "precautions": [
+      "धूम्रपान और 35+ उम्र में न लें",
+      "थक्के या aura वाले migraine में न लें",
+      "rifampicin या मिर्गी की दवा बताएं",
+      "STI से सुरक्षा नहीं देती",
+      "गंभीर high BP, breast cancer या गंभीर liver रोग में न लें",
+      "गर्भावस्था, प्रसव के तुरंत बाद या स्तनपान में लेने की सलाह नहीं है"
+    ],
+    "faq": [
+      {
+        "q": "क्या थक्के का खतरा ज्यादा है?",
+        "a": "levonorgestrel गोलियों से कुछ अधिक पाया गया है।"
+      },
+      {
+        "q": "खतरे के लक्षण क्या हैं?",
+        "a": "पिंडली में सूजन, अचानक सांस फूलना या सीने में दर्द।"
+      },
+      {
+        "q": "क्या सिर्फ मुंहासों के लिए लें?",
+        "a": "गर्भनिरोध की जरूरत होने पर ही विचार होता है।"
+      },
+      {
+        "q": "गोली छूट जाए तो?",
+        "a": "pack के निर्देश देखें और डॉक्टर से पूछें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "TGA: Update on dienogest and risk of venous thromboembolism",
+      "url": "https://www.tga.gov.au/news/safety-updates/update-dienogest-and-risk-venous-thromboembolism"
+    },
+    {
+      "title": "EMA: Combined hormonal contraceptives Article 31 referral, Annex III",
+      "url": "https://www.ema.europa.eu/en/documents/referral/combined-hormonal-contraceptives-article-31-referral-annex-iii_en.pdf"
+    },
+    {
+      "title": "CDSCO: List of 156 prohibited FDCs dated 02.08.2024",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/List%20of%20Prohibited%20FDC%20drugs_%20156%20FDCs_%20dated%2002.08.2024.pdf"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to December 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/01.07.2021%20Approved%20FDC%20list%20till%2031st%20Dec%202019.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs Rules, 1945, compiled up to July 2024 (Schedules G and H)",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/drug_rules/Drugs%20Rules%201945_2024%2009.pdf"
+    }
+  ]
+}

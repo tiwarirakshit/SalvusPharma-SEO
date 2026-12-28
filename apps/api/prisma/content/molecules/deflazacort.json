@@ -1,0 +1,127 @@
+{
+  "slug": "deflazacort",
+  "name": "Deflazacort",
+  "therapeuticClass": "Glucocorticoid (oral corticosteroid)",
+  "category": "immunology-rheumatology",
+  "aliases": [],
+  "metaTitle": "Deflazacort: Uses, Side Effects, Precautions",
+  "metaDescription": "Deflazacort oral steroid: Duchenne muscular dystrophy and inflammatory uses in India, infection risk, tapering and the combination ban.",
+  "regulatoryNote": "Single-ingredient deflazacort is permitted. Fixed combinations of corticosteroids with other drugs for internal use are prohibited, except tamsulosin 0.4 mg (modified release) + deflazacort 30 mg and certain inhalers.",
+  "description": "Deflazacort is an oral corticosteroid. In the United States it is approved for Duchenne muscular dystrophy from age 2; in India and parts of Europe it is also prescribed for allergic, rheumatic, autoimmune and other inflammatory conditions. It must be taken as directed and tapered, not stopped suddenly, after more than a few days.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "The body converts it to an active metabolite that binds glucocorticoid receptors and switches down genes for inflammatory and immune signals. The same action causes its effects on bone, sugar and infection defence.",
+  "uses": [
+    "Duchenne muscular dystrophy",
+    "Rheumatic and autoimmune inflammatory disorders as approved locally",
+    "Severe allergic conditions and asthma flares on medical advice",
+    "Nephrotic syndrome and certain kidney conditions",
+    "Inflammatory skin disease"
+  ],
+  "sideEffects": {
+    "common": [
+      "Increased appetite and weight",
+      "Rounded face",
+      "Mood or sleep change",
+      "Raised blood sugar",
+      "Acne and hair growth"
+    ],
+    "serious": [
+      "Serious infections",
+      "Adrenal insufficiency on sudden stopping",
+      "Osteoporosis and fractures",
+      "Cataract or glaucoma",
+      "Stomach perforation or bleeding",
+      "Severe skin reactions"
+    ]
+  },
+  "precautions": [
+    "Live vaccines are avoided; complete vaccinations beforehand where possible",
+    "Moderate or strong CYP3A4 inhibitors raise levels and inducers lower them",
+    "Diabetes, hypertension, TB history and ulcer need monitoring",
+    "Growth should be watched in children",
+    "Do not stop abruptly",
+    "Pregnancy: use only if your doctor judges the benefit greater than the risk. Breastfeeding: it can pass into milk and affect the baby, so ask before nursing"
+  ],
+  "forms": "Commonly marketed in India as 1 mg, 6 mg, 12 mg, 24 mg and 30 mg tablets and oral suspension.",
+  "storage": "Store at room temperature; discard opened suspension after the period on the label.",
+  "tradeNote": "A steroid line used by rheumatologists, neurologists, nephrologists and physicians. Sell only on prescription with records, since misuse for quick relief causes harm.",
+  "faq": [
+    {
+      "q": "What is deflazacort used for?",
+      "a": "Duchenne muscular dystrophy and a range of inflammatory and immune conditions, depending on local approval."
+    },
+    {
+      "q": "Is deflazacort safer than prednisolone?",
+      "a": "Some effects may differ, but it carries the same class risks. The doctor chooses."
+    },
+    {
+      "q": "Why must it be tapered?",
+      "a": "The adrenal glands stop making enough of their own hormone and need time to recover."
+    },
+    {
+      "q": "Can it be combined in one tablet with other drugs?",
+      "a": "India prohibits corticosteroid fixed combinations for internal use, with a narrow exception for tamsulosin 0.4 mg with deflazacort 30 mg."
+    },
+    {
+      "q": "Should I carry a steroid card?",
+      "a": "Long-term users are often advised to, so that emergency staff know."
+    }
+  ],
+  "hi": {
+    "name": "डिफ्लाज़ाकोर्ट",
+    "title": "डिफ्लाज़ाकोर्ट के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "डिफ्लाज़ाकोर्ट मुंह से लेने वाली steroid दवा है, जो सूजन और प्रतिरक्षा से जुड़े रोगों तथा Duchenne muscular dystrophy में दी जाती है।",
+    "uses": [
+      "Duchenne muscular dystrophy",
+      "गठिया और autoimmune सूजन वाले रोग",
+      "गंभीर allergy और asthma का बढ़ना, डॉक्टर की सलाह पर",
+      "nephrotic syndrome और कुछ kidney रोग",
+      "त्वचा के सूजन वाले रोग"
+    ],
+    "howItWorks": "यह सूजन और immune संकेतों को दबाती है।",
+    "sideEffects": [
+      "भूख और वज़न बढ़ना",
+      "चेहरा गोल होना",
+      "sugar बढ़ना",
+      "गंभीर: संक्रमण, हड्डी टूटना"
+    ],
+    "precautions": [
+      "अचानक बंद न करें",
+      "TB, diabetes, BP बताएं",
+      "live vaccine से बचें",
+      "गर्भावस्था: तभी लें जब डॉक्टर लाभ को जोखिम से ज्यादा मानें। स्तनपान: दवा दूध में जाकर बच्चे पर असर कर सकती है, इसलिए स्तनपान से पहले पूछें"
+    ],
+    "faq": [
+      {
+        "q": "अचानक बंद करें?",
+        "a": "नहीं, धीरे-धीरे घटाएं।"
+      },
+      {
+        "q": "क्या यह सुरक्षित steroid है?",
+        "a": "जोखिम रहते हैं।"
+      },
+      {
+        "q": "बच्चों में?",
+        "a": "विकास पर निगरानी ज़रूरी।"
+      },
+      {
+        "q": "क्या combination गोली चलती है?",
+        "a": "ज़्यादातर steroid combination प्रतिबंधित हैं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Deflazacort oral suspension prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=14569f71-573e-49fd-b80e-b3b52531b1c8"
+    },
+    {
+      "title": "MedlinePlus: Deflazacort",
+      "url": "https://medlineplus.gov/druginfo/meds/a617024.html"
+    },
+    {
+      "title": "CDSCO: updated list of banned drugs",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadConsumer/Updated%20Banned%20Drugs%20List%20(1).pdf"
+    }
+  ]
+}

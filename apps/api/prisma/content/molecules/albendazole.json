@@ -1,0 +1,118 @@
+{
+  "slug": "albendazole",
+  "description": "Albendazole is an anthelmintic medicine that treats infections caused by worms. Its US label uses cover neurocysticercosis and hydatid disease, and it is also widely used for common intestinal worms under public health programmes. A doctor decides whether it is needed and for how long.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Albendazole stops worms from taking up glucose by damaging their internal transport structures (microtubules). The worm or larva runs out of energy and dies. The liver converts albendazole into its active form, so liver function matters during longer courses. Taking it only when prescribed matters for safety.",
+  "uses": [
+    "Neurocysticercosis caused by pork tapeworm larvae",
+    "Cystic hydatid disease of the liver, lung or abdominal lining, often with surgery",
+    "Common intestinal worm infections such as roundworm, hookworm and whipworm",
+    "Deworming under government public health programmes"
+  ],
+  "sideEffects": {
+    "common": [
+      "Stomach pain",
+      "Nausea and vomiting",
+      "Headache",
+      "Dizziness",
+      "Reversible hair loss on longer courses"
+    ],
+    "serious": [
+      "Bone marrow suppression with low blood counts, which has been fatal",
+      "Liver injury with raised liver enzymes",
+      "Seizures or raised pressure in the brain when treating neurocysticercosis",
+      "Allergic reactions with rash or hives"
+    ]
+  },
+  "precautions": [
+    "Pregnancy: may harm an unborn baby; pregnancy should be ruled out and contraception used during treatment and for 3 days after the last dose",
+    "Not for people allergic to albendazole, mebendazole or related benzimidazoles",
+    "Longer courses need blood count and liver enzyme tests",
+    "Tell the doctor about liver disease, cimetidine and other medicines",
+    "Neurocysticercosis needs specialist care, often with steroid and anti-seizure medicines",
+    "Breastfeeding: low levels pass into breast milk; use only if a doctor advises"
+  ],
+  "forms": "Commonly seen as 400 mg chewable tablets, 200 mg/5 ml oral suspension and combinations with ivermectin.",
+  "storage": "Store in a cool, dry place away from direct light, in the original pack, as directed on the label and out of reach of children.",
+  "tradeNote": "Albendazole is part of the anthelmintic segment, prescribed by general physicians, paediatricians and, for tissue infections, neurologists and surgeons. As a Schedule H drug, the pack carries the Rx warning and retail sale needs a registered medical practitioner's prescription; keep purchase and sale records with batch numbers as your drug licence requires.",
+  "faq": [
+    {
+      "q": "What is albendazole used for?",
+      "a": "It treats worm infections. These include common intestinal worms and serious tissue infections such as neurocysticercosis and hydatid disease. The course differs widely between these, so a doctor should decide."
+    },
+    {
+      "q": "Can albendazole be taken in pregnancy?",
+      "a": "It can harm the unborn baby. Doctors rule out pregnancy before treatment where relevant and advise contraception during the course and for 3 days after. Tell your doctor if you could be pregnant."
+    },
+    {
+      "q": "Why does my doctor ask for blood tests with albendazole?",
+      "a": "Longer courses can lower blood cell counts and raise liver enzymes. Regular blood count and liver tests help detect this early so treatment can be stopped if needed."
+    },
+    {
+      "q": "Does albendazole cause hair loss?",
+      "a": "Some people notice thinning hair, mainly on longer courses. It is usually reversible after the medicine is stopped. Speak to your doctor if it worries you."
+    },
+    {
+      "q": "Is albendazole an antibiotic?",
+      "a": "No. It is an anthelmintic, which means it acts against worms. It does not treat bacterial or viral infections."
+    }
+  ],
+  "hi": {
+    "name": "एल्बेंडाजोल",
+    "title": "एल्बेंडाजोल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "एल्बेंडाजोल पेट के कीड़े और कीड़ों से होने वाले कुछ गंभीर संक्रमण की दवा है। डॉक्टर तय करते हैं कि इसकी जरूरत है या नहीं और कितने समय तक। इसे डॉक्टर की सलाह पर ही लें।",
+    "uses": [
+      "पेट के आम कीड़े, जैसे राउंडवर्म और हुकवर्म",
+      "न्यूरोसिस्टीसर्कोसिस (दिमाग में टेपवर्म का संक्रमण)",
+      "हाइडेटिड रोग (लिवर या फेफड़े में सिस्ट)"
+    ],
+    "howItWorks": "यह कीड़ों को ग्लूकोज लेने से रोकती है। ऊर्जा न मिलने पर कीड़े मर जाते हैं।",
+    "sideEffects": [
+      "पेट दर्द, मितली, उल्टी",
+      "सिर दर्द, चक्कर",
+      "लंबे कोर्स में बाल झड़ना (आमतौर पर वापस आ जाते हैं)",
+      "गंभीर: खून की कोशिकाएं कम होना",
+      "गंभीर: लिवर पर असर, दौरे"
+    ],
+    "precautions": [
+      "गर्भावस्था: बच्चे को नुकसान हो सकता है; पहले गर्भ न होने की पुष्टि करें और इलाज के दौरान व आखिरी खुराक के 3 दिन बाद तक गर्भनिरोधक अपनाएं",
+      "albendazole, mebendazole या इसी वर्ग (benzimidazole) की दवा से एलर्जी हो तो न लें",
+      "लंबे कोर्स में खून की गिनती और लिवर एंजाइम की जांच जरूरी है",
+      "लिवर की बीमारी, cimetidine और दूसरी दवाओं के बारे में डॉक्टर को बताएं",
+      "दिमाग के कीड़े (neurocysticercosis) का इलाज विशेषज्ञ की देखरेख में होता है, अक्सर स्टेरॉयड और दौरे की दवा के साथ",
+      "स्तनपान: थोड़ी मात्रा दूध में जाती है; डॉक्टर की सलाह पर ही लें"
+    ],
+    "faq": [
+      {
+        "q": "एल्बेंडाजोल किस काम आती है?",
+        "a": "यह पेट के कीड़ों और कीड़ों से होने वाले कुछ गंभीर संक्रमण में दी जाती है। बीमारी के हिसाब से कोर्स अलग होता है, इसलिए डॉक्टर से पूछें।"
+      },
+      {
+        "q": "क्या प्रेगनेंसी में ले सकते हैं?",
+        "a": "इससे गर्भ में बच्चे को नुकसान हो सकता है। गर्भ हो या होने की संभावना हो तो डॉक्टर को जरूर बताएं।"
+      },
+      {
+        "q": "क्या इससे बाल झड़ते हैं?",
+        "a": "लंबे कोर्स में कुछ लोगों के बाल पतले हो सकते हैं। दवा बंद होने पर आमतौर पर वापस आ जाते हैं।"
+      },
+      {
+        "q": "क्या यह एंटीबायोटिक है?",
+        "a": "नहीं। यह कीड़े मारने वाली दवा है, बैक्टीरिया या वायरस पर असर नहीं करती।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "MedlinePlus Drug Information: Albendazole",
+      "url": "https://medlineplus.gov/druginfo/meds/a610019.html"
+    },
+    {
+      "title": "DailyMed: Albendazole tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9ac95554-94c9-1f38-8f49-ec11979e4ba4"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act 1940 and Rules 1945 (Schedules H and H1, Rules 65 and 97)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

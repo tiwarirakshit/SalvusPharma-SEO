@@ -1,0 +1,135 @@
+{
+  "slug": "cyproheptadine",
+  "name": "Cyproheptadine",
+  "therapeuticClass": "First-generation antihistamine with antiserotonin action",
+  "category": "antihistamines-anti-allergics",
+  "aliases": [],
+  "metaTitle": "Cyproheptadine: Uses, Side Effects, Cautions",
+  "metaDescription": "Cyproheptadine for allergy and urticaria: drowsiness, children and elderly cautions, appetite misuse and banned Indian combinations.",
+  "regulatoryNote": "Single-ingredient cyproheptadine is available. Cyproheptadine with lysine or peptone, with thiamine, and several 2024 vitamin or tricholine citrate combinations are prohibited under Section 26A.",
+  "description": "Cyproheptadine is an older, sedating antihistamine that also blocks serotonin. Its labelled uses are allergic rhinitis, allergic conjunctivitis, urticaria including cold urticaria, and as an add-on after anaphylaxis has been controlled. It is often misused to increase appetite or weight, which is not a US-labelled indication.",
+  "schedule": "Schedule G (take only under medical supervision)",
+  "mechanism": "It competes with histamine at H1 receptors and antagonises serotonin and, to a degree, acetylcholine. Crossing into the brain causes sleepiness and can increase hunger.",
+  "uses": [
+    "Seasonal, perennial and vasomotor rhinitis",
+    "Allergic conjunctivitis",
+    "Mild urticaria and angioedema, cold urticaria and dermatographism",
+    "Add-on to adrenaline after anaphylaxis is controlled"
+  ],
+  "sideEffects": {
+    "common": [
+      "Drowsiness",
+      "Dry mouth",
+      "Dizziness",
+      "Increased appetite and weight gain",
+      "Blurred vision"
+    ],
+    "serious": [
+      "Paradoxical excitement or seizures in children",
+      "Urine retention",
+      "Raised eye pressure",
+      "Blood count changes",
+      "Liver injury"
+    ]
+  },
+  "precautions": [
+    "Not for newborns or premature infants",
+    "Contraindicated while breastfeeding and with MAO inhibitors",
+    "Avoid in angle-closure glaucoma, enlarged prostate with retention and stomach outlet obstruction",
+    "US labelling contraindicates it in elderly, debilitated people",
+    "Alcohol and sedatives increase sleepiness",
+    "Do not drive if drowsy",
+    "Ask the doctor before use in pregnancy; do not use while breastfeeding"
+  ],
+  "forms": "Sold in India as 4 mg tablets and syrup.",
+  "storage": "Keep tablets and syrup at room temperature, tightly closed and out of children's reach.",
+  "tradeNote": "A low-cost allergy product used by general physicians and dermatologists. Do not market it as a weight gain or appetite tonic, and avoid the prohibited multivitamin combinations.",
+  "faq": [
+    {
+      "q": "Does cyproheptadine increase weight?",
+      "a": "It can raise appetite as a side effect. Using it to gain weight is not an approved use in US labelling and carries risks."
+    },
+    {
+      "q": "Is it safe for small children?",
+      "a": "Young children can become excited or very sleepy. It must not be given to newborns; a doctor should decide for others."
+    },
+    {
+      "q": "Will it make me drowsy?",
+      "a": "Yes, very often. Avoid driving and alcohol."
+    },
+    {
+      "q": "Are cyproheptadine tonics allowed in India?",
+      "a": "Several fixed combinations with vitamins, thiamine, lysine or peptone are prohibited."
+    },
+    {
+      "q": "Can it be used during an anaphylaxis attack?",
+      "a": "No. Adrenaline is first. Antihistamines are only an add-on later."
+    }
+  ],
+  "hi": {
+    "name": "साइप्रोहेप्टाडीन",
+    "title": "साइप्रोहेप्टाडीन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "साइप्रोहेप्टाडीन नींद लाने वाली पुरानी antihistamine है, जो allergy और पित्ती में दी जाती है। भूख या वज़न बढ़ाने के लिए खुद से न लें।",
+    "uses": [
+      "मौसमी, साल भर की और vasomotor नाक की allergy",
+      "आंख की allergy",
+      "पित्ती, angioedema, cold urticaria और dermatographism",
+      "anaphylaxis काबू होने के बाद adrenaline के साथ सहायक दवा"
+    ],
+    "howItWorks": "यह histamine और serotonin के असर को रोकती है।",
+    "sideEffects": [
+      "नींद",
+      "मुंह सूखना",
+      "भूख बढ़ना",
+      "गंभीर: पेशाब रुकना, बच्चों में दौरा"
+    ],
+    "precautions": [
+      "नवजात को न दें",
+      "स्तनपान में न लें",
+      "glaucoma या पेशाब रुकने वाले prostate रोग में न लें",
+      "शराब से बचें",
+      "MAO inhibitor के साथ न लें",
+      "गर्भावस्था में लेने से पहले डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "क्या इससे वज़न बढ़ता है?",
+        "a": "भूख बढ़ सकती है, पर यह मंज़ूर उपयोग नहीं।"
+      },
+      {
+        "q": "क्या नींद आती है?",
+        "a": "हां।"
+      },
+      {
+        "q": "भूख वाली syrup?",
+        "a": "कई combination प्रतिबंधित हैं।"
+      },
+      {
+        "q": "बच्चों को दें?",
+        "a": "केवल डॉक्टर की सलाह से।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Cyproheptadine hydrochloride tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=56f428c9-8d33-4c91-91d8-1fe194335066"
+    },
+    {
+      "title": "MedlinePlus: Cyproheptadine",
+      "url": "https://medlineplus.gov/druginfo/meds/a682541.html"
+    },
+    {
+      "title": "Medical Dialogues: 156 FDCs prohibited in August 2024 (reproduces the notifications)",
+      "url": "https://medicaldialogues.in/news/industry/pharma/156-fdcs-banned-with-immediate-effect-declared-irrational-ministry-of-health-and-family-welfare-133619"
+    },
+    {
+      "title": "CDSCO: updated list of banned drugs",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadConsumer/Updated%20Banned%20Drugs%20List%20(1).pdf"
+    },
+    {
+      "title": "CDSCO: Drugs Rules, 1945, compiled up to July 2024 (Schedules G and H)",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/drug_rules/Drugs%20Rules%201945_2024%2009.pdf"
+    }
+  ]
+}

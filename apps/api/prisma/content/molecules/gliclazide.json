@@ -1,0 +1,121 @@
+{
+  "slug": "gliclazide",
+  "name": "Gliclazide",
+  "therapeuticClass": "Sulfonylurea",
+  "category": "antidiabetics",
+  "aliases": [],
+  "metaTitle": "Gliclazide: Uses, Side Effects, Forms",
+  "metaDescription": "Gliclazide lowers blood sugar in type 2 diabetes by releasing insulin. Know the low sugar risk, contraindications and tablet forms.",
+  "regulatoryNote": "Gliclazide alone is not prohibited. Some combinations are, including gliclazide with chromium picolinate (S.O. 3080(E), 11 June 2026) and certain gliclazide and metformin strengths.",
+  "description": "Gliclazide is a sulfonylurea used to lower blood sugar in adults with type 2 diabetes when diet, exercise and weight control are not enough. It makes the pancreas release more insulin, so it can cause low blood sugar. It should be taken only as prescribed, with regular meals and monitoring.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Gliclazide closes ATP-sensitive potassium channels on beta cells, which triggers insulin release. It needs working beta cells, so it does not help type 1 diabetes. It is cleared mainly after liver breakdown, with the kidneys removing the products. Weight gain can follow from the extra insulin.",
+  "uses": [
+    "Type 2 diabetes in adults when diet, exercise and weight control are not enough, alone or with other glucose-lowering medicines"
+  ],
+  "sideEffects": {
+    "common": [
+      "Low blood sugar",
+      "Weight gain",
+      "Nausea",
+      "Abdominal pain",
+      "Constipation or diarrhoea"
+    ],
+    "serious": [
+      "Severe hypoglycaemia",
+      "Serious skin reaction",
+      "Liver injury",
+      "Blood count changes",
+      "Haemolysis in G6PD deficiency"
+    ]
+  },
+  "precautions": [
+    "Not for type 1 diabetes, ketoacidosis, or diabetic coma",
+    "Avoid in severe kidney or liver impairment",
+    "Do not use with miconazole",
+    "Regular meals are essential and alcohol raises low sugar risk",
+    "Modified-release tablets are not to be crushed or chewed",
+    "Pregnancy: avoid; insulin is preferred, so tell the doctor when planning or as soon as you are pregnant",
+    "Breastfeeding: contraindicated because of the risk of low sugar in the baby"
+  ],
+  "forms": "Commonly marketed in India as 40 mg and 80 mg tablets and 30 mg and 60 mg modified-release tablets, often with metformin.",
+  "storage": "Store blisters at room temperature, dry and away from children who may mistake them for sweets.",
+  "tradeNote": "A chronic diabetes product prescribed by physicians and diabetologists. Schedule H applies. Keep modified-release and immediate-release strengths clearly separated to avoid dispensing errors.",
+  "faq": [
+    {
+      "q": "What is the difference between gliclazide and gliclazide MR?",
+      "a": "MR releases the drug slowly over the day, so its milligram strengths are not equal to immediate-release ones. Do not swap without advice."
+    },
+    {
+      "q": "Can gliclazide cause weight gain?",
+      "a": "Yes, modest gain can occur because of extra insulin. Diet and activity help limit it."
+    },
+    {
+      "q": "What if I miss a meal?",
+      "a": "Low sugar can follow. Carry fast sugar and ask your doctor what to do on fasting or illness days."
+    },
+    {
+      "q": "Can it be used in kidney disease?",
+      "a": "Mild to moderate disease may be managed with monitoring, but severe impairment is a contraindication."
+    },
+    {
+      "q": "Is gliclazide safe in pregnancy?",
+      "a": "Insulin is usually preferred. Tell your doctor early if you are pregnant or planning."
+    }
+  ],
+  "hi": {
+    "name": "ग्लिक्लाज़ाइड",
+    "title": "ग्लिक्लाज़ाइड के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "ग्लिक्लाज़ाइड type 2 diabetes में insulin बढ़ाकर शुगर घटाने की दवा है। इससे शुगर ज्यादा गिर सकती है।",
+    "uses": [
+      "वयस्कों में type 2 diabetes, जब परहेज, व्यायाम और वजन घटाना काफी न हो; अकेले या दूसरी दवाओं के साथ"
+    ],
+    "howItWorks": "यह pancreas से insulin निकलवाती है।",
+    "sideEffects": [
+      "शुगर गिरना",
+      "वजन बढ़ना",
+      "मितली",
+      "कब्ज या दस्त"
+    ],
+    "precautions": [
+      "type 1 diabetes में नहीं",
+      "गंभीर गुर्दा या liver रोग में नहीं",
+      "MR गोली न चबाएं, न कुचलें",
+      "miconazole के साथ न लें",
+      "गर्भावस्था: न लें; insulin बेहतर है, योजना बनाते या पता चलते ही डॉक्टर को बताएं",
+      "स्तनपान: न लें; बच्चे में शुगर गिरने का खतरा है"
+    ],
+    "faq": [
+      {
+        "q": "MR और सादी गोली बराबर हैं?",
+        "a": "नहीं, खुद न बदलें।"
+      },
+      {
+        "q": "खाना छूट जाए तो?",
+        "a": "शुगर गिर सकती है, सावधान रहें।"
+      },
+      {
+        "q": "क्या वजन बढ़ता है?",
+        "a": "थोड़ा बढ़ सकता है।"
+      },
+      {
+        "q": "गर्भावस्था में?",
+        "a": "डॉक्टर से तुरंत बात करें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "emc: Diamicron MR (gliclazide) tablets, Summary of Product Characteristics",
+      "url": "https://www.medicines.org.uk/emc/product/1321/smpc"
+    },
+    {
+      "title": "CDSCO: 16 fixed dose combinations prohibited, 11 June 2026",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/List%20of%2016%20FDCs%20banned%20dated%2011.06.2026.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

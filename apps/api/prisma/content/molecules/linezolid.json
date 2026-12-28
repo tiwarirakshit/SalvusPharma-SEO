@@ -1,0 +1,124 @@
+{
+  "slug": "linezolid",
+  "name": "Linezolid",
+  "therapeuticClass": "Oxazolidinone antibacterial",
+  "category": "antibacterials-antibiotics",
+  "aliases": [
+    "linezolid injection"
+  ],
+  "metaTitle": "Linezolid: Uses, Side Effects, Interactions",
+  "metaDescription": "Linezolid is a reserve antibiotic for resistant Gram-positive infections. Blood count and nerve risks, serotonin interactions and cautions.",
+  "description": "Linezolid is an antibiotic for serious Gram-positive infections, including pneumonia, complicated skin infections and vancomycin-resistant Enterococcus faecium. It does not treat Gram-negative bacteria. It can lower blood counts, damage nerves with long use and interact dangerously with several antidepressants.",
+  "schedule": "",
+  "mechanism": "Linezolid binds the bacterial 50S ribosome and stops the first step of protein assembly. This differs from most antibiotics, so cross-resistance is limited. It is also a weak reversible monoamine oxidase inhibitor in people, which explains its interactions.",
+  "uses": [
+    "Hospital and community acquired pneumonia from susceptible organisms",
+    "Complicated skin infections including diabetic foot without bone involvement",
+    "Vancomycin-resistant Enterococcus faecium infections"
+  ],
+  "sideEffects": {
+    "common": [
+      "Diarrhoea",
+      "Nausea",
+      "Headache",
+      "Vomiting",
+      "Taste change or tongue discolouration"
+    ],
+    "serious": [
+      "Low platelets, anaemia and low white cells",
+      "Optic and peripheral neuropathy",
+      "Serotonin syndrome",
+      "Lactic acidosis",
+      "Severe low blood sugar",
+      "Seizures"
+    ]
+  },
+  "precautions": [
+    "Contraindicated with MAO inhibitors or within two weeks of them",
+    "Caution with SSRIs, triptans and some opioids",
+    "Avoid large amounts of tyramine-rich food",
+    "Weekly blood counts for longer courses",
+    "Uncontrolled hypertension and thyrotoxicosis need care",
+    "Diabetes medicines may need adjustment",
+    "Use beyond 28 days needs close specialist monitoring",
+    "In pregnancy use only if a doctor finds it needed; while breastfeeding, ask the doctor and watch the baby for diarrhoea or vomiting"
+  ],
+  "forms": "Commonly marketed in India as 600 mg tablets, oral suspension and intravenous infusion.",
+  "storage": "Keep infusion bags in their overwrap away from light; use reconstituted suspension within the labelled period.",
+  "tradeNote": "A reserve antibiotic mainly for hospitals, chest physicians and surgeons. Supply strictly against prescription, keep full purchase and sale records, and do not promote it for routine infections, which also protects TB treatment options.",
+  "faq": [
+    {
+      "q": "What is linezolid used for?",
+      "a": "Serious infections by Gram-positive bacteria, including some resistant ones, usually when other antibiotics are unsuitable."
+    },
+    {
+      "q": "Can linezolid be taken with antidepressants?",
+      "a": "Often not. The mix can cause serotonin syndrome. Give your doctor the full medicine list."
+    },
+    {
+      "q": "Why are blood tests needed?",
+      "a": "Linezolid can suppress bone marrow, more so with courses longer than two weeks."
+    },
+    {
+      "q": "Which foods should I limit?",
+      "a": "Large amounts of aged cheese, fermented or cured foods and some alcoholic drinks, which contain tyramine."
+    },
+    {
+      "q": "Does it work for viral infections?",
+      "a": "No. It acts only on certain bacteria."
+    }
+  ],
+  "hi": {
+    "name": "लिनेज़ोलिड",
+    "title": "लिनेज़ोलिड के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "लिनेज़ोलिड गंभीर Gram-positive बैक्टीरियल संक्रमण के लिए reserve antibiotic है। लंबे कोर्स में खून की कोशिकाएं घट सकती हैं और कुछ antidepressants के साथ खतरनाक असर होता है।",
+    "uses": [
+      "गंभीर निमोनिया",
+      "जटिल त्वचा संक्रमण",
+      "vancomycin-resistant enterococcus"
+    ],
+    "howItWorks": "यह बैक्टीरिया का protein बनना रोकती है।",
+    "sideEffects": [
+      "दस्त",
+      "मतली",
+      "सिरदर्द",
+      "गंभीर: platelets घटना, नजर या नस को नुकसान"
+    ],
+    "precautions": [
+      "MAO inhibitor के साथ या उसे बंद करने के दो हफ्ते के भीतर न लें",
+      "antidepressant बताएं",
+      "पुराना पनीर और fermented भोजन सीमित करें",
+      "blood count कराएं",
+      "गर्भावस्था में डॉक्टर जरूरी मानें तभी लें",
+      "स्तनपान में डॉक्टर से पूछें और शिशु में दस्त या उल्टी देखें"
+    ],
+    "faq": [
+      {
+        "q": "antidepressant के साथ ले सकते हैं?",
+        "a": "अक्सर नहीं, डॉक्टर को बताएं।"
+      },
+      {
+        "q": "blood test क्यों?",
+        "a": "bone marrow पर असर के कारण।"
+      },
+      {
+        "q": "क्या वायरस पर असर है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "कौन सा भोजन सीमित करें?",
+        "a": "tyramine वाले जैसे पुराना पनीर।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Linezolid prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=16007ca5-7956-4414-af38-406a6623400e"
+    },
+    {
+      "title": "MedlinePlus: Linezolid",
+      "url": "https://medlineplus.gov/druginfo/meds/a602004.html"
+    }
+  ]
+}

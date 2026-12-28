@@ -35,7 +35,7 @@ export default async function Molecules() {
                 {groups.get(l)!.map((m, i) => (
                   <li key={m.id} style={stagger(i)}><Link href={`/molecules/${m.slug}`} className="mrow card flex items-center gap-4 p-4">
                     <MoleculeArt seed={m.slug} className="glyph h-12 w-12 shrink-0 text-ink" />
-                    <span className="min-w-0 flex-1"><span className="serif block truncate text-2xl leading-tight text-ink">{m.name}</span><span className="num text-xs text-muted">{m.productCount} {m.productCount === 1 ? 'product' : 'products'}</span></span>
+                    <span className="min-w-0 flex-1"><span className="serif block truncate text-2xl leading-tight text-ink">{m.name}</span><span className="num text-xs text-muted">{m.productCount ? `${m.productCount} ${m.productCount === 1 ? 'product' : 'products'}` : 'Reference'}</span></span>
                     <Arrow />
                   </Link></li>
                 ))}

@@ -1,0 +1,129 @@
+{
+  "slug": "telmisartan-hydrochlorothiazide",
+  "name": "Telmisartan + Hydrochlorothiazide",
+  "therapeuticClass": "ARB and thiazide diuretic",
+  "category": "cardiovascular-hypertension",
+  "aliases": [
+    "Telmisartan HCTZ",
+    "Telmisartan H"
+  ],
+  "metaTitle": "Telmisartan + Hydrochlorothiazide: Uses, Risks",
+  "metaDescription": "Telmisartan with hydrochlorothiazide for high blood pressure: what each adds, side effects, pregnancy warning, salt imbalance and Indian status.",
+  "components": [
+    "telmisartan"
+  ],
+  "regulatoryNote": "Approved in India: the CDSCO approved fixed-dose combination list includes telmisartan with hydrochlorothiazide for second-line treatment of hypertension. A separate three-drug product, telmisartan with ramipril and hydrochlorothiazide, appears on the Section 26A prohibited list and is not the same thing.",
+  "description": "Telmisartan + hydrochlorothiazide is a fixed-dose tablet for high blood pressure that pairs an angiotensin receptor blocker with a thiazide diuretic (water pill). Doctors use it when one medicine alone does not control pressure, or when two are clearly needed. It must not be taken in pregnancy and needs a prescription.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Telmisartan blocks angiotensin II at the AT1 receptor, so blood vessels relax. Hydrochlorothiazide makes the kidneys pass more salt and water. The diuretic on its own tends to lower potassium, while telmisartan tends to raise it, so the two partly offset each other. Blood pressure falls more than with either alone.",
+  "uses": [
+    "High blood pressure not controlled on one medicine",
+    "Initial treatment when a doctor expects that more than one drug is needed"
+  ],
+  "sideEffects": {
+    "common": [
+      "Dizziness",
+      "Tiredness",
+      "Upper respiratory infection",
+      "Diarrhoea",
+      "Nausea"
+    ],
+    "serious": [
+      "Harm or death of the unborn baby",
+      "Fainting from very low blood pressure",
+      "Low sodium or abnormal potassium",
+      "Worsening kidney function",
+      "Sudden eye pain or blurred vision (acute angle-closure glaucoma)",
+      "Swelling of face or throat"
+    ]
+  },
+  "precautions": [
+    "Contraindicated if no urine is being passed (anuria) or with allergy to sulfonamide-derived medicines",
+    "Do not combine with aliskiren in diabetes",
+    "Kidney function, sodium, potassium and uric acid need periodic checks",
+    "Can raise lithium to toxic levels",
+    "NSAID painkillers can blunt the effect and strain the kidneys",
+    "Thiazides can worsen gout and blood sugar control",
+    "Pregnancy (boxed warning): can injure or kill the unborn baby, so stop as soon as pregnancy is detected. Breastfeeding: ask your doctor; another medicine is usually preferable"
+  ],
+  "forms": "Commonly marketed in India as tablets combining telmisartan 40 mg or 80 mg with hydrochlorothiazide 12.5 mg.",
+  "storage": "Keep tablets in the original blister until use, in a dry place at the temperature printed on the pack.",
+  "tradeNote": "A chronic-therapy cardiology line, prescribed mainly by physicians, cardiologists and nephrologists. Keep strips sealed against humidity; record purchases and prescription sales as your drug licence requires.",
+  "faq": [
+    {
+      "q": "Why add hydrochlorothiazide to telmisartan?",
+      "a": "It removes extra salt and water, which adds to the blood pressure lowering of telmisartan. Doctors usually choose the pair when a single medicine has not reached the target."
+    },
+    {
+      "q": "Will this tablet make me urinate more?",
+      "a": "Possibly, especially in the first days. Tell your doctor if you have vomiting, diarrhoea, heavy sweating or unusual weakness, because fluid and salt loss can add up."
+    },
+    {
+      "q": "Is telmisartan H safe during pregnancy?",
+      "a": "No. Drugs acting on the renin-angiotensin system can injure or kill the developing baby. Contact your doctor at once if you are pregnant or planning to be."
+    },
+    {
+      "q": "Which tests are needed while taking it?",
+      "a": "Doctors commonly check kidney function, sodium, potassium and sometimes sugar and uric acid, along with blood pressure readings."
+    },
+    {
+      "q": "Is this combination approved in India?",
+      "a": "Yes. The CDSCO list of approved fixed-dose combinations includes telmisartan with hydrochlorothiazide as second-line treatment of high blood pressure."
+    }
+  ],
+  "hi": {
+    "name": "टेल्मिसार्टन + हाइड्रोक्लोरोथियाज़ाइड",
+    "title": "टेल्मिसार्टन + हाइड्रोक्लोरोथियाज़ाइड के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह हाई ब्लड प्रेशर की दो दवाओं वाली गोली है: टेल्मिसार्टन नसों को ढीला करती है और हाइड्रोक्लोरोथियाज़ाइड पेशाब के रास्ते नमक-पानी निकालती है। गर्भावस्था में न लें। केवल डॉक्टर के पर्चे पर।",
+    "uses": [
+      "एक दवा से काबू न होने वाला हाई BP",
+      "जब डॉक्टर के अनुसार शुरू से दो दवाओं की जरूरत हो"
+    ],
+    "howItWorks": "एक दवा नसों को फैलाती है, दूसरी शरीर का अतिरिक्त नमक और पानी घटाती है।",
+    "sideEffects": [
+      "चक्कर",
+      "थकान",
+      "दस्त",
+      "गंभीर: बेहोशी, आंख में अचानक दर्द, सोडियम गिरना"
+    ],
+    "precautions": [
+      "पेशाब बंद हो या sulfonamide दवाओं से एलर्जी हो तो न लें",
+      "किडनी और नमक की जांच कराएं",
+      "गाउट या शुगर हो तो बताएं",
+      "lithium लेते हों तो बताएं",
+      "गर्भावस्था (boxed warning): अजन्मे बच्चे को गंभीर नुकसान या मृत्यु हो सकती है, इसलिए गर्भ का पता चलते ही बंद करें और बिल्कुल न लें। स्तनपान: डॉक्टर से पूछें; आम तौर पर दूसरी दवा बेहतर होती है"
+    ],
+    "faq": [
+      {
+        "q": "यह गोली कब दी जाती है?",
+        "a": "जब एक दवा से ब्लड प्रेशर काबू में न आए।"
+      },
+      {
+        "q": "क्या पेशाब ज्यादा आएगा?",
+        "a": "शुरू में आ सकता है। उल्टी-दस्त हो तो डॉक्टर को बताएं।"
+      },
+      {
+        "q": "क्या गर्भावस्था में ले सकते हैं?",
+        "a": "नहीं, इससे बच्चे को गंभीर नुकसान हो सकता है।"
+      },
+      {
+        "q": "क्या BP ठीक होने पर बंद कर दें?",
+        "a": "डॉक्टर से पूछे बिना बंद न करें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Telmisartan and hydrochlorothiazide tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=681dfb5c-fc5c-427e-81f6-4b4e934978a2"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/01.07.2021%20Approved%20FDC%20list%20till%2031st%20Dec%202019.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (schedules)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "slug": "liposomal-iron",
+  "name": "Liposomal Iron",
+  "therapeuticClass": "Oral iron supplement",
+  "category": "vitamins-minerals-nutraceuticals",
+  "aliases": [
+    "liposomal ferric pyrophosphate"
+  ],
+  "metaTitle": "Liposomal Iron: What It Is and the Evidence",
+  "metaDescription": "Liposomal iron wraps ferric iron in a lipid layer to reduce stomach upset. What research shows, cautions, overdose risk and licensing checks.",
+  "description": "Liposomal iron is iron, usually ferric pyrophosphate, enclosed in a phospholipid coating. It is sold for iron deficiency in people who struggle with ordinary iron salts. Early studies suggest it may be easier on the stomach, but evidence that it works better than standard iron is limited.",
+  "schedule": "",
+  "mechanism": "The lipid layer shields the iron from stomach contents, which may lessen irritation and allow part of it to be absorbed through routes other than the usual gut iron transporter. Once absorbed, iron is used to make haemoglobin and refill stores. Product formulations differ considerably.",
+  "uses": [
+    "Iron deficiency, with or without anaemia, when ordinary iron salts are not tolerated"
+  ],
+  "sideEffects": {
+    "common": [
+      "Mild nausea",
+      "Constipation or loose stool",
+      "Abdominal discomfort",
+      "Dark stool"
+    ],
+    "serious": [
+      "Accidental iron poisoning in children",
+      "Iron overload with needless long use",
+      "Allergy to an excipient such as soy derived lipid"
+    ]
+  },
+  "precautions": [
+    "Avoid in haemochromatosis and other iron overload",
+    "Confirm deficiency with tests such as ferritin",
+    "Keep a gap from levothyroxine and certain antibiotics",
+    "Severe anaemia or ongoing blood loss needs medical treatment, not a supplement alone",
+    "Check the elemental iron amount on the label",
+    "Keep away from children",
+    "Pregnancy: iron is often needed, but choose the product and amount with your obstetrician",
+    "Breastfeeding: take on a doctor's advice"
+  ],
+  "forms": "Marketed in India as capsules, tablets, sachets and drops, many as food supplements, with widely varying elemental iron content.",
+  "storage": "Follow the pack for heat limits, because lipid coatings can degrade when hot.",
+  "tradeNote": "A premium haematinic and nutraceutical niche used by gynaecologists, physicians and paediatricians. Check whether the brand is a licensed drug or an FSSAI food product, and avoid superiority claims the label cannot support.",
+  "faq": [
+    {
+      "q": "What is liposomal iron?",
+      "a": "It is iron packed inside a fatty coating, intended to improve comfort and absorption compared with plain iron salts."
+    },
+    {
+      "q": "Is liposomal iron better than ferrous sulphate?",
+      "a": "That is not clearly established. Some people tolerate it better, but conventional iron remains well studied and inexpensive."
+    },
+    {
+      "q": "Can it be taken with food?",
+      "a": "Many products allow it, but follow the label and your doctor, since formulations differ."
+    },
+    {
+      "q": "How will I know it is working?",
+      "a": "A doctor rechecks haemoglobin and ferritin after some weeks. Feeling better alone is not enough."
+    },
+    {
+      "q": "Is it safe in pregnancy?",
+      "a": "Iron is often needed in pregnancy, but choose the product and amount with your obstetrician."
+    }
+  ],
+  "hi": {
+    "name": "लिपोसोमल आयरन",
+    "title": "लिपोसोमल आयरन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "लिपोसोमल आयरन में iron को वसा की परत में लपेटा जाता है, ताकि पेट में परेशानी कम हो। साधारण iron से बेहतर होने के प्रमाण सीमित हैं।",
+    "uses": [
+      "iron की कमी, anaemia हो या न हो, जब साधारण iron सहन न हो"
+    ],
+    "howItWorks": "परत iron को पेट से बचाकर आंत तक पहुंचाती है।",
+    "sideEffects": [
+      "हल्की मतली",
+      "कब्ज",
+      "काला मल",
+      "गंभीर: बच्चों में iron विषाक्तता"
+    ],
+    "precautions": [
+      "iron overload में न लें",
+      "ferritin जांच कराएं",
+      "thyroid दवा से अंतर रखें",
+      "बच्चों से दूर रखें",
+      "गर्भावस्था: iron की ज़रूरत अक्सर होती है, पर उत्पाद और मात्रा प्रसूति विशेषज्ञ से तय करें",
+      "स्तनपान: डॉक्टर की सलाह पर लें"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह साधारण iron से अच्छा है?",
+        "a": "यह साफ तौर पर साबित नहीं है।"
+      },
+      {
+        "q": "जांच जरूरी है?",
+        "a": "हां, haemoglobin और ferritin।"
+      },
+      {
+        "q": "गर्भावस्था में ले सकते हैं?",
+        "a": "प्रसूति विशेषज्ञ से पूछकर।"
+      },
+      {
+        "q": "मल काला होना सामान्य है?",
+        "a": "हां, पर दर्द या कमजोरी हो तो दिखाएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "PMC: Microencapsulated liposomal iron in female iron deficiency anaemia (open-label study)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6609302"
+    },
+    {
+      "title": "NIH Office of Dietary Supplements: Iron fact sheet",
+      "url": "https://ods.od.nih.gov/factsheets/IRON-HealthProfessional/"
+    }
+  ]
+}

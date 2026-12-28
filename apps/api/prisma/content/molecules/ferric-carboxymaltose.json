@@ -1,0 +1,121 @@
+{
+  "slug": "ferric-carboxymaltose",
+  "name": "Ferric Carboxymaltose",
+  "therapeuticClass": "Intravenous iron",
+  "category": "vitamins-minerals-nutraceuticals",
+  "aliases": [
+    "FCM",
+    "iron carboxymaltose"
+  ],
+  "metaTitle": "Ferric Carboxymaltose: Uses and Safety",
+  "metaDescription": "Ferric carboxymaltose is an intravenous iron for iron deficiency when oral iron fails. Learn the hypophosphatemia warning and storage.",
+  "description": "Ferric carboxymaltose is an iron injection given into a vein to correct iron deficiency when oral iron is not tolerated or does not work, and in some patients with kidney disease or heart failure. It can cause severe low phosphate. It must be given by trained staff with a registered medical practitioner's order.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "The iron is held inside a carbohydrate shell, which lets a large amount be infused at one sitting. Cells of the reticuloendothelial system take up the complex and release iron to make haemoglobin and refill stores. Haemoglobin then rises over the following weeks.",
+  "uses": [
+    "Iron deficiency anaemia in adults and children from 1 year with intolerance or poor response to oral iron",
+    "Iron deficiency anaemia in adults with non-dialysis chronic kidney disease",
+    "Iron deficiency in adults with heart failure of NYHA class II or III to improve exercise capacity"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Flushing",
+      "Headache or dizziness",
+      "Raised blood pressure",
+      "Injection site reaction"
+    ],
+    "serious": [
+      "Severe allergic reaction including anaphylaxis",
+      "Severe and prolonged low phosphate with bone softening and fractures",
+      "Brown staining of skin if the drug leaks",
+      "Marked rise in blood pressure"
+    ]
+  },
+  "precautions": [
+    "Give only where anaphylaxis can be treated and observe after the dose",
+    "Check phosphate before repeat courses and in at-risk patients",
+    "Not for anaemia without proven iron deficiency or in iron overload",
+    "Watch for pain, fatigue or bone symptoms after treatment",
+    "Pregnancy, especially the first trimester, is a specialist decision, as reactions can affect the baby. Breastfeeding: iron passes into milk, so tell the doctor and watch the baby for constipation or diarrhoea",
+    "Avoid leakage outside the vein"
+  ],
+  "forms": "Commonly marketed in India as vials of 500 mg in 10 ml and 1000 mg in 20 ml for infusion.",
+  "storage": "Store vials as the label states, without freezing; dilute only with the permitted solution and use promptly.",
+  "tradeNote": "This is a hospital and clinic injectable used by physicians, nephrologists, gynaecologists and cardiologists. Supply to authorised buyers on prescription or institutional order, maintain batch records and protect vials from freezing.",
+  "faq": [
+    {
+      "q": "When is ferric carboxymaltose given instead of iron tablets?",
+      "a": "When tablets are not tolerated, not absorbed or too slow for the situation, or in certain kidney and heart failure patients. Iron deficiency should be confirmed by tests."
+    },
+    {
+      "q": "What is the phosphate warning?",
+      "a": "It can sharply lower blood phosphate, causing weakness, bone pain and fractures, especially after repeated courses. Tests may be ordered."
+    },
+    {
+      "q": "Can it be taken at home?",
+      "a": "No. It should be given in a setting that can manage a severe allergic reaction, with observation afterwards."
+    },
+    {
+      "q": "Why did the skin turn brown at the drip site?",
+      "a": "Leaked iron can stain the skin, sometimes for a long time. Tell the nurse at once if the site hurts or swells."
+    },
+    {
+      "q": "Should I continue iron tablets after the infusion?",
+      "a": "Ask your doctor. Oral iron is often paused, since the infusion already refills stores."
+    }
+  ],
+  "hi": {
+    "name": "फेरिक कार्बोक्सीमाल्टोज़",
+    "title": "फेरिक कार्बोक्सीमाल्टोज़ के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह नस में दी जाने वाली iron की दवा है, जब गोलियां सहन न हों या असर न करें। इससे खून में phosphate बहुत घट सकता है।",
+    "uses": [
+      "iron की कमी वाला anaemia, जब गोली सहन न हो या असर न करे",
+      "गुर्दा रोग (बिना dialysis) वाले वयस्कों में iron की कमी का anaemia",
+      "heart failure में iron की कमी"
+    ],
+    "howItWorks": "यह iron को carbohydrate आवरण में देकर भंडार भरती है।",
+    "sideEffects": [
+      "मितली",
+      "गर्मी लगना",
+      "सिरदर्द",
+      "BP बढ़ना",
+      "गंभीर: एलर्जी, हड्डी में दर्द"
+    ],
+    "precautions": [
+      "अस्पताल या क्लिनिक में ही लगवाएं",
+      "बार-बार लेने पर phosphate जांचें",
+      "iron की कमी साबित हो तभी",
+      "गर्भावस्था, खासकर पहली तिमाही, में विशेषज्ञ तय करें; reaction का असर बच्चे पर पड़ सकता है",
+      "स्तनपान: iron दूध में जाता है; डॉक्टर को बताएं और बच्चे में कब्ज या दस्त पर नजर रखें"
+    ],
+    "faq": [
+      {
+        "q": "क्या घर पर लगवा सकते हैं?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "क्या एक बार में पूरा हो जाता है?",
+        "a": "वजन और कमी के अनुसार डॉक्टर तय करते हैं।"
+      },
+      {
+        "q": "बाद में हड्डी दर्द हो तो?",
+        "a": "डॉक्टर को बताएं।"
+      },
+      {
+        "q": "जगह पर दाग पड़े तो?",
+        "a": "तुरंत नर्स को बताएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Ferric carboxymaltose injection prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7f05ab1e-aed4-4f87-b939-2dc9719aa34c"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

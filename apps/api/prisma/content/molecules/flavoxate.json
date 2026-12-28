@@ -1,0 +1,122 @@
+{
+  "slug": "flavoxate",
+  "name": "Flavoxate",
+  "therapeuticClass": "Urinary antispasmodic",
+  "category": "urology-nephrology",
+  "aliases": [
+    "flavoxate hydrochloride"
+  ],
+  "metaTitle": "Flavoxate: Uses, Side Effects, Forms",
+  "metaDescription": "Flavoxate relieves urgency, frequency and bladder pain in urinary conditions. It does not cure infection. See contraindications.",
+  "regulatoryNote": "Flavoxate alone is not on the CDSCO prohibited lists we checked. Flavoxate HCl with ofloxacin is prohibited (S.O. 3340(E), August 2024 list).",
+  "description": "Flavoxate is a urinary antispasmodic that eases burning, urgency, frequency, night-time urination and pain above the pubic bone in conditions such as cystitis and prostatitis. It only relieves symptoms and does not cure infection. A registered medical practitioner should find the cause and prescribe it.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Flavoxate relaxes the smooth muscle of the bladder and urinary passage and has mild antimuscarinic and local pain-easing actions. The calmer bladder holds urine with less urgency. It has no antibacterial effect. Symptom relief does not mean the underlying cause has gone.",
+  "uses": [
+    "Relief of painful or urgent urination, frequency, night-time urination, suprapubic pain and incontinence in cystitis, prostatitis and urethritis"
+  ],
+  "sideEffects": {
+    "common": [
+      "Dry mouth",
+      "Nausea",
+      "Blurred vision",
+      "Drowsiness",
+      "Headache"
+    ],
+    "serious": [
+      "Raised eye pressure",
+      "Confusion, especially in the elderly",
+      "Rapid heartbeat",
+      "Allergic skin reaction",
+      "Low white blood cell count"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in pyloric, duodenal or intestinal obstruction, achalasia, gastrointestinal bleeding and urinary outflow obstruction",
+    "Use carefully in suspected glaucoma",
+    "Can cause drowsiness and blurred vision, so take care driving",
+    "Heat stroke risk in hot weather as sweating falls",
+    "Urinary infection needs its own antibiotic if the doctor finds one",
+    "Pregnancy: only if clearly needed. Breastfeeding: not known if it passes into milk, so use with caution on advice. Children need a doctor's decision"
+  ],
+  "forms": "Commonly marketed in India as 200 mg tablets. The fixed combination with ofloxacin is prohibited.",
+  "storage": "Keep tablets at room temperature away from moisture.",
+  "tradeNote": "A urology support product prescribed by physicians, urologists and gynaecologists. It is Schedule H. Do not stock or sell the prohibited flavoxate and ofloxacin mixture.",
+  "faq": [
+    {
+      "q": "Does flavoxate cure urine infection?",
+      "a": "No. It only eases bladder symptoms. If bacteria are the cause, the doctor treats that separately."
+    },
+    {
+      "q": "Is flavoxate with ofloxacin available?",
+      "a": "That fixed combination is prohibited in India under the August 2024 notifications. A pack of it should not be bought or sold."
+    },
+    {
+      "q": "Why does my mouth feel dry?",
+      "a": "Its mild antimuscarinic action reduces secretions. Sips of water help, but tell your doctor if it troubles you."
+    },
+    {
+      "q": "Can older men with prostate enlargement take it?",
+      "a": "Blocked urine outflow is a contraindication. Weak stream or retention must be assessed before use."
+    },
+    {
+      "q": "Does it change urine colour?",
+      "a": "A colour change is typical of phenazopyridine, not flavoxate. Report any blood in urine."
+    }
+  ],
+  "hi": {
+    "name": "फ्लेवोक्सेट",
+    "title": "फ्लेवोक्सेट के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "फ्लेवोक्सेट पेशाब में जलन, बार-बार हाजत और मूत्राशय के दर्द को कम करती है। यह संक्रमण ठीक नहीं करती।",
+    "uses": [
+      "cystitis, prostatitis और urethritis में जलन, तेज या बार-बार हाजत, रात का पेशाब और पेड़ू के दर्द से राहत"
+    ],
+    "howItWorks": "यह मूत्राशय की मांसपेशी को ढीला करती है।",
+    "sideEffects": [
+      "मुंह सूखना",
+      "मितली",
+      "धुंधला दिखना",
+      "नींद"
+    ],
+    "precautions": [
+      "पेशाब या आंत में रुकावट में न लें",
+      "glaucoma बताएं",
+      "गाड़ी चलाते समय सावधानी",
+      "संक्रमण की जांच कराएं",
+      "गर्भावस्था: साफ तौर पर जरूरत हो तभी",
+      "स्तनपान: दूध में जाती है या नहीं पता नहीं, डॉक्टर की सलाह से ही"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह antibiotic है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "ofloxacin के साथ वाली गोली लें?",
+        "a": "वह भारत में प्रतिबंधित है।"
+      },
+      {
+        "q": "पेशाब में खून आए तो?",
+        "a": "तुरंत डॉक्टर को दिखाएं।"
+      },
+      {
+        "q": "गर्भावस्था में?",
+        "a": "डॉक्टर से पूछकर।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Flavoxate hydrochloride tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f6a06eda-2480-4c0d-8d1e-9e3e89d3ee88"
+    },
+    {
+      "title": "CDSCO: 156 fixed dose combinations prohibited, August 2024",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/List%20of%20Prohibited%20FDC%20drugs_%20156%20FDCs_%20dated%2002.08.2024.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

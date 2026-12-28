@@ -1,0 +1,116 @@
+{
+  "slug": "zinc-sulphate",
+  "description": "Zinc sulphate is a mineral supplement used to treat or prevent zinc deficiency and, with oral rehydration solution (ORS), as part of the treatment of diarrhoea in children. It does not replace ORS. Too much zinc can be harmful, so take it as advised by a registered medical practitioner.",
+  "schedule": "",
+  "mechanism": "Zinc is a trace element needed by many enzymes, for immunity, cell growth, wound healing and taste and smell. Zinc sulphate supplies this element. In childhood diarrhoea it helps reduce how long and how severe the episode is, although the exact way it works is not fully understood.",
+  "uses": [
+    "Childhood diarrhoea, along with ORS and continued feeding",
+    "Zinc deficiency",
+    "Prevention of deficiency when diet or health condition increases risk",
+    "Nutritional support as advised by a doctor"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Vomiting",
+      "Stomach pain or cramps",
+      "Diarrhoea, usually with large amounts",
+      "Metallic taste"
+    ],
+    "serious": [
+      "Copper deficiency with long-term excess",
+      "Low iron or magnesium with long-term excess",
+      "Severe allergic reaction"
+    ]
+  },
+  "precautions": [
+    "Zinc does not replace ORS; dehydration needs prompt care",
+    "Danger signs in a child such as drowsiness, blood in stool or inability to drink need a doctor at once",
+    "Do not take large amounts for long periods; count zinc from multivitamins and other supplements",
+    "Zinc can reduce absorption of quinolone and tetracycline antibiotics, so ask about spacing",
+    "Discuss kidney disease with a doctor",
+    "Pregnancy: take only on a doctor's advice",
+    "Breastfeeding: take only on a doctor's advice"
+  ],
+  "forms": "Commonly marketed in India as dispersible tablets, syrup, oral drops and as part of multivitamin and mineral products, with strength stated as elemental zinc.",
+  "storage": "Store as directed on the pack, usually at room temperature, away from moisture, heat and direct light, and out of the reach of children.",
+  "tradeNote": "Zinc sulphate is a nutritional and paediatric diarrhoea product, often stocked alongside ORS. Usual prescribers include paediatricians, general physicians and public health programmes. Supply as advised by a registered medical practitioner, keep batch and expiry records, and confirm the current schedule status with your State Drugs Control authority.",
+  "faq": [
+    {
+      "q": "What is zinc sulphate used for?",
+      "a": "It is used for zinc deficiency and, with ORS, for diarrhoea in children. It may also be part of nutritional support advised by a doctor."
+    },
+    {
+      "q": "Why is zinc given with ORS in diarrhoea?",
+      "a": "ORS replaces lost water and salts, while zinc helps shorten the illness and reduce its severity. WHO recommends using both in children. A health worker should decide the dose and duration."
+    },
+    {
+      "q": "Should zinc be continued after loose motions stop?",
+      "a": "WHO advises completing a short course even after diarrhoea stops. Follow the duration your doctor or health worker gives."
+    },
+    {
+      "q": "Can zinc cause vomiting?",
+      "a": "Yes, nausea or vomiting can occur, especially with larger amounts or on an empty stomach. Tell the doctor if a child keeps vomiting and cannot keep fluids down."
+    },
+    {
+      "q": "Can I take zinc with antibiotics?",
+      "a": "Zinc can block absorption of some antibiotics such as fluoroquinolones and tetracyclines. Ask your doctor or pharmacist how to space them."
+    }
+  ],
+  "hi": {
+    "name": "ज़िंक सल्फेट",
+    "title": "ज़िंक सल्फेट के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "ज़िंक सल्फेट zinc की कमी पूरी करने वाली दवा है और बच्चों के दस्त में ORS के साथ दी जाती है। यह ORS की जगह नहीं लेती। डॉक्टर की सलाह पर ही लें।",
+    "uses": [
+      "बच्चों के दस्त में ORS के साथ",
+      "zinc की कमी",
+      "कमी के खतरे वाले लोगों में रोकथाम",
+      "डॉक्टर की सलाह पर पोषण सहायता"
+    ],
+    "howItWorks": "zinc रोग से लड़ने की क्षमता, कोशिका बढ़ने और घाव भरने में जरूरी है। दस्त में यह बीमारी की अवधि और गंभीरता घटाने में मदद करता है।",
+    "sideEffects": [
+      "मतली",
+      "उल्टी",
+      "पेट दर्द",
+      "मुंह में धातु जैसा स्वाद",
+      "लंबे समय तक ज्यादा लेने से copper की कमी"
+    ],
+    "precautions": [
+      "zinc, ORS की जगह नहीं लेता; पानी की कमी में तुरंत इलाज जरूरी है",
+      "बच्चे में सुस्ती, मल में खून या पी न पाने जैसे खतरे के लक्षण हों तो तुरंत डॉक्टर के पास जाएं",
+      "लंबे समय तक ज्यादा मात्रा न लें; multivitamin और दूसरे supplement का zinc भी गिनें",
+      "quinolone और tetracycline antibiotic का अवशोषण घट सकता है, अंतर के बारे में पूछें",
+      "किडनी की बीमारी पर डॉक्टर से बात करें",
+      "गर्भावस्था: डॉक्टर की सलाह पर ही लें",
+      "स्तनपान: डॉक्टर की सलाह पर ही लें"
+    ],
+    "faq": [
+      {
+        "q": "ज़िंक सल्फेट किस काम आता है?",
+        "a": "zinc की कमी और बच्चों के दस्त में। डॉक्टर की सलाह पर ही लें।"
+      },
+      {
+        "q": "दस्त में ORS के साथ zinc क्यों देते हैं?",
+        "a": "ORS पानी और नमक पूरा करता है, zinc बीमारी घटाने में मदद करता है।"
+      },
+      {
+        "q": "दस्त रुकने पर zinc बंद कर दें?",
+        "a": "डॉक्टर ने जितने दिन कहा है, उतने दिन पूरे करें।"
+      },
+      {
+        "q": "क्या इससे उल्टी हो सकती है?",
+        "a": "हां। बार-बार उल्टी हो तो डॉक्टर को बताएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "WHO eLENA: Zinc supplementation in the management of diarrhoea",
+      "url": "https://www.who.int/tools/elena/interventions/zinc-diarrhoea"
+    },
+    {
+      "title": "MedlinePlus Medical Encyclopedia: Zinc in diet",
+      "url": "https://medlineplus.gov/ency/article/002416.htm"
+    }
+  ]
+}

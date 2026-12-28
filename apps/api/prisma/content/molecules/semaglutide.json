@@ -1,0 +1,135 @@
+{
+  "slug": "semaglutide",
+  "name": "Semaglutide",
+  "therapeuticClass": "GLP-1 receptor agonist",
+  "category": "antidiabetics",
+  "aliases": [],
+  "metaTitle": "Semaglutide: Uses, Side Effects, India Rules",
+  "metaDescription": "Semaglutide is a GLP-1 medicine for type 2 diabetes and, in specific products, weight management. Boxed warning and Indian prescribing rules.",
+  "regulatoryNote": "Prescription only. A Government of India (PIB) note of April 2026 states GLP-1 drugs may be prescribed only by endocrinologists, internal medicine specialists and cardiologists. Surrogate advertising is barred.",
+  "description": "Semaglutide is a GLP-1 receptor agonist given as a weekly injection or daily tablet. Products are approved for type 2 diabetes, and certain products for chronic weight management in eligible people. In India it is prescription only, limited to endocrinologists, internal medicine specialists and cardiologists, and it is not a cosmetic weight-loss aid.",
+  "schedule": "Prescription only (specialist prescribers in India)",
+  "mechanism": "Semaglutide copies the gut hormone GLP-1. It increases insulin release when glucose is high, lowers glucagon, slows stomach emptying and acts on brain centres that control appetite. A fatty acid side chain lets it bind to albumin, so one injection lasts about a week.",
+  "uses": [
+    "Type 2 diabetes, with diet and exercise",
+    "Reducing major cardiovascular events in adults with type 2 diabetes and established heart disease",
+    "Kidney risk reduction in type 2 diabetes with chronic kidney disease, where labelled",
+    "Chronic weight management in eligible adults, only with products approved for it"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Vomiting",
+      "Diarrhoea",
+      "Constipation",
+      "Abdominal pain"
+    ],
+    "serious": [
+      "Pancreatitis",
+      "Gallbladder disease",
+      "Kidney injury from dehydration",
+      "Worsening diabetic retinopathy",
+      "Severe allergy and, rarely, ischaemic optic neuropathy"
+    ]
+  },
+  "precautions": [
+    "Boxed warning: thyroid C-cell tumours in rodents, contraindicated with personal or family history of medullary thyroid carcinoma or MEN 2",
+    "Not for type 1 diabetes",
+    "Tell the anaesthetist before surgery because of delayed stomach emptying",
+    "Low sugar risk rises with insulin or sulfonylureas",
+    "Delayed emptying can affect absorption of other oral medicines",
+    "Pregnancy: do not use; stop at least 2 months before a planned pregnancy",
+    "Breastfeeding: not recommended, especially for the oral tablet; ask the doctor"
+  ],
+  "forms": "Available in India as prefilled pens or vials for weekly injection and as oral tablets; generic versions entered after patent expiry in March 2026. Strengths differ by product.",
+  "storage": "Keep unused injection pens refrigerated at 2-8°C without freezing; follow the pack for in-use storage and for tablets.",
+  "tradeNote": "Semaglutide is a specialist product under regulatory watch: in 2026 CDSCO issued advisories against surrogate promotion and tightened supply chain surveillance. Supply only on an eligible specialist prescription, maintain a cold chain at 2-8°C for injections and keep full batch records.",
+  "faq": [
+    {
+      "q": "Is semaglutide approved for weight loss in India?",
+      "a": "Only particular products and strengths carry a weight management approval. Diabetes brands are not the same. A specialist must assess eligibility."
+    },
+    {
+      "q": "Who can prescribe it in India?",
+      "a": "A government note of April 2026 says GLP-1 drugs can be prescribed only by endocrinologists, internal medicine specialists and cardiologists."
+    },
+    {
+      "q": "Can I buy it without a prescription?",
+      "a": "No. It is a prescription medicine and buying it online or from a gym or clinic without one is unsafe."
+    },
+    {
+      "q": "What side effects are common?",
+      "a": "Nausea, vomiting, diarrhoea and constipation, mostly when starting or increasing. Persistent severe abdominal pain needs urgent care."
+    },
+    {
+      "q": "Does weight return after stopping?",
+      "a": "Weight and glucose often rise again after stopping. Discuss a long term plan with your doctor."
+    },
+    {
+      "q": "How should pens be stored?",
+      "a": "Keep unused pens in the fridge and do not freeze. Follow the pack for in-use storage."
+    }
+  ],
+  "hi": {
+    "name": "सेमाग्लूटाइड",
+    "title": "सेमाग्लूटाइड के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "सेमाग्लूटाइड GLP-1 दवा है, जो type 2 diabetes में और कुछ खास उत्पादों में वज़न प्रबंधन के लिए मंज़ूर है। भारत में केवल विशेषज्ञ के पर्चे पर मिलती है।",
+    "uses": [
+      "type 2 diabetes",
+      "हृदय रोग वाले diabetes मरीज़ों में जोखिम घटाना",
+      "पात्र वयस्कों में वज़न प्रबंधन",
+      "type 2 diabetes के साथ किडनी रोग में जोखिम घटाना (जहां label में हो)"
+    ],
+    "howItWorks": "यह insulin बढ़ाती, भूख घटाती और पेट खाली होना धीमा करती है।",
+    "sideEffects": [
+      "जी मिचलाना",
+      "उल्टी",
+      "दस्त",
+      "कब्ज",
+      "गंभीर: तेज़ पेट दर्द"
+    ],
+    "precautions": [
+      "खुद या परिवार में medullary thyroid cancer या MEN 2 रहा हो तो न लें",
+      "ऑपरेशन से पहले बताएं",
+      "खुद से वज़न घटाने के लिए न लें",
+      "गर्भावस्था: न लें; गर्भ की योजना से कम से कम 2 महीने पहले बंद करें",
+      "स्तनपान: सलाह नहीं दी जाती, खासकर खाने वाली गोली; डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "क्या इसे बिना पर्चे ले सकते हैं?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "भारत में कौन लिख सकता है?",
+        "a": "endocrinologist, internal medicine विशेषज्ञ और cardiologist।"
+      },
+      {
+        "q": "क्या वज़न घटाने के लिए है?",
+        "a": "केवल मंज़ूर उत्पाद और पात्र मरीज़ों में।"
+      },
+      {
+        "q": "pen कैसे रखें?",
+        "a": "फ्रिज में, जमने न दें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Ozempic (semaglutide) injection prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=42bdd912-2393-44c4-b7e0-47672ca28991"
+    },
+    {
+      "title": "PIB (Government of India): GLP-1 drugs explainer, April 2026",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/apr/doc202641837401.pdf"
+    },
+    {
+      "title": "Business Today: Government warns on GLP-1 drug risks as semaglutide goes generic",
+      "url": "https://www.businesstoday.in/industry/pharma/story/as-semaglutide-goes-generic-the-government-warns-glp-1-drugs-are-not-without-risks-523626-2026-04-01"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Semaglutide Injection",
+      "url": "https://medlineplus.gov/druginfo/meds/a618008.html"
+    }
+  ]
+}

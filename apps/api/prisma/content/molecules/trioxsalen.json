@@ -1,0 +1,121 @@
+{
+  "slug": "trioxsalen",
+  "name": "Trioxsalen",
+  "therapeuticClass": "Psoralen (photochemotherapy agent)",
+  "category": "dermatology",
+  "aliases": [
+    "Trisoralen",
+    "Trimethylpsoralen",
+    "TMP"
+  ],
+  "metaTitle": "Trioxsalen: Vitiligo PUVA Use and Risks",
+  "metaDescription": "Trioxsalen is a psoralen used with ultraviolet A light for vitiligo. Burn, skin cancer and eye risks, who must avoid it and its current status.",
+  "regulatoryNote": "Discontinued in the United States (2002). The current Indian approval and supply status could not be confirmed here; check the CDSCO list and the licensing authority.",
+  "description": "Trioxsalen is a psoralen, a light-activating medicine, used with ultraviolet A light (PUVA) to help restore colour in vitiligo. On its own it does nothing useful, and with unplanned sun it can cause severe burns. It was withdrawn from the US market in 2002, and we could not confirm its current approval in India. Use needs a dermatologist.",
+  "schedule": "",
+  "mechanism": "Trioxsalen settles in skin cells and, when struck by ultraviolet A light, bonds with DNA and triggers reactions that stimulate surviving pigment cells and calm the local immune attack. Because activity depends on light, timing between the medicine and exposure is tightly controlled.",
+  "uses": [
+    "Repigmentation in vitiligo with controlled UVA exposure"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Itching",
+      "Redness",
+      "Dry skin",
+      "Headache"
+    ],
+    "serious": [
+      "Severe burns and blistering",
+      "Skin cancer with repeated courses",
+      "Cataract without eye protection",
+      "Premature skin ageing",
+      "Liver effects"
+    ]
+  },
+  "precautions": [
+    "Only under dermatologist-supervised light treatment",
+    "Protect eyes with UVA-blocking glasses for the advised period",
+    "Avoid extra sunlight after the dose",
+    "Not for people with lupus, porphyria or other light-sensitive disorders, or a history of melanoma",
+    "Caution in liver disease and children",
+    "Other photosensitising drugs such as some tetracyclines and fluoroquinolones add to burn risk",
+    "Regular skin checks",
+    "In pregnancy or breastfeeding, use only if a dermatologist specifically advises; safety is not established"
+  ],
+  "forms": "Historically supplied as 5 mg tablets and in some markets as lotion or solution; current Indian availability should be confirmed.",
+  "storage": "Keep away from light and out of the reach of children.",
+  "tradeNote": "A very small dermatology niche. Confirm the present licensing status before ordering, supply only on a dermatologist's prescription and do not let it be sold as a tanning or colour product.",
+  "faq": [
+    {
+      "q": "What is trioxsalen used for?",
+      "a": "Mainly vitiligo, together with ultraviolet A light given in a controlled way."
+    },
+    {
+      "q": "Can I take trioxsalen and sit in the sun?",
+      "a": "Not on your own. Uncontrolled sun exposure can cause severe burns. Follow the dermatologist's protocol exactly."
+    },
+    {
+      "q": "How long does it take to work?",
+      "a": "Repigmentation, where it happens, needs many sessions over months. Some patches respond poorly."
+    },
+    {
+      "q": "Is it still used?",
+      "a": "It was withdrawn in the US in 2002 and narrow-band UVB is widely used now. Ask your dermatologist about current options."
+    },
+    {
+      "q": "Why are dark glasses needed?",
+      "a": "The medicine also reaches the eye lens, and UVA could damage it during the hours after a dose."
+    }
+  ],
+  "hi": {
+    "name": "ट्राइऑक्सासलेन",
+    "title": "ट्राइऑक्सासलेन: सफेद दाग में उपयोग, जोखिम और सावधानियां",
+    "description": "ट्राइऑक्सासलेन एक psoralen दवा है, जो ultraviolet A रोशनी के साथ विटिलिगो (सफेद दाग) में रंग लौटाने के लिए दी जाती है। बिना निगरानी धूप से गंभीर जलन हो सकती है। भारत में इसकी मौजूदा मंजूरी की पुष्टि हम नहीं कर सके। त्वचा विशेषज्ञ के बिना न लें।",
+    "uses": [
+      "विटिलिगो में नियंत्रित UVA रोशनी के साथ रंग लौटाना (PUVA)"
+    ],
+    "howItWorks": "रोशनी पड़ने पर यह त्वचा में सक्रिय होकर pigment कोशिकाओं को उत्तेजित करती है।",
+    "sideEffects": [
+      "मितली",
+      "खुजली",
+      "लाली",
+      "गंभीर: फफोले, त्वचा कैंसर का खतरा"
+    ],
+    "precautions": [
+      "विशेषज्ञ की निगरानी में ही",
+      "आंखों की सुरक्षा करें",
+      "अतिरिक्त धूप से बचें",
+      "lupus, porphyria या melanoma की हिस्ट्री में न लें",
+      "गर्भावस्था या स्तनपान में त्वचा विशेषज्ञ की खास सलाह के बिना न लें; सुरक्षा स्थापित नहीं"
+    ],
+    "faq": [
+      {
+        "q": "क्या दवा लगाकर धूप में बैठें?",
+        "a": "खुद से नहीं।"
+      },
+      {
+        "q": "कितना समय लगता है?",
+        "a": "कई महीने।"
+      },
+      {
+        "q": "क्या बच्चों को दी जाती है?",
+        "a": "विशेषज्ञ बहुत सोचकर तय करते हैं।"
+      },
+      {
+        "q": "क्या यह भारत में मिलती है?",
+        "a": "वर्तमान उपलब्धता की पुष्टि करें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Mayo Clinic: Trioxsalen (oral route) description",
+      "url": "https://www.mayoclinic.org/drugs-supplements/trioxsalen-oral-route/description/drg-20066527"
+    },
+    {
+      "title": "Drugs.com: Trioxsalen",
+      "url": "https://www.drugs.com/cons/trioxsalen.html"
+    }
+  ]
+}

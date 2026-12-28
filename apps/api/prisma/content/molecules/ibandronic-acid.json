@@ -1,0 +1,125 @@
+{
+ "slug": "ibandronic-acid",
+ "name": "Ibandronic Acid",
+ "therapeuticClass": "Bisphosphonate",
+ "category": "orthopedics",
+ "aliases": [
+  "ibandronate",
+  "ibandronate sodium"
+ ],
+ "metaTitle": "Ibandronic Acid: Uses, Side Effects, Forms",
+ "metaDescription": "Ibandronic acid (ibandronate) is a bisphosphonate for postmenopausal osteoporosis. How it works, how it is taken, risks and who should not use it.",
+ "description": "Ibandronic acid, also called ibandronate, is a bisphosphonate that slows bone breakdown. It is used to treat and prevent osteoporosis in women after menopause. Some countries also approve the injection or a higher strength tablet for bone complications of cancer, which is a separate use under specialist care.",
+ "schedule": "",
+ "mechanism": "Ibandronate attaches to bone mineral and is taken up by osteoclasts, the cells that dissolve old bone. It blocks a pathway these cells need, so bone resorption falls. Bone density rises and the chance of vertebral fracture reduces, provided calcium and vitamin D are adequate.",
+ "uses": [
+  "Treatment of postmenopausal osteoporosis",
+  "Prevention of postmenopausal osteoporosis",
+  "Prevention of skeletal events in breast cancer with bone metastases where approved",
+  "Raised blood calcium from tumours where approved"
+ ],
+ "sideEffects": {
+  "common": [
+   "Indigestion and abdominal pain",
+   "Back, muscle or joint pain",
+   "Diarrhoea",
+   "Flu-like symptoms, especially after injection",
+   "Headache"
+  ],
+  "serious": [
+   "Oesophagus irritation or ulcer",
+   "Low blood calcium",
+   "Osteonecrosis of the jaw",
+   "Unusual fractures of the thigh bone",
+   "Kidney injury with intravenous use",
+   "Severe allergic reaction"
+  ]
+ },
+ "precautions": [
+  "Contraindicated with oesophageal narrowing or delayed emptying, inability to stay upright for an hour, and low blood calcium",
+  "Not recommended in severe kidney impairment",
+  "Tablets need an empty stomach with plain water as the label directs",
+  "Calcium, antacids, iron and food reduce absorption",
+  "Dental check is advised before and during treatment",
+  "Report new thigh or groin pain",
+  "The need to continue is reviewed after some years",
+  "Not meant for women who can become pregnant; do not use in pregnancy or while breastfeeding"
+ ],
+ "forms": "Commonly marketed in India as 150 mg once-monthly tablets and an intravenous injection; strengths and schedules differ by product.",
+ "storage": "Store tablets and pre-filled syringes as printed, usually at room temperature; do not use a damaged syringe.",
+ "tradeNote": "It belongs to the bone health segment, prescribed by orthopaedicians, gynaecologists, endocrinologists and, for cancer use, oncologists. Monthly dosing means small but regular repeat demand. Supply against prescription and keep injection batch records.",
+ "faq": [
+  {
+   "q": "What is ibandronic acid used for?",
+   "a": "Its main use is treating and preventing osteoporosis after menopause. Certain strengths are also approved in some countries for cancer related bone problems."
+  },
+  {
+   "q": "Why must I remain upright after the tablet?",
+   "a": "Lying down or eating soon can irritate the food pipe and reduce absorption. Follow the waiting time printed on your pack."
+  },
+  {
+   "q": "Should I take calcium with it?",
+   "a": "Calcium and vitamin D are often advised, but not at the same time as the tablet, because calcium blocks its absorption."
+  },
+  {
+   "q": "Is jaw damage a real risk?",
+   "a": "It is uncommon, and more likely with cancer doses, dental extractions or poor oral health. Tell your dentist that you take it."
+  },
+  {
+   "q": "How long is the treatment?",
+   "a": "There is no fixed period for everyone. Doctors review fracture risk, often after three to five years, and may pause it."
+  }
+ ],
+ "hi": {
+  "name": "इबैंड्रोनिक एसिड",
+  "title": "इबैंड्रोनिक एसिड के उपयोग, साइड इफेक्ट और सावधानियां",
+  "description": "इबैंड्रोनिक एसिड हड्डी टूटने की प्रक्रिया धीमी करने वाली bisphosphonate दवा है। इसका मुख्य उपयोग रजोनिवृत्ति के बाद महिलाओं की osteoporosis में होता है।",
+  "uses": [
+   "menopause के बाद osteoporosis का इलाज",
+   "osteoporosis से बचाव",
+   "कुछ देशों में कैंसर से जुड़ी हड्डी की समस्या"
+  ],
+  "howItWorks": "यह हड्डी घोलने वाली osteoclast कोशिकाओं को रोकती है।",
+  "sideEffects": [
+   "अपच",
+   "बदन और जोड़ों का दर्द",
+   "भोजन नली में जलन",
+   "गंभीर: जबड़े की हड्डी को नुकसान"
+  ],
+  "precautions": [
+   "खाली पेट सादे पानी से लें",
+   "गोली के बाद सीधे बैठे या खड़े रहें",
+   "गुर्दे की बीमारी बताएं",
+   "दांत का इलाज कराने से पहले बताएं",
+   "गर्भधारण कर सकने वाली महिलाओं के लिए नहीं; गर्भावस्था और स्तनपान में न लें"
+  ],
+  "faq": [
+   {
+    "q": "यह किस रोग में ली जाती है?",
+    "a": "मुख्य रूप से menopause के बाद की osteoporosis में।"
+   },
+   {
+    "q": "गोली के बाद लेटना क्यों मना है?",
+    "a": "भोजन नली में घाव हो सकता है और दवा ठीक से नहीं सोखी जाती।"
+   },
+   {
+    "q": "क्या calcium साथ ले सकते हैं?",
+    "a": "एक ही समय नहीं। डॉक्टर के बताए अंतर पर लें।"
+   },
+   {
+    "q": "कितने समय तक लेनी होती है?",
+    "a": "डॉक्टर कुछ साल बाद फ्रैक्चर जोखिम देखकर तय करते हैं।"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "title": "DailyMed: Ibandronate sodium tablets prescribing information",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=618e1aff-ccbb-4cee-93f1-fe04e33dacb7"
+  },
+  {
+   "title": "MedlinePlus: Ibandronate",
+   "url": "https://medlineplus.gov/druginfo/meds/a605035.html"
+  }
+ ]
+}

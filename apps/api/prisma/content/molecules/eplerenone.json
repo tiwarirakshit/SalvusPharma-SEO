@@ -1,0 +1,119 @@
+{
+  "slug": "eplerenone",
+  "name": "Eplerenone",
+  "therapeuticClass": "Selective mineralocorticoid receptor antagonist",
+  "category": "cardiovascular-hypertension",
+  "aliases": [],
+  "metaTitle": "Eplerenone: Uses, Side Effects, Forms",
+  "metaDescription": "Eplerenone blocks aldosterone for heart failure after a heart attack and hypertension. Potassium monitoring, interactions and forms.",
+  "description": "Eplerenone is an aldosterone blocker used to improve survival in stable heart failure with reduced pumping after a heart attack, and to treat high blood pressure. Its main risk is high potassium, so blood tests are essential. It should be taken only as prescribed by a registered medical practitioner.",
+  "schedule": "",
+  "mechanism": "Aldosterone makes the body keep salt and water and drives scarring in the heart and vessels. Eplerenone blocks its receptor selectively, so it causes less breast swelling and hormone-related effects than spironolactone.",
+  "uses": [
+    "Stable heart failure with reduced ejection fraction after acute heart attack",
+    "Hypertension, alone or with other medicines"
+  ],
+  "sideEffects": {
+    "common": [
+      "Dizziness",
+      "Diarrhoea",
+      "Cough",
+      "Fatigue",
+      "Raised triglycerides",
+      "Flu-like symptoms"
+    ],
+    "serious": [
+      "High potassium causing dangerous heart rhythm",
+      "Kidney function decline",
+      "Low blood pressure",
+      "Low sodium",
+      "Allergic reaction"
+    ]
+  },
+  "precautions": [
+    "Contraindicated with strong CYP3A4 inhibitors such as ketoconazole or itraconazole",
+    "Do not start if potassium is high or kidney clearance is very low",
+    "For hypertension, avoid in diabetes with protein in urine and with potassium supplements",
+    "Check potassium before and after starting and after dose changes",
+    "Care with ACE inhibitors, ARBs and NSAIDs",
+    "Avoid potassium salt substitutes",
+    "Pregnancy and breastfeeding need specialist advice, as human data are lacking"
+  ],
+  "forms": "Marketed in India as tablets of 25 mg and 50 mg.",
+  "storage": "Store at room temperature, dry.",
+  "tradeNote": "Prescribed by cardiologists and physicians for chronic therapy. Keep refills steady, supply on prescription and record batches.",
+  "faq": [
+    {
+      "q": "How is eplerenone different from spironolactone?",
+      "a": "Both block aldosterone. Eplerenone is more selective, so breast swelling is much less common."
+    },
+    {
+      "q": "Why do I need potassium tests?",
+      "a": "High potassium may cause no symptoms until the heart is affected, so blood tests catch it early."
+    },
+    {
+      "q": "Can I use low-sodium salt?",
+      "a": "Many contain potassium. Ask your doctor before using them."
+    },
+    {
+      "q": "Is it a water pill?",
+      "a": "It is a potassium-sparing diuretic, but its main value in heart failure is blocking aldosterone's harmful effects."
+    },
+    {
+      "q": "Which medicines are unsafe with it?",
+      "a": "Strong enzyme blockers like some antifungals, and potassium supplements or sparing diuretics, need to be declared."
+    }
+  ],
+  "hi": {
+    "name": "एप्लेरेनोन",
+    "title": "एप्लेरेनोन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "एप्लेरेनोन aldosterone रोकने वाली दवा है, जो heart attack के बाद heart failure और high BP में दी जाती है। potassium बढ़ने का खतरा है, इसलिए खून की जांच जरूरी है।",
+    "uses": [
+      "heart attack के बाद कम ejection fraction वाला स्थिर heart failure",
+      "high blood pressure, अकेले या दूसरी दवाओं के साथ"
+    ],
+    "howItWorks": "यह aldosterone के असर को रोकती है।",
+    "sideEffects": [
+      "चक्कर",
+      "दस्त",
+      "खांसी",
+      "थकान",
+      "गंभीर: potassium बढ़ना"
+    ],
+    "precautions": [
+      "ketoconazole या itraconazole के साथ न लें",
+      "potassium जांच कराएं",
+      "potassium वाला नमक न लें",
+      "potassium पहले से ज्यादा हो या गुर्दे बहुत कमजोर हों तो न लें",
+      "गर्भावस्था और स्तनपान में विशेषज्ञ की सलाह लें; इंसानों पर जानकारी नहीं है"
+    ],
+    "faq": [
+      {
+        "q": "spironolactone से फर्क?",
+        "a": "स्तन सूजन कम होती है।"
+      },
+      {
+        "q": "जांच क्यों?",
+        "a": "potassium चुपचाप बढ़ सकता है।"
+      },
+      {
+        "q": "क्या low-sodium नमक लें?",
+        "a": "पहले पूछें।"
+      },
+      {
+        "q": "क्या यह water pill है?",
+        "a": "हां, पर मुख्य लाभ हृदय पर है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Eplerenone tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3a3047f2-0155-4a07-955f-839a312cf879"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Eplerenone",
+      "url": "https://medlineplus.gov/druginfo/meds/a603004.html"
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "slug": "silodosin-dutasteride",
+  "name": "Silodosin + Dutasteride",
+  "therapeuticClass": "Alpha blocker + 5-alpha reductase inhibitor",
+  "category": "urology-nephrology",
+  "aliases": [],
+  "metaTitle": "Silodosin + Dutasteride: Uses and Safety",
+  "metaDescription": "Silodosin with dutasteride treats BPH symptoms in men with an enlarged prostate. Side effects, pregnancy handling risk and PSA changes.",
+  "components": [
+    "silodosin",
+    "dutasteride"
+  ],
+  "regulatoryNote": "CDSCO's 2022 approval list shows silodosin 4 mg with dutasteride 0.5 mg as an additional strength. It was not in the Section 26A prohibition lists checked in December 2026. Confirm approval for other strengths.",
+  "description": "Silodosin with dutasteride is a two-drug capsule for men with symptomatic benign prostatic hyperplasia and an enlarged prostate. Silodosin eases urine flow within days, while dutasteride slowly shrinks the gland over months. Women and children must not use it or handle leaking capsules.",
+  "schedule": "",
+  "mechanism": "Silodosin blocks alpha-1A receptors and relaxes muscle around the bladder outlet. Dutasteride blocks both types of 5-alpha reductase, lowering dihydrotestosterone, the hormone that drives prostate growth. Together they address both the tightness and the bulk of the gland.",
+  "uses": [
+    "Symptomatic benign prostatic hyperplasia in men with an enlarged prostate"
+  ],
+  "sideEffects": {
+    "common": [
+      "Reduced semen volume",
+      "Reduced libido",
+      "Erection problems",
+      "Dizziness",
+      "Breast tenderness or enlargement"
+    ],
+    "serious": [
+      "Fainting from low blood pressure",
+      "Floppy iris during cataract surgery",
+      "Allergy including angioedema",
+      "Higher rate of high-grade prostate cancer seen with this class of 5-alpha reductase inhibitor"
+    ]
+  },
+  "precautions": [
+    "Women who are or may become pregnant must not handle leaking capsules because of harm to a male fetus",
+    "Dutasteride lowers PSA by about half, so inform every doctor",
+    "Do not donate blood during treatment and for 6 months after",
+    "Contraindicated in severe kidney or liver impairment",
+    "Avoid strong CYP3A4 inhibitors",
+    "Report breast lumps or nipple discharge",
+    "For men only: contraindicated in women, including during pregnancy and breastfeeding"
+  ],
+  "forms": "Commonly marketed in India as capsules with silodosin 8 mg or 4 mg and dutasteride 0.5 mg. CDSCO lists silodosin 4 mg with dutasteride 0.5 mg as an approved additional strength (February 2022).",
+  "storage": "Store as directed on the pack, usually below 30°C, protected from moisture and light, and out of the reach of children.",
+  "tradeNote": "A urology line with steady long-term demand, prescribed by urologists and surgeons. Keep capsules intact, warn staff about handling damaged packs, and confirm the approval of the strength your supplier offers.",
+  "faq": [
+    {
+      "q": "Why take two medicines for the prostate?",
+      "a": "One relaxes the outlet quickly, the other shrinks the gland slowly. Doctors use both when the prostate is large and symptoms are troublesome."
+    },
+    {
+      "q": "How long until dutasteride works?",
+      "a": "Shrinkage takes months, often three to six or longer. Do not judge it in a few weeks."
+    },
+    {
+      "q": "Why can women not handle the capsules?",
+      "a": "Dutasteride absorbs through skin and can affect the genitals of a male fetus. Wash at once after contact with a leaking capsule."
+    },
+    {
+      "q": "Does it change my PSA result?",
+      "a": "Yes, PSA falls by about half. Your doctor must interpret results with this in mind."
+    },
+    {
+      "q": "Can sexual side effects occur?",
+      "a": "Yes, including lower libido, erection problems and less semen. Tell your doctor if they trouble you."
+    }
+  ],
+  "hi": {
+    "name": "सिलोडोसिन + ड्यूटास्टेराइड",
+    "title": "सिलोडोसिन + ड्यूटास्टेराइड के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह बढ़े प्रोस्टेट के लिए दो दवाओं का कैप्सूल है: सिलोडोसिन पेशाब का रास्ता ढीला करती है, ड्यूटास्टेराइड धीरे-धीरे प्रोस्टेट घटाती है।",
+    "uses": [
+      "बढ़े प्रोस्टेट (BPH) के लक्षण"
+    ],
+    "howItWorks": "एक दवा मांसपेशी ढीली करती है, दूसरी हार्मोन DHT घटाती है।",
+    "sideEffects": [
+      "वीर्य कम",
+      "कामेच्छा घटना",
+      "चक्कर",
+      "स्तन में दर्द",
+      "गंभीर: बेहोशी"
+    ],
+    "precautions": [
+      "गर्भवती महिलाएं टूटा कैप्सूल न छुएं",
+      "PSA जांच से पहले बताएं",
+      "इलाज के दौरान और 6 महीने बाद तक रक्तदान न करें",
+      "गंभीर किडनी या लिवर रोग में न लें",
+      "सिर्फ पुरुषों के लिए; महिलाएं, गर्भावस्था और स्तनपान में भी, न लें"
+    ],
+    "faq": [
+      {
+        "q": "दो दवाएं क्यों?",
+        "a": "तुरंत राहत और धीरे आकार घटाने के लिए।"
+      },
+      {
+        "q": "असर कब?",
+        "a": "आकार घटने में महीने लगते हैं।"
+      },
+      {
+        "q": "महिलाएं क्यों न छुएं?",
+        "a": "पुरुष भ्रूण को नुकसान हो सकता है।"
+      },
+      {
+        "q": "PSA पर असर?",
+        "a": "लगभग आधा हो जाता है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Silodosin capsules prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=365a86b3-748a-465d-b489-dba1479be670"
+    },
+    {
+      "title": "DailyMed: Jalyn (dutasteride and tamsulosin, dutasteride safety) prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aab9a2d4-5328-40f3-986f-e7753a928bc0"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved, 1 January to 25 August 2022",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/fdc01.01.2022%20to%2025.08.2022.pdf"
+    }
+  ]
+}

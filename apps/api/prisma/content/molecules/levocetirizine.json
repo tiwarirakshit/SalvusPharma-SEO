@@ -1,0 +1,118 @@
+{
+  "slug": "levocetirizine",
+  "description": "Levocetirizine is an antihistamine used to relieve allergy symptoms such as sneezing, runny nose, itchy or watery eyes, and hives (urticaria). It can cause sleepiness, and people with severe kidney disease must not take it. Use it as prescribed by a registered medical practitioner.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Levocetirizine selectively blocks histamine H1 receptors. Histamine released during an allergic reaction causes sneezing, itching, a runny nose and wheals on the skin, so blocking its receptor reduces these symptoms. It controls symptoms while taken but does not remove the underlying allergy. It is cleared mainly by the kidneys.",
+  "uses": [
+    "Seasonal allergic rhinitis",
+    "Perennial (year-round) allergic rhinitis",
+    "Itchy, red or watery eyes due to allergy",
+    "Chronic urticaria (hives)"
+  ],
+  "sideEffects": {
+    "common": [
+      "Sleepiness",
+      "Tiredness",
+      "Dry mouth",
+      "Blocked or runny nose and sore throat",
+      "Fever or cough, more often in children"
+    ],
+    "serious": [
+      "Severe allergic reaction with swelling or breathing difficulty",
+      "Difficulty passing urine",
+      "Seizures",
+      "Severe itching starting after long-term use is stopped"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in end-stage kidney disease, dialysis, and in children 6 months to 11 years with kidney impairment",
+    "Contraindicated in people allergic to levocetirizine or cetirizine",
+    "Kidney disease needs a doctor's dose review",
+    "May cause drowsiness, so take care while driving or using machines",
+    "Alcohol and sedative medicines can add to sleepiness",
+    "Avoid breastfeeding while taking it, and discuss use in pregnancy with a doctor",
+    "Severe itching can appear after stopping long-term use"
+  ],
+  "forms": "Commonly marketed in India as 5 mg tablets and oral syrup, and in combination with montelukast.",
+  "storage": "Store as directed on the pack, usually at room temperature, away from moisture, heat and direct light, and out of the reach of children.",
+  "tradeNote": "Levocetirizine is a mainstay of the anti-allergy segment, alone and in combination with montelukast. Usual prescribers include general physicians, ENT specialists, paediatricians, dermatologists and chest specialists. It is a Schedule H medicine, so supply only against a valid prescription and keep the purchase and sale records that your drug licence requires.",
+  "faq": [
+    {
+      "q": "What is levocetirizine used for?",
+      "a": "Levocetirizine is used for allergic rhinitis with sneezing, runny nose and itchy eyes, and for hives. It does not treat the common cold virus or a severe allergic emergency, which needs immediate medical care."
+    },
+    {
+      "q": "Does levocetirizine cause sleep?",
+      "a": "Yes, it can cause sleepiness and tiredness in some people. Avoid driving until you know how it affects you, and do not combine it with alcohol or sleeping medicines without medical advice."
+    },
+    {
+      "q": "What is the difference between levocetirizine and cetirizine?",
+      "a": "Levocetirizine is the active half (isomer) of cetirizine. Both are antihistamines for similar allergy symptoms. A person allergic to one should not take the other."
+    },
+    {
+      "q": "Can kidney patients take levocetirizine?",
+      "a": "It is removed by the kidneys. People with end-stage kidney disease or on dialysis must not take it, and others with kidney disease need a doctor to decide on suitability."
+    },
+    {
+      "q": "Why do I itch after stopping levocetirizine?",
+      "a": "Severe itching has been reported within days of stopping after months or years of daily use. Contact your doctor, who can advise how to manage it."
+    }
+  ],
+  "hi": {
+    "name": "लिवोसेटिरिज़िन",
+    "title": "लिवोसेटिरिज़िन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "लिवोसेटिरिज़िन एलर्जी की antihistamine दवा है, जो छींक, नाक बहना, आंखों में खुजली और पित्ती में काम आती है। इसे डॉक्टर की सलाह पर ही लें।",
+    "uses": [
+      "मौसमी एलर्जी",
+      "साल भर रहने वाली नाक की एलर्जी",
+      "आंखों में खुजली और पानी",
+      "पित्ती (urticaria)"
+    ],
+    "howItWorks": "यह histamine के H1 receptor को रोकती है, जिससे एलर्जी के लक्षण कम होते हैं।",
+    "sideEffects": [
+      "नींद आना",
+      "थकान",
+      "मुंह सूखना",
+      "गंभीर: चेहरे पर सूजन या सांस में दिक्कत",
+      "लंबे इस्तेमाल के बाद बंद करने पर तेज खुजली"
+    ],
+    "precautions": [
+      "गंभीर किडनी रोग या dialysis में न लें",
+      "नींद आ सकती है, गाड़ी चलाते समय सावधानी",
+      "शराब के साथ न लें",
+      "स्तनपान के दौरान न लें और गर्भावस्था में डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "लिवोसेटिरिज़िन किस काम आती है?",
+        "a": "यह नाक की एलर्जी और पित्ती में काम आती है। डॉक्टर की सलाह पर ही लें।"
+      },
+      {
+        "q": "क्या इससे नींद आती है?",
+        "a": "हां, कुछ लोगों को नींद या थकान होती है।"
+      },
+      {
+        "q": "क्या किडनी के मरीज इसे ले सकते हैं?",
+        "a": "गंभीर किडनी रोग में नहीं। बाकी मरीज भी डॉक्टर से पूछकर ही लें।"
+      },
+      {
+        "q": "क्या इसे सर्दी जुकाम में ले सकते हैं?",
+        "a": "यह एलर्जी की दवा है, सर्दी का वायरस ठीक नहीं करती। पहले डॉक्टर से पूछें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Levocetirizine tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=163dcce7-4535-a596-e063-6394a90a634f"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Levocetirizine",
+      "url": "https://medlineplus.gov/druginfo/meds/a607056.html"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

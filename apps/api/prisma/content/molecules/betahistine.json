@@ -1,0 +1,115 @@
+{
+  "slug": "betahistine",
+  "name": "Betahistine",
+  "therapeuticClass": "Anti-vertigo histamine analogue",
+  "category": "neurology-neuropathic-pain",
+  "aliases": [
+    "Betahistine dihydrochloride",
+    "Betahistine mesylate"
+  ],
+  "metaTitle": "Betahistine: Uses, Side Effects, Forms",
+  "metaDescription": "Betahistine treats Meniere's vertigo, tinnitus and hearing loss. See who should not take it, side effects and common tablet strengths.",
+  "description": "Betahistine is a histamine analogue used for Meniere's syndrome, which causes vertigo, ringing in the ear, hearing loss and nausea. It is approved in the UK and Europe and used widely in India, but it is not an FDA-approved medicine. It is not for people with phaeochromocytoma.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Betahistine acts weakly on histamine H1 receptors and blocks H3 receptors. This is thought to improve blood flow in the inner ear and to influence balance signals in the brainstem, reducing the frequency and severity of vertigo attacks. Response may take weeks.",
+  "uses": [
+    "Meniere's syndrome: vertigo, tinnitus and hearing loss"
+  ],
+  "sideEffects": {
+    "common": [
+      "Headache",
+      "Nausea",
+      "Indigestion"
+    ],
+    "serious": [
+      "Allergic reactions including swelling",
+      "Severe rise in blood pressure if a phaeochromocytoma is present",
+      "Low platelets (reported after marketing)"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in phaeochromocytoma",
+    "Caution with current or past peptic ulcer",
+    "Asthma needs careful monitoring",
+    "Urticaria, rash or allergic rhinitis may worsen",
+    "Caution in severe low blood pressure; not recommended below 18 years",
+    "Not the right treatment for positional vertigo or brain-related dizziness",
+    "Pregnancy: better avoided as a precaution. Breastfeeding: it is not known if it passes into milk, so the doctor must weigh the need"
+  ],
+  "forms": "Commonly marketed in India as 8 mg, 16 mg and 24 mg tablets, including mouth-dissolving and sustained-release versions.",
+  "storage": "Store in a dry place as stated on the carton and keep out of reach of children.",
+  "tradeNote": "Betahistine is a regular line in ENT and neurology lists. ENT surgeons, neurologists and general physicians prescribe it, often for several weeks. It appears in Schedule H, so sell on prescription and keep records.",
+  "faq": [
+    {
+      "q": "Is betahistine used for every kind of dizziness?",
+      "a": "No. It is labelled for Meniere's syndrome. Positional vertigo and dizziness from brain or heart problems need other management."
+    },
+    {
+      "q": "How soon does betahistine work?",
+      "a": "Some people notice change early, but the full benefit can take several weeks. Take it as the doctor directs."
+    },
+    {
+      "q": "Can asthma patients take betahistine?",
+      "a": "Only with close monitoring, because it is related to histamine. Tell your doctor about asthma first."
+    },
+    {
+      "q": "Should betahistine be taken with food?",
+      "a": "Taking it during or after meals can reduce stomach discomfort."
+    },
+    {
+      "q": "When is vertigo an emergency?",
+      "a": "Sudden vertigo with weakness, slurred speech, double vision or severe headache needs emergency care, as it may be a stroke."
+    }
+  ],
+  "hi": {
+    "name": "बीटाहिस्टीन",
+    "title": "बीटाहिस्टीन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "बीटाहिस्टीन Meniere's syndrome के चक्कर, कान बजने और सुनने की कमी में दी जाने वाली दवा है। phaeochromocytoma वाले मरीज इसे न लें।",
+    "uses": [
+      "Meniere's syndrome: चक्कर, कान बजना और सुनने की कमी"
+    ],
+    "howItWorks": "यह histamine रिसेप्टर पर असर कर भीतरी कान के रक्त प्रवाह और संतुलन संकेतों को प्रभावित करती है।",
+    "sideEffects": [
+      "सिरदर्द",
+      "मितली",
+      "अपच",
+      "गंभीर: एलर्जी से सूजन"
+    ],
+    "precautions": [
+      "phaeochromocytoma में न लें",
+      "पेट के अल्सर या अस्थमा में बताएं",
+      "भोजन के साथ लें तो पेट को आराम",
+      "अचानक तेज चक्कर के साथ कमजोरी हो तो अस्पताल जाएं",
+      "गर्भावस्था में सावधानी के तौर पर न लेना बेहतर है",
+      "स्तनपान: दूध में जाती है या नहीं पता नहीं, डॉक्टर जरूरत देखकर तय करें"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह हर चक्कर की दवा है?",
+        "a": "नहीं, कारण की जांच जरूरी है।"
+      },
+      {
+        "q": "असर कब दिखता है?",
+        "a": "कई बार कुछ हफ्ते लगते हैं।"
+      },
+      {
+        "q": "क्या अस्थमा में ले सकते हैं?",
+        "a": "डॉक्टर की निगरानी में।"
+      },
+      {
+        "q": "क्या इससे पेट खराब होता है?",
+        "a": "कुछ लोगों को अपच या मितली होती है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "emc: Betahistine tablets, summary of product characteristics",
+      "url": "https://www.medicines.org.uk/emc/product/7053/smpc"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules H and H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

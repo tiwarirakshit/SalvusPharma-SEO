@@ -1,0 +1,127 @@
+{
+ "slug": "cephalexin",
+ "name": "Cephalexin",
+ "therapeuticClass": "First-generation cephalosporin",
+ "category": "antibacterials-antibiotics",
+ "aliases": [
+  "cefalexin"
+ ],
+ "metaTitle": "Cephalexin: Uses, Side Effects, Forms",
+ "metaDescription": "Cephalexin antibiotic: labelled uses for skin, bone, ear, throat and urine infections, side effects, cautions and forms sold in India.",
+ "description": "Cephalexin is an oral first-generation cephalosporin antibiotic. It is used for bacterial infections of the respiratory tract, middle ear, skin and soft tissue, bone, and the genitourinary tract caused by susceptible organisms. It is most active against streptococci and methicillin-sensitive staphylococci, and does not treat colds or flu.",
+ "schedule": "Schedule H (prescription only)",
+ "mechanism": "Cephalexin interrupts the last cross-linking step of the bacterial cell wall. It is stable in stomach acid, well absorbed, and passes largely unchanged into urine. It has no useful activity against MRSA or Pseudomonas.",
+ "uses": [
+  "Respiratory tract infections including streptococcal pharyngitis",
+  "Otitis media",
+  "Skin and skin structure infections",
+  "Bone infections",
+  "Genitourinary tract infections including prostatitis"
+ ],
+ "sideEffects": {
+  "common": [
+   "Diarrhoea",
+   "Nausea",
+   "Indigestion",
+   "Abdominal pain",
+   "Genital itching or yeast infection"
+  ],
+  "serious": [
+   "Anaphylaxis",
+   "Stevens-Johnson syndrome",
+   "C. difficile colitis",
+   "Seizures in kidney failure",
+   "Haemolytic anaemia"
+  ]
+ },
+ "precautions": [
+  "Not for anyone allergic to cephalosporins",
+  "Ask about penicillin reactions before the first dose",
+  "Kidney impairment needs a lower dose",
+  "Raises metformin levels, so monitoring may be needed",
+  "Probenecid slows its removal",
+  "Can disturb urine glucose and Coombs test results",
+  "Tell the doctor if pregnant; take it only when prescribed",
+  "It passes into breast milk in small amounts, so take it while breastfeeding on a doctor's advice"
+ ],
+ "forms": "Usual Indian forms are 250 mg and 500 mg capsules or tablets, dispersible tablets for children and dry syrup.",
+ "storage": "Store capsules dry at room temperature; refrigerate the mixed syrup if the label says so and discard leftovers after the stated days.",
+ "tradeNote": "Cephalexin is an economical antibiotic for skin, dental and urinary prescribing by general practitioners, surgeons and dentists. Supply against prescription only and keep purchase and sale records.",
+ "faq": [
+  {
+   "q": "What is cephalexin mostly used for?",
+   "a": "Skin and soft tissue infections, throat and ear infections, bone infections and some urinary infections caused by sensitive bacteria."
+  },
+  {
+   "q": "Can cephalexin treat a viral sore throat?",
+   "a": "No. Most sore throats are viral and do not need any antibiotic."
+  },
+  {
+   "q": "Is cephalexin safe with penicillin allergy?",
+   "a": "Many tolerate it, but cross reactions happen. A severe past reaction such as anaphylaxis needs the doctor to avoid or supervise it."
+  },
+  {
+   "q": "Does cephalexin affect diabetes medicines?",
+   "a": "It can increase metformin levels in the blood, so tell your doctor if you take metformin."
+  },
+  {
+   "q": "How long does the reconstituted syrup last?",
+   "a": "Only for the period printed on the bottle. Mark the mixing date and throw away what remains afterwards."
+  }
+ ],
+ "hi": {
+  "name": "सेफालेक्सिन",
+  "title": "सेफालेक्सिन के उपयोग, साइड इफेक्ट और सावधानियां",
+  "description": "सेफालेक्सिन पहली पीढ़ी का cephalosporin antibiotic है, जो त्वचा, गले, कान, हड्डी और पेशाब के bacterial संक्रमण में दिया जाता है।",
+  "uses": [
+   "गले का streptococcal संक्रमण",
+   "कान का संक्रमण",
+   "त्वचा संक्रमण",
+   "हड्डी का संक्रमण",
+   "पेशाब और prostate संक्रमण"
+  ],
+  "howItWorks": "यह bacteria की दीवार का आखिरी जुड़ाव रोक देती है।",
+  "sideEffects": [
+   "दस्त",
+   "मतली",
+   "पेट दर्द",
+   "गंभीर: तेज allergy, छाले, दौरा"
+  ],
+  "precautions": [
+   "cephalosporin allergy में न लें",
+   "kidney रोग बताएं",
+   "metformin लेते हों तो बताएं",
+   "सर्दी-जुकाम में खुद से न लें",
+   "गर्भावस्था हो तो डॉक्टर को बताएं; लिखने पर ही लें",
+   "थोड़ी मात्रा में मां के दूध में जाती है, इसलिए स्तनपान में डॉक्टर की सलाह से लें"
+  ],
+  "faq": [
+   {
+    "q": "सेफालेक्सिन किस काम आती है?",
+    "a": "bacteria से हुए त्वचा, गले और पेशाब संक्रमण में।"
+   },
+   {
+    "q": "क्या वायरल खांसी में लें?",
+    "a": "नहीं।"
+   },
+   {
+    "q": "penicillin allergy में क्या करें?",
+    "a": "डॉक्टर को पहले बताएं।"
+   },
+   {
+    "q": "बची syrup रख सकते हैं?",
+    "a": "लिखी अवधि के बाद फेंक दें।"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "title": "DailyMed: Cephalexin for oral suspension prescribing information",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=06c2fb2e-0539-4f16-bac4-e15a575ca802"
+  },
+  {
+   "title": "MedlinePlus: Cephalexin",
+   "url": "https://medlineplus.gov/druginfo/meds/a682733.html"
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+{
+  "slug": "alfuzosin",
+  "name": "Alfuzosin",
+  "therapeuticClass": "Alpha-1 adrenergic blocker",
+  "category": "urology-nephrology",
+  "aliases": [
+    "Alfuzosin hydrochloride"
+  ],
+  "metaTitle": "Alfuzosin: Uses, Side Effects and Cautions",
+  "metaDescription": "Alfuzosin relieves urinary symptoms of an enlarged prostate. Read label use, low blood pressure and cataract surgery cautions, and forms.",
+  "description": "Alfuzosin is an alpha-1 blocker used in men to relieve urinary symptoms of benign prostatic hyperplasia, such as weak stream and frequent urination. It relaxes muscle in the prostate and bladder neck but does not shrink the gland. It is not a blood pressure medicine and is not for children.",
+  "schedule": "",
+  "mechanism": "Alpha-1 adrenergic receptors keep the smooth muscle of the prostate, bladder neck and urethra contracted. Alfuzosin blocks these receptors, so the muscle relaxes and urine flows with less resistance. Relief of symptoms can start within days, although the size of the prostate stays the same.",
+  "uses": [
+    "Signs and symptoms of benign prostatic hyperplasia in adult men"
+  ],
+  "sideEffects": {
+    "common": [
+      "Dizziness",
+      "Headache",
+      "Tiredness",
+      "Upper respiratory infection"
+    ],
+    "serious": [
+      "Fainting from sudden low blood pressure",
+      "Painful erection lasting hours (priapism)",
+      "Angina appearing or worsening",
+      "Allergic swelling",
+      "Floppy iris problem during cataract surgery"
+    ]
+  },
+  "precautions": [
+    "Not in moderate or severe liver impairment",
+    "Not with strong CYP3A4 inhibitors such as ketoconazole, itraconazole or ritonavir",
+    "Not with other alpha blockers",
+    "Care with blood pressure medicines, nitrates and erectile dysfunction drugs",
+    "Tell the eye surgeon before cataract surgery",
+    "Prostate cancer should be excluded before treatment",
+    "Caution in severe kidney impairment and known QT problems",
+    "Meant for men; not to be used by women, including during pregnancy or breastfeeding"
+  ],
+  "forms": "Commonly marketed in India as 10 mg prolonged release tablets.",
+  "storage": "Store as directed on the pack, usually at room temperature, away from moisture, heat and direct light, and out of the reach of children.",
+  "tradeNote": "A urology segment staple for long-term use, prescribed by urologists, physicians and surgeons. Repeat prescriptions make stock continuity important. Dispense against a prescription.",
+  "faq": [
+    {
+      "q": "Does alfuzosin shrink the prostate?",
+      "a": "No. It relaxes muscle to improve urine flow. Medicines such as dutasteride are used when shrinking the gland is the aim."
+    },
+    {
+      "q": "Why do I feel dizzy on standing?",
+      "a": "Alfuzosin can lower blood pressure on standing, especially at the start. Rise slowly and tell the doctor if you faint."
+    },
+    {
+      "q": "Should the tablet be taken after food?",
+      "a": "Labelling directs the prolonged release tablet after the same meal each day. Swallow it whole."
+    },
+    {
+      "q": "I am having cataract surgery. Should I mention alfuzosin?",
+      "a": "Yes, even if you stopped it earlier. The surgeon may adjust the technique to avoid iris problems."
+    },
+    {
+      "q": "Can women take alfuzosin for urine problems?",
+      "a": "It is not indicated for women. A doctor should evaluate urinary symptoms in women separately."
+    }
+  ],
+  "hi": {
+    "name": "अल्फुज़ोसिन",
+    "title": "अल्फुज़ोसिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "अल्फुज़ोसिन बढ़े हुए prostate (BPH) से होने वाली पेशाब की तकलीफ में पुरुषों को दी जाती है। यह prostate को छोटा नहीं करती।",
+    "uses": [
+      "वयस्क पुरुषों में बढ़े prostate (BPH) के पेशाब संबंधी लक्षण"
+    ],
+    "howItWorks": "यह prostate और मूत्राशय के मुंह की मांसपेशी को ढीला करती है।",
+    "sideEffects": [
+      "चक्कर",
+      "सिरदर्द",
+      "थकान",
+      "गंभीर: बेहोशी, लंबे समय तक दर्दभरा इरेक्शन"
+    ],
+    "precautions": [
+      "मध्यम या गंभीर लिवर रोग में न लें",
+      "ketoconazole या ritonavir के साथ न लें",
+      "मोतियाबिंद operation से पहले बताएं",
+      "खड़े होते समय धीरे उठें",
+      "यह पुरुषों की दवा है; महिलाएं, गर्भावस्था या स्तनपान में भी, इसे न लें"
+    ],
+    "faq": [
+      {
+        "q": "क्या prostate छोटा होता है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "चक्कर क्यों?",
+        "a": "blood pressure गिर सकता है।"
+      },
+      {
+        "q": "कब लें?",
+        "a": "भोजन के बाद, गोली पूरी निगलें।"
+      },
+      {
+        "q": "महिलाएं ले सकती हैं?",
+        "a": "यह महिलाओं के लिए स्वीकृत नहीं है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Alfuzosin extended-release tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=98fa10c2-7c12-44aa-9112-e2fd6fa71d06"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Alfuzosin",
+      "url": "https://medlineplus.gov/druginfo/meds/a604002.html"
+    }
+  ]
+}

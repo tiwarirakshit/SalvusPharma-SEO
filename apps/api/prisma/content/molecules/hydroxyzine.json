@@ -1,0 +1,116 @@
+{
+  "slug": "hydroxyzine",
+  "description": "Hydroxyzine is an older, sedating antihistamine used for allergic itching, for anxiety and tension, and as a sedative around surgery. It carries a risk of QT prolongation, a heart rhythm problem, and causes drowsiness. It should be taken only on a doctor's advice, especially by older people.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Hydroxyzine blocks H1 histamine receptors, which reduces itching and allergic symptoms. It also crosses into the brain and lowers nerve activity, producing calming and sleepiness. It can delay the heart's electrical recovery, seen as a longer QT interval. Both effects shape how doctors use it.",
+  "uses": [
+    "Itching from allergic skin conditions such as hives and dermatitis",
+    "Short-term relief of anxiety and tension",
+    "Sedation before and after anaesthesia",
+    "Symptom relief of itching where a doctor judges a sedating antihistamine suitable"
+  ],
+  "sideEffects": {
+    "common": [
+      "Drowsiness",
+      "Dry mouth",
+      "Dizziness",
+      "Headache",
+      "Confusion, especially in older people"
+    ],
+    "serious": [
+      "Irregular heartbeat, fainting or torsade de pointes",
+      "Seizures",
+      "Uncontrolled trembling or shaking",
+      "Severe skin reaction with fever and blisters"
+    ]
+  },
+  "precautions": [
+    "Major warning: not for people with a prolonged QT interval or risk factors for it, including certain heart diseases and low potassium or magnesium",
+    "Do not combine with other QT-prolonging or heart-rate-lowering medicines without medical review",
+    "Avoid in older people where possible",
+    "Not to be taken in pregnancy or breastfeeding",
+    "Do not drive or use machines if drowsy; alcohol and sedatives add to the effect",
+    "Not for people allergic to hydroxyzine or cetirizine"
+  ],
+  "forms": "Commonly seen as 10 mg and 25 mg tablets, oral drops and syrup, and injection for hospital use.",
+  "storage": "Store in a cool, dry place away from direct light, in the original pack, as directed on the label and out of reach of children.",
+  "tradeNote": "Hydroxyzine is prescribed by dermatologists, physicians, paediatricians and psychiatrists, mainly for itching. It is a prescription medicine in practice, so confirm the schedule warning on the pack, sell against a prescription and keep batch records.",
+  "faq": [
+    {
+      "q": "What is hydroxyzine used for?",
+      "a": "It is used for allergic itching and hives, short-term anxiety and as a sedative around surgery. A doctor should decide whether it is suitable."
+    },
+    {
+      "q": "Is hydroxyzine a sleeping pill?",
+      "a": "No. It causes drowsiness as an antihistamine, but it should not be used to treat sleep problems on your own."
+    },
+    {
+      "q": "Can hydroxyzine affect the heart?",
+      "a": "Yes. It can prolong the QT interval and rarely cause a dangerous rhythm. Fainting or palpitations need urgent medical care."
+    },
+    {
+      "q": "Is hydroxyzine safe for elderly people?",
+      "a": "Older people are more prone to confusion, sleepiness and heart rhythm effects. Regulators advise avoiding it, or using a lower limit if it cannot be avoided."
+    },
+    {
+      "q": "Can hydroxyzine be taken with cetirizine?",
+      "a": "Do not combine antihistamines on your own. They are related, and the mix can add to side effects. Ask your doctor."
+    }
+  ],
+  "hi": {
+    "name": "हाइड्रॉक्सीज़ीन",
+    "title": "हाइड्रॉक्सीज़ीन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "हाइड्रॉक्सीज़ीन नींद लाने वाली एंटीहिस्टामिन दवा है, जो एलर्जी की खुजली और घबराहट में दी जाती है। इससे दिल की धड़कन बिगड़ने (QT) का खतरा है। इसे डॉक्टर की सलाह पर ही लें, खासकर बुजुर्ग।",
+    "uses": [
+      "एलर्जी वाली खुजली और पित्ती",
+      "थोड़े समय के लिए घबराहट और तनाव",
+      "ऑपरेशन के आसपास शांत करने के लिए"
+    ],
+    "howItWorks": "यह हिस्टामिन को रोकती है और दिमाग की गतिविधि धीमी करती है, जिससे खुजली घटती है और नींद आती है।",
+    "sideEffects": [
+      "नींद, मुंह सूखना, चक्कर",
+      "बुजुर्गों में भ्रम",
+      "गंभीर: धड़कन अनियमित, बेहोशी",
+      "गंभीर: दौरे, त्वचा पर गंभीर रिएक्शन"
+    ],
+    "precautions": [
+      "QT या दिल की धड़कन की बीमारी में न लें",
+      "गर्भावस्था और स्तनपान में न लें",
+      "बुजुर्ग बिना सलाह न लें",
+      "गाड़ी न चलाएं, शराब न पिएं",
+      "दूसरी दवाएं डॉक्टर को बताएं"
+    ],
+    "faq": [
+      {
+        "q": "हाइड्रॉक्सीज़ीन किस काम आती है?",
+        "a": "एलर्जी की खुजली, पित्ती और थोड़े समय की घबराहट में।"
+      },
+      {
+        "q": "क्या यह नींद की गोली है?",
+        "a": "नहीं। इससे नींद आती है, पर नींद के लिए खुद से न लें।"
+      },
+      {
+        "q": "क्या दिल पर असर होता है?",
+        "a": "हां, धड़कन बिगड़ सकती है। बेहोशी या धड़कन तेज हो तो तुरंत अस्पताल जाएं।"
+      },
+      {
+        "q": "क्या बुजुर्ग ले सकते हैं?",
+        "a": "आमतौर पर बचना चाहिए, डॉक्टर से पूछें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "MedlinePlus Drug Information: Hydroxyzine",
+      "url": "https://medlineplus.gov/druginfo/meds/a682866.html"
+    },
+    {
+      "title": "MHRA Drug Safety Update: Hydroxyzine, risk of QT interval prolongation",
+      "url": "https://www.gov.uk/drug-safety-update/hydroxyzine-atarax-ucerax-risk-of-qt-interval-prolongation-and-torsade-de-pointes"
+    },
+    {
+      "title": "CDSCO: Drugs Rules, 1945, compiled up to July 2024 (Schedules G and H)",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/drug_rules/Drugs%20Rules%201945_2024%2009.pdf"
+    }
+  ]
+}

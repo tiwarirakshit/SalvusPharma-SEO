@@ -1,0 +1,127 @@
+{
+  "slug": "metronidazole",
+  "name": "Metronidazole",
+  "therapeuticClass": "Nitroimidazole antibacterial and antiprotozoal",
+  "category": "antibacterials-antibiotics",
+  "aliases": [
+    "Metrogyl salt",
+    "मेट्रोनिडाज़ोल"
+  ],
+  "metaTitle": "Metronidazole: Uses, Side Effects, Forms",
+  "metaDescription": "Metronidazole treats anaerobic bacterial and protozoal infections. Read approved uses, the alcohol warning, side effects and dosage forms.",
+  "description": "Metronidazole is a nitroimidazole medicine that treats infections caused by anaerobic bacteria and certain parasites, such as amoebiasis and trichomoniasis. It does not work against viruses. Alcohol should be avoided during the course and for some time after. Take it only on a registered medical practitioner’s prescription.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Inside anaerobic organisms metronidazole is reduced to active compounds that break DNA strands, killing the organism. Aerobic bacteria do not activate it, which is why it is often combined with another antibiotic for mixed infections.",
+  "uses": [
+    "Amoebiasis, intestinal and liver",
+    "Trichomoniasis in adults, with partner treatment",
+    "Anaerobic infections of abdomen, skin, pelvis, bone, lungs and brain",
+    "Bacterial vaginosis (approved formulations)",
+    "Surgical prophylaxis in selected procedures (injection)"
+  ],
+  "sideEffects": {
+    "common": [
+      "Metallic taste",
+      "Nausea",
+      "Headache",
+      "Loss of appetite",
+      "Dark urine"
+    ],
+    "serious": [
+      "Nerve damage with numbness or tingling",
+      "Seizures or encephalopathy",
+      "Severe skin reactions",
+      "Low white cell count",
+      "Severe liver injury in Cockayne syndrome"
+    ]
+  },
+  "precautions": [
+    "No alcohol or propylene glycol during and for at least 3 days after",
+    "Do not use within two weeks of disulfiram",
+    "Raises the effect of warfarin",
+    "Care with lithium and in liver disease",
+    "Avoid in Cockayne syndrome",
+    "Carcinogenic in rodents, so avoid unnecessary use",
+    "In pregnancy, take it only if the doctor decides it is needed, especially in the first three months",
+    "It passes into breast milk in significant amounts; the doctor may advise pausing breastfeeding"
+  ],
+  "forms": "Marketed in India as tablets (200 mg, 400 mg), oral suspension, intravenous infusion, vaginal and topical gels.",
+  "storage": "Store as directed on the pack, usually below 25 to 30 degrees C, dry and away from light, out of the reach of children.",
+  "tradeNote": "Metronidazole is a fast-moving anti-infective prescribed by physicians, gynaecologists, surgeons and dentists. Supply against prescription and keep records. Protect the infusion and suspension from light.",
+  "faq": [
+    {
+      "q": "What is metronidazole used for?",
+      "a": "It treats amoebiasis, trichomoniasis, bacterial vaginosis and many anaerobic infections. A doctor decides if an infection needs it."
+    },
+    {
+      "q": "Why can I not drink alcohol with metronidazole?",
+      "a": "Labelling warns of cramps, nausea, vomiting, flushing and headache. Avoid alcohol during treatment and for at least three days after."
+    },
+    {
+      "q": "Does metronidazole work for loose motions?",
+      "a": "Only when the cause is a susceptible parasite or bacterium. Most acute diarrhoea is viral and needs fluids instead."
+    },
+    {
+      "q": "What does a metallic taste mean?",
+      "a": "It is a common, harmless effect that goes after the course. Numbness, tingling or confusion are different and need a doctor urgently."
+    },
+    {
+      "q": "Can it be used in pregnancy?",
+      "a": "Some uses are permitted when clearly needed, others are avoided in the first trimester. Only the treating doctor should decide."
+    }
+  ],
+  "hi": {
+    "name": "मेट्रोनिडाज़ोल",
+    "title": "मेट्रोनिडाज़ोल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "मेट्रोनिडाज़ोल बिना ऑक्सीजन वाले बैक्टीरिया और कुछ परजीवियों के संक्रमण की दवा है, जैसे अमीबियासिस। इसके साथ शराब न लें; डॉक्टर के पर्चे पर ही लें।",
+    "uses": [
+      "अमीबियासिस (आंत और लिवर)",
+      "ट्राइकोमोनिएसिस",
+      "पेट, त्वचा, पेल्विस, हड्डी, फेफड़े और दिमाग के anaerobic संक्रमण",
+      "बैक्टीरियल वेजिनोसिस",
+      "कुछ ऑपरेशन में संक्रमण से बचाव (इंजेक्शन)"
+    ],
+    "howItWorks": "यह जीव के अंदर DNA को तोड़कर उसे मारती है।",
+    "sideEffects": [
+      "मुंह में धातु जैसा स्वाद",
+      "मितली, सिरदर्द",
+      "हाथ-पैर में झनझनाहट (गंभीर)",
+      "दौरे (दुर्लभ)"
+    ],
+    "precautions": [
+      "शराब न लें, कोर्स के 3 दिन बाद तक भी",
+      "disulfiram के साथ न लें",
+      "warfarin लेते हों तो बताएं",
+      "गर्भावस्था में, खासकर पहले तीन महीनों में, डॉक्टर जरूरी माने तभी लें",
+      "यह काफी मात्रा में मां के दूध में जाती है; डॉक्टर कुछ समय स्तनपान रोकने को कह सकते हैं"
+    ],
+    "faq": [
+      {
+        "q": "क्या शराब के साथ ले सकते हैं?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "क्या हर दस्त में काम करती है?",
+        "a": "नहीं, कारण के अनुसार ही।"
+      },
+      {
+        "q": "धातु जैसा स्वाद क्यों?",
+        "a": "यह आम साइड इफेक्ट है और कोर्स के बाद चला जाता है।"
+      },
+      {
+        "q": "झनझनाहट हो तो?",
+        "a": "तुरंत डॉक्टर को बताएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Metronidazole prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=60689b96-cb58-925a-e053-2a91aa0a32a3"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

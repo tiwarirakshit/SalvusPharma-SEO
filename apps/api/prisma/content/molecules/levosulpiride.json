@@ -1,0 +1,116 @@
+{
+  "slug": "levosulpiride",
+  "name": "Levosulpiride",
+  "therapeuticClass": "Dopamine D2 antagonist prokinetic",
+  "category": "gastroenterology-antacids",
+  "aliases": [
+    "L-sulpiride"
+  ],
+  "metaTitle": "Levosulpiride: Uses, Side Effects, Cautions",
+  "metaDescription": "Levosulpiride is a dopamine blocking prokinetic used for dyspepsia. Parkinsonism and prolactin risks, who should avoid it and Indian context.",
+  "description": "Levosulpiride is a dopamine D2 blocker used in India and some European countries for dyspepsia and nausea from slow stomach emptying, and in some labels for certain psychiatric conditions. It is not US FDA approved. It can cause parkinsonism and raised prolactin, especially with longer use.",
+  "schedule": "",
+  "mechanism": "It blocks D2 dopamine receptors in the gut and the vomiting centre and also stimulates serotonin 5-HT4 receptors, which increases stomach emptying. Because it also blocks dopamine in the brain and pituitary, movement and hormone side effects can follow.",
+  "uses": [
+    "Short-term treatment of functional dyspepsia with slow stomach emptying, including related nausea and vomiting",
+    "Certain psychiatric conditions where the local label includes them"
+  ],
+  "sideEffects": {
+    "common": [
+      "Sleepiness",
+      "Dizziness",
+      "Menstrual irregularity",
+      "Breast tenderness or discharge",
+      "Restlessness"
+    ],
+    "serious": [
+      "Drug-induced parkinsonism",
+      "Acute dystonia and tardive dyskinesia",
+      "Neuroleptic malignant syndrome",
+      "QT prolongation"
+    ]
+  },
+  "precautions": [
+    "Avoid in phaeochromocytoma, epilepsy, mania and prolactin-dependent tumours including some breast cancers",
+    "Avoid in gut obstruction, bleeding or perforation, and in pregnancy and breastfeeding",
+    "Use the shortest course and review",
+    "Elderly people are more prone to movement effects",
+    "Sedatives and alcohol add drowsiness",
+    "Do not combine with other antipsychotics or QT-prolonging medicines without advice"
+  ],
+  "forms": "Commonly marketed in India as 25 mg tablets and 75 mg sustained-release capsules, often with proton pump inhibitors.",
+  "storage": "Store capsules and tablets dry and away from heat.",
+  "tradeNote": "A frequent gastroenterology co-prescription. Representatives and pharmacists should not present it as a harmless acidity add-on. Supply on prescription and keep records; report suspected adverse reactions to the pharmacovigilance programme.",
+  "faq": [
+    {
+      "q": "What is levosulpiride used for?",
+      "a": "For upper stomach fullness, discomfort and nausea related to slow emptying, prescribed for a limited period."
+    },
+    {
+      "q": "Can levosulpiride cause tremor?",
+      "a": "Yes. Indian case series report parkinsonism and dystonia. Tell your doctor about tremor, stiffness or slowness."
+    },
+    {
+      "q": "Why can periods become irregular?",
+      "a": "It raises prolactin, which can disturb periods and cause breast discharge in women or breast swelling in men."
+    },
+    {
+      "q": "Does the movement problem go away?",
+      "a": "It often improves after stopping, but recovery can take months and is not certain."
+    },
+    {
+      "q": "Is it safe for elderly people?",
+      "a": "They need extra caution, because movement effects and falls are more likely."
+    }
+  ],
+  "hi": {
+    "name": "लेवोसल्पिराइड",
+    "title": "लेवोसल्पिराइड के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "लेवोसल्पिराइड पेट की गति बढ़ाने वाली dopamine blocker दवा है। लंबे इस्तेमाल से कंपन, अकड़न (parkinsonism) और prolactin बढ़ सकता है। डॉक्टर की सलाह पर कम समय के लिए लें।",
+    "uses": [
+      "धीमे पेट खाली होने वाली functional dyspepsia और उससे जुड़ी मितली-उल्टी का कम समय का इलाज",
+      "कुछ मानसिक रोग, जहां label में हो"
+    ],
+    "howItWorks": "यह dopamine रोककर पेट जल्दी खाली करती है।",
+    "sideEffects": [
+      "नींद",
+      "मासिक धर्म गड़बड़ी",
+      "स्तन से स्राव",
+      "गंभीर: कंपन और अकड़न"
+    ],
+    "precautions": [
+      "मिर्गी, mania, pheochromocytoma, prolactin वाले tumour, गर्भावस्था या स्तनपान में न लें",
+      "लंबे समय तक न लें",
+      "बुजुर्ग सावधान रहें",
+      "दूसरी मानसिक दवाएं बताएं"
+    ],
+    "faq": [
+      {
+        "q": "क्या इससे हाथ कांप सकते हैं?",
+        "a": "हां, डॉक्टर को बताएं।"
+      },
+      {
+        "q": "periods पर असर क्यों?",
+        "a": "prolactin बढ़ता है।"
+      },
+      {
+        "q": "कितने दिन लें?",
+        "a": "डॉक्टर के अनुसार सीमित समय।"
+      },
+      {
+        "q": "क्या यह antacid है?",
+        "a": "नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "PMC: Levosulpiride-induced neurological adverse effects, prospective study in India",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7061517"
+    },
+    {
+      "title": "PMC: Levosulpiride-induced hyperprolactinaemia and galactorrhoea",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8216124"
+    }
+  ]
+}

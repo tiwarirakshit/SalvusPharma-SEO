@@ -1,0 +1,122 @@
+{
+  "slug": "montelukast",
+  "description": "Montelukast is a leukotriene receptor antagonist used for long-term control of asthma, prevention of exercise-induced breathing tightness, and allergic rhinitis. It is not a rescue medicine for an asthma attack. It carries a boxed warning for serious mental health changes. Take it only as prescribed by a registered medical practitioner.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Leukotrienes are chemicals released during allergic reactions that narrow the airways, increase mucus and cause swelling in the nose and lungs. Montelukast blocks the cysteinyl leukotriene receptor (CysLT1), reducing these effects. It acts as a preventer over time and does not open the airways quickly during an attack.",
+  "uses": [
+    "Long-term prevention and control of asthma",
+    "Prevention of exercise-induced bronchoconstriction",
+    "Seasonal allergic rhinitis",
+    "Perennial allergic rhinitis, especially when other medicines do not suit"
+  ],
+  "sideEffects": {
+    "common": [
+      "Headache",
+      "Stomach pain",
+      "Heartburn",
+      "Tiredness",
+      "Diarrhoea",
+      "Fever, cough or ear infection, mainly in children"
+    ],
+    "serious": [
+      "Agitation, aggression, depression, sleep disturbance or suicidal thoughts",
+      "Severe allergic reaction",
+      "Serious skin reactions",
+      "Numbness or pins and needles with sinus pain or rash (possible vasculitis)",
+      "Liver injury"
+    ]
+  },
+  "precautions": [
+    "Boxed warning: serious neuropsychiatric events can occur during treatment or after stopping; stop and contact a doctor if mood, behaviour or sleep changes",
+    "For allergic rhinitis, the US label reserves it for people who cannot take or do not respond to other treatments; tell the doctor about past mental illness",
+    "Not for sudden asthma attacks; keep the prescribed rescue inhaler and do not stop other asthma medicines without advice",
+    "Chewable tablets may contain aspartame, relevant in phenylketonuria",
+    "Tell the doctor about liver disease",
+    "Pregnancy: use only on a doctor's advice",
+    "Breastfeeding: it passes into breast milk; use only on a doctor's advice"
+  ],
+  "forms": "Commonly marketed in India as 4 mg and 5 mg chewable or dispersible tablets, 10 mg tablets, oral granules, and combinations with levocetirizine.",
+  "storage": "Store as directed on the pack, usually at room temperature, away from moisture, heat and direct light, and out of the reach of children.",
+  "tradeNote": "Montelukast is a high-volume respiratory and anti-allergy product, often sold as a combination with levocetirizine. Usual prescribers include paediatricians, chest physicians, ENT specialists and general physicians. It is a Schedule H medicine, so supply only against a valid prescription and keep the purchase and sale records that your drug licence requires.",
+  "faq": [
+    {
+      "q": "What is montelukast used for?",
+      "a": "Montelukast is used to control asthma, to prevent exercise-related wheezing and to treat allergic rhinitis. It prevents symptoms over time and does not relieve a sudden asthma attack."
+    },
+    {
+      "q": "Is montelukast safe for children?",
+      "a": "It is used in children, but parents must watch for nightmares, irritability, aggression, low mood or sleep changes. Contact the doctor immediately if any of these appear."
+    },
+    {
+      "q": "Can montelukast cause depression or mood changes?",
+      "a": "Yes. It has a boxed warning for serious mental health changes, including depression and suicidal thoughts, even in people without earlier mental illness. These can continue or start after stopping."
+    },
+    {
+      "q": "Why is montelukast often taken at night?",
+      "a": "Doctors commonly advise evening use for asthma, but timing depends on the condition being treated. Follow your own prescription and ask your doctor before changing it."
+    },
+    {
+      "q": "Can montelukast be used as an inhaler substitute?",
+      "a": "No. It does not replace a rescue inhaler or other prescribed controller medicines unless your doctor changes your plan."
+    }
+  ],
+  "hi": {
+    "name": "मॉन्टेलुकास्ट",
+    "title": "मॉन्टेलुकास्ट के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "मॉन्टेलुकास्ट अस्थमा की रोकथाम और नाक की एलर्जी की दवा है। यह अचानक अस्थमा अटैक की दवा नहीं है। इससे मूड और व्यवहार में गंभीर बदलाव हो सकते हैं, इसलिए डॉक्टर की सलाह पर ही लें।",
+    "uses": [
+      "अस्थमा की लंबे समय की रोकथाम",
+      "व्यायाम से होने वाली सांस की जकड़न रोकना",
+      "मौसमी नाक की एलर्जी",
+      "साल भर रहने वाली नाक की एलर्जी"
+    ],
+    "howItWorks": "यह leukotriene नाम के रसायनों का असर रोकती है, जो सांस की नलियां सिकोड़ते और सूजन करते हैं।",
+    "sideEffects": [
+      "सिरदर्द",
+      "पेट दर्द",
+      "थकान",
+      "गंभीर: गुस्सा, बेचैनी, उदासी, बुरे सपने या आत्महत्या के विचार"
+    ],
+    "precautions": [
+      "बॉक्स्ड चेतावनी: इलाज के दौरान या बंद करने के बाद गंभीर मानसिक असर हो सकते हैं; मूड, व्यवहार या नींद बदले तो दवा रोकें और डॉक्टर से मिलें",
+      "allergic rhinitis में US लेबल इसे तभी रखता है जब दूसरे इलाज काम न करें या न लिए जा सकें; पहले की मानसिक बीमारी बताएं",
+      "अचानक अस्थमा अटैक के लिए नहीं; बताया गया rescue inhaler साथ रखें और अस्थमा की दूसरी दवाएं बिना सलाह बंद न करें",
+      "chewable tablet में aspartame हो सकता है, जो phenylketonuria में मायने रखता है",
+      "लिवर की बीमारी बताएं",
+      "गर्भावस्था: डॉक्टर की सलाह पर ही लें",
+      "स्तनपान: दवा दूध में जाती है; डॉक्टर की सलाह पर ही लें"
+    ],
+    "faq": [
+      {
+        "q": "मॉन्टेलुकास्ट किस काम आती है?",
+        "a": "अस्थमा की रोकथाम और एलर्जी में। डॉक्टर की सलाह पर ही लें।"
+      },
+      {
+        "q": "क्या बच्चों के लिए सुरक्षित है?",
+        "a": "डॉक्टर देते हैं, पर बच्चे के व्यवहार और नींद पर नजर रखें।"
+      },
+      {
+        "q": "क्या इससे अस्थमा अटैक रुक जाता है?",
+        "a": "चल रहे अटैक में यह काम नहीं करती।"
+      },
+      {
+        "q": "क्या इससे डिप्रेशन हो सकता है?",
+        "a": "हां, ऐसी चेतावनी है। कोई बदलाव दिखे तो डॉक्टर से संपर्क करें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Montelukast sodium tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=04b3faff-1ea1-4d2a-aa31-9d6e742e1759"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Montelukast",
+      "url": "https://medlineplus.gov/druginfo/meds/a600014.html"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

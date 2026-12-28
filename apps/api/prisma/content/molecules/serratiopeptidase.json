@@ -1,0 +1,126 @@
+{
+  "slug": "serratiopeptidase",
+  "name": "Serratiopeptidase",
+  "therapeuticClass": "Proteolytic enzyme",
+  "category": "analgesics-nsaids",
+  "aliases": [
+    "Serrapeptase",
+    "Serratio peptidase"
+  ],
+  "metaTitle": "Serratiopeptidase: Uses, Evidence, Cautions",
+  "metaDescription": "Serratiopeptidase is an enzyme marketed in India for swelling. Evidence is weak and some countries withdrew it. Safety and FDC ban notes.",
+  "regulatoryNote": "Not found as a single ingredient in the prohibition lists checked. Many fixed dose combinations with serratiopeptidase are prohibited (for example 2018, 2019 and 2024 lists, and amoxicillin or cefuroxime combinations on 11 June 2026).",
+  "description": "Serratiopeptidase is a protein-digesting enzyme marketed in India for inflammation and swelling after injury, surgery or dental work. The evidence that it works is weak: its Japanese maker withdrew it in 2011, Singapore phased it out as a medicine, and many combinations containing it are prohibited in India.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "The enzyme, originally obtained from Serratia bacteria, is thought to break down proteins in inflamed tissue and thin secretions. How much active enzyme survives digestion and is absorbed is uncertain, and these proposed actions have not been shown convincingly in good clinical trials.",
+  "uses": [
+    "Swelling after surgery, dental procedures or injury, as labelled in India (evidence is weak)"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Loss of appetite",
+      "Stomach discomfort",
+      "Diarrhoea",
+      "Skin rash"
+    ],
+    "serious": [
+      "Severe allergic reaction",
+      "Unusual bleeding or bruising",
+      "Severe skin reactions",
+      "Lung inflammation in rare reports"
+    ]
+  },
+  "precautions": [
+    "Caution with bleeding disorders and before surgery",
+    "Ask before combining with anticoagulants or antiplatelets",
+    "Not a replacement for antibiotics in infection",
+    "Stop and see a doctor if rash, cough or breathlessness appears",
+    "Limited safety data in children",
+    "Pregnancy and breastfeeding: safety data are limited, so do not take it unless your doctor advises"
+  ],
+  "forms": "Commonly marketed in India as 5 mg and 10 mg gastro-resistant tablets, and in some combinations with painkillers; check each combination against the banned list.",
+  "storage": "Store as directed on the pack, usually below 30°C, protected from moisture and light, and out of the reach of children.",
+  "tradeNote": "This is a low-priced orthopaedic, dental and surgical add-on. Before stocking any combination containing it, match the full composition against the Section 26A lists, because several serratiopeptidase combinations have been prohibited, including 2024 and 2026 notifications.",
+  "faq": [
+    {
+      "q": "Does serratiopeptidase really reduce swelling?",
+      "a": "The evidence is weak. A 2013 systematic review found the studies too limited to support routine use."
+    },
+    {
+      "q": "Is serratiopeptidase banned in India?",
+      "a": "The single ingredient was not on the lists we checked. Many combinations containing it are prohibited."
+    },
+    {
+      "q": "Why did some countries stop using it?",
+      "a": "Takeda withdrew its product in Japan in 2011 after trials did not show benefit over placebo, and Singapore phased it out as a medicine."
+    },
+    {
+      "q": "Can I take it with a painkiller?",
+      "a": "Only as prescribed. Do not combine products yourself, and mention blood thinners."
+    },
+    {
+      "q": "Should it be taken on an empty stomach?",
+      "a": "Follow the label or your doctor. The tablets are coated and should not be crushed."
+    }
+  ],
+  "hi": {
+    "name": "सेराटियोपेप्टिडेज़",
+    "title": "सेराटियोपेप्टिडेज़ के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह सूजन के लिए भारत में बिकने वाला एंज़ाइम है। इसके असर के प्रमाण कमज़ोर हैं, और इसके कई संयोजन भारत में प्रतिबंधित हैं।",
+    "uses": [
+      "ऑपरेशन, दांत के इलाज या चोट के बाद सूजन, भारत के लेबल के अनुसार (प्रमाण कमज़ोर)"
+    ],
+    "howItWorks": "माना जाता है कि यह सूजन वाले प्रोटीन तोड़ता है, पर प्रमाण पक्के नहीं।",
+    "sideEffects": [
+      "जी मिचलाना",
+      "भूख घटना",
+      "पेट खराब",
+      "गंभीर: एलर्जी",
+      "असामान्य खून बहना"
+    ],
+    "precautions": [
+      "blood thinner लेते हों तो बताएं",
+      "ऑपरेशन से पहले बताएं",
+      "यह antibiotic की जगह नहीं",
+      "बच्चों में सुरक्षा के आंकड़े सीमित हैं",
+      "गर्भावस्था और स्तनपान: सुरक्षा के आंकड़े सीमित हैं, इसलिए डॉक्टर की सलाह के बिना न लें"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह सच में असर करता है?",
+        "a": "प्रमाण कमज़ोर हैं।"
+      },
+      {
+        "q": "क्या यह प्रतिबंधित है?",
+        "a": "अकेली दवा सूचियों में नहीं मिली, पर कई संयोजन प्रतिबंधित हैं।"
+      },
+      {
+        "q": "दर्द की दवा के साथ?",
+        "a": "केवल डॉक्टर के पर्चे पर।"
+      },
+      {
+        "q": "टैबलेट तोड़ें?",
+        "a": "नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "PubMed: Serratiopeptidase, a systematic review of the existing evidence",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23380245/"
+    },
+    {
+      "title": "Singapore HSA: Phasing out serratiopeptidase medicinal products",
+      "url": "https://www.hsa.gov.sg/announcements/hsa-updates-on-the-phasing-out-of-serratiopeptidase-containing-preparations-as-medicinal-products/"
+    },
+    {
+      "title": "CDSCO: Consolidated list of drugs prohibited under Section 26A",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/Updated%20Banned%20Drugs%20List.pdf"
+    },
+    {
+      "title": "CDSCO: 156 fixed dose combinations prohibited on 2 August 2024",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/List%20of%20Prohibited%20FDC%20drugs_%20156%20FDCs_%20dated%2002.08.2024.pdf"
+    }
+  ]
+}

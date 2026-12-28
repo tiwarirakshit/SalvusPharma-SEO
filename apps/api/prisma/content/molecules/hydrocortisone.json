@@ -1,0 +1,131 @@
+{
+  "slug": "hydrocortisone",
+  "name": "Hydrocortisone",
+  "therapeuticClass": "Corticosteroid",
+  "category": "endocrinology-hormones",
+  "aliases": [
+    "cortisol",
+    "hydrocortisone sodium succinate",
+    "hydrocortisone acetate"
+  ],
+  "metaTitle": "Hydrocortisone: Uses, Side Effects, Forms",
+  "metaDescription": "Hydrocortisone is a corticosteroid used for adrenal insufficiency, allergy, inflammation and skin conditions. Uses, risks, forms and cautions.",
+  "description": "Hydrocortisone is a corticosteroid identical to the natural hormone cortisol. Doctors use it to replace the hormone in adrenal insufficiency and to calm inflammation or allergic reactions, as tablets, injection or skin preparations. Its risks depend strongly on the route, strength and length of use.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Hydrocortisone enters cells and binds glucocorticoid receptors, which change the activity of many genes. This reduces inflammatory chemicals and immune cell activity. At replacement level it stands in for missing cortisol, which the body needs for blood pressure, blood sugar and the response to illness.",
+  "uses": [
+    "Primary or secondary adrenal insufficiency",
+    "Congenital adrenal hyperplasia",
+    "Severe allergic and asthma states as part of treatment",
+    "Flare-ups of certain rheumatic, skin, blood and bowel disorders",
+    "Inflammatory and itchy skin conditions (topical)"
+  ],
+  "sideEffects": {
+    "common": [
+      "Increased appetite and weight gain",
+      "Fluid retention",
+      "Raised blood pressure or sugar",
+      "Mood changes and poor sleep",
+      "Skin thinning with topical use"
+    ],
+    "serious": [
+      "Serious infections or hidden infection",
+      "Adrenal suppression and crisis on sudden stopping",
+      "Stomach bleeding or perforation",
+      "Bone loss and muscle weakness",
+      "Glaucoma and cataract"
+    ]
+  },
+  "precautions": [
+    "Systemic fungal infection and hypersensitivity are contraindications for systemic use",
+    "Do not stop long courses suddenly",
+    "Live vaccines are avoided during immunosuppressive doses",
+    "People on replacement need a sick-day plan from their doctor",
+    "Diabetes, hypertension, ulcer and tuberculosis history need monitoring",
+    "Some antifungal, anti-TB and seizure medicines change its level",
+    "Pregnancy and breastfeeding: use only when your doctor advises, especially at high or long-term doses by mouth or injection; do not apply cream on the breast before a feed"
+  ],
+  "forms": "Commonly marketed in India as tablets, injection (sodium succinate), and creams or ointments; strengths vary by product.",
+  "storage": "Keep tablets and tubes below the temperature on the label; use reconstituted injection within the time the pack allows.",
+  "tradeNote": "Hydrocortisone injection is a hospital and emergency item, while creams move through dermatology and general practice. Prescribers include endocrinologists, physicians, paediatricians and dermatologists. Check the label for storage and keep Schedule H sale records.",
+  "faq": [
+    {
+      "q": "What is hydrocortisone used for?",
+      "a": "It replaces cortisol when the adrenal glands do not make enough, and it treats certain allergic, inflammatory and skin conditions. The form and duration depend on the condition and are decided by a doctor."
+    },
+    {
+      "q": "Is hydrocortisone a steroid?",
+      "a": "Yes. It is a corticosteroid, not an anabolic steroid used for muscle building. It has its own risks, especially when used for long periods or over large areas of skin."
+    },
+    {
+      "q": "Can I stop hydrocortisone suddenly?",
+      "a": "Not after long-term or replacement use. The adrenal glands may not produce enough cortisol, which can be dangerous. A doctor plans any reduction."
+    },
+    {
+      "q": "Can hydrocortisone cream be used on the face?",
+      "a": "Only on medical advice. Facial skin is thin and can develop thinning, acne or visible vessels, and steroid creams can worsen fungal infections."
+    },
+    {
+      "q": "Can hydrocortisone raise blood sugar?",
+      "a": "Yes. Systemic courses can raise glucose, so people with diabetes may need closer checks during treatment."
+    }
+  ],
+  "hi": {
+    "name": "हाइड्रोकॉर्टिसोन",
+    "title": "हाइड्रोकॉर्टिसोन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "हाइड्रोकॉर्टिसोन एक corticosteroid है जो शरीर के cortisol हार्मोन जैसा है। यह adrenal हार्मोन की कमी, एलर्जी, सूजन और कुछ त्वचा रोगों में डॉक्टर की सलाह से दी जाती है।",
+    "uses": [
+      "adrenal insufficiency में हार्मोन की पूर्ति",
+      "गंभीर एलर्जी में सहायक इलाज",
+      "सूजन वाली कुछ बीमारियां",
+      "त्वचा की खुजली और सूजन (क्रीम)",
+      "congenital adrenal hyperplasia"
+    ],
+    "howItWorks": "यह सूजन और immune प्रतिक्रिया को दबाती है और cortisol की कमी पूरी करती है।",
+    "sideEffects": [
+      "भूख और वजन बढ़ना",
+      "शुगर या BP बढ़ना",
+      "संक्रमण का खतरा",
+      "लंबे इस्तेमाल में हड्डी कमजोर होना"
+    ],
+    "precautions": [
+      "लंबा कोर्स अचानक बंद न करें",
+      "शरीर के अंदर के fungal संक्रमण में गोली या injection न लें",
+      "diabetes और BP की जांच कराएं",
+      "टीका लगवाने से पहले बताएं",
+      "गर्भावस्था और स्तनपान: डॉक्टर की सलाह पर ही लें, खासकर ज्यादा या लंबे समय की गोली या injection; स्तनपान से पहले स्तन पर क्रीम न लगाएं"
+    ],
+    "faq": [
+      {
+        "q": "हाइड्रोकॉर्टिसोन किस काम आती है?",
+        "a": "Cortisol की कमी, कुछ एलर्जी और सूजन वाली बीमारियों में, डॉक्टर के निर्देश पर।"
+      },
+      {
+        "q": "क्या यह steroid है?",
+        "a": "हां, यह corticosteroid है, body building वाला anabolic steroid नहीं।"
+      },
+      {
+        "q": "क्या इसे अचानक बंद कर सकते हैं?",
+        "a": "लंबे इस्तेमाल के बाद नहीं। डॉक्टर धीरे-धीरे घटाते हैं।"
+      },
+      {
+        "q": "क्या क्रीम चेहरे पर लगा सकते हैं?",
+        "a": "केवल डॉक्टर की सलाह से।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Hydrocortisone tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=04f112e5-ec88-46c8-b675-8b4e38a86ab4"
+    },
+    {
+      "title": "MedlinePlus: Hydrocortisone",
+      "url": "https://medlineplus.gov/druginfo/meds/a682206.html"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

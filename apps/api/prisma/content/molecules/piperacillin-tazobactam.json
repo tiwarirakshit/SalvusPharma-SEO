@@ -1,0 +1,130 @@
+{
+  "slug": "piperacillin-tazobactam",
+  "name": "Piperacillin + Tazobactam",
+  "therapeuticClass": "Penicillin with beta-lactamase inhibitor",
+  "category": "antibacterials-antibiotics",
+  "aliases": [
+    "Pip-tazo",
+    "Piperacillin and tazobactam injection"
+  ],
+  "metaTitle": "Piperacillin + Tazobactam: Uses and Safety",
+  "metaDescription": "Piperacillin-tazobactam injection for serious hospital infections: what tazobactam adds, warnings, kidney cautions, vials and storage.",
+  "description": "Piperacillin with tazobactam is an injectable antibiotic for serious bacterial infections, mostly treated in hospital. Piperacillin is a broad-spectrum penicillin and tazobactam protects it from some bacterial enzymes. It is used for abdominal, lung, skin and pelvic infections. It must not be given to anyone with a serious penicillin or related antibiotic allergy.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Piperacillin binds penicillin-binding proteins and stops the bacterial cell wall from being built, killing the cell. Tazobactam inhibits many beta-lactamase enzymes that would otherwise destroy piperacillin, which widens the range of bacteria covered. It has no effect on viruses.",
+  "uses": [
+    "Complicated intra-abdominal infections",
+    "Hospital-acquired pneumonia",
+    "Skin and soft tissue infections",
+    "Female pelvic infections",
+    "Community-acquired pneumonia of moderate severity"
+  ],
+  "sideEffects": {
+    "common": [
+      "Diarrhoea",
+      "Constipation",
+      "Nausea",
+      "Headache",
+      "Sleeplessness",
+      "Injection site reaction"
+    ],
+    "serious": [
+      "Anaphylaxis",
+      "Severe skin reactions",
+      "Haemophagocytic lymphohistiocytosis",
+      "Rhabdomyolysis",
+      "Kidney injury in the critically ill",
+      "Seizures at high levels",
+      "C. difficile diarrhoea",
+      "Low blood counts"
+    ]
+  },
+  "precautions": [
+    "Contraindicated with allergy to penicillins, cephalosporins or beta-lactamase inhibitors (US label)",
+    "Dose needs adjustment in kidney impairment",
+    "Monitor kidney function when given with vancomycin",
+    "Can prolong the action of some muscle relaxants and raise methotrexate levels",
+    "Contains sodium, relevant in heart failure",
+    "Use only for likely bacterial infection, guided by cultures",
+    "Pregnancy and breastfeeding: use only if clearly needed; it crosses the placenta and passes into milk, so tell the treating doctor"
+  ],
+  "forms": "Marketed in India as powder for injection vials, commonly 2.25 g and 4.5 g.",
+  "storage": "Store unopened vials as labelled; use reconstituted solution within the stated time.",
+  "tradeNote": "A hospital antibiotic bought by nursing homes and institutions; prescribers are physicians, surgeons and intensivists. Keep vials within label temperature, record batches for recall and never supply without a prescription.",
+  "faq": [
+    {
+      "q": "What does tazobactam do in this combination?",
+      "a": "It blocks many bacterial enzymes that break down piperacillin, so the antibiotic can work against more organisms."
+    },
+    {
+      "q": "Is piperacillin tazobactam a penicillin?",
+      "a": "Yes, piperacillin is a penicillin. Tell the doctor about any past reaction to penicillin or cephalosporins."
+    },
+    {
+      "q": "Can it be taken as a tablet?",
+      "a": "No. It is given only into a vein, in a supervised setting."
+    },
+    {
+      "q": "Is it a Schedule H1 drug?",
+      "a": "It does not appear by name in the Schedule H1 list we checked. It is still a prescription antibiotic under Schedule H."
+    },
+    {
+      "q": "Why finish the prescribed course?",
+      "a": "Doctors set the duration to clear infection and limit resistance. They may step down or stop based on test results."
+    }
+  ],
+  "hi": {
+    "name": "पिपेरासिलिन + टाज़ोबैक्टम",
+    "title": "पिपेरासिलिन + टाज़ोबैक्टम इंजेक्शन के उपयोग और सावधानियां",
+    "description": "यह अस्पताल में गंभीर बैक्टीरियल संक्रमण के लिए दिया जाने वाला antibiotic इंजेक्शन है। टाज़ोबैक्टम पिपेरासिलिन को बैक्टीरिया के enzyme से बचाता है।",
+    "uses": [
+      "पेट के जटिल संक्रमण",
+      "निमोनिया (अस्पताल में हुआ या मध्यम गंभीर)",
+      "त्वचा और soft tissue के संक्रमण",
+      "महिलाओं के pelvic संक्रमण"
+    ],
+    "howItWorks": "पिपेरासिलिन बैक्टीरिया की दीवार बनने से रोकती है; टाज़ोबैक्टम उसकी रक्षा करता है।",
+    "sideEffects": [
+      "दस्त",
+      "कब्ज",
+      "सिरदर्द",
+      "गंभीर: एलर्जी शॉक",
+      "किडनी पर असर"
+    ],
+    "precautions": [
+      "penicillin, cephalosporin या beta-lactamase inhibitor से एलर्जी हो तो न लें",
+      "किडनी रोग बताएं",
+      "तेज दस्त होने पर बताएं",
+      "केवल अस्पताल या डॉक्टर की निगरानी में",
+      "गर्भावस्था और स्तनपान: जरूरत होने पर ही दें; दवा प्लेसेंटा पार करती है और दूध में जाती है, इसलिए इलाज करने वाले डॉक्टर को बताएं"
+    ],
+    "faq": [
+      {
+        "q": "यह किन संक्रमणों में दिया जाता है?",
+        "a": "पेट, फेफड़े, त्वचा और pelvic के गंभीर संक्रमण में।"
+      },
+      {
+        "q": "क्या इसकी गोली आती है?",
+        "a": "नहीं, केवल इंजेक्शन।"
+      },
+      {
+        "q": "penicillin एलर्जी वाले ले सकते हैं?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "क्या वायरल बुखार में काम करता है?",
+        "a": "नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Piperacillin and tazobactam for injection prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c5cddf50-e486-4ffb-9bc6-ed67ad6bc154"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

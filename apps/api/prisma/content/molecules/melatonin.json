@@ -1,0 +1,117 @@
+{
+  "slug": "melatonin",
+  "name": "Melatonin",
+  "therapeuticClass": "Hormone used for sleep",
+  "category": "neurology-neuropathic-pain",
+  "aliases": [
+    "N-acetyl-5-methoxytryptamine",
+    "मेलाटोनिन"
+  ],
+  "metaTitle": "Melatonin: Uses for Sleep, Side Effects, Forms",
+  "metaDescription": "Melatonin helps regulate the sleep-wake cycle. Read its approved use in Europe, limits of evidence, side effects, cautions and forms.",
+  "description": "Melatonin is a hormone the body releases at night to signal sleep. In the European Union a prolonged-release melatonin medicine is approved for short-term primary insomnia in people aged 55 or over. Evidence for wider use is limited, so take it on the advice of a registered medical practitioner.",
+  "schedule": "",
+  "mechanism": "Melatonin acts on MT1 and MT2 receptors in the brain’s body clock, helping time the onset of sleep. It does not sedate in the way sleeping pills do. Light in the evening suppresses the natural hormone, so sleep habits matter alongside any tablet.",
+  "uses": [
+    "Short-term primary insomnia with poor sleep quality in adults aged 55 or over (EU approval)"
+  ],
+  "sideEffects": {
+    "common": [
+      "Headache",
+      "Sore throat or cold-like symptoms",
+      "Back pain",
+      "Joint pain",
+      "Sleepiness"
+    ],
+    "serious": [
+      "Allergic reaction",
+      "Unusual mood changes",
+      "Fainting"
+    ]
+  },
+  "precautions": [
+    "Avoid driving after taking it",
+    "Avoid alcohol around the dose",
+    "Fluvoxamine raises melatonin levels and the pair should be avoided",
+    "Not advised in liver impairment or autoimmune disease without specialist advice",
+    "Smoking and some medicines change its levels",
+    "Persistent insomnia needs assessment for a cause",
+    "Pregnancy: not recommended",
+    "Breastfeeding: not recommended, as it is likely to pass into breast milk"
+  ],
+  "forms": "Marketed in India as tablets, mouth-dissolving tablets and gummies or liquids, often in low milligram strengths. Some are medicines and some are sold as supplements, so check the label.",
+  "storage": "Store as directed on the pack, usually below 25 to 30 degrees C, dry and away from light, out of the reach of children.",
+  "tradeNote": "Melatonin sits in the sleep and neurology segment, with physicians, psychiatrists and neurologists as usual prescribers. Check whether a product holds a drug licence or an FSSAI licence, because record and labelling duties differ.",
+  "faq": [
+    {
+      "q": "What is melatonin used for?",
+      "a": "It is used to help with sleep timing. The EU approval of the prolonged-release form covers short-term primary insomnia in people aged 55 and over."
+    },
+    {
+      "q": "Is melatonin a sleeping pill?",
+      "a": "Not in the usual sense. It signals night-time to the body clock and is generally less sedating than hypnotic medicines, but it can still cause sleepiness."
+    },
+    {
+      "q": "Is melatonin safe for children?",
+      "a": "Only under specialist advice. Product quality and approved indications vary, so do not give gummies or tablets to a child on your own."
+    },
+    {
+      "q": "Can melatonin be taken every night?",
+      "a": "The European product is meant for short-term use, with review by the prescriber. Ongoing sleep trouble should be investigated."
+    },
+    {
+      "q": "Which medicines interact with melatonin?",
+      "a": "Fluvoxamine is the important one. Sedatives, alcohol and some antidepressants or hormones can also change its effect, so share your list."
+    }
+  ],
+  "hi": {
+    "name": "मेलाटोनिन",
+    "title": "मेलाटोनिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "मेलाटोनिन शरीर की नींद-जागने की घड़ी से जुड़ा हार्मोन है। यूरोप में 55 साल या अधिक उम्र में अल्पकालिक अनिद्रा के लिए इसकी दवा स्वीकृत है। डॉक्टर की सलाह लें।",
+    "uses": [
+      "55+ उम्र में अल्पकालिक अनिद्रा"
+    ],
+    "howItWorks": "यह दिमाग को रात का संकेत देकर नींद का समय तय करने में मदद करता है।",
+    "sideEffects": [
+      "सिरदर्द",
+      "नींद या सुस्ती",
+      "पीठ या जोड़ दर्द",
+      "एलर्जी (गंभीर)"
+    ],
+    "precautions": [
+      "लेने के बाद गाड़ी न चलाएं",
+      "शराब से बचें",
+      "fluvoxamine के साथ न लें",
+      "गर्भावस्था: न लें",
+      "स्तनपान: न लें, क्योंकि इसके दूध में जाने की संभावना है"
+    ],
+    "faq": [
+      {
+        "q": "क्या मेलाटोनिन नींद की गोली है?",
+        "a": "यह सामान्य नींद की गोली जैसा नहीं है; यह शरीर की घड़ी को संकेत देता है।"
+      },
+      {
+        "q": "क्या बच्चों को दें?",
+        "a": "केवल विशेषज्ञ की सलाह पर।"
+      },
+      {
+        "q": "क्या रोज़ ले सकते हैं?",
+        "a": "अल्पकालिक उपयोग के लिए है; लगातार अनिद्रा की जांच कराएं।"
+      },
+      {
+        "q": "कौन सी दवा के साथ सावधानी रखें?",
+        "a": "fluvoxamine, नींद की दवाएं और शराब के साथ।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "EMA: Circadin (melatonin) EPAR",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/circadin"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

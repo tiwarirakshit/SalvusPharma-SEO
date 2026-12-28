@@ -1,0 +1,128 @@
+{
+  "slug": "cefixime-clavulanic-acid",
+  "name": "Cefixime + Clavulanic Acid",
+  "therapeuticClass": "Cephalosporin with beta-lactamase inhibitor",
+  "category": "antibacterials-antibiotics",
+  "aliases": [
+    "Cefixime potassium clavulanate"
+  ],
+  "metaTitle": "Cefixime + Clavulanic Acid: Uses and Safety",
+  "metaDescription": "Cefixime with clavulanic acid: what the inhibitor adds, Schedule H1 record duty, Indian approval, side effects and cautions.",
+  "components": [
+    "cefixime"
+  ],
+  "regulatoryNote": "The CDSCO approved FDC list includes cefixime with potassium clavulanate. A cefixime + lactobacillus + clavulanic acid combination is prohibited (S.O. 214(E), 11 January 2019). We did not find the two-ingredient product in the prohibited lists checked in December 2026.",
+  "description": "Cefixime with clavulanic acid pairs an oral third-generation cephalosporin with a beta-lactamase inhibitor. It is prescribed in India for some respiratory, urinary and other bacterial infections where resistance from beta-lactamase is suspected. It is not an FDA-approved combination, and culture results should guide use.",
+  "schedule": "Schedule H1 (prescription only, separate sale register)",
+  "mechanism": "Cefixime stops bacteria building their cell wall. Clavulanic acid has little killing power of its own but binds some beta-lactamase enzymes that would destroy the antibiotic. It does not reverse all kinds of resistance.",
+  "uses": [
+    "Respiratory tract infections where beta-lactamase protection is judged necessary",
+    "Urinary tract infections where beta-lactamase protection is judged necessary"
+  ],
+  "sideEffects": {
+    "common": [
+      "Diarrhoea",
+      "Nausea",
+      "Abdominal pain",
+      "Rash"
+    ],
+    "serious": [
+      "Severe allergic reaction including anaphylaxis",
+      "C. difficile colitis",
+      "Cholestatic jaundice linked with clavulanate",
+      "Severe skin reactions"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in serious cephalosporin or penicillin-type reactions",
+    "Past clavulanate-linked jaundice or liver injury rules it out",
+    "Kidney impairment needs dose adjustment",
+    "Carbamazepine and warfarin monitoring may be needed",
+    "Finish the prescribed course; do not reuse leftovers",
+    "Pregnancy and breastfeeding: use only if your doctor advises; watch a breastfed baby for rash, loose stools or thrush. Children need medical advice"
+  ],
+  "forms": "Commonly marketed in India as cefixime 200 mg with clavulanic acid 125 mg tablets and paediatric dry syrups.",
+  "storage": "Keep in the sealed strip, away from moisture; use reconstituted syrup within the labelled time.",
+  "tradeNote": "An antibiotic line with Schedule H1 duties: record prescriber, patient, medicine and quantity in the separate register and keep it for the required period. Physicians, paediatricians and ENT specialists prescribe it. Protect against moisture because clavulanate degrades.",
+  "faq": [
+    {
+      "q": "Why is clavulanic acid added to cefixime?",
+      "a": "It blocks some enzymes bacteria use to destroy antibiotics. It helps only when those enzymes are the problem."
+    },
+    {
+      "q": "Is this combination approved in India?",
+      "a": "The CDSCO FDC list includes cefixime 200 mg with potassium clavulanate 125 mg and a paediatric form. Check the current list for your strength."
+    },
+    {
+      "q": "Can it be bought without a prescription?",
+      "a": "No. It is a Schedule H1 medicine and the sale is recorded."
+    },
+    {
+      "q": "Why does it cause loose stools?",
+      "a": "Antibiotics disturb gut bacteria and clavulanate irritates the bowel. Severe or bloody diarrhoea needs a doctor."
+    },
+    {
+      "q": "Should I stop once I feel better?",
+      "a": "Follow the prescribed duration. Ask the doctor before stopping."
+    }
+  ],
+  "hi": {
+    "name": "सेफिक्साइम और क्लावुलेनिक एसिड",
+    "title": "सेफिक्साइम-क्लावुलेनिक एसिड के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह सेफिक्साइम एंटीबायोटिक और beta-lactamase रोकने वाले क्लावुलेनिक एसिड का संयोजन है। कुछ बैक्टीरिया संक्रमणों में डॉक्टर देते हैं।",
+    "uses": [
+      "श्वसन संक्रमण, जहां डॉक्टर beta-lactamase से सुरक्षा जरूरी मानें",
+      "पेशाब का संक्रमण, जहां डॉक्टर beta-lactamase से सुरक्षा जरूरी मानें"
+    ],
+    "howItWorks": "सेफिक्साइम कोशिका-दीवार रोकती है और क्लावुलेनिक एसिड कुछ एंजाइम से बचाता है।",
+    "sideEffects": [
+      "दस्त",
+      "मितली",
+      "पेट दर्द",
+      "गंभीर: एलर्जी, पीलिया"
+    ],
+    "precautions": [
+      "penicillin या cephalosporin से गंभीर एलर्जी, या clavulanate से पहले पीलिया हुआ हो तो न लें",
+      "पूरा कोर्स लें",
+      "लिवर या किडनी रोग बताएं",
+      "बची दवा दोबारा न लें",
+      "गर्भावस्था और स्तनपान: केवल डॉक्टर की सलाह पर लें; स्तनपान करने वाले बच्चे में चकत्ते, दस्त या मुंह के छाले पर नजर रखें। बच्चों के लिए भी डॉक्टर की सलाह जरूरी"
+    ],
+    "faq": [
+      {
+        "q": "क्या बिना पर्ची मिलती है?",
+        "a": "नहीं, Schedule H1 है।"
+      },
+      {
+        "q": "क्या बुखार में तुरंत लें?",
+        "a": "नहीं, पहले कारण पता करें।"
+      },
+      {
+        "q": "सिरप कब तक ठीक है?",
+        "a": "लेबल पर दी अवधि तक।"
+      },
+      {
+        "q": "दस्त हो तो?",
+        "a": "तेज होने पर डॉक्टर को बताएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to December 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/01.07.2021%20Approved%20FDC%20list%20till%2031st%20Dec%202019.pdf"
+    },
+    {
+      "title": "DailyMed: Augmentin (amoxicillin and clavulanate) suspension, for clavulanate safety prescribing information or drug label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=04a31a42-d79e-bbb4-e063-6394a90a63ee"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Cefixime",
+      "url": "https://medlineplus.gov/druginfo/meds/a690007.html"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules H and H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

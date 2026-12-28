@@ -1,0 +1,126 @@
+{
+  "slug": "povidone-iodine",
+  "name": "Povidone-Iodine",
+  "therapeuticClass": "Antiseptic (iodophor)",
+  "category": "dermatology",
+  "aliases": [
+    "PVP-I",
+    "Povidone iodine"
+  ],
+  "metaTitle": "Povidone-Iodine: Uses, Side Effects, Forms",
+  "metaDescription": "Povidone-iodine antiseptic for skin and wounds: how it works, thyroid and newborn cautions, strengths, forms and storage.",
+  "description": "Povidone-iodine is a broad-spectrum antiseptic that slowly releases iodine on the skin or mucous membranes. It is used to prepare skin before surgery and to reduce germs in minor cuts, wounds and burns. Gargle and vaginal forms exist. Repeated or large-area use can affect the thyroid.",
+  "schedule": "",
+  "mechanism": "The povidone carrier holds iodine and releases it gradually. Free iodine oxidises proteins and fats of bacteria, fungi, many viruses and some spores, killing them quickly. The brown colour shows active iodine; blood and pus reduce its effect.",
+  "uses": [
+    "Skin preparation before surgery",
+    "Antiseptic care of minor cuts, wounds and burns",
+    "Surgical and hygienic hand antisepsis (scrub)",
+    "Mouth and throat antisepsis (gargle)"
+  ],
+  "sideEffects": {
+    "common": [
+      "Skin irritation",
+      "Dryness",
+      "Temporary brown staining",
+      "Itching"
+    ],
+    "serious": [
+      "Allergic reaction",
+      "Thyroid disturbance with prolonged or extensive use",
+      "Chemical burn if solution pools under the body during surgery",
+      "Metabolic effects when absorbed from large burns"
+    ]
+  },
+  "precautions": [
+    "Do not use with known iodine or povidone sensitivity",
+    "Caution in thyroid disease and with lithium",
+    "Avoid routine use in newborns and very low birth weight babies",
+    "Avoid regular use in pregnancy and breastfeeding unless there is no alternative, as iodine can affect the baby's thyroid",
+    "Do not use on deep or large wounds without medical advice",
+    "Never put skin solution into the eyes"
+  ],
+  "forms": "Marketed in India as 5% and 10% solution and ointment, 7.5% scrub, 2% gargle, and vaginal preparations.",
+  "storage": "Keep tightly closed, away from heat and sunlight.",
+  "tradeNote": "A high-volume surgical and first-aid antiseptic bought by clinics, nursing homes and chemists. Check seals, store away from heat, and keep scrub, solution and gargle clearly separated because they are not interchangeable.",
+  "faq": [
+    {
+      "q": "What is povidone-iodine used for?",
+      "a": "To kill germs on skin and minor wounds, and to prepare skin before surgery."
+    },
+    {
+      "q": "Is povidone-iodine safe for daily use on wounds?",
+      "a": "Short use is usual. Long or widespread use can irritate skin and affect thyroid function."
+    },
+    {
+      "q": "Can I gargle with the skin solution?",
+      "a": "No. Use only a product labelled as a gargle, diluted as directed."
+    },
+    {
+      "q": "Can it be used on newborns?",
+      "a": "Regular use is not advised because iodine can be absorbed and disturb the thyroid."
+    },
+    {
+      "q": "Does it sting like spirit?",
+      "a": "Usually less, though irritation and allergy are possible."
+    }
+  ],
+  "hi": {
+    "name": "पोविडोन-आयोडीन",
+    "title": "पोविडोन-आयोडीन के उपयोग और सावधानियां",
+    "description": "पोविडोन-आयोडीन एक antiseptic है जो त्वचा पर धीरे-धीरे आयोडीन छोड़कर कीटाणु मारता है। ऑपरेशन से पहले और छोटे घावों में काम आता है।",
+    "uses": [
+      "ऑपरेशन से पहले त्वचा की सफाई",
+      "छोटे कट, घाव और हल्के जलने में antiseptic",
+      "हाथों की antiseptic सफाई (scrub)",
+      "मुंह और गले की antiseptic सफाई (gargle)"
+    ],
+    "howItWorks": "निकलने वाला आयोडीन कीटाणुओं के प्रोटीन नष्ट करता है।",
+    "sideEffects": [
+      "जलन",
+      "सूखापन",
+      "भूरा दाग",
+      "गंभीर: एलर्जी",
+      "थायरॉइड पर असर"
+    ],
+    "precautions": [
+      "आयोडीन एलर्जी में न लगाएं",
+      "थायरॉइड रोग या lithium लेते हों तो पूछें",
+      "नवजात में नियमित न लगाएं",
+      "आंख में न डालें",
+      "गर्भावस्था और स्तनपान में विकल्प हो तो नियमित न लगाएं; आयोडीन शिशु के थायरॉइड पर असर कर सकता है"
+    ],
+    "faq": [
+      {
+        "q": "किस काम आता है?",
+        "a": "त्वचा और छोटे घाव के कीटाणु मारने में।"
+      },
+      {
+        "q": "क्या इससे गरारे करें?",
+        "a": "केवल gargle वाले उत्पाद से।"
+      },
+      {
+        "q": "लंबे समय लगाएं?",
+        "a": "बिना सलाह नहीं।"
+      },
+      {
+        "q": "बच्चों में?",
+        "a": "नवजात में सावधानी, डॉक्टर से पूछें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Betadine (povidone-iodine) solution swabsticks prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0707b259-52a4-4ae6-b176-d093865906e7"
+    },
+    {
+      "title": "EMC: povidone-iodine summary of product characteristics",
+      "url": "https://www.medicines.org.uk/emc/product/15570/smpc"
+    },
+    {
+      "title": "HPRA Ireland: povidone-iodine product information",
+      "url": "https://assets.hpra.ie/products/Human/25280/Licence_PA1688-021-010_09072019143534.pdf"
+    }
+  ]
+}

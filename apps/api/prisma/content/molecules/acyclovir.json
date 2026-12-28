@@ -1,0 +1,128 @@
+{
+  "slug": "acyclovir",
+  "name": "Acyclovir",
+  "therapeuticClass": "Antiviral (nucleoside analogue)",
+  "category": "antivirals-antimalarials",
+  "aliases": [
+    "Aciclovir"
+  ],
+  "metaTitle": "Acyclovir: Uses, Side Effects and Forms",
+  "metaDescription": "Acyclovir treats herpes simplex, shingles and chickenpox. Read its label uses, kidney and skin warnings, common forms and storage in India.",
+  "description": "Acyclovir, also spelt aciclovir, is an antiviral medicine for infections caused by herpes viruses. It is used for shingles, genital herpes and chickenpox, and in some forms for cold sores, eye infection and serious viral illness in hospital. It controls outbreaks but does not remove the virus from the body.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Acyclovir is activated mainly inside virus-infected cells, where a viral enzyme called thymidine kinase adds the first phosphate. Cell enzymes then turn it into acyclovir triphosphate, which blocks viral DNA polymerase and stops the growing viral DNA chain. Healthy cells activate very little of it, which explains its selectivity.",
+  "uses": [
+    "Shingles (herpes zoster)",
+    "First and recurrent episodes of genital herpes",
+    "Suppression of frequently recurring genital herpes",
+    "Chickenpox",
+    "Serious herpes infections treated with injection in hospital"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Vomiting",
+      "Diarrhoea",
+      "Headache",
+      "Dizziness"
+    ],
+    "serious": [
+      "Kidney failure",
+      "Confusion, agitation or seizures, especially in older people",
+      "Thrombotic thrombocytopenic purpura in people with weak immunity",
+      "Severe skin reactions such as SJS, TEN and DRESS",
+      "Anaphylaxis"
+    ]
+  },
+  "precautions": [
+    "Not for people allergic to acyclovir or valacyclovir",
+    "Dose adjustment is needed in kidney impairment",
+    "Drink enough fluids, particularly with injection or higher doses",
+    "Other medicines that stress the kidneys raise risk",
+    "Stop and seek care for a painful or blistering rash",
+    "Pregnancy: use only when the doctor judges the benefit worth the risk, including cream or eye ointment. Breastfeeding: the drug passes into milk, so ask first. Newborn illness needs specialist care"
+  ],
+  "forms": "Commonly marketed in India as 200 mg, 400 mg and 800 mg tablets, suspension, injection, skin cream and eye ointment.",
+  "storage": "Store as directed on the pack, usually at room temperature, away from moisture, heat and direct light, and out of the reach of children.",
+  "tradeNote": "Acyclovir belongs to the antiviral segment and is prescribed by dermatologists, physicians, gynaecologists, paediatricians and eye specialists. Demand for shingles and chickenpox varies through the year. Oral and injectable forms need a prescription and purchase and sale records.",
+  "faq": [
+    {
+      "q": "What is acyclovir used for?",
+      "a": "It treats herpes virus infections such as shingles, genital herpes and chickenpox. It does not work against cold or flu viruses."
+    },
+    {
+      "q": "Does acyclovir cure herpes permanently?",
+      "a": "No. It shortens or suppresses outbreaks, but the virus stays in nerve cells and can reactivate."
+    },
+    {
+      "q": "Why does the doctor ask me to drink water with acyclovir?",
+      "a": "The drug leaves through the kidneys. Good hydration lowers the chance of it causing kidney injury."
+    },
+    {
+      "q": "When should shingles treatment start?",
+      "a": "As early as possible, ideally soon after the rash appears. See a doctor promptly, especially if the eye or face is involved."
+    },
+    {
+      "q": "Is acyclovir cream the same as tablets?",
+      "a": "No. The cream treats small areas such as cold sores. Shingles and genital herpes usually need oral treatment decided by a doctor."
+    }
+  ],
+  "hi": {
+    "name": "एसाइक्लोविर",
+    "title": "एसाइक्लोविर के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "एसाइक्लोविर herpes virus की antiviral दवा है, जो shingles, genital herpes और chickenpox में दी जाती है। यह virus को शरीर से पूरी तरह खत्म नहीं करती।",
+    "uses": [
+      "shingles (herpes zoster)",
+      "genital herpes का पहला और दोबारा दौरा",
+      "बार-बार होने वाले herpes की रोकथाम",
+      "chickenpox",
+      "अस्पताल में गंभीर herpes संक्रमण"
+    ],
+    "howItWorks": "यह संक्रमित कोशिका में सक्रिय होकर virus के DNA को बनने से रोकती है।",
+    "sideEffects": [
+      "जी मिचलाना",
+      "दस्त",
+      "सिरदर्द",
+      "गंभीर: किडनी को नुकसान, त्वचा पर छाले, उलझन"
+    ],
+    "precautions": [
+      "किडनी रोग बताएं",
+      "पर्याप्त पानी पिएं",
+      "acyclovir या valacyclovir से एलर्जी हो तो न लें",
+      "गर्भावस्था: cream या आंख के ointment समेत, डॉक्टर फायदा जरूरी समझें तभी लें",
+      "स्तनपान: दवा दूध में जाती है, इसलिए पहले डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "क्या इससे herpes जड़ से खत्म होता है?",
+        "a": "नहीं, यह दौरे को दबाती है।"
+      },
+      {
+        "q": "क्या जुकाम में काम करती है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "shingles में कब शुरू करें?",
+        "a": "rash आते ही डॉक्टर से मिलें।"
+      },
+      {
+        "q": "पानी ज़्यादा क्यों पीएं?",
+        "a": "किडनी की सुरक्षा के लिए।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Acyclovir tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c0e41bf9-e141-404e-9952-aeeb705958b4"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Acyclovir",
+      "url": "https://medlineplus.gov/druginfo/meds/a681045.html"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

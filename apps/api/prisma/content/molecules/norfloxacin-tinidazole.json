@@ -1,0 +1,138 @@
+{
+  "slug": "norfloxacin-tinidazole",
+  "name": "Norfloxacin + Tinidazole",
+  "therapeuticClass": "Fluoroquinolone and nitroimidazole combination",
+  "category": "antibacterials-antibiotics",
+  "aliases": [
+    "Tinidazole and norfloxacin",
+    "नॉरफ्लोक्सासिन टिनिडाज़ोल"
+  ],
+  "metaTitle": "Norfloxacin + Tinidazole: Uses, Cautions",
+  "metaDescription": "Norfloxacin with tinidazole for mixed diarrhoeal infections: what each covers, serious warnings, alcohol advice and Indian status.",
+  "regulatoryNote": "Norfloxacin 400 mg with Tinidazole 600 mg tablets appears in the CDSCO list of FDCs approved by DCG(I), dated 9 May 1995. The CDSCO prohibition lists checked in December 2026 did not name the oral pair; they do prohibit Norfloxacin + Tinidazole (with betacyclodextrin) eye preparation (S.O. 3378(E), 2 August 2024) and Metronidazole + Norfloxacin (2016 list). Verify current status before trading.",
+  "description": "Norfloxacin plus tinidazole combines an antibacterial with an antiprotozoal, used for diarrhoea or dysentery when both bacteria and parasites are suspected. CDSCO lists the oral pair as approved in 1995. Most diarrhoea does not need it, so take it only on a registered medical practitioner’s prescription.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Norfloxacin blocks bacterial DNA gyrase and acts against many gut bacteria. Tinidazole is activated inside protozoa such as Giardia and Entamoeba and in anaerobes, breaking their DNA. The pair is meant for suspected mixed infection.",
+  "uses": [
+    "Diarrhoea or dysentery of suspected mixed bacterial and protozoal origin"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Metallic taste",
+      "Loss of appetite",
+      "Dizziness",
+      "Headache"
+    ],
+    "serious": [
+      "Tendon rupture",
+      "Nerve damage",
+      "Brain or mood effects",
+      "Seizures",
+      "Rhythm disturbance",
+      "Severe allergic reaction"
+    ]
+  },
+  "precautions": [
+    "Do not drink alcohol during treatment and for 3 days after tinidazole",
+    "Fluoroquinolone restrictions apply; avoid for mild self-limiting illness",
+    "Avoid in myasthenia gravis; generally not for children",
+    "Care with blood thinners, theophylline and tizanidine",
+    "Antacids, iron and zinc reduce norfloxacin absorption",
+    "Replace fluids and salts with ORS",
+    "Seek care for blood in stool or dehydration",
+    "Pregnancy: generally not used. Breastfeeding: do not breastfeed during treatment and for 3 days after the last tinidazole dose"
+  ],
+  "forms": "Marketed in India as tablets, commonly norfloxacin 400 mg with tinidazole 600 mg.",
+  "storage": "Store as directed on the pack, usually below 25 to 30 degrees C, dry and away from light, out of the reach of children.",
+  "tradeNote": "This is a gastrointestinal anti-infective prescribed by general physicians. Supply against prescription only, pair counselling with ORS availability and do not confuse it with banned norfloxacin eye drops or other mixtures.",
+  "faq": [
+    {
+      "q": "What is norfloxacin tinidazole used for?",
+      "a": "Diarrhoea where the doctor suspects both bacteria and parasites. It does nothing against viral diarrhoea."
+    },
+    {
+      "q": "Can I drink alcohol with it?",
+      "a": "No. Tinidazole with alcohol can cause flushing, vomiting and cramps; avoid alcohol for three days after the last dose too."
+    },
+    {
+      "q": "Is it banned in India?",
+      "a": "The oral pair was not found on the prohibition lists checked. A norfloxacin and tinidazole eye preparation with betacyclodextrin is prohibited."
+    },
+    {
+      "q": "Should I take it for loose motions?",
+      "a": "Not without advice. ORS and fluids are the first need in most cases."
+    },
+    {
+      "q": "Why are fluoroquinolones restricted?",
+      "a": "They can cause lasting damage to tendons, muscles, nerves and mood, so regulators advise against using them for mild infections."
+    }
+  ],
+  "hi": {
+    "name": "नॉरफ्लोक्सासिन + टिनिडाज़ोल",
+    "title": "नॉरफ्लोक्सासिन + टिनिडाज़ोल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह बैक्टीरिया और परजीवी दोनों के शक वाले दस्त की संयुक्त दवा है। ज्यादातर दस्त में इसकी जरूरत नहीं; डॉक्टर के पर्चे पर ही लें।",
+    "uses": [
+      "मिश्रित संक्रमण वाला दस्त या पेचिश"
+    ],
+    "howItWorks": "एक दवा बैक्टीरिया और दूसरी परजीवी के DNA पर हमला करती है।",
+    "sideEffects": [
+      "मितली, धातु स्वाद",
+      "चक्कर, सिरदर्द",
+      "tendon या नस को नुकसान (गंभीर)",
+      "एलर्जी"
+    ],
+    "precautions": [
+      "शराब न पिएं",
+      "बच्चों में सामान्यतः न दें; myasthenia gravis में न लें",
+      "एंटासिड से दूरी रखें",
+      "ORS लेते रहें",
+      "गर्भावस्था में सामान्यतः नहीं दी जाती",
+      "स्तनपान: इलाज के दौरान और आखिरी tinidazole खुराक के 3 दिन बाद तक स्तनपान न कराएं"
+    ],
+    "faq": [
+      {
+        "q": "क्या हर दस्त में लें?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "शराब के साथ?",
+        "a": "नहीं, कोर्स के 3 दिन बाद तक भी।"
+      },
+      {
+        "q": "क्या यह बैन है?",
+        "a": "गोली वाला जोड़ सूचियों में नहीं मिला; आंख वाली दवा का एक रूप बैन है।"
+      },
+      {
+        "q": "tendon में दर्द हो तो?",
+        "a": "दवा के बारे में तुरंत डॉक्टर से बात करें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to June 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalNewDrugs/dciApprovedfdc.pdf"
+    },
+    {
+      "title": "CDSCO: List of drugs prohibited for manufacture and sale",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadAlertsFiles/banneddrugs.pdf"
+    },
+    {
+      "title": "CDSCO: Prohibited FDC drugs, 156 FDCs dated 02.08.2024",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/List%20of%20Prohibited%20FDC%20drugs_%20156%20FDCs_%20dated%2002.08.2024.pdf"
+    },
+    {
+      "title": "EMA: Fluoroquinolone and quinolone antibiotics, restrictions for disabling side effects",
+      "url": "https://www.ema.europa.eu/en/documents/referral/quinolone-and-fluoroquinolone-article-31-referral-disabling-and-potentially-permanent-side-effects-lead-suspension-or-restrictions-quinolone-and-fluoroquinolone-antibiotics_en.pdf"
+    },
+    {
+      "title": "DailyMed: Tinidazole prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f55bcc41-2e8d-4ee5-9993-05c7d86f2d2c"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "slug": "teneligliptin-metformin",
+  "name": "Teneligliptin + Metformin",
+  "therapeuticClass": "DPP-4 inhibitor and biguanide",
+  "category": "antidiabetics",
+  "aliases": [
+    "Teneligliptin Metformin ER"
+  ],
+  "metaTitle": "Teneligliptin + Metformin: Uses and Safety",
+  "metaDescription": "Teneligliptin with metformin for type 2 diabetes: what each drug adds, kidney limits, lactic acidosis warning, side effects and Indian status.",
+  "components": [
+    "teneligliptin",
+    "metformin"
+  ],
+  "regulatoryNote": "Approved in India: the CDSCO approved fixed-dose combination list includes teneligliptin with metformin (entry dated January 2016). Approval covers particular strengths and release forms, so check the current CDSCO list for a specific product.",
+  "description": "Teneligliptin + metformin is a fixed-dose tablet for adults with type 2 diabetes that pairs a DPP-4 inhibitor with metformin. It is meant for people who need both drugs, usually when metformin alone is not enough. Metformin brings a warning about lactic acidosis, so kidney function must be checked. Prescription needed.",
+  "schedule": "Schedule G (contains metformin; take under medical supervision)",
+  "mechanism": "Metformin mainly reduces the glucose made by the liver and improves insulin sensitivity, so it works well on fasting sugar. Teneligliptin keeps incretin hormones active after meals, which helps insulin release when glucose rises. The two act on different parts of the problem, and metformin is often given as extended release.",
+  "uses": [
+    "Type 2 diabetes in adults not adequately controlled on metformin alone, with diet and exercise"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Diarrhoea",
+      "Gas and abdominal discomfort",
+      "Metallic taste",
+      "Loss of appetite"
+    ],
+    "serious": [
+      "Lactic acidosis",
+      "Low vitamin B12 with long use",
+      "Acute pancreatitis",
+      "QT prolongation in susceptible people",
+      "Low blood sugar with insulin or sulfonylureas",
+      "Blistering skin reaction"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in severe kidney failure (eGFR below 30), acute metabolic acidosis and diabetic ketoacidosis",
+    "Not for conditions causing low oxygen such as shock, severe infection or decompensated heart failure",
+    "Stop temporarily around iodinated contrast scans and major surgery as advised",
+    "Avoid heavy alcohol",
+    "Caution with QT-prolonging medicines and low potassium",
+    "Check vitamin B12 from time to time",
+    "Pregnancy and breastfeeding: safety is not established; tell the doctor, who will usually choose another treatment. Do not take it while breastfeeding without advice"
+  ],
+  "forms": "Commonly marketed in India as teneligliptin 20 mg with metformin 500 mg or 1000 mg, often with metformin in sustained-release form.",
+  "storage": "Store in a cool, dry place in the original pack; large tablets should not be crushed if marked extended release.",
+  "tradeNote": "Part of the oral antidiabetic basket for physicians and diabetologists. Note the metformin strength on every order line, as 500 mg and 1000 mg packs are easily confused.",
+  "faq": [
+    {
+      "q": "When is this combination prescribed?",
+      "a": "Usually when metformin alone does not bring sugar to target, or to replace two separate tablets with one."
+    },
+    {
+      "q": "Why must kidney function be tested?",
+      "a": "Metformin builds up if the kidneys are weak and can cause lactic acidosis, a rare but dangerous condition. The dose may need review or stopping."
+    },
+    {
+      "q": "Should it be taken with food?",
+      "a": "Metformin is usually taken with meals to reduce stomach upset. Follow the timing your doctor wrote on the prescription."
+    },
+    {
+      "q": "Is it approved in India?",
+      "a": "Yes. The CDSCO approved combination list includes teneligliptin with metformin as an addition to diet and exercise in type 2 diabetes."
+    },
+    {
+      "q": "Can I break the tablet?",
+      "a": "Not if it contains sustained-release metformin, because breaking it can release the dose too fast. Ask your pharmacist."
+    }
+  ],
+  "hi": {
+    "name": "टेनेलिग्लिप्टिन + मेटफॉर्मिन",
+    "title": "टेनेलिग्लिप्टिन + मेटफॉर्मिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह टाइप 2 डायबिटीज़ की संयुक्त गोली है: मेटफॉर्मिन लिवर से बनने वाली शुगर घटाती है और टेनेलिग्लिप्टिन खाने के बाद की शुगर काबू करने में मदद करती है। किडनी की जांच जरूरी है। डॉक्टर के पर्चे पर ही लें।",
+    "uses": [
+      "वयस्कों में टाइप 2 डायबिटीज़, जब अकेली metformin से शुगर काबू न हो"
+    ],
+    "howItWorks": "दोनों दवाएं अलग तरीके से शुगर घटाती हैं।",
+    "sideEffects": [
+      "मितली",
+      "दस्त",
+      "गैस",
+      "धातु जैसा स्वाद",
+      "गंभीर: lactic acidosis (सांस तेज होना, बहुत कमजोरी), pancreas में सूजन"
+    ],
+    "precautions": [
+      "गंभीर किडनी रोग में न लें",
+      "CT scan के contrast से पहले डॉक्टर को बताएं",
+      "शराब से बचें",
+      "विटामिन B12 जांचें",
+      "गर्भावस्था और स्तनपान: सुरक्षा साबित नहीं है; डॉक्टर को बताएं, वे आम तौर पर दूसरा इलाज चुनते हैं। स्तनपान में बिना सलाह न लें"
+    ],
+    "faq": [
+      {
+        "q": "यह गोली किसे दी जाती है?",
+        "a": "जिन्हें अकेली metformin से पूरा फायदा न हो।"
+      },
+      {
+        "q": "lactic acidosis क्या है?",
+        "a": "खून में एसिड बढ़ने की दुर्लभ पर गंभीर हालत।"
+      },
+      {
+        "q": "क्या गोली तोड़ सकते हैं?",
+        "a": "sustained release गोली न तोड़ें।"
+      },
+      {
+        "q": "पेट खराब हो तो?",
+        "a": "डॉक्टर को बताएं, खुद बंद न करें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Torrent: Teneligliptin and metformin abbreviated prescribing information",
+      "url": "https://torrentpharma.com/assets/3021_8d43f83b16.pdf"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/01.07.2021%20Approved%20FDC%20list%20till%2031st%20Dec%202019.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (schedules)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "slug": "amoxicillin",
+  "description": "Amoxicillin is a penicillin-type antibiotic used to treat bacterial infections such as pneumonia and infections of the skin and urinary tract, and to clear H. pylori along with other medicines. It does not work against colds, flu or other viral infections, and needs a prescription.",
+  "schedule": "Schedule H (prescription only, covered under the 'Antibiotics' entry)",
+  "mechanism": "Amoxicillin blocks the building of the bacterial cell wall, so susceptible bacteria cannot survive and grow. Some bacteria produce enzymes that destroy it, which is why it is sometimes combined with clavulanic acid. Unnecessary use encourages antibiotic resistance. It acts only against bacteria.",
+  "uses": [
+    "Susceptible bacterial infections of the ear, nose and throat",
+    "Pneumonia and other lower respiratory infections",
+    "Skin and soft tissue infections",
+    "Urinary tract infections",
+    "H. pylori eradication in combination with other medicines"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Vomiting",
+      "Diarrhoea",
+      "Skin rash",
+      "Temporary tooth discolouration"
+    ],
+    "serious": [
+      "Severe allergic reaction (anaphylaxis) with swelling or breathing difficulty",
+      "Blistering or peeling skin",
+      "Severe watery or bloody diarrhoea, even weeks after the course",
+      "Delayed gut reaction in children with repeated vomiting and paleness"
+    ]
+  },
+  "precautions": [
+    "Never use if you have had an allergy to penicillins; tell the doctor about cephalosporin allergy too",
+    "Tell the doctor about infectious mononucleosis (rash is likely) and about asthma, hay fever, hives or other allergies",
+    "Caution in kidney or liver disease",
+    "May reduce the effect of hormonal contraceptives; use additional protection",
+    "Complete the prescribed course and never share or reuse leftover antibiotic",
+    "Pregnancy: use only if a doctor finds it clearly needed",
+    "Breastfeeding: it passes into breast milk and may sensitise the baby; use with caution on a doctor's advice"
+  ],
+  "forms": "Commonly seen as 250 mg and 500 mg capsules, dispersible tablets, dry syrup for reconstitution and combinations with clavulanic acid.",
+  "storage": "Store capsules and dry powder in a cool, dry place; follow the label for storage and discard date of the prepared syrup.",
+  "tradeNote": "Amoxicillin is a core anti-infective prescribed by general physicians, paediatricians, ENT specialists and dentists. As a Schedule H drug, the pack carries the Rx warning and retail sale needs a registered medical practitioner's prescription; keep purchase and sale records with batch numbers as your drug licence requires.",
+  "faq": [
+    {
+      "q": "What is amoxicillin used for?",
+      "a": "It treats bacterial infections, for example of the chest, ear, throat, skin and urinary tract, and is part of H. pylori treatment. A doctor decides whether your infection is bacterial and suitable for it."
+    },
+    {
+      "q": "Can amoxicillin treat a cold or flu?",
+      "a": "No. Colds and flu are caused by viruses, and antibiotics do not act on viruses. Taking it needlessly causes side effects and adds to antibiotic resistance."
+    },
+    {
+      "q": "What if I am allergic to penicillin?",
+      "a": "Do not take amoxicillin, as it is a penicillin. A previous reaction can be followed by a severe one. Tell every doctor and chemist about your allergy."
+    },
+    {
+      "q": "Can I stop amoxicillin when I feel better?",
+      "a": "Finish the course your doctor prescribed unless the doctor tells you to stop. Stop and seek care at once if you get an allergic reaction."
+    },
+    {
+      "q": "Why do I have diarrhoea with amoxicillin?",
+      "a": "Antibiotics can disturb gut bacteria. Mild loose stools are common, but severe, watery or bloody diarrhoea needs medical attention, even if it starts weeks later."
+    }
+  ],
+  "hi": {
+    "name": "एमोक्सिसिलिन",
+    "title": "एमोक्सिसिलिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "एमोक्सिसिलिन पेनिसिलिन वर्ग की एंटीबायोटिक है, जो बैक्टीरिया से होने वाले इन्फेक्शन में दी जाती है। सर्दी-जुकाम या फ्लू जैसे वायरस पर यह काम नहीं करती। इसे डॉक्टर की सलाह और पर्चे पर ही लें।",
+    "uses": [
+      "कान, नाक, गले का बैक्टीरियल इन्फेक्शन",
+      "निमोनिया",
+      "त्वचा और पेशाब का इन्फेक्शन",
+      "H. pylori का इलाज (दूसरी दवाओं के साथ)"
+    ],
+    "howItWorks": "यह बैक्टीरिया की बाहरी दीवार बनने से रोकती है, जिससे बैक्टीरिया मर जाते हैं।",
+    "sideEffects": [
+      "मितली, उल्टी, दस्त",
+      "त्वचा पर दाने",
+      "गंभीर: सूजन या सांस लेने में तकलीफ वाली एलर्जी",
+      "गंभीर: तेज पानी जैसे या खून वाले दस्त"
+    ],
+    "precautions": [
+      "पेनिसिलिन से एलर्जी रही हो तो बिल्कुल न लें; cephalosporin एलर्जी के बारे में भी बताएं",
+      "infectious mononucleosis (चकत्ते होने की आशंका), अस्थमा, हे फीवर, पित्ती या दूसरी एलर्जी के बारे में डॉक्टर को बताएं",
+      "किडनी या लिवर की बीमारी में सावधानी रखें",
+      "गर्भनिरोधक गोली का असर कम हो सकता है; अतिरिक्त सुरक्षा अपनाएं",
+      "बताया गया कोर्स पूरा करें; बची हुई antibiotic न किसी को दें, न दोबारा लें",
+      "गर्भावस्था: डॉक्टर साफ तौर पर जरूरी मानें तभी लें",
+      "स्तनपान: दवा दूध में जाती है और बच्चे में एलर्जी की संवेदनशीलता बना सकती है; डॉक्टर की सलाह से सावधानी के साथ लें"
+    ],
+    "faq": [
+      {
+        "q": "एमोक्सिसिलिन किस काम आती है?",
+        "a": "यह बैक्टीरिया से होने वाले गले, कान, छाती, त्वचा और पेशाब के इन्फेक्शन में दी जाती है। डॉक्टर की सलाह पर ही लें।"
+      },
+      {
+        "q": "क्या इससे सर्दी-जुकाम ठीक होता है?",
+        "a": "नहीं। सर्दी-जुकाम ज्यादातर वायरस से होता है, जिस पर एंटीबायोटिक काम नहीं करती।"
+      },
+      {
+        "q": "पेनिसिलिन से एलर्जी है तो क्या करें?",
+        "a": "यह दवा न लें और डॉक्टर व केमिस्ट को एलर्जी के बारे में जरूर बताएं।"
+      },
+      {
+        "q": "ठीक लगने पर दवा बंद कर सकते हैं?",
+        "a": "डॉक्टर ने जितने दिन का कोर्स बताया है उसे पूरा करें। एलर्जी हो तो तुरंत रोकें और डॉक्टर को दिखाएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "MedlinePlus Drug Information: Amoxicillin",
+      "url": "https://medlineplus.gov/druginfo/meds/a685001.html"
+    },
+    {
+      "title": "NHS medicines guide: Amoxicillin",
+      "url": "https://www.nhs.uk/medicines/amoxicillin/"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act 1940 and Rules 1945 (Schedules H and H1, Rules 65 and 97)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

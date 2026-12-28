@@ -1,0 +1,129 @@
+{
+  "slug": "telmisartan-chlorthalidone",
+  "name": "Telmisartan + Chlorthalidone",
+  "therapeuticClass": "ARB + thiazide-like diuretic",
+  "category": "cardiovascular-hypertension",
+  "aliases": [],
+  "metaTitle": "Telmisartan + Chlorthalidone: Uses, Risks",
+  "metaDescription": "Telmisartan with chlorthalidone for high blood pressure: what the diuretic adds, sodium, potassium and uric acid monitoring and warnings.",
+  "components": [
+    "telmisartan",
+    "chlorthalidone"
+  ],
+  "regulatoryNote": "Approval unconfirmed. CDSCO's 2020 approval list shows telmisartan and chlorthalidone only in a three-drug product with metoprolol succinate. We did not find the two-drug product in the approval lists we checked, nor in the Section 26A prohibition lists. Olmesartan + hydrochlorothiazide + chlorthalidone is prohibited. Confirm approval of the exact strength.",
+  "description": "Telmisartan with chlorthalidone combines an angiotensin receptor blocker with a long acting thiazide-like diuretic for high blood pressure that needs two medicines. Chlorthalidone lasts longer than hydrochlorothiazide, and can lower sodium and potassium, so blood tests matter. It is not for use in pregnancy. We could not confirm CDSCO approval of this two-drug product, so verify it.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Telmisartan blocks angiotensin II, which relaxes vessels. Chlorthalidone makes the kidney excrete sodium and water and lowers vessel resistance over time. The receptor blocker counters the hormone surge and potassium loss that a diuretic provokes. Both actions last about a day or longer, which suits once daily use.",
+  "uses": [
+    "High blood pressure not controlled on one medicine alone"
+  ],
+  "sideEffects": {
+    "common": [
+      "Dizziness",
+      "Frequent urination",
+      "Tiredness",
+      "Muscle cramps",
+      "Raised uric acid"
+    ],
+    "serious": [
+      "Low sodium with confusion",
+      "Low or high potassium",
+      "Kidney injury",
+      "Severe low blood pressure",
+      "Fetal injury"
+    ]
+  },
+  "precautions": [
+    "Boxed warning for telmisartan: do not use in pregnancy and stop as soon as it is detected",
+    "Not for anuria or severe kidney failure",
+    "Gout and diabetes can worsen",
+    "Check sodium, potassium and creatinine early",
+    "Lithium and NSAIDs interact; do not use with aliskiren in diabetes",
+    "Sulfa allergy history needs discussion",
+    "Do not breastfeed during treatment"
+  ],
+  "forms": "Commonly marketed in India as tablets of telmisartan 40 mg or 80 mg with chlorthalidone 6.25 mg or 12.5 mg.",
+  "storage": "Store as directed on the pack, usually below 30°C, protected from moisture and light, and out of the reach of children.",
+  "tradeNote": "This cardiology combination is chosen increasingly over hydrochlorothiazide versions by some physicians and cardiologists. Keep the two diuretic types visibly separate in stock and billing, since brand names often differ by a single suffix.",
+  "faq": [
+    {
+      "q": "How is chlorthalidone different from hydrochlorothiazide?",
+      "a": "It is thiazide-like and acts longer. Both lower pressure, with similar kinds of salt disturbances to watch."
+    },
+    {
+      "q": "Why was I asked to check sodium?",
+      "a": "Low sodium can cause weakness or confusion, especially in older people."
+    },
+    {
+      "q": "Should I take it in the evening?",
+      "a": "Many take it in the morning to avoid night urination, but follow your doctor."
+    },
+    {
+      "q": "Can it trigger gout?",
+      "a": "Yes, diuretics can raise uric acid. Mention past gout."
+    },
+    {
+      "q": "Is it suitable in pregnancy?",
+      "a": "No. Telmisartan can harm the fetus."
+    }
+  ],
+  "hi": {
+    "name": "टेल्मिसार्टन + क्लोर्थालिडोन",
+    "title": "टेल्मिसार्टन + क्लोर्थालिडोन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह BP की दो दवाओं का मेल है: ARB टेल्मिसार्टन और लंबे असर वाली diuretic क्लोर्थालिडोन। गर्भावस्था में न लें। जांची गई CDSCO सूचियों में इस दो-दवा वाले रूप की मंज़ूरी की पुष्टि नहीं हुई।",
+    "uses": [
+      "एक दवा से काबू न हुआ BP"
+    ],
+    "howItWorks": "एक नलियां ढीली करती है, दूसरी नमक-पानी निकालती है।",
+    "sideEffects": [
+      "चक्कर",
+      "बार-बार पेशाब",
+      "ऐंठन",
+      "uric acid बढ़ना",
+      "गंभीर: sodium घटना"
+    ],
+    "precautions": [
+      "गर्भावस्था में या पेशाब न बनने पर न लें; गर्भ का पता चलते ही बंद करें",
+      "sodium, potassium जांचें",
+      "गाउट या शुगर बताएं",
+      "lithium के साथ सावधानी",
+      "इलाज के दौरान स्तनपान न कराएं"
+    ],
+    "faq": [
+      {
+        "q": "hydrochlorothiazide से फर्क?",
+        "a": "असर लंबा है।"
+      },
+      {
+        "q": "sodium जांच क्यों?",
+        "a": "कमी से भ्रम हो सकता है।"
+      },
+      {
+        "q": "कब लें?",
+        "a": "डॉक्टर के बताए समय पर।"
+      },
+      {
+        "q": "गाउट में?",
+        "a": "डॉक्टर को पहले बताएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: Fixed dose combinations approved, 1 January to 31 December 2020",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/03.08.2021%20FDCs%20approved%20%20From%2001.01.2020%20to%2031.12.2020.pdf"
+    },
+    {
+      "title": "DailyMed: Micardis HCT (telmisartan component with diuretic) prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b078dae2-664d-4144-847a-3b9d9b557402"
+    },
+    {
+      "title": "DailyMed: Chlorthalidone tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d61367af-530b-4e5e-8e71-11c93f75ecf1"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to June 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalNewDrugs/dciApprovedfdc.pdf"
+    }
+  ]
+}

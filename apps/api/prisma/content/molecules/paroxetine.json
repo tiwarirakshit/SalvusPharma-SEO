@@ -1,0 +1,131 @@
+{
+  "slug": "paroxetine",
+  "name": "Paroxetine",
+  "therapeuticClass": "SSRI antidepressant",
+  "category": "psychiatry",
+  "aliases": [
+    "Paroxetine hydrochloride"
+  ],
+  "metaTitle": "Paroxetine: Uses, Side Effects, Warnings",
+  "metaDescription": "Paroxetine for depression and anxiety disorders: how this SSRI works, suicide risk warning, withdrawal, pregnancy and interactions.",
+  "description": "Paroxetine is a selective serotonin reuptake inhibitor (SSRI) used in adults for major depression and several anxiety-related disorders, including OCD, panic disorder and post-traumatic stress disorder. It carries a boxed warning about suicidal thoughts in young people, is not approved for children, and should be reduced gradually rather than stopped abruptly.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Paroxetine blocks the transporter that pulls serotonin back into nerve endings, leaving more serotonin active between nerve cells. Improvement comes over several weeks as brain signalling adapts, not after the first tablet. It also has some anticholinergic action.",
+  "uses": [
+    "Major depressive disorder",
+    "Obsessive compulsive disorder",
+    "Panic disorder",
+    "Social anxiety disorder",
+    "Generalised anxiety disorder",
+    "Post-traumatic stress disorder"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Sleepiness or sleeplessness",
+      "Sweating",
+      "Dry mouth",
+      "Dizziness",
+      "Sexual dysfunction"
+    ],
+    "serious": [
+      "Suicidal thoughts, especially early in treatment",
+      "Serotonin syndrome",
+      "Mania in bipolar disorder",
+      "Bleeding, more with NSAIDs or blood thinners",
+      "Seizures",
+      "Angle-closure glaucoma"
+    ]
+  },
+  "precautions": [
+    "Never with MAO inhibitors, including linezolid, or within 14 days of them",
+    "Contraindicated with thioridazine and pimozide",
+    "Do not stop suddenly because of discontinuation symptoms",
+    "Can raise or lower levels of other drugs such as tamoxifen and some heart medicines",
+    "Not approved for under 18s",
+    "Can raise the risk of heart defects in early pregnancy and affect the newborn late in pregnancy; plan with the doctor and do not stop on your own",
+    "It passes into breast milk; the doctor should weigh breastfeeding and the baby should be watched for irritability or poor feeding"
+  ],
+  "forms": "Commonly marketed in India as 10 mg to 40 mg tablets, including controlled-release strengths such as 12.5 mg and 25 mg.",
+  "storage": "Keep below the temperature stated on the pack, away from damp and sunlight, and out of the reach of children.",
+  "tradeNote": "A psychiatry product needing uninterrupted refills, mostly from psychiatrists. Keep immediate and controlled-release strengths distinct, supply only against prescription and handle patient information discreetly.",
+  "faq": [
+    {
+      "q": "What is paroxetine used for?",
+      "a": "Depression, OCD, panic, social and generalised anxiety, and PTSD in adults, as decided by a doctor."
+    },
+    {
+      "q": "How long does paroxetine take to work?",
+      "a": "Some change may appear in one to two weeks; fuller benefit often needs several weeks. Keep follow-up visits."
+    },
+    {
+      "q": "Why not stop it suddenly?",
+      "a": "Stopping abruptly can cause dizziness, electric-shock feelings, irritability and sleep problems. A doctor tapers the dose."
+    },
+    {
+      "q": "Is paroxetine safe in pregnancy?",
+      "a": "It may increase the risk of heart defects with early exposure. Do not stop on your own; speak to your doctor promptly."
+    },
+    {
+      "q": "What should families watch for?",
+      "a": "New agitation, worsening mood or talk of self-harm, especially in the first weeks. Seek urgent help."
+    }
+  ],
+  "hi": {
+    "name": "पैरोक्सेटीन",
+    "title": "पैरोक्सेटीन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "पैरोक्सेटीन SSRI वर्ग की दवा है, जो वयस्कों में डिप्रेशन और कई चिंता विकारों में दी जाती है। युवाओं में आत्महत्या के विचारों पर नजर रखना जरूरी है।",
+    "uses": [
+      "डिप्रेशन",
+      "OCD",
+      "panic disorder",
+      "सामाजिक चिंता विकार",
+      "सामान्यीकृत चिंता विकार",
+      "PTSD"
+    ],
+    "howItWorks": "यह दिमाग में serotonin की उपलब्धता बढ़ाती है; असर कुछ हफ्तों में आता है।",
+    "sideEffects": [
+      "मतली",
+      "नींद में बदलाव",
+      "पसीना",
+      "यौन समस्या",
+      "गंभीर: आत्महत्या के विचार, serotonin syndrome"
+    ],
+    "precautions": [
+      "MAO inhibitor, linezolid, thioridazine या pimozide के साथ न लें",
+      "अचानक बंद न करें",
+      "blood thinner लेते हों तो बताएं",
+      "18 साल से कम में स्वीकृत नहीं",
+      "शुरुआती गर्भावस्था में दिल के जन्म दोष का खतरा बढ़ा सकती है और आखिरी महीनों में नवजात पर असर कर सकती है; डॉक्टर से योजना बनाएं, खुद बंद न करें",
+      "यह मां के दूध में जाती है; स्तनपान डॉक्टर की सलाह से करें और बच्चे में चिड़चिड़ापन या कम दूध पीना देखें"
+    ],
+    "faq": [
+      {
+        "q": "असर कब दिखता है?",
+        "a": "आम तौर पर कुछ हफ्तों में।"
+      },
+      {
+        "q": "अचानक बंद करें तो?",
+        "a": "चक्कर और बेचैनी हो सकती है।"
+      },
+      {
+        "q": "क्या बच्चों को दी जाती है?",
+        "a": "यह बच्चों के लिए स्वीकृत नहीं है।"
+      },
+      {
+        "q": "बुरे विचार आएं तो?",
+        "a": "तुरंत डॉक्टर या परिवार को बताएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Paroxetine tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=91c5a321-e174-4d86-9a84-e5e278d45aff"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

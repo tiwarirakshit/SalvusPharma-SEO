@@ -1,0 +1,144 @@
+{
+  "slug": "rabeprazole-domperidone",
+  "name": "Rabeprazole + Domperidone",
+  "therapeuticClass": "PPI and prokinetic",
+  "category": "gastroenterology-antacids",
+  "aliases": [
+    "Domperidone and rabeprazole",
+    "Rabeprazole DSR"
+  ],
+  "metaTitle": "Rabeprazole + Domperidone: Uses, Cautions",
+  "metaDescription": "Rabeprazole with domperidone capsules: when the pair is used, what each does, heart and liver cautions, strengths and Indian status.",
+  "components": [
+    "rabeprazole",
+    "domperidone"
+  ],
+  "regulatoryNote": "The CDSCO approved FDC list includes rabeprazole 20 mg + domperidone 30 mg SR for GERD not responding to rabeprazole alone (2004). We did not find the two-drug combination in the prohibited lists checked in December 2026. Rabeprazole + zinc + domperidone (S.O. 4502, 2018) and other larger mixes are prohibited. Confirm approval of the exact strength.",
+  "description": "Rabeprazole with domperidone joins an acid blocker to an anti-nausea prokinetic. It is prescribed in India for reflux (GERD) that rabeprazole alone does not control. The domperidone part limits who can take it and for how long, because of heart rhythm risk. Uncomplicated heartburn may need the acid blocker alone.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Rabeprazole blocks the stomach proton pump, activating quickly in the acidic cell. Domperidone blocks peripheral dopamine receptors, improving stomach emptying and lower food pipe tone and suppressing the vomiting trigger zone. Acid control builds over days, while the anti-nausea action starts sooner.",
+  "uses": [
+    "Gastro-oesophageal reflux disease not responding to rabeprazole alone"
+  ],
+  "sideEffects": {
+    "common": [
+      "Headache",
+      "Dry mouth",
+      "Sore throat",
+      "Loose stools",
+      "Abdominal pain"
+    ],
+    "serious": [
+      "Serious rhythm disturbance or sudden cardiac death with domperidone",
+      "Breast enlargement or milk discharge",
+      "Kidney inflammation",
+      "Low magnesium or bone fracture with long use",
+      "Gut infection with C. difficile"
+    ]
+  },
+  "precautions": [
+    "Avoid in prolonged QT interval, heart failure and low potassium or magnesium",
+    "Not with moderate or severe liver impairment, gut bleeding, obstruction or perforation, or a prolactin-secreting pituitary tumour",
+    "Do not combine with macrolides or azole antifungals that raise domperidone levels",
+    "Contraindicated with rilpivirine medicines",
+    "Older age raises cardiac risk; domperidone is normally limited to one week",
+    "Ask before use in pregnancy and breastfeeding"
+  ],
+  "forms": "Commonly marketed in India as capsules with rabeprazole 20 mg and domperidone 30 mg sustained release, and lower strength tablets.",
+  "storage": "Keep in the pack, below the label temperature, away from moisture and out of the reach of children.",
+  "tradeNote": "A crowded gastrointestinal line with many look-alike packs. Prescribers are physicians, gastroenterologists and surgeons. Supply on prescription, verify strength on receipt and keep sale records.",
+  "faq": [
+    {
+      "q": "When is rabeprazole with domperidone preferred over rabeprazole?",
+      "a": "CDSCO approval is for reflux disease (GERD) that does not respond adequately to rabeprazole alone. The doctor decides."
+    },
+    {
+      "q": "Is there a heart warning?",
+      "a": "Yes, from domperidone. Tell your doctor about palpitations, fainting, heart disease and all other medicines."
+    },
+    {
+      "q": "Can it be taken long term?",
+      "a": "It should be reviewed often. European advice says domperidone should not normally be used for longer than one week."
+    },
+    {
+      "q": "Which medicines clash with it?",
+      "a": "Some antibiotics such as clarithromycin, azole antifungals, certain heart rhythm drugs and rilpivirine."
+    },
+    {
+      "q": "Is the two-drug combination banned?",
+      "a": "We did not find it on the prohibited lists checked. Rabeprazole mixes with zinc and domperidone are prohibited."
+    }
+  ],
+  "hi": {
+    "name": "रैबेप्राज़ोल + डोमपेरिडोन",
+    "title": "रैबेप्राज़ोल + डोमपेरिडोन के उपयोग और सावधानियां",
+    "description": "इसमें एसिड घटाने वाली रैबेप्राज़ोल और मतली कम करने वाली डोमपेरिडोन है। यह उस reflux (GERD) में दी जाती है जो केवल रैबेप्राज़ोल से ठीक न हो। दिल के मरीज सावधान रहें।",
+    "uses": [
+      "केवल रैबेप्राज़ोल से ठीक न होने वाला reflux (GERD)"
+    ],
+    "howItWorks": "एक दवा एसिड रोकती है, दूसरी पेट की गति बढ़ाती है।",
+    "sideEffects": [
+      "सिरदर्द",
+      "मुंह सूखना",
+      "दस्त",
+      "गंभीर: धड़कन की गड़बड़ी",
+      "स्तन से स्राव"
+    ],
+    "precautions": [
+      "QT या दिल रोग में न लें",
+      "clarithromycin जैसी दवा साथ न लें",
+      "लिवर रोग बताएं",
+      "लंबे समय तक खुद से न लें",
+      "पेट-आंत में रक्तस्राव, रुकावट या छेद, या prolactin बनाने वाले pituitary tumour में न लें",
+      "गर्भावस्था और स्तनपान में लेने से पहले डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "यह कब दी जाती है?",
+        "a": "जब reflux (GERD) केवल रैबेप्राज़ोल से ठीक न हो।"
+      },
+      {
+        "q": "क्या दिल पर असर होता है?",
+        "a": "हो सकता है, डॉक्टर को पूरा इतिहास बताएं।"
+      },
+      {
+        "q": "कब तक लें?",
+        "a": "आम तौर पर एक हफ्ते से ज्यादा नहीं; डॉक्टर के अनुसार।"
+      },
+      {
+        "q": "क्या प्रतिबंधित है?",
+        "a": "दो दवाओं वाला संयोजन जांची गई सूची में नहीं मिला।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "MedlinePlus Drug Information: Rabeprazole",
+      "url": "https://medlineplus.gov/druginfo/meds/a699060.html"
+    },
+    {
+      "title": "EMA: domperidone referral, restrictions on use",
+      "url": "https://www.ema.europa.eu/en/documents/referral/domperidone-article-31-referral-restrictions-use-domperidone-containing-medicines_en.pdf"
+    },
+    {
+      "title": "CDSCO: consolidated list of drugs prohibited under Section 26A (status as on 22.11.2021)",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/Updated%20Banned%20Drugs%20List.pdf"
+    },
+    {
+      "title": "CDSCO: list of 156 prohibited FDCs dated 02.08.2024",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/List%20of%20Prohibited%20FDC%20drugs_%20156%20FDCs_%20dated%2002.08.2024.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to December 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/01.07.2021%20Approved%20FDC%20list%20till%2031st%20Dec%202019.pdf"
+    },
+    {
+      "title": "emc: Domperidone 10 mg orodispersible tablets SmPC",
+      "url": "https://www.medicines.org.uk/emc/product/101741/smpc"
+    }
+  ]
+}

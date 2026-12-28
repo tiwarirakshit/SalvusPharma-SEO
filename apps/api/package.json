@@ -8,6 +8,8 @@
     "start:dev": "nest start --watch",
     "start:prod": "node dist/main.js",
     "seed": "ts-node prisma/seed.ts",
+    "seed:content": "ts-node prisma/seed-content.ts",
+    "content:check": "ts-node prisma/check-content.ts",
     "prisma:generate": "prisma generate",
     "migrate:deploy": "prisma migrate deploy",
     "test": "jest --config jest.config.js",

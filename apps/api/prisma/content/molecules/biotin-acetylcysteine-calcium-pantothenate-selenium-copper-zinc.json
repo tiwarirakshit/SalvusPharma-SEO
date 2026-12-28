@@ -1,0 +1,115 @@
+{
+  "slug": "biotin-acetylcysteine-calcium-pantothenate-selenium-copper-zinc",
+  "name": "Biotin + Acetylcysteine + Calcium Pantothenate + Selenium + Copper + Zinc",
+  "therapeuticClass": "Hair and nail nutritional supplement",
+  "category": "vitamins-minerals-nutraceuticals",
+  "aliases": [
+    "Biotin hair supplement combination"
+  ],
+  "metaTitle": "Biotin, NAC and Mineral Tablets: Uses, Safety",
+  "metaDescription": "A biotin, acetylcysteine and mineral supplement used for hair and nails: what it can do, lab test interference, cautions and forms.",
+  "components": [
+    "acetylcysteine",
+    "copper"
+  ],
+  "regulatoryNote": "We did not find this exact combination in the CDSCO prohibited lists checked in December 2026. Status depends on the licence of the individual product (drug or FSSAI food). Check the current CDSCO list and the label.",
+  "description": "This is a nutritional supplement combining biotin, N-acetylcysteine, calcium pantothenate, selenium, copper and zinc, usually marketed for hair and nail support. It can help where a nutrient is lacking, but evidence that it helps hair loss in well-nourished people is limited. High biotin intake can distort some laboratory tests.",
+  "schedule": "",
+  "mechanism": "Biotin and pantothenate act as cofactors in fatty acid and energy metabolism. Zinc, copper and selenium are parts of enzymes involved in protein building and antioxidant defence. Acetylcysteine supplies cysteine, a building block of keratin and glutathione.",
+  "uses": [
+    "Nutritional supplementation when intake of these nutrients is inadequate"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea or stomach upset",
+      "Metallic taste",
+      "Diarrhoea"
+    ],
+    "serious": [
+      "Allergic reaction, including wheeze with acetylcysteine",
+      "Toxicity from excess selenium or zinc when products are stacked"
+    ]
+  },
+  "precautions": [
+    "Tell the laboratory and doctor about biotin: it can falsify troponin, thyroid and hormone results",
+    "Do not take several zinc or selenium products together",
+    "Long-term extra zinc can lower copper",
+    "Zinc can reduce absorption of quinolone and tetracycline antibiotics",
+    "Asthma calls for care with acetylcysteine",
+    "In pregnancy or breastfeeding, take only if a doctor advises, and check the total with any prenatal vitamins"
+  ],
+  "forms": "Commonly marketed in India as once-daily tablets or capsules; amounts of each ingredient differ widely between brands.",
+  "storage": "Store dry and cool, with the cap or blister closed.",
+  "tradeNote": "This sits in the dermatology and nutraceutical basket. Dermatologists and physicians recommend it. Check whether the product is licensed as a drug or as a food supplement under FSSAI, verify label amounts and avoid hair-regrowth claims.",
+  "faq": [
+    {
+      "q": "Will this tablet stop hair fall?",
+      "a": "Not necessarily. It helps mainly if a deficiency exists. Thyroid disease, anaemia and hormonal causes need their own diagnosis."
+    },
+    {
+      "q": "Why does biotin matter before a blood test?",
+      "a": "High biotin can give falsely high or low results in several immunoassays, including troponin. Tell your doctor and laboratory."
+    },
+    {
+      "q": "Can I take it with a multivitamin?",
+      "a": "Check the combined amounts of zinc, selenium and biotin first. Stacking products raises the risk of excess."
+    },
+    {
+      "q": "Is it a medicine or a supplement?",
+      "a": "It depends on the licence of the particular product. Read the label for the licence number and category."
+    }
+  ],
+  "hi": {
+    "name": "बायोटिन, एसिटाइलसिस्टीन और खनिज संयोजन",
+    "title": "बायोटिन, जिंक और सेलेनियम संयोजन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह बायोटिन, एसिटाइलसिस्टीन, कैल्शियम पैंटोथेनेट, सेलेनियम, कॉपर और जिंक वाला पोषण पूरक है, जो अक्सर बाल और नाखून के लिए बेचा जाता है। कमी न होने पर लाभ के प्रमाण सीमित हैं।",
+    "uses": [
+      "इन पोषक तत्वों की कमी होने पर पोषण पूरक"
+    ],
+    "howItWorks": "ये तत्व चयापचय और प्रोटीन निर्माण के एंजाइम में मदद करते हैं।",
+    "sideEffects": [
+      "मितली",
+      "धातु जैसा स्वाद",
+      "पेट खराब",
+      "गंभीर: एलर्जी"
+    ],
+    "precautions": [
+      "खून जांच से पहले बायोटिन के बारे में बताएं",
+      "कई जिंक वाले उत्पाद साथ न लें",
+      "कुछ एंटीबायोटिक से अंतर रखें",
+      "गर्भावस्था या स्तनपान में डॉक्टर की सलाह पर ही लें और prenatal विटामिन के साथ कुल मात्रा जांच लें"
+    ],
+    "faq": [
+      {
+        "q": "क्या इससे बाल झड़ना रुकेगा?",
+        "a": "सिर्फ तब मदद संभव है जब पोषण की कमी हो।"
+      },
+      {
+        "q": "क्या जांच रिपोर्ट पर असर होता है?",
+        "a": "हां, बायोटिन से कुछ रिपोर्ट गलत आ सकती हैं।"
+      },
+      {
+        "q": "क्या बिना पर्ची ले सकते हैं?",
+        "a": "लेने से पहले डॉक्टर से सलाह लें।"
+      },
+      {
+        "q": "कितने समय तक लें?",
+        "a": "डॉक्टर कमी के आधार पर तय करें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "FDA: Biotin interference with troponin lab tests and related safety information",
+      "url": "https://www.fda.gov/medical-devices/in-vitro-diagnostics/biotin-interference-troponin-lab-tests-assays-subject-biotin-interference"
+    },
+    {
+      "title": "NIH Office of Dietary Supplements: fact sheet list (biotin, zinc, selenium, copper)",
+      "url": "https://ods.od.nih.gov/factsheets/list-all/"
+    },
+    {
+      "title": "MedlinePlus: Zinc in diet",
+      "url": "https://medlineplus.gov/ency/article/002416.htm"
+    }
+  ]
+}

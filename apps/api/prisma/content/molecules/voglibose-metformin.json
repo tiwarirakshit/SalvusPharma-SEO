@@ -1,0 +1,131 @@
+{
+  "slug": "voglibose-metformin",
+  "name": "Voglibose + Metformin",
+  "therapeuticClass": "Alpha-glucosidase inhibitor and biguanide",
+  "category": "antidiabetics",
+  "aliases": [
+    "Metformin voglibose"
+  ],
+  "metaTitle": "Voglibose + Metformin: Uses and Effects",
+  "metaDescription": "Voglibose with metformin for type 2 diabetes with high after-meal sugar: what each adds, gas side effects, low sugar treatment and banned variants.",
+  "components": [
+    "voglibose",
+    "metformin"
+  ],
+  "regulatoryNote": "Approved in India: the CDSCO list includes voglibose with metformin as second-line treatment of type 2 diabetes. Voglibose + metformin + chromium picolinate (S.O. 4469(E)) and voglibose + pioglitazone + metformin (S.O. 4476(E)) appear on the Section 26A prohibited list.",
+  "description": "Voglibose + metformin is a fixed-dose tablet for type 2 diabetes, approved in India as second-line treatment. Voglibose slows sugar absorption from meals and metformin lowers glucose made by the liver. It suits people whose after-meal sugar stays high. It needs a prescription and kidney monitoring.",
+  "schedule": "Schedule G (contains metformin; take under medical supervision)",
+  "mechanism": "Voglibose blocks alpha-glucosidase enzymes on the gut wall, so starch and table sugar break down more slowly and the after-meal peak is flatter. Metformin works inside the body, mainly on the liver. Unabsorbed carbohydrate reaching the colon explains much of the gas.",
+  "uses": [
+    "Second-line treatment of type 2 diabetes when diet, exercise and a single medicine are not enough"
+  ],
+  "sideEffects": {
+    "common": [
+      "Flatulence",
+      "Abdominal fullness",
+      "Diarrhoea",
+      "Loose stools",
+      "Nausea"
+    ],
+    "serious": [
+      "Lactic acidosis",
+      "Liver enzyme rise or jaundice",
+      "Intestinal obstruction-like symptoms",
+      "Low sugar with insulin or sulfonylureas",
+      "Vitamin B12 deficiency"
+    ]
+  },
+  "precautions": [
+    "Not in diabetic ketoacidosis, pre-coma, severe infection or around major surgery and trauma",
+    "Not with severe kidney impairment or acidosis; heart failure, low oxygen states and shock raise lactic acidosis risk",
+    "Treat low sugar with glucose, because table sugar is absorbed too slowly",
+    "Caution after abdominal surgery, with ileus history, bowel disease or large hernia",
+    "Caution in serious liver disease",
+    "Pause for iodinated contrast as advised and limit alcohol",
+    "Ask the doctor before use in pregnancy or breastfeeding"
+  ],
+  "forms": "Commonly marketed in India as voglibose 0.2 mg or 0.3 mg with metformin 500 mg, often sustained release, taken with meals.",
+  "storage": "Keep strips dry and below the temperature printed on the pack.",
+  "tradeNote": "Popular with physicians treating after-meal sugar peaks. Do not confuse it with three-drug variants, some of which are prohibited; keep prescription records.",
+  "faq": [
+    {
+      "q": "Why is voglibose added to metformin?",
+      "a": "It targets the sugar rise right after meals, which metformin alone may not control."
+    },
+    {
+      "q": "Why does it cause gas?",
+      "a": "Carbohydrate that is not digested early gets fermented in the large bowel. It often eases with time."
+    },
+    {
+      "q": "What should I eat if sugar drops?",
+      "a": "Use glucose. Ordinary sugar works too slowly because voglibose delays its digestion."
+    },
+    {
+      "q": "When is it taken?",
+      "a": "Around meals, exactly as prescribed, since it acts on the food being digested."
+    },
+    {
+      "q": "Are any versions banned?",
+      "a": "Voglibose with metformin and chromium picolinate, and voglibose with pioglitazone and metformin, are on the prohibited list."
+    }
+  ],
+  "hi": {
+    "name": "वोग्लिबोज़ + मेटफॉर्मिन",
+    "title": "वोग्लिबोज़ + मेटफॉर्मिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह टाइप 2 डायबिटीज़ की संयुक्त गोली है: वोग्लिबोज़ भोजन से शुगर धीरे सोखने देती है और मेटफॉर्मिन लिवर से बनने वाली शुगर घटाती है। भारत में दूसरी पंक्ति के इलाज के रूप में मंजूर है।",
+    "uses": [
+      "टाइप 2 डायबिटीज़ में दूसरी पंक्ति का इलाज, जब खान-पान, व्यायाम और एक दवा काफी न हो"
+    ],
+    "howItWorks": "एक आंत में कार्बोहाइड्रेट पचना धीमा करती है, दूसरी लिवर पर काम करती है।",
+    "sideEffects": [
+      "गैस",
+      "पेट फूलना",
+      "दस्त",
+      "गंभीर: पीलिया, तेज सांस"
+    ],
+    "precautions": [
+      "शुगर गिरे तो glucose लें, चीनी नहीं",
+      "गंभीर किडनी रोग या ketoacidosis में न लें",
+      "आंत की रुकावट की हिस्ट्री बताएं",
+      "शराब कम रखें",
+      "heart failure, ऑक्सीजन की कमी या shock में lactic acidosis का खतरा बढ़ता है",
+      "गर्भावस्था या स्तनपान में लेने से पहले डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "गैस ज्यादा हो तो?",
+        "a": "डॉक्टर को बताएं, खुराक बदली जा सकती है।"
+      },
+      {
+        "q": "भोजन छूट जाए तो?",
+        "a": "पर्चे के अनुसार करें, डॉक्टर से पूछें।"
+      },
+      {
+        "q": "क्या अकेले शुगर गिरती है?",
+        "a": "कम, पर insulin के साथ खतरा बढ़ता है।"
+      },
+      {
+        "q": "क्या तीन दवाओं वाले रूप ठीक हैं?",
+        "a": "कुछ प्रतिबंधित हैं, सूची देखें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/01.07.2021%20Approved%20FDC%20list%20till%2031st%20Dec%202019.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs prohibited under Section 26A (status as on 22 November 2021)",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/Updated%20Banned%20Drugs%20List.pdf"
+    },
+    {
+      "title": "Torrent: Voglibose abbreviated prescribing information",
+      "url": "https://torrentpharma.com/assets/1229_a453499f09.pdf"
+    },
+    {
+      "title": "DailyMed: Metformin hydrochloride tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=103080cb-6381-44f6-8a31-1fc81e7c890f"
+    }
+  ]
+}

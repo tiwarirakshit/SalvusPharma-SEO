@@ -1,0 +1,134 @@
+{
+  "slug": "ketoconazole",
+  "name": "Ketoconazole",
+  "therapeuticClass": "Imidazole antifungal",
+  "category": "antifungals",
+  "aliases": [
+    "ketoconazole shampoo",
+    "ketoconazole cream"
+  ],
+  "metaTitle": "Ketoconazole: Uses, Side Effects, Forms",
+  "metaDescription": "Ketoconazole treats skin and scalp fungal infections. Why tablets carry a boxed warning, topical side effects, interactions and forms.",
+  "description": "Ketoconazole is an antifungal used mainly on the skin and scalp for dandruff, seborrhoeic dermatitis, ringworm and tinea versicolor. The tablets can cause severe liver injury and heart rhythm problems, so they are not a routine choice for skin or nail fungus; the EU withdrew oral antifungal ketoconazole.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Ketoconazole blocks an enzyme fungi use to make ergosterol, a key part of their cell membrane. The membrane becomes leaky and growth stops. It also reduces Malassezia yeast on the scalp, which contributes to dandruff. Taken by mouth it blocks human liver enzymes and steroid hormone synthesis.",
+  "uses": [
+    "Tinea versicolor",
+    "Seborrhoeic dermatitis and dandruff",
+    "Ringworm and jock itch or athlete's foot (topical)",
+    "Cutaneous candidiasis (topical)",
+    "Certain systemic fungal infections only when other antifungals cannot be used"
+  ],
+  "sideEffects": {
+    "common": [
+      "Skin irritation or burning",
+      "Dry or oily hair and scalp",
+      "Itching",
+      "Nausea with tablets",
+      "Headache with tablets"
+    ],
+    "serious": [
+      "Severe liver injury with tablets",
+      "QT prolongation with interacting medicines",
+      "Adrenal insufficiency with tablets",
+      "Allergic reaction including to topical forms"
+    ]
+  },
+  "precautions": [
+    "Boxed warning on tablets: liver toxicity and dangerous drug interactions",
+    "Tablets contraindicated with several medicines including dofetilide, quinidine, pimozide, some statins and midazolam",
+    "Tablets contraindicated in liver disease",
+    "Avoid eye contact with shampoo and cream",
+    "Steroid and antifungal mixtures bought over the counter can worsen ringworm",
+    "Pregnancy: tablets are contraindicated; cream or shampoo only on a doctor's advice",
+    "Breastfeeding: do not breastfeed while on tablets; ask before using cream or shampoo and keep it off the breast"
+  ],
+  "forms": "Commonly marketed in India as 2% cream, 2% shampoo and lotion, 200 mg tablets and combination products.",
+  "storage": "Keep shampoo and tubes closed and away from strong heat.",
+  "tradeNote": "A high-volume dermatology line for dermatologists and general physicians. Topical products dominate; tablets need caution and prescription control. Check combination packs against the banned list, since several ketoconazole mixtures are prohibited.",
+  "faq": [
+    {
+      "q": "What is ketoconazole used for?",
+      "a": "Mostly dandruff, seborrhoeic dermatitis, tinea versicolor and other surface fungal infections using shampoo or cream."
+    },
+    {
+      "q": "Are ketoconazole tablets safe for ringworm?",
+      "a": "No. US labelling says the tablets are not indicated for skin or nail fungus because of liver and interaction risks."
+    },
+    {
+      "q": "How often should ketoconazole shampoo be used?",
+      "a": "It depends on the product and condition. Follow the pack or your doctor rather than using it daily by habit."
+    },
+    {
+      "q": "Can it cause hair fall?",
+      "a": "Changes in hair texture and dryness can occur. Heavy shedding or scalp burns should be reported."
+    },
+    {
+      "q": "Why does ringworm return after stopping cream?",
+      "a": "Treatment is often stopped early, contacts are untreated or steroid creams were used. A doctor should review recurrent cases."
+    }
+  ],
+  "hi": {
+    "name": "कीटोकोनाज़ोल",
+    "title": "कीटोकोनाज़ोल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "कीटोकोनाज़ोल फंगस की दवा है, जो मुख्य रूप से क्रीम और shampoo के रूप में रूसी और त्वचा के fungal संक्रमण में लगाई जाती है। इसकी गोली liver को गंभीर नुकसान कर सकती है।",
+    "uses": [
+      "रूसी और seborrhoeic dermatitis",
+      "tinea versicolor",
+      "दाद और जांघ की खुजली",
+      "त्वचा का candida",
+      "कुछ गंभीर अंदरूनी fungal संक्रमण में गोली, केवल जब दूसरी दवा न दी जा सके"
+    ],
+    "howItWorks": "यह fungus की cell membrane बनने से रोकती है।",
+    "sideEffects": [
+      "जलन",
+      "खुजली",
+      "बाल रूखे होना",
+      "गंभीर (गोली): liver को नुकसान, धड़कन गड़बड़"
+    ],
+    "precautions": [
+      "गोली खुद से न लें; कई दवाओं के साथ धड़कन का जानलेवा खतरा है",
+      "liver रोग में गोली नहीं",
+      "आंख से बचाएं",
+      "steroid वाली मिश्रित क्रीम से बचें",
+      "गर्भावस्था: गोली बिल्कुल न लें; cream या shampoo केवल डॉक्टर की सलाह पर",
+      "स्तनपान: गोली लेते समय स्तनपान न कराएं; cream या shampoo से पहले पूछें, स्तन पर न लगाएं"
+    ],
+    "faq": [
+      {
+        "q": "क्या दाद में गोली ठीक है?",
+        "a": "नहीं, जोखिम के कारण यह आम विकल्प नहीं है।"
+      },
+      {
+        "q": "shampoo कितनी बार लगाएं?",
+        "a": "pack या डॉक्टर के निर्देश से।"
+      },
+      {
+        "q": "क्या इससे बाल झड़ते हैं?",
+        "a": "रूखापन हो सकता है, ज्यादा समस्या हो तो बताएं।"
+      },
+      {
+        "q": "दाद बार-बार क्यों होता है?",
+        "a": "अधूरा इलाज और steroid क्रीम आम कारण हैं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Ketoconazole tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1d598696-c6f3-4b7c-ad73-949d2089df35"
+    },
+    {
+      "title": "DailyMed: Ketoconazole shampoo 2% label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00c1cac8-a865-4583-aaba-3a0f21fb31e6"
+    },
+    {
+      "title": "CDSCO: List of 156 prohibited fixed dose combinations, 2 August 2024",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/List%20of%20Prohibited%20FDC%20drugs_%20156%20FDCs_%20dated%2002.08.2024.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

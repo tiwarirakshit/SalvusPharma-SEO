@@ -1,0 +1,113 @@
+{
+  "slug": "bromhexine",
+  "description": "Bromhexine is a mucolytic (mucus-thinning) expectorant used in short-term and long-term lung and airway conditions where thick phlegm is a problem. It helps make mucus easier to cough out. It does not treat the cause of the cough, such as infection or asthma.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Bromhexine increases thinner secretions in the airways and breaks down the structure of thick mucus, so it becomes less sticky and easier to clear. The body converts part of it into ambroxol, another mucolytic, which is why the two share safety warnings.",
+  "uses": [
+    "Productive cough with thick mucus",
+    "Acute bronchitis with difficulty clearing phlegm",
+    "Chronic bronchopulmonary diseases with abnormal mucus",
+    "Supportive mucus clearance in other airway conditions where the doctor advises"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Vomiting",
+      "Diarrhoea",
+      "Upper abdominal discomfort"
+    ],
+    "serious": [
+      "Severe skin reactions such as Stevens-Johnson syndrome, toxic epidermal necrolysis or acute generalised exanthematous pustulosis",
+      "Serious allergic reactions including anaphylaxis",
+      "Swelling of face or throat with breathing difficulty"
+    ]
+  },
+  "precautions": [
+    "Stop at once and see a doctor if a rash or skin swelling appears or spreads",
+    "Not for people allergic to bromhexine or ambroxol",
+    "Use with caution if you have a history of stomach ulcer",
+    "Tell the doctor about severe liver or kidney disease",
+    "Ask before using in young children, pregnancy or breastfeeding",
+    "Seek medical review if cough lasts, or comes with fever, breathlessness or blood in sputum"
+  ],
+  "forms": "Commonly seen as 8 mg tablets, 4 mg/5 ml syrups and cough-syrup combinations with bronchodilators or other ingredients.",
+  "storage": "Store in a cool, dry place away from direct light, in the original pack, as directed on the label and out of reach of children.",
+  "tradeNote": "Bromhexine sits in the cough and respiratory segment, prescribed by general physicians, paediatricians and chest specialists, with seasonal demand. As a Schedule H drug, the pack carries the Rx warning and retail sale needs a registered medical practitioner's prescription; keep purchase and sale records with batch numbers as your drug licence requires. Verify cough-syrup combinations against the current banned FDC list.",
+  "faq": [
+    {
+      "q": "What is bromhexine used for?",
+      "a": "It is used to thin thick mucus in the chest and airways so it is easier to cough out. It gives symptom support and does not treat infections."
+    },
+    {
+      "q": "Is bromhexine for dry cough?",
+      "a": "It is meant for cough with phlegm. A dry cough usually has a different cause and needs a different approach. Ask a doctor if the cough persists."
+    },
+    {
+      "q": "Can bromhexine cause a skin rash?",
+      "a": "Yes, rarely, and some skin reactions can be severe. Stop the medicine immediately and contact a doctor if a rash, blisters or skin swelling appear."
+    },
+    {
+      "q": "What is the difference between bromhexine and ambroxol?",
+      "a": "Ambroxol is one of the substances the body makes from bromhexine. Both help loosen mucus and both carry a small risk of allergic and severe skin reactions."
+    },
+    {
+      "q": "Can children take bromhexine syrup?",
+      "a": "Only as advised by a doctor. Young children may not be able to clear loosened mucus well, and many cough syrups contain other ingredients that are not suitable for them."
+    }
+  ],
+  "hi": {
+    "name": "ब्रोमहेक्सिन",
+    "title": "ब्रोमहेक्सिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "ब्रोमहेक्सिन बलगम पतला करने वाली दवा है, जो गाढ़े कफ वाली खांसी में दी जाती है। यह खांसी की असली वजह, जैसे इन्फेक्शन या अस्थमा, का इलाज नहीं करती। इसे डॉक्टर की सलाह पर ही लें।",
+    "uses": [
+      "गाढ़े बलगम वाली खांसी",
+      "ब्रोंकाइटिस में कफ निकालने में मदद",
+      "फेफड़ों की लंबी बीमारी में बलगम पतला करना"
+    ],
+    "howItWorks": "यह गाढ़े बलगम को पतला और कम चिपचिपा बनाती है, जिससे वह आसानी से निकल जाता है।",
+    "sideEffects": [
+      "मितली, उल्टी, दस्त",
+      "पेट के ऊपरी हिस्से में परेशानी",
+      "गंभीर: त्वचा पर गंभीर रिएक्शन",
+      "गंभीर: चेहरे या गले में सूजन, सांस की तकलीफ"
+    ],
+    "precautions": [
+      "दाने या छाले हों तो तुरंत दवा रोकें और डॉक्टर को दिखाएं",
+      "पेट के अल्सर का इतिहास हो तो बताएं",
+      "छोटे बच्चों, गर्भावस्था और स्तनपान में डॉक्टर से पूछें",
+      "बलगम में खून या सांस फूलना हो तो तुरंत जांच कराएं"
+    ],
+    "faq": [
+      {
+        "q": "ब्रोमहेक्सिन किस काम आती है?",
+        "a": "गाढ़ा बलगम पतला करके उसे खांसकर निकालना आसान बनाने के लिए।"
+      },
+      {
+        "q": "क्या यह सूखी खांसी में काम आती है?",
+        "a": "यह बलगम वाली खांसी के लिए है। सूखी खांसी हो तो डॉक्टर से पूछें।"
+      },
+      {
+        "q": "क्या इससे त्वचा पर दाने हो सकते हैं?",
+        "a": "कभी-कभी, और गंभीर भी हो सकते हैं। दाने दिखें तो दवा बंद करके डॉक्टर को दिखाएं।"
+      },
+      {
+        "q": "क्या बच्चों को दे सकते हैं?",
+        "a": "सिर्फ डॉक्टर के कहने पर। कई कफ सिरप में दूसरी दवाएं भी होती हैं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "European Medicines Agency: Ambroxol and bromhexine-containing medicines referral",
+      "url": "https://www.ema.europa.eu/en/medicines/human/referrals/ambroxol-bromhexine-containing-medicines"
+    },
+    {
+      "title": "Swedish Medical Products Agency SmPC: Bisolvon (bromhexine) 8 mg tablets",
+      "url": "https://docetp.mpa.se/LMF/Bisolvon%208%20mg%20tablet%20SmPC_09001bee807a1688.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act 1940 and Rules 1945 (Schedules H and H1, Rules 65 and 97)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

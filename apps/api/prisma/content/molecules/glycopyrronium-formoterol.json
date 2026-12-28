@@ -1,0 +1,121 @@
+{
+  "slug": "glycopyrronium-formoterol",
+  "name": "Glycopyrronium + Formoterol",
+  "therapeuticClass": "LAMA with LABA inhaler",
+  "category": "respiratory-cold-cough",
+  "aliases": [
+    "glycopyrrolate and formoterol"
+  ],
+  "metaTitle": "Glycopyrronium + Formoterol Inhaler: Uses",
+  "metaDescription": "A dual long-acting bronchodilator for COPD maintenance. Not for asthma alone or sudden attacks. See side effects and cautions.",
+  "regulatoryNote": "Not on the CDSCO prohibited lists we checked in December 2026. Confirm approval of the exact strength and device on the current CDSCO list.",
+  "description": "Glycopyrronium with formoterol is an inhaler containing two long-acting bronchodilators for the maintenance treatment of COPD. It eases breathlessness by keeping airways open. It does not contain a steroid, is not labelled for asthma and must not be used to treat sudden breathing difficulty.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Glycopyrronium blocks muscarinic receptors that tighten airway muscle and drive mucus. Formoterol stimulates beta-2 receptors that relax it. Using both widens airways more than either alone. Formoterol starts quickly, but the inhaler is still meant for regular use and not for rescue.",
+  "uses": [
+    "Maintenance treatment of COPD in adults, including chronic bronchitis and emphysema"
+  ],
+  "sideEffects": {
+    "common": [
+      "Dry mouth",
+      "Cough",
+      "Headache",
+      "Tremor",
+      "Urinary infection"
+    ],
+    "serious": [
+      "Paradoxical bronchospasm",
+      "Fast or irregular heartbeat",
+      "Urine retention",
+      "Worsening glaucoma",
+      "Low potassium or high sugar"
+    ]
+  },
+  "precautions": [
+    "Not for acute attacks or for asthma without an inhaled steroid",
+    "Do not add another long-acting beta agonist or anticholinergic",
+    "Care in heart disease, seizures, thyroid overactivity and diabetes",
+    "Eye pain or halos need urgent review",
+    "Men with prostate enlargement should report difficulty passing urine",
+    "Seek help if breathlessness is getting worse",
+    "Pregnancy: use only if a doctor judges the benefit worth the risk; there are no adequate human studies",
+    "Breastfeeding: only on a doctor's advice; it is not known whether it passes into milk"
+  ],
+  "forms": "Commonly marketed in India as metered dose inhalers, dry powder capsules and nebuliser solution containing glycopyrronium with formoterol.",
+  "storage": "Keep inhalers away from heat and flame; store capsules in blisters until use.",
+  "tradeNote": "A COPD maintenance product from chest physicians. Schedule H. Match device type to prescription, since capsules and pressurised inhalers are not interchangeable at the counter.",
+  "faq": [
+    {
+      "q": "Is this inhaler for asthma?",
+      "a": "It is meant for COPD. In asthma a long-acting bronchodilator without a steroid is unsafe."
+    },
+    {
+      "q": "What is the difference from a triple inhaler?",
+      "a": "A triple inhaler adds an inhaled steroid for people with frequent flare-ups or certain features."
+    },
+    {
+      "q": "Why is my mouth dry?",
+      "a": "The anticholinergic part reduces saliva. Sips of water and rinsing help."
+    },
+    {
+      "q": "Can it be used when breathless suddenly?",
+      "a": "Use your reliever instead and seek care if it does not help."
+    },
+    {
+      "q": "Do heart patients need caution?",
+      "a": "Yes. Tell your doctor about rhythm problems, angina or high blood pressure before starting."
+    }
+  ],
+  "hi": {
+    "name": "ग्लाइकोपाइरोनियम + फॉर्मोटेरोल",
+    "title": "ग्लाइकोपाइरोनियम + फॉर्मोटेरोल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह COPD में रोज इस्तेमाल होने वाला दो bronchodilator वाला inhaler है। अचानक दौरे और बिना steroid के दमे में नहीं।",
+    "uses": [
+      "वयस्कों में COPD का रोज का इलाज, chronic bronchitis और emphysema सहित"
+    ],
+    "howItWorks": "दोनों अलग तरीके से सांस की नलियां खोलती हैं।",
+    "sideEffects": [
+      "मुंह सूखना",
+      "खांसी",
+      "सिरदर्द",
+      "हाथ कांपना",
+      "गंभीर: धड़कन तेज"
+    ],
+    "precautions": [
+      "दिल रोग बताएं",
+      "glaucoma और prostate बताएं; बिना steroid के दमे में न लें",
+      "अचानक दौरे के लिए reliever अलग रखें",
+      "आंख में दर्द हो तो तुरंत डॉक्टर",
+      "गर्भावस्था: डॉक्टर फायदा जोखिम से ज़्यादा समझें तभी; इंसानों पर पर्याप्त अध्ययन नहीं",
+      "स्तनपान: केवल डॉक्टर की सलाह पर; दूध में जाती है या नहीं, पता नहीं"
+    ],
+    "faq": [
+      {
+        "q": "क्या दमे में ले सकते हैं?",
+        "a": "steroid के बिना नहीं।"
+      },
+      {
+        "q": "रोज लेना जरूरी है?",
+        "a": "हां, जैसा डॉक्टर लिखें।"
+      },
+      {
+        "q": "क्या इसमें steroid है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "तरीका कैसे सीखें?",
+        "a": "डॉक्टर या pharmacist से।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Bevespi Aerosphere (glycopyrrolate and formoterol) prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ae02436e-9528-490e-a844-0c0f6f2843f9"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

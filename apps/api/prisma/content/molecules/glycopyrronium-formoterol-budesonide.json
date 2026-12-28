@@ -1,0 +1,126 @@
+{
+  "slug": "glycopyrronium-formoterol-budesonide",
+  "name": "Glycopyrronium + Formoterol + Budesonide",
+  "therapeuticClass": "Triple inhaler (ICS, LAMA, LABA)",
+  "category": "respiratory-cold-cough",
+  "aliases": [
+    "budesonide glycopyrronium formoterol"
+  ],
+  "metaTitle": "Budesonide + Glycopyrronium + Formoterol",
+  "metaDescription": "The triple inhaler combines a steroid and two bronchodilators for COPD maintenance. See pneumonia risk, cautions and forms.",
+  "components": [
+    "budesonide"
+  ],
+  "regulatoryNote": "Not on the CDSCO prohibited lists we checked in December 2026. Confirm approval of the exact strengths and device on the current CDSCO list.",
+  "description": "Budesonide with glycopyrronium and formoterol is a triple inhaler holding a corticosteroid and two long-acting bronchodilators. It is used for maintenance treatment of COPD, typically when flare-ups or symptoms continue on two medicines. It is not a rescue inhaler. A registered medical practitioner should choose and review it.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Budesonide damps airway inflammation, glycopyrronium blocks the nerve signal that narrows airways and formoterol relaxes airway muscle. The aim is fewer exacerbations as well as easier breathing. All three are delivered directly to the lungs, which limits but does not remove effects elsewhere in the body.",
+  "uses": [
+    "Maintenance treatment of COPD in adults when two inhaled medicines do not control symptoms or flare-ups"
+  ],
+  "sideEffects": {
+    "common": [
+      "Oral thrush",
+      "Hoarseness",
+      "Cough",
+      "Back pain",
+      "Headache"
+    ],
+    "serious": [
+      "Pneumonia",
+      "Paradoxical bronchospasm",
+      "Heart rhythm problems",
+      "Adrenal suppression",
+      "Glaucoma or cataract",
+      "Bone thinning",
+      "Urine retention"
+    ]
+  },
+  "precautions": [
+    "Do not use for sudden breathlessness",
+    "Rinse and spit after each use",
+    "Do not combine with other long-acting beta agonist or anticholinergic inhalers",
+    "Strong CYP3A4 inhibitors raise steroid levels",
+    "Watch for fever and increased sputum",
+    "Eye and bone checks matter with long use",
+    "Pregnancy: not enough data for this inhaler; use only if a doctor finds the benefit outweighs the risk",
+    "Breastfeeding: budesonide passes into milk; let the doctor decide"
+  ],
+  "forms": "Commonly marketed in India as pressurised inhalers, dry powder capsules and nebuliser suspension containing the three medicines.",
+  "storage": "Do not leave canisters in a hot car; keep capsules dry in their foil.",
+  "tradeNote": "A higher-value chronic respiratory item for chest physicians. Sell only on prescription (Schedule H), rotate by expiry and confirm the exact device before supply.",
+  "faq": [
+    {
+      "q": "Who needs a triple inhaler?",
+      "a": "Usually people with COPD who still have flare-ups or breathlessness on two drugs. It is not the starting step for most."
+    },
+    {
+      "q": "Does the steroid raise pneumonia risk?",
+      "a": "Yes, inhaled steroids in COPD are linked to pneumonia. Report fever, chills or a change in phlegm."
+    },
+    {
+      "q": "Can I replace three inhalers with one?",
+      "a": "A doctor may switch you to simplify use. Stop the old ones as instructed so doses are not doubled."
+    },
+    {
+      "q": "Why rinse after inhaling?",
+      "a": "It lowers the chance of fungal infection in the mouth and throat."
+    },
+    {
+      "q": "Is it a reliever?",
+      "a": "No. Keep a separate quick-relief inhaler for sudden symptoms."
+    }
+  ],
+  "hi": {
+    "name": "ब्यूडेसोनाइड + ग्लाइकोपाइरोनियम + फॉर्मोटेरोल",
+    "title": "ब्यूडेसोनाइड + ग्लाइकोपाइरोनियम + फॉर्मोटेरोल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "एक steroid और दो bronchodilator वाला यह triple inhaler COPD के रोज के इलाज के लिए है। अचानक दौरे में नहीं।",
+    "uses": [
+      "वयस्कों में COPD का रोज का इलाज, जब दो inhaled दवाओं से लक्षण या बिगड़ना काबू न हो"
+    ],
+    "howItWorks": "सूजन घटाना और सांस की नली को दो तरीकों से खोलना।",
+    "sideEffects": [
+      "मुंह में फंगस",
+      "आवाज बैठना",
+      "खांसी",
+      "गंभीर: निमोनिया"
+    ],
+    "precautions": [
+      "कुल्ला करें",
+      "reliever अलग रखें",
+      "बुखार और बलगम बढ़े तो बताएं",
+      "आंख की जांच कराएं",
+      "glaucoma, prostate और दिल की बीमारी बताएं",
+      "गर्भावस्था में इस इनहेलर की पर्याप्त जानकारी नहीं; डॉक्टर लाभ-जोखिम तौलें",
+      "स्तनपान: budesonide दूध में जाता है; डॉक्टर तय करें"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह rescue inhaler है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "क्या पुराने inhaler साथ चलाएं?",
+        "a": "डॉक्टर से साफ पूछें।"
+      },
+      {
+        "q": "निमोनिया का खतरा?",
+        "a": "थोड़ा बढ़ सकता है।"
+      },
+      {
+        "q": "क्या दमे में?",
+        "a": "label और डॉक्टर के अनुसार।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Breztri Aerosphere (budesonide, glycopyrrolate and formoterol) prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=715433dc-cb2b-43ea-b6df-c5b4177adc6c"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

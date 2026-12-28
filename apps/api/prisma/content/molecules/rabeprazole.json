@@ -1,0 +1,126 @@
+{
+  "slug": "rabeprazole",
+  "description": "Rabeprazole is a proton pump inhibitor (PPI) that lowers stomach acid. It is used for acid reflux disease (GERD), duodenal ulcers, Zollinger-Ellison syndrome and, with antibiotics, to clear H. pylori infection linked to ulcers. It should be taken only as prescribed by a registered medical practitioner.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Rabeprazole switches off the proton pump (H+/K+ ATPase), the last step in acid production by stomach parietal cells. With less acid, the lining of the food pipe, stomach and duodenum gets a chance to heal. It does not neutralise acid already present, so it works more slowly than an antacid but for longer.",
+  "uses": [
+    "Gastro-oesophageal reflux disease (GERD)",
+    "Healing and maintenance of erosive oesophagitis",
+    "Duodenal ulcers",
+    "H. pylori eradication with antibiotics to reduce ulcer recurrence",
+    "Zollinger-Ellison syndrome"
+  ],
+  "sideEffects": {
+    "common": [
+      "Headache",
+      "Sore throat",
+      "Nausea or vomiting",
+      "Diarrhoea or constipation",
+      "Gas",
+      "Pain or infection symptoms"
+    ],
+    "serious": [
+      "Kidney inflammation",
+      "C. difficile diarrhoea",
+      "Low magnesium with cramps, seizures or irregular heartbeat",
+      "Bone fractures with long or high-dose use",
+      "Severe skin reactions",
+      "Lupus-like reaction and low vitamin B12"
+    ]
+  },
+  "precautions": [
+    "Contraindicated with rilpivirine-containing medicines and in known allergy to rabeprazole",
+    "Improvement does not exclude stomach cancer; alarm signs need investigation, and long-term use needs periodic review",
+    "Interacts with warfarin, methotrexate, digoxin and some antifungal and HIV medicines",
+    "Antibiotic precautions apply when used in H. pylori regimens",
+    "Severe liver disease needs a doctor's decision",
+    "Pregnancy: use only if a doctor finds the benefit outweighs the uncertainty",
+    "Breastfeeding: UK labelling says it should not be used while breastfeeding; ask the doctor"
+  ],
+  "forms": "Commonly marketed in India as 10 mg and 20 mg gastro-resistant tablets, injection, and combination capsules with domperidone, itopride or levosulpiride.",
+  "storage": "Store as directed on the pack, usually at room temperature, away from moisture, heat and direct light, and out of the reach of children.",
+  "tradeNote": "Rabeprazole is a leading acid-control product in the gastrointestinal segment with many combinations. Usual prescribers include general physicians, gastroenterologists and surgeons. It is a Schedule H medicine, so supply only against a valid prescription and keep the purchase and sale records that your drug licence requires.",
+  "faq": [
+    {
+      "q": "What is rabeprazole used for?",
+      "a": "Rabeprazole reduces stomach acid and is used for GERD, duodenal ulcer, Zollinger-Ellison syndrome and, with antibiotics, H. pylori infection. A doctor should decide the treatment and its duration."
+    },
+    {
+      "q": "What is the difference between rabeprazole and pantoprazole?",
+      "a": "Both are proton pump inhibitors that reduce acid. They differ in approved uses and interactions. Do not switch from one to the other without your doctor's advice."
+    },
+    {
+      "q": "Why is rabeprazole combined with domperidone?",
+      "a": "Domperidone is added to help stomach emptying and nausea. It has its own heart rhythm precautions, so a combination is not automatically better. Take it only if prescribed."
+    },
+    {
+      "q": "Can rabeprazole be used for long-term acidity?",
+      "a": "Long use can be needed for some people but should be reviewed, because of fracture, low magnesium, low vitamin B12 and infection risks."
+    },
+    {
+      "q": "Can rabeprazole tablets be crushed?",
+      "a": "Gastro-resistant tablets are designed to pass the stomach acid intact and are generally swallowed whole. Ask your pharmacist about your own product."
+    }
+  ],
+  "hi": {
+    "name": "रैबेप्राज़ोल",
+    "title": "रैबेप्राज़ोल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "रैबेप्राज़ोल पेट का एसिड घटाने वाली PPI दवा है, जो reflux, अल्सर और H. pylori के इलाज में दी जाती है। डॉक्टर की सलाह पर ही लें।",
+    "uses": [
+      "GERD",
+      "भोजन नली के घाव",
+      "duodenal ulcer",
+      "antibiotics के साथ H. pylori",
+      "Zollinger-Ellison syndrome"
+    ],
+    "howItWorks": "यह पेट के proton pump को बंद करके एसिड बनना घटाती है।",
+    "sideEffects": [
+      "सिरदर्द",
+      "गले में खराश",
+      "दस्त या कब्ज",
+      "गंभीर: लगातार दस्त, धड़कन अनियमित होना",
+      "लंबे समय में हड्डी कमजोर होना"
+    ],
+    "precautions": [
+      "rilpivirine वाली दवा के साथ या rabeprazole से एलर्जी हो तो न लें",
+      "आराम मिलने से पेट के कैंसर की संभावना खत्म नहीं होती; खतरे के लक्षणों की जांच कराएं और लंबे इस्तेमाल की समय-समय पर समीक्षा कराएं",
+      "warfarin, methotrexate, digoxin और कुछ antifungal व HIV दवाओं से interaction होता है",
+      "H. pylori के इलाज में antibiotic वाली सावधानियां भी लागू होती हैं",
+      "गंभीर लिवर रोग में फैसला डॉक्टर करें",
+      "गर्भावस्था: डॉक्टर फायदा अनिश्चित खतरे से ज्यादा मानें तभी लें",
+      "स्तनपान: UK लेबल के अनुसार स्तनपान के दौरान न लें; डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "रैबेप्राज़ोल किस काम आती है?",
+        "a": "एसिडिटी से जुड़ी बीमारियों और अल्सर में। डॉक्टर की सलाह पर ही लें।"
+      },
+      {
+        "q": "रैबेप्राज़ोल और पैंटोप्राज़ोल में क्या फर्क है?",
+        "a": "दोनों PPI हैं, पर खुद से बदलें नहीं।"
+      },
+      {
+        "q": "क्या इसे लंबे समय तक ले सकते हैं?",
+        "a": "डॉक्टर की निगरानी में ही।"
+      },
+      {
+        "q": "क्या tablet तोड़कर ले सकते हैं?",
+        "a": "आम तौर पर इसे पूरा निगला जाता है। pharmacist से पूछें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Rabeprazole sodium delayed-release tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=04e88b86-e1dd-4c56-8359-45fbcc161f7d"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Rabeprazole",
+      "url": "https://medlineplus.gov/druginfo/meds/a699060.html"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "slug": "tolperisone",
+  "name": "Tolperisone",
+  "therapeuticClass": "Centrally acting muscle relaxant",
+  "category": "orthopedics",
+  "aliases": [
+    "Tolperisone hydrochloride"
+  ],
+  "metaTitle": "Tolperisone: Uses, Allergy Risk, Forms",
+  "metaDescription": "Tolperisone is a muscle relaxant. The EU limits it to post-stroke spasticity in adults, while it is sold in India for spasm. Allergy risk and cautions.",
+  "regulatoryNote": "Marketed in India, but the EU restricted it in 2013 to adult post-stroke spasticity and it has no US FDA approval. Readers should check the current CDSCO list for the status of any tolperisone combination.",
+  "description": "Tolperisone is a centrally acting muscle relaxant. In India it is marketed for muscle spasm and spasticity, but in the European Union its use was restricted in 2013 to spasticity after stroke in adults, because of allergic reactions and weak evidence elsewhere. It is not FDA approved. Use it only on prescription.",
+  "schedule": "",
+  "mechanism": "Tolperisone reduces over-active reflexes in the spinal cord, partly by blocking sodium and calcium channels in nerve membranes, which limits release of excitatory signals. Muscle tone falls with less sedation than several older relaxants, although drowsiness can still occur.",
+  "uses": [
+    "Spasticity after stroke in adults (the only use allowed in the EU)",
+    "Muscle spasm with musculoskeletal disorders, where the Indian label allows"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Stomach discomfort",
+      "Headache",
+      "Dizziness",
+      "Weakness",
+      "Low blood pressure"
+    ],
+    "serious": [
+      "Anaphylaxis",
+      "Angioedema",
+      "Severe rash",
+      "Breathlessness and wheeze"
+    ]
+  },
+  "precautions": [
+    "Do not use with known allergy to tolperisone or eperisone",
+    "Contraindicated in myasthenia gravis",
+    "Stop at once and seek care for swelling, itching rash or breathing difficulty; previous drug allergies raise the risk",
+    "Caution with kidney or liver impairment",
+    "Use in children needs specialist judgement",
+    "May add to other muscle relaxants and can raise levels of some CYP2D6 drugs",
+    "Pregnancy: use only if a doctor decides it is necessary",
+    "Breastfeeding: only on a doctor's advice"
+  ],
+  "forms": "Commonly marketed in India as 50 mg and 150 mg tablets, sustained-release tablets, injection and painkiller combinations.",
+  "storage": "Store tablets dry at room temperature and injections as the ampoule label states.",
+  "tradeNote": "Moves through orthopaedic, physician and neurology practice. Check every tolperisone painkiller combination against the current CDSCO list before listing it, and keep records of prescription supply.",
+  "faq": [
+    {
+      "q": "What is tolperisone used for?",
+      "a": "For muscle stiffness and spasm. In the EU it is limited to stiffness after stroke in adults."
+    },
+    {
+      "q": "Why did Europe restrict tolperisone?",
+      "a": "Reports of allergic reactions, some severe, and limited proof of benefit in other uses led to the restriction. EU injections were withdrawn."
+    },
+    {
+      "q": "What should I do if a rash appears?",
+      "a": "Stop and get medical help immediately, especially with swelling of the face or trouble breathing."
+    },
+    {
+      "q": "Does tolperisone cause sleepiness?",
+      "a": "Less than some relaxants, but dizziness and drowsiness can happen. Be careful while driving until you know your response."
+    },
+    {
+      "q": "Is tolperisone the same as eperisone?",
+      "a": "No, but they are closely related. Allergy to one is a reason to avoid the other."
+    }
+  ],
+  "hi": {
+    "name": "टोलपेरिसोन",
+    "title": "टोलपेरिसोन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "टोलपेरिसोन मांसपेशी की अकड़न घटाने वाली दवा है। भारत में यह spasm के लिए बिकती है, जबकि यूरोप में एलर्जी के खतरे के कारण इसे स्ट्रोक के बाद की अकड़न (वयस्क) तक सीमित किया गया है। पर्चे पर ही लें।",
+    "uses": [
+      "वयस्कों में स्ट्रोक के बाद की अकड़न",
+      "मांसपेशी का spasm, जहां भारतीय label में लिखा हो"
+    ],
+    "howItWorks": "यह रीढ़ की अति सक्रिय reflex को शांत करती है।",
+    "sideEffects": [
+      "मितली",
+      "सिरदर्द",
+      "चक्कर",
+      "गंभीर: चेहरे पर सूजन, सांस में दिक्कत"
+    ],
+    "precautions": [
+      "एलर्जी की हिस्ट्री बताएं",
+      "myasthenia gravis में न लें",
+      "rash होते ही दवा रोकें",
+      "गर्भावस्था: डॉक्टर ज़रूरी समझें तभी",
+      "स्तनपान: केवल डॉक्टर की सलाह पर"
+    ],
+    "faq": [
+      {
+        "q": "क्या इससे एलर्जी हो सकती है?",
+        "a": "हां, कभी-कभी गंभीर।"
+      },
+      {
+        "q": "क्या यह दर्द निवारक है?",
+        "a": "नहीं, यह मांसपेशी ढीली करती है।"
+      },
+      {
+        "q": "क्या अमेरिका में मंजूर है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "गाड़ी चला सकते हैं?",
+        "a": "चक्कर लगे तो न चलाएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "EMA: tolperisone referral",
+      "url": "https://www.ema.europa.eu/en/medicines/human/referrals/tolperisone"
+    },
+    {
+      "title": "EMA: recommends restricting use of tolperisone medicines",
+      "url": "https://www.ema.europa.eu/fr/news/european-medicines-agency-recommends-restricting-use-tolperisone-medicines"
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "slug": "dexlansoprazole",
+  "name": "Dexlansoprazole",
+  "therapeuticClass": "Proton pump inhibitor",
+  "category": "gastroenterology-antacids",
+  "aliases": [
+    "R-lansoprazole"
+  ],
+  "metaTitle": "Dexlansoprazole: Uses, Side Effects, Forms",
+  "metaDescription": "Dexlansoprazole is a dual delayed-release proton pump inhibitor for reflux and erosive oesophagitis. Uses, risks, forms and storage.",
+  "description": "Dexlansoprazole is a proton pump inhibitor (PPI), the R-form of lansoprazole, that reduces stomach acid. Its capsules release the medicine in two stages. It is used to heal erosive oesophagitis, maintain healing and treat heartburn from reflux disease, from 12 years of age, as prescribed by a registered medical practitioner.",
+  "schedule": "",
+  "mechanism": "It blocks the H+/K+ ATPase pump in the acid-producing cells of the stomach. The capsule holds two sets of coated granules that dissolve at different pH levels in the intestine, giving two peaks of drug in the blood and a longer period of acid control.",
+  "uses": [
+    "Healing of erosive oesophagitis",
+    "Maintenance of healed erosive oesophagitis and relief of heartburn",
+    "Heartburn of symptomatic non-erosive gastro-oesophageal reflux disease"
+  ],
+  "sideEffects": {
+    "common": [
+      "Diarrhoea",
+      "Abdominal pain",
+      "Nausea",
+      "Vomiting",
+      "Gas",
+      "Upper respiratory infection"
+    ],
+    "serious": [
+      "Acute tubulointerstitial nephritis",
+      "C. difficile diarrhoea",
+      "Bone fracture with long or high-dose use",
+      "Severe skin reactions",
+      "Low magnesium",
+      "Low vitamin B12",
+      "Lupus-like reactions"
+    ]
+  },
+  "precautions": [
+    "Do not take with rilpivirine-containing medicines",
+    "Alarm symptoms such as weight loss or black stools need investigation",
+    "Review long-term use at intervals",
+    "Can alter levels of methotrexate, tacrolimus and drugs needing stomach acid",
+    "May affect tests for neuroendocrine tumours",
+    "Liver impairment needs a doctor's dose decision",
+    "Pregnancy and breastfeeding: human data are lacking, so take it only if a doctor advises"
+  ],
+  "forms": "Marketed in India as delayed-release capsules, usually 30 mg and 60 mg, and as combinations with domperidone.",
+  "storage": "Store capsules at room temperature in the closed strip or bottle, protected from moisture.",
+  "tradeNote": "A premium-priced option within the acid-suppression segment, prescribed by gastroenterologists and physicians. It is a prescription medicine, so keep batch and expiry records and do not offer it as an over-the-counter antacid.",
+  "faq": [
+    {
+      "q": "How is dexlansoprazole different from lansoprazole?",
+      "a": "Dexlansoprazole is one mirror-image form of lansoprazole in a two-stage release capsule. The strengths are not interchangeable milligram for milligram."
+    },
+    {
+      "q": "Does it need to be taken before food?",
+      "a": "Product labelling allows several of its uses to be taken without regard to meals. Follow the instructions given with your own prescription."
+    },
+    {
+      "q": "Can I open the capsule?",
+      "a": "Some labels allow the granules to be sprinkled on soft food without chewing. Check your pack insert or ask a pharmacist first."
+    },
+    {
+      "q": "Is dexlansoprazole used in young children?",
+      "a": "The US label covers patients aged 12 years and above. It is not recommended for infants."
+    },
+    {
+      "q": "Is long-term use risk free?",
+      "a": "No. Fracture, low magnesium, vitamin B12 deficiency and some infections are linked with long PPI use, so periodic review is sensible."
+    }
+  ],
+  "hi": {
+    "name": "डेक्सलैन्सोप्राज़ोल",
+    "title": "डेक्सलैन्सोप्राज़ोल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "डेक्सलैन्सोप्राज़ोल पेट का एसिड घटाने वाली PPI दवा है, जिसका capsule दो चरणों में दवा छोड़ता है। reflux और erosive oesophagitis में डॉक्टर की सलाह पर ली जाती है।",
+    "uses": [
+      "erosive oesophagitis को ठीक करना",
+      "ठीक हुए erosive oesophagitis को बनाए रखना और सीने की जलन में राहत",
+      "non-erosive reflux रोग की सीने की जलन"
+    ],
+    "howItWorks": "यह पेट के proton pump को रोककर एसिड कम करती है।",
+    "sideEffects": [
+      "दस्त",
+      "पेट दर्द",
+      "मितली",
+      "गंभीर: गुर्दे में सूजन",
+      "लंबे समय में हड्डी टूटने का खतरा"
+    ],
+    "precautions": [
+      "rilpivirine के साथ न लें",
+      "वजन घटना या काला मल हो तो जांच कराएं",
+      "लंबे इस्तेमाल की समीक्षा कराएं",
+      "methotrexate लेते हों तो बताएं",
+      "गर्भावस्था और स्तनपान: इंसानी जानकारी नहीं है, डॉक्टर की सलाह पर ही लें"
+    ],
+    "faq": [
+      {
+        "q": "lansoprazole से क्या फर्क है?",
+        "a": "यह उसका एक रूप है और release अलग है, dose सीधे न बदलें।"
+      },
+      {
+        "q": "क्या खाने से पहले लेना जरूरी है?",
+        "a": "अपने prescription के निर्देश मानें।"
+      },
+      {
+        "q": "कितनी उम्र से दी जाती है?",
+        "a": "US label के अनुसार 12 साल से।"
+      },
+      {
+        "q": "क्या लंबे समय तक ले सकते हैं?",
+        "a": "डॉक्टर की समीक्षा के साथ ही।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Dexlansoprazole delayed-release capsules prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fbd34b9c-1644-4343-af50-cb7c7ca1d6e6"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Dexlansoprazole",
+      "url": "https://medlineplus.gov/druginfo/meds/a695020.html"
+    }
+  ]
+}

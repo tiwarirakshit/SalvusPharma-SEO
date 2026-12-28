@@ -1,0 +1,119 @@
+{
+  "slug": "carbimazole",
+  "name": "Carbimazole",
+  "therapeuticClass": "Antithyroid agent",
+  "category": "endocrinology-hormones",
+  "aliases": [],
+  "metaTitle": "Carbimazole: Uses, Side Effects, Warnings",
+  "metaDescription": "Carbimazole treats an overactive thyroid. Read warnings on low white cells, pancreatitis and pregnancy, plus tablet strengths.",
+  "description": "Carbimazole is an antithyroid medicine used for an overactive thyroid (hyperthyroidism) and to prepare for thyroid surgery or radioiodine. It can rarely cause a dangerous fall in white cells and acute pancreatitis. It is not FDA approved but is widely used in the UK and India.",
+  "schedule": "",
+  "mechanism": "Carbimazole is converted to thiamazole, which blocks thyroid peroxidase. The gland then makes less new thyroid hormone. Because stored hormone is still released, symptoms improve over some weeks rather than immediately.",
+  "uses": [
+    "Hyperthyroidism, including Graves' disease",
+    "Preparation for thyroidectomy",
+    "Before and after radio-iodine treatment"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Headache",
+      "Joint pain",
+      "Mild stomach upset",
+      "Rash and itching"
+    ],
+    "serious": [
+      "Agranulocytosis and other bone marrow depression",
+      "Acute pancreatitis",
+      "Liver injury",
+      "Severe skin reactions"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in serious blood disorders, severe liver insufficiency and past pancreatitis with carbimazole or thiamazole",
+    "Sore throat, fever, mouth ulcers or bruising need an immediate blood count",
+    "Women of childbearing potential need effective contraception",
+    "Pregnancy: can cause birth defects; use only if a specialist finds no suitable alternative, with close monitoring. Breastfeeding: it passes into milk, so do not breastfeed while taking it",
+    "Stop and seek care for upper abdominal pain or jaundice",
+    "Thyroid tests are needed during treatment"
+  ],
+  "forms": "Commonly marketed in India as 5 mg, 10 mg and 20 mg tablets.",
+  "storage": "Store at the labelled temperature, away from moisture and light.",
+  "tradeNote": "Carbimazole is a steady endocrine line with monthly refills. Endocrinologists and physicians prescribe it. Keep continuity of supply, and make sure patients get the warning about sore throat from their prescriber or pharmacist.",
+  "faq": [
+    {
+      "q": "Why does my doctor warn about sore throat?",
+      "a": "It can be the first sign of very low white cells. Stop the medicine and get an urgent blood count."
+    },
+    {
+      "q": "How long before carbimazole works?",
+      "a": "Symptoms usually ease over a few weeks as stored hormone runs out. Tests guide adjustment."
+    },
+    {
+      "q": "Can I take carbimazole in pregnancy?",
+      "a": "It needs specialist advice before conception and during pregnancy, because of possible birth defects and the risk of untreated thyroid disease."
+    },
+    {
+      "q": "Is carbimazole the same as methimazole?",
+      "a": "Carbimazole turns into thiamazole (methimazole) in the body, so warnings overlap."
+    },
+    {
+      "q": "Can it be stopped when I feel fine?",
+      "a": "No. Stopping early often lets hyperthyroidism return. Follow the planned course and tests."
+    }
+  ],
+  "hi": {
+    "name": "कार्बिमाज़ोल",
+    "title": "कार्बिमाज़ोल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "कार्बिमाज़ोल थायरॉयड की अधिकता (hyperthyroidism) की दवा है। गले में खराश या बुखार हो तो तुरंत खून जांच कराएं, क्योंकि यह दुर्लभ रूप से सफेद कोशिकाएं घटा सकती है।",
+    "uses": [
+      "hyperthyroidism, Graves रोग सहित",
+      "थायरॉयड ऑपरेशन से पहले तैयारी",
+      "radio-iodine इलाज के पहले और बाद"
+    ],
+    "howItWorks": "यह थायरॉयड हार्मोन बनाने वाले एंजाइम को रोकती है।",
+    "sideEffects": [
+      "मितली",
+      "सिरदर्द",
+      "जोड़ दर्द",
+      "दाने",
+      "गंभीर: सफेद कोशिका घटना, pancreatitis"
+    ],
+    "precautions": [
+      "बुखार या गले में खराश पर तुरंत जांच",
+      "गर्भनिरोधक का उपयोग करें",
+      "इस दवा से पहले pancreatitis हुआ हो, या गंभीर खून या लिवर रोग हो तो न लें",
+      "थायरॉयड जांच कराते रहें",
+      "गर्भावस्था: जन्म दोष हो सकते हैं; उपयुक्त विकल्प न हो तभी विशेषज्ञ की निगरानी में लें",
+      "स्तनपान: दवा दूध में जाती है, इसलिए इसे लेते हुए स्तनपान न कराएं"
+    ],
+    "faq": [
+      {
+        "q": "गले में खराश हो तो?",
+        "a": "दवा रोककर तुरंत डॉक्टर से मिलें।"
+      },
+      {
+        "q": "क्या गर्भावस्था में लें?",
+        "a": "विशेषज्ञ से सलाह जरूरी है।"
+      },
+      {
+        "q": "कब तक लेनी होती है?",
+        "a": "डॉक्टर जांच के आधार पर तय करते हैं।"
+      },
+      {
+        "q": "क्या अचानक बंद करें?",
+        "a": "नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "emc: Carbimazole tablets, summary of product characteristics",
+      "url": "https://www.medicines.org.uk/emc/product/13015/smpc"
+    },
+    {
+      "title": "emc: Direct healthcare professional communication on carbimazole (pancreatitis, contraception)",
+      "url": "https://www.medicines.org.uk/emc/dhpc/107373/Document"
+    }
+  ]
+}

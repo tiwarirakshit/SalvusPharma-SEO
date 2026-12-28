@@ -1,0 +1,119 @@
+{
+  "slug": "prasugrel",
+  "name": "Prasugrel",
+  "therapeuticClass": "P2Y12 antiplatelet",
+  "category": "cardiovascular-hypertension",
+  "aliases": [
+    "Prasugrel hydrochloride"
+  ],
+  "metaTitle": "Prasugrel: Uses, Bleeding Risk, Precautions",
+  "metaDescription": "Prasugrel after coronary stenting for acute coronary syndrome: how it works, boxed bleeding warning, who must avoid it and strengths.",
+  "description": "Prasugrel is an antiplatelet medicine used with aspirin in acute coronary syndrome patients who undergo angioplasty (PCI), to reduce heart attacks and stent clots. It can cause serious, even fatal, bleeding. It must not be taken by anyone who has had a stroke or mini-stroke, or has active bleeding.",
+  "schedule": "",
+  "mechanism": "Prasugrel is converted in the body to an active form that permanently blocks the P2Y12 receptor on platelets, so they cannot be switched on by ADP and clump. The effect lasts for the life of each platelet, about a week.",
+  "uses": [
+    "Prevention of clots, with aspirin, in acute coronary syndrome (unstable angina, NSTEMI or STEMI) managed with angioplasty"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nose bleeds",
+      "Easy bruising",
+      "Bleeding gums",
+      "Headache",
+      "High blood pressure",
+      "Back pain"
+    ],
+    "serious": [
+      "Major or intracranial bleeding",
+      "Thrombotic thrombocytopenic purpura",
+      "Severe allergy including angioedema",
+      "Stent clot if stopped early"
+    ]
+  },
+  "precautions": [
+    "Contraindicated with active bleeding, past stroke or transient ischaemic attack",
+    "Generally not recommended from 75 years of age",
+    "Higher bleeding risk below 60 kg body weight",
+    "Tell surgeons and dentists; stopping is planned before bypass surgery",
+    "Do not stop without the cardiologist's advice",
+    "Blood thinners and regular NSAIDs raise bleeding risk",
+    "Pregnancy: only if a cardiologist judges the benefit outweighs the bleeding risk",
+    "Breastfeeding: not recommended"
+  ],
+  "forms": "Commonly marketed in India as 5 mg and 10 mg film-coated tablets.",
+  "storage": "Store as the label directs, dry and away from sunlight, where children cannot reach it.",
+  "tradeNote": "A cardiology product tied to angioplasty centres, prescribed by cardiologists. Uninterrupted monthly supply matters because missed doses can cause stent clotting. Keep in the original pack and supply on prescription.",
+  "faq": [
+    {
+      "q": "What is prasugrel used for?",
+      "a": "To prevent clots after angioplasty in people with a heart attack or unstable angina, together with aspirin."
+    },
+    {
+      "q": "Who should not take prasugrel?",
+      "a": "Anyone with active bleeding or a previous stroke or TIA. It is usually avoided in people aged 75 or more."
+    },
+    {
+      "q": "How is it different from clopidogrel?",
+      "a": "It acts more strongly and more consistently, with more bleeding. The cardiologist chooses."
+    },
+    {
+      "q": "Can I stop it before a tooth extraction?",
+      "a": "Do not stop on your own. Early stopping risks stent clotting. Ask the cardiologist and dentist to plan together."
+    },
+    {
+      "q": "Which bleeding is an emergency?",
+      "a": "Black stools, vomiting blood, blood in urine, severe headache or bleeding that will not stop."
+    }
+  ],
+  "hi": {
+    "name": "प्रासुग्रेल",
+    "title": "प्रासुग्रेल के उपयोग, खून बहने का खतरा और सावधानियां",
+    "description": "प्रासुग्रेल platelet को रोकने वाली दवा है, जो heart attack या unstable angina में angioplasty के बाद aspirin के साथ दी जाती है। गंभीर रक्तस्राव हो सकता है।",
+    "uses": [
+      "angioplasty वाले acute coronary syndrome (unstable angina, NSTEMI, STEMI) में aspirin के साथ थक्का रोकना"
+    ],
+    "howItWorks": "यह platelet के P2Y12 receptor को बंद करके थक्का बनने से रोकती है।",
+    "sideEffects": [
+      "नाक से खून",
+      "नील पड़ना",
+      "मसूड़ों से खून",
+      "गंभीर: दिमाग या पेट में रक्तस्राव"
+    ],
+    "precautions": [
+      "stroke या TIA रहा हो, या शरीर में कहीं खून बह रहा हो तो न लें",
+      "75 से अधिक उम्र में आम तौर पर नहीं",
+      "सर्जरी से पहले बताएं",
+      "खुद से बंद न करें",
+      "गर्भावस्था: cardiologist रक्तस्राव के खतरे से फायदा ज़्यादा समझें तभी",
+      "स्तनपान: सलाह नहीं दी जाती"
+    ],
+    "faq": [
+      {
+        "q": "यह क्यों दी जाती है?",
+        "a": "stent और दिल में थक्का रोकने के लिए।"
+      },
+      {
+        "q": "अचानक बंद करें तो?",
+        "a": "heart attack का खतरा बढ़ता है।"
+      },
+      {
+        "q": "काला मल आए तो?",
+        "a": "तुरंत अस्पताल जाएं।"
+      },
+      {
+        "q": "दर्द की दवा ले सकते हैं?",
+        "a": "NSAID डॉक्टर से पूछे बिना नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Prasugrel tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=944c195a-de24-a44c-8baa-84b624b5ddcb"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Prasugrel",
+      "url": "https://medlineplus.gov/druginfo/meds/a609027.html"
+    }
+  ]
+}

@@ -3,11 +3,16 @@ import { api } from '@/lib/api';
 import { breadcrumbLd, buildMetadata, JsonLd } from '@/lib/seo';
 import { PageHeader } from '@/components/ui';
 
+import { graph } from '@/lib/graph';
+import { TOPICS } from '@/lib/topics';
+import forms from '@/content/manufacturing-forms.json';
+
 export const revalidate = 300;
 export const metadata = buildMetadata({ title: 'Sitemap', description: 'Browse all sections of the Salvus Pharma website: products, divisions, molecules, franchise locations and guides.', path: '/sitemap' });
 
 export default async function HtmlSitemap() {
-  const [divisions, states, molecules, posts] = await Promise.all([api.divisions(), api.states(), api.molecules(), api.posts({ limit: 100 })]);
+  const [divisions, states, molecules, posts, idx] = await Promise.all([api.divisions(), api.states(), api.molecules(), api.posts({ limit: 100 }), graph.index()]);
+  const hindi = new Set(idx?.hindiMolecules ?? []);
   const crumbs = [{ name: 'Home', path: '/' }, { name: 'Sitemap', path: '/sitemap' }];
   const groups: [string, [string, string][]][] = [
     ['Company', [['/', 'Home'], ['/about', 'About'], ['/certifications', 'Certifications'], ['/contact', 'Contact'], ['/regulatory', 'Regulatory hub']]],
@@ -15,6 +20,9 @@ export default async function HtmlSitemap() {
     ['Divisions', divisions.map((d) => [`/divisions/${d.slug}`, d.name])],
     ['Franchise by state', states.map((s) => [`/pcd-pharma-franchise/${s.slug}`, s.name])],
     ['Molecules', molecules.map((m) => [`/molecules/${m.slug}`, m.name])],
+    ['Third-party manufacturing', (forms as { slug: string; name: string }[]).map((f) => [`/third-party-manufacturing/${f.slug}`, f.name])],
+    ['Tools and reference', [['/glossary', 'Pharma glossary'], ['/tools/ptr-pts-calculator', 'PTR and PTS calculator'], ['/hi', 'हिंदी गाइड'], ...TOPICS.map((t): [string, string] => [`/blog/topic/${t.slug}`, `${t.name} guides`])]],
+    ['Medicine information in Hindi', molecules.filter((m) => hindi.has(m.slug)).map((m) => [`/hi/molecules/${m.slug}`, `${m.name} के उपयोग`])],
     ['Guides', (posts?.items ?? []).map((p) => [`/blog/${p.slug}`, p.title])],
   ];
   return (

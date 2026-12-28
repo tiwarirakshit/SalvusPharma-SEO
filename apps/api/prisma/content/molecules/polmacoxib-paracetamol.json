@@ -1,0 +1,133 @@
+{
+  "slug": "polmacoxib-paracetamol",
+  "name": "Polmacoxib + Paracetamol",
+  "therapeuticClass": "COX-2 inhibitor and analgesic",
+  "category": "analgesics-nsaids",
+  "aliases": [
+    "Paracetamol and polmacoxib"
+  ],
+  "metaTitle": "Polmacoxib + Paracetamol: Status and Safety",
+  "metaDescription": "Polmacoxib with paracetamol for joint pain: what each drug adds, the 2024 CDSCO approval, liver and heart cautions and side effects.",
+  "components": [
+    "polmacoxib",
+    "paracetamol"
+  ],
+  "regulatoryNote": "The CDSCO approved FDC list includes polmacoxib 2 mg + paracetamol 325 mg uncoated tablets (21 October 2024) for short-term use in acute mild to moderate painful inflammatory conditions. We did not find it in the prohibited lists checked in December 2026. Other strengths and manufacturers need their own permission; verify it in writing.",
+  "description": "Polmacoxib with paracetamol pairs a COX-2 anti-inflammatory with a simple pain reliever. CDSCO lists polmacoxib 2 mg with paracetamol 325 mg as approved on 21 October 2024 for short-term use in acute mild to moderate painful inflammatory conditions. Verify the permission held by each manufacturer before buying.",
+  "schedule": "",
+  "mechanism": "Polmacoxib reduces prostaglandin production in the inflamed joint. Paracetamol relieves pain mainly through action in the central nervous system and has little anti-inflammatory effect. Together they aim to give more pain relief than one alone, at the cost of carrying both sets of risks.",
+  "uses": [
+    "Short-term use in acute mild to moderate painful inflammatory conditions"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Indigestion",
+      "Abdominal pain",
+      "Swelling",
+      "Headache"
+    ],
+    "serious": [
+      "Liver damage from excess paracetamol",
+      "Stomach bleeding",
+      "Heart attack or stroke",
+      "Kidney injury",
+      "Severe skin reaction"
+    ]
+  },
+  "precautions": [
+    "Count paracetamol from all medicines; overdose damages the liver",
+    "Avoid with liver disease or heavy alcohol use",
+    "Avoid with NSAID or aspirin allergy, established heart disease, stroke or active ulcer",
+    "No other NSAIDs alongside",
+    "Care with warfarin and kidney disease",
+    "Not for children",
+    "Pregnancy: do not take",
+    "Breastfeeding: avoid; there is no adequate information on this combination"
+  ],
+  "forms": "The CDSCO-listed strength is polmacoxib 2 mg with paracetamol 325 mg uncoated tablets; check any other strength against its approval.",
+  "storage": "Store as printed on the pack, protected from moisture and light, out of the reach of children.",
+  "tradeNote": "Treat this as an approval-check item. Before stocking, ask the supplier in writing for the CDSCO new drug permission and manufacturing licence covering this exact combination, and supply only on prescription.",
+  "faq": [
+    {
+      "q": "Is polmacoxib with paracetamol approved in India?",
+      "a": "Yes, CDSCO lists the 2 mg plus 325 mg tablet as approved on 21 October 2024 for short-term use. Ask each manufacturer for its own permission document."
+    },
+    {
+      "q": "What does paracetamol add?",
+      "a": "A second pain-relief route without extra stomach irritation from another NSAID."
+    },
+    {
+      "q": "Can I take extra paracetamol with it?",
+      "a": "Not unless your doctor says so, since the total dose can become harmful to the liver."
+    },
+    {
+      "q": "Who should avoid it?",
+      "a": "People with liver disease, heart disease, past stroke, stomach ulcer or NSAID allergy."
+    },
+    {
+      "q": "Is it better than polmacoxib alone?",
+      "a": "That depends on the patient and the evidence for the approved product. A doctor should judge whether two drugs are needed."
+    }
+  ],
+  "hi": {
+    "name": "पोलमाकॉक्सिब + पैरासिटामोल",
+    "title": "पोलमाकॉक्सिब + पैरासिटामोल: उपयोग, मंजूरी और सावधानियां",
+    "description": "यह COX-2 सूजन-रोधी और पैरासिटामोल का संयोजन है। CDSCO सूची में 2 mg + 325 mg गोली 21 अक्टूबर 2024 से थोड़े समय के उपयोग के लिए मंजूर है। खरीद से पहले निर्माता की अनुमति जांचें।",
+    "uses": [
+      "तीव्र, हल्के से मध्यम सूजन वाले दर्द में थोड़े समय के लिए"
+    ],
+    "howItWorks": "एक दवा सूजन घटाती है, पैरासिटामोल दर्द कम करती है।",
+    "sideEffects": [
+      "मतली",
+      "अपच",
+      "सूजन",
+      "गंभीर: लिवर को नुकसान",
+      "पेट में रक्तस्राव"
+    ],
+    "precautions": [
+      "अतिरिक्त पैरासिटामोल न लें",
+      "NSAID एलर्जी में न लें; लिवर या दिल रोग बताएं",
+      "दूसरी NSAID साथ न लें",
+      "बच्चों के लिए नहीं",
+      "गर्भावस्था: न लें",
+      "स्तनपान: न लें; इस संयोजन की पर्याप्त जानकारी नहीं है"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह भारत में स्वीकृत है?",
+        "a": "हां, 2 mg + 325 mg गोली CDSCO सूची में मंजूर है; निर्माता का दस्तावेज जांचें।"
+      },
+      {
+        "q": "साथ में पैरासिटामोल लें?",
+        "a": "नहीं, डॉक्टर से पूछे बिना नहीं।"
+      },
+      {
+        "q": "किसे सावधान रहना चाहिए?",
+        "a": "लिवर, दिल और अल्सर के मरीज।"
+      },
+      {
+        "q": "क्या बुखार में लें?",
+        "a": "नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: SEC (Analgesic and Rheumatology) recommendations, 7 June 2023",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadCommitteeFiles/Recommendations%20Analgesic%20&%20Rheumatology%20dated%2007.06.2023.pdf"
+    },
+    {
+      "title": "Medical Dialogues: CDSCO panel on polmacoxib and paracetamol FDC trial",
+      "url": "https://medicaldialogues.in/news/industry/pharma/exclude-patients-with-significant-cardiovascular-diseases-cdsco-panel-tells-hetero-labs-on-polmacoxib-paracetamol-fdc-113385"
+    },
+    {
+      "title": "CDSCO: list of 156 prohibited FDCs dated 02.08.2024",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/List%20of%20Prohibited%20FDC%20drugs_%20156%20FDCs_%20dated%2002.08.2024.pdf"
+    },
+    {
+      "title": "CDSCO: FDCs approved by DCG(I), January to October 2024",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/FIXED%20DOSE%20COMBINATIONS%20APPROVED%20BY%20DCGIoc24.pdf"
+    }
+  ]
+}

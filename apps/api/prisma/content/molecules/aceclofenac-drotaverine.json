@@ -1,0 +1,124 @@
+{
+  "slug": "aceclofenac-drotaverine",
+  "name": "Aceclofenac + Drotaverine",
+  "therapeuticClass": "NSAID + antispasmodic",
+  "category": "analgesics-nsaids",
+  "aliases": [
+    "Drotaverine and aceclofenac"
+  ],
+  "metaTitle": "Aceclofenac + Drotaverine: Uses and Safety",
+  "metaDescription": "Aceclofenac with drotaverine treats pain linked with smooth muscle spasm. Read what each part adds, warnings, forms and the CDSCO approval.",
+  "components": [
+    "aceclofenac",
+    "drotaverine"
+  ],
+  "regulatoryNote": "CDSCO's approved fixed dose combination list records aceclofenac 100 mg + drotaverine 80 mg tablets (September 2008) for muscular pain associated with spasm. CDSCO has since sought active post-marketing surveillance. We did not find it in the prohibition lists checked in December 2026.",
+  "description": "Aceclofenac + drotaverine combines an anti-inflammatory painkiller with an antispasmodic. It is used in adults for muscular pain associated with spasm. Drotaverine is not an FDA approved medicine, but the combination is on the CDSCO approved list in India. It needs a prescription.",
+  "schedule": "",
+  "mechanism": "Aceclofenac inhibits cyclo-oxygenase and lowers prostaglandins, which cause pain and inflammation. Drotaverine relaxes smooth muscle mainly by inhibiting the enzyme phosphodiesterase 4, which raises cyclic AMP inside muscle cells and lets them relax. It does this without the dry mouth and blurred vision typical of anticholinergic antispasmodics.",
+  "uses": [
+    "Muscular pain associated with spasm in adults"
+  ],
+  "sideEffects": {
+    "common": [
+      "Indigestion",
+      "Nausea",
+      "Dizziness",
+      "Headache",
+      "Constipation or loose stools"
+    ],
+    "serious": [
+      "Stomach bleeding or ulcer",
+      "Kidney injury",
+      "Fall in blood pressure",
+      "Heart attack or stroke risk with NSAIDs",
+      "Serious allergic or skin reaction"
+    ]
+  },
+  "precautions": [
+    "Not with active peptic ulcer, stomach bleeding or aspirin-triggered asthma",
+    "Not in severe heart failure or established heart and vascular disease",
+    "Avoid in severe liver or kidney disease and low blood pressure",
+    "Tell the doctor about blood thinners, other painkillers, diuretics, lithium or methotrexate",
+    "Unexplained severe abdominal pain needs diagnosis before it is masked",
+    "Avoid in pregnancy, especially from about 20 weeks and in the last three months, and while breastfeeding, unless your doctor decides the benefit outweighs the risk"
+  ],
+  "forms": "Commonly marketed in India as tablets with aceclofenac 100 mg and drotaverine 80 mg.",
+  "storage": "Store as directed on the pack, usually at room temperature, away from moisture, heat and direct light, and out of the reach of children.",
+  "tradeNote": "A pain and antispasmodic segment product used by physicians and surgeons. CDSCO has asked makers to carry out post-marketing surveillance, so keep complete batch and complaint records. Dispense only against a prescription.",
+  "faq": [
+    {
+      "q": "What is aceclofenac with drotaverine used for?",
+      "a": "It is used for muscular pain with spasm, as decided by a doctor. It is not a general headache or fever tablet."
+    },
+    {
+      "q": "What does drotaverine do?",
+      "a": "Drotaverine relaxes smooth muscle in organs such as the gut and uterus. It eases cramps, while aceclofenac reduces pain and inflammation."
+    },
+    {
+      "q": "Can I take it for every stomach ache?",
+      "a": "No. Stomach pain can come from ulcer, appendicitis or other conditions, and an NSAID can worsen an ulcer. See a doctor first."
+    },
+    {
+      "q": "Is aceclofenac plus drotaverine banned in India?",
+      "a": "We did not find it in the prohibition lists we checked. CDSCO's approved list records the 100 mg and 80 mg tablet from September 2008."
+    },
+    {
+      "q": "Can it be taken with other painkillers?",
+      "a": "Avoid taking another NSAID, including ibuprofen or diclofenac, at the same time. Tell your doctor about all medicines you use."
+    }
+  ],
+  "hi": {
+    "name": "एसिक्लोफेनाक + ड्रोटावेरिन",
+    "title": "एसिक्लोफेनाक + ड्रोटावेरिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह दर्द निवारक और ऐंठन कम करने वाली दवा का combination है, जो मांसपेशी की ऐंठन से जुड़े दर्द में दिया जाता है। डॉक्टर की पर्ची पर ही लें।",
+    "uses": [
+      "वयस्कों में मांसपेशी की ऐंठन से जुड़ा दर्द"
+    ],
+    "howItWorks": "एसिक्लोफेनाक prostaglandin घटाती है और ड्रोटावेरिन smooth muscle को ढीला करती है।",
+    "sideEffects": [
+      "अपच",
+      "जी मिचलाना",
+      "चक्कर",
+      "गंभीर: पेट से खून, ब्लड प्रेशर गिरना"
+    ],
+    "precautions": [
+      "अल्सर में न लें",
+      "दिल, लिवर या किडनी की गंभीर बीमारी में न लें",
+      "दूसरी painkiller साथ न लें",
+      "गर्भावस्था में, खासकर लगभग 20 हफ़्ते के बाद और आखिरी तीन महीनों में, तथा स्तनपान के दौरान न लें, जब तक डॉक्टर लाभ को जोखिम से ज्यादा न मानें"
+    ],
+    "faq": [
+      {
+        "q": "यह किस दर्द में दी जाती है?",
+        "a": "ऐंठन वाले दर्द में, डॉक्टर की जांच के बाद।"
+      },
+      {
+        "q": "ड्रोटावेरिन क्या करती है?",
+        "a": "अंदरूनी अंगों की मांसपेशी को ढीला करके मरोड़ कम करती है।"
+      },
+      {
+        "q": "क्या हर पेट दर्द में ले सकते हैं?",
+        "a": "नहीं, कारण पता करना जरूरी है।"
+      },
+      {
+        "q": "क्या यह प्रतिबंधित है?",
+        "a": "हमारी जांची सूचियों में नहीं मिली। CDSCO की approved सूची में 2008 से दर्ज है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: List of approved fixed dose combinations up to December 2019",
+      "url": "https://www.cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/lApproved%20FD%20list%20till%2031st%20Dec2019.pdf"
+    },
+    {
+      "title": "Medical Dialogues: CDSCO directs post-marketing surveillance for aceclofenac drotaverine FDC",
+      "url": "https://business.medicaldialogues.in/cdsco-directs-makers-of-aceclofenac-drotaverine-hydrochloride-fdc-to-conduct-active-post-marketing-surveillance-on-atleast-200-patients"
+    },
+    {
+      "title": "emc: Aceclofenac 100 mg tablets SmPC",
+      "url": "https://www.medicines.org.uk/emc/product/6578/smpc"
+    }
+  ]
+}

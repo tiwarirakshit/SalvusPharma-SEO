@@ -1,0 +1,138 @@
+{
+  "slug": "budesonide",
+  "name": "Budesonide",
+  "therapeuticClass": "Corticosteroid",
+  "category": "respiratory-cold-cough",
+  "aliases": [],
+  "metaTitle": "Budesonide: Uses, Side Effects, Forms",
+  "metaDescription": "Budesonide is a corticosteroid for asthma, rhinitis and bowel inflammation. See forms, side effects, interactions and precautions.",
+  "description": "Budesonide is a corticosteroid used as an inhaler or nebuliser suspension for long-term asthma control, as a nasal spray for rhinitis, and as capsules or rectal forms for some inflammatory bowel disease. It does not relieve a sudden asthma attack. The form chosen decides its use. Prescription is required.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Budesonide binds glucocorticoid receptors and switches down many inflammatory signals. In the airway, nose or bowel it acts mostly at the site. Much of the swallowed dose is broken down on first pass through the liver, which limits, but does not remove, whole-body steroid effects.",
+  "uses": [
+    "Maintenance treatment of asthma (inhaled)",
+    "Allergic rhinitis (nasal spray)",
+    "Mild to moderate Crohn's disease of the ileum or right colon (capsules)",
+    "Mild to moderate distal ulcerative colitis (rectal form)",
+    "COPD only in approved combination inhalers"
+  ],
+  "sideEffects": {
+    "common": [
+      "Throat irritation and cough",
+      "Oral thrush",
+      "Headache",
+      "Respiratory infection",
+      "Nosebleed (nasal spray)"
+    ],
+    "serious": [
+      "Adrenal suppression",
+      "Lower bone density",
+      "Slower growth in children",
+      "Glaucoma or cataract",
+      "Paradoxical bronchospasm",
+      "Severe infections"
+    ]
+  },
+  "precautions": [
+    "Not for treating an acute attack or status asthmaticus",
+    "Rinse the mouth after inhaled use",
+    "Strong CYP3A4 inhibitors such as ketoconazole or ritonavir raise levels",
+    "Care with tuberculosis, chickenpox or measles exposure",
+    "Do not stop long-term steroid therapy suddenly",
+    "Monitor growth in children and eyes in long use",
+    "Grapefruit raises levels of oral forms",
+    "Pregnancy: do not stop an asthma inhaler on your own; the doctor decides on every form. Breastfeeding: it passes into milk, so ask the doctor"
+  ],
+  "forms": "Commonly marketed in India as metered dose and dry powder inhalers, respules for nebulisation, nasal sprays and modified-release oral forms.",
+  "storage": "Store respules upright and protected from light; keep inhalers away from heat and flame.",
+  "tradeNote": "Budesonide spans respiratory, ENT and gastroenterology lists. Pulmonologists, paediatricians and gastroenterologists prescribe it. Respules need light protection, and devices need counselling; keep Schedule H records.",
+  "faq": [
+    {
+      "q": "Does budesonide work during an asthma attack?",
+      "a": "No. It is a preventer. A sudden attack needs the reliever prescribed for you and urgent care if it does not settle."
+    },
+    {
+      "q": "Is budesonide a steroid that builds muscle?",
+      "a": "No. It is an anti-inflammatory corticosteroid, not an anabolic steroid."
+    },
+    {
+      "q": "Why should I rinse after inhaling?",
+      "a": "Rinsing and spitting reduces oral thrush and hoarseness."
+    },
+    {
+      "q": "Is inhaled budesonide safe for children?",
+      "a": "It is used in children under medical supervision. The doctor uses the lowest effective amount and checks growth."
+    },
+    {
+      "q": "Can the nebuliser suspension be swallowed?",
+      "a": "No. The respule is for a jet nebuliser only."
+    }
+  ],
+  "hi": {
+    "name": "बुडेसोनाइड",
+    "title": "बुडेसोनाइड के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "बुडेसोनाइड corticosteroid है, जो दमा की रोकथाम के inhaler, एलर्जिक नाक के spray और कुछ आंत रोगों में दी जाती है। यह अचानक दौरे की दवा नहीं है।",
+    "uses": [
+      "दमा का नियमित इलाज (inhaler)",
+      "एलर्जिक राइनाइटिस (nasal spray)",
+      "Crohn रोग (capsule)",
+      "ulcerative colitis (rectal रूप)",
+      "COPD, केवल स्वीकृत संयोजन inhaler में"
+    ],
+    "howItWorks": "यह सूजन पैदा करने वाले संकेतों को दबाती है।",
+    "sideEffects": [
+      "गले में खराश",
+      "मुंह में छाले या फंगस",
+      "सिरदर्द",
+      "गंभीर: आंख पर असर, बच्चों की वृद्धि धीमी"
+    ],
+    "precautions": [
+      "inhaler के बाद कुल्ला करें",
+      "अचानक बंद न करें",
+      "ketoconazole जैसी दवाएं बताएं",
+      "तेज दौरे में reliever और अस्पताल",
+      "गर्भावस्था: अस्थमा inhaler खुद से बंद न करें; हर रूप के लिए डॉक्टर से पूछें",
+      "स्तनपान: दवा दूध में जाती है, डॉक्टर को बताएं"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह दौरा रोकती है?",
+        "a": "नहीं, यह रोकथाम की दवा है।"
+      },
+      {
+        "q": "क्या बच्चों को दे सकते हैं?",
+        "a": "डॉक्टर की निगरानी में।"
+      },
+      {
+        "q": "कुल्ला क्यों?",
+        "a": "मुंह के संक्रमण से बचने के लिए।"
+      },
+      {
+        "q": "क्या स्टेरॉयड से डरें?",
+        "a": "डॉक्टर कम से कम असरदार मात्रा चुनते हैं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Budesonide inhalation suspension prescribing information or drug label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dcb35488-23c5-4e7b-ab86-8406cf855748"
+    },
+    {
+      "title": "DailyMed: Entocort EC (budesonide) capsules prescribing information or drug label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=98a4eca1-904c-4355-957a-b5a141573cc2"
+    },
+    {
+      "title": "DailyMed: Uceris (budesonide) rectal foam prescribing information or drug label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=230e4596-2a9b-4d55-b0a0-0cabbcff5289"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Budesonide Oral Inhalation",
+      "url": "https://medlineplus.gov/druginfo/meds/a699056.html"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules H and H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

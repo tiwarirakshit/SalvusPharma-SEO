@@ -1,0 +1,131 @@
+{
+  "slug": "gonadotropin-fsh-hmg-hcg",
+  "name": "Gonadotropins (FSH, hMG, hCG)",
+  "therapeuticClass": "Fertility hormones",
+  "category": "gynaecology",
+  "aliases": [
+    "menotropin",
+    "follitropin",
+    "urofollitropin"
+  ],
+  "metaTitle": "Gonadotropins FSH, hMG, hCG: Uses, Risks",
+  "metaDescription": "FSH, hMG and hCG injections are used in fertility treatment. Learn how they differ, the risk of ovarian hyperstimulation and storage.",
+  "components": [
+    "hcg"
+  ],
+  "description": "Gonadotropins are injectable hormones that drive the ovaries or testes: follicle stimulating hormone (FSH), human menopausal gonadotropin (hMG, with FSH and LH activity) and human chorionic gonadotropin (hCG). Fertility specialists use them with close monitoring. They can cause ovarian hyperstimulation and multiple pregnancy.",
+  "schedule": "",
+  "mechanism": "FSH grows ovarian follicles and supports sperm production. hMG adds luteinising hormone activity. hCG mimics the LH surge to complete egg maturation and release, and stimulates testosterone in men. Response differs widely between patients, so dosing follows scans and blood tests.",
+  "uses": [
+    "Ovulation induction in anovulatory infertility",
+    "Multiple follicle development in assisted reproduction (IVF and ICSI)",
+    "Final egg maturation and ovulation triggering with hCG",
+    "Male hypogonadotropic hypogonadism to support testosterone and sperm production"
+  ],
+  "sideEffects": {
+    "common": [
+      "Injection site pain",
+      "Headache",
+      "Bloating and pelvic discomfort",
+      "Nausea",
+      "Mood changes"
+    ],
+    "serious": [
+      "Ovarian hyperstimulation syndrome",
+      "Multiple or ectopic pregnancy",
+      "Blood clots",
+      "Ovarian torsion",
+      "Severe allergic reaction"
+    ]
+  },
+  "precautions": [
+    "Only under a fertility specialist with ultrasound and hormone monitoring",
+    "Report rapid weight gain, severe abdominal pain or breathlessness urgently",
+    "Thyroid, adrenal and prolactin problems should be corrected first",
+    "hCG must not be used for weight loss",
+    "Do not use in unexplained bleeding, ovarian cysts not due to polycystic ovaries, primary ovarian failure or hormone-sensitive tumours",
+    "Contraindicated once pregnant, as it can harm the baby; not normally used while breastfeeding"
+  ],
+  "forms": "Available in India as vials, ampoules, prefilled syringes or pens of urinary and recombinant FSH, hMG and hCG.",
+  "storage": "Most need the cold chain or a stated temperature limit before reconstitution; use mixed solution immediately or as labelled.",
+  "tradeNote": "Fertility hormones go to IVF centres and gynaecologists. Keep a documented cold chain, check product specific storage, supply on specialist prescription and record batch numbers for traceability.",
+  "faq": [
+    {
+      "q": "What is the difference between FSH and hMG?",
+      "a": "FSH products mainly carry follicle stimulating activity. hMG (menotropin) also has LH activity, which some patients need."
+    },
+    {
+      "q": "Why is hCG given at the end of stimulation?",
+      "a": "It acts like the natural LH surge and matures eggs, so retrieval or intercourse can be timed."
+    },
+    {
+      "q": "What are warning signs of hyperstimulation?",
+      "a": "Swollen painful abdomen, vomiting, rapid weight gain, little urine or breathlessness. Contact the clinic at once."
+    },
+    {
+      "q": "Do these injections cause twins?",
+      "a": "They raise the chance of multiple pregnancy, which monitoring aims to limit."
+    },
+    {
+      "q": "Can they be stored at room temperature?",
+      "a": "It depends on the product. Read the label and never freeze or guess."
+    }
+  ],
+  "hi": {
+    "name": "गोनाडोट्रोपिन (FSH, hMG, hCG)",
+    "title": "गोनाडोट्रोपिन इंजेक्शन के उपयोग और जोखिम",
+    "description": "ये fertility इलाज में इस्तेमाल होने वाले हार्मोन injection हैं। विशेषज्ञ की निगरानी के बिना इन्हें न लें।",
+    "uses": [
+      "अंडा न बनने पर ovulation",
+      "IVF में कई follicle",
+      "अंडा पकाने के लिए hCG",
+      "पुरुष हार्मोन की कमी"
+    ],
+    "howItWorks": "ये अंडाशय या testes को सक्रिय करते हैं।",
+    "sideEffects": [
+      "injection की जगह दर्द",
+      "सिरदर्द",
+      "पेट फूलना",
+      "गंभीर: ovarian hyperstimulation"
+    ],
+    "precautions": [
+      "विशेषज्ञ की निगरानी जरूरी",
+      "तेज पेट दर्द या सांस फूलने पर तुरंत अस्पताल",
+      "वजन घटाने के लिए नहीं",
+      "बिना कारण रक्तस्राव या हार्मोन से बढ़ने वाले tumour में न लें",
+      "गर्भावस्था हो जाने पर वर्जित, क्योंकि बच्चे को नुकसान हो सकता है; स्तनपान के दौरान आम तौर पर उपयोग नहीं"
+    ],
+    "faq": [
+      {
+        "q": "FSH और hMG में फर्क?",
+        "a": "hMG में LH जैसी क्रिया भी होती है।"
+      },
+      {
+        "q": "क्या जुड़वां हो सकते हैं?",
+        "a": "संभावना बढ़ती है।"
+      },
+      {
+        "q": "फ्रिज में रखें?",
+        "a": "label देखें।"
+      },
+      {
+        "q": "क्या घर पर लगा सकते हैं?",
+        "a": "सिखाए जाने और निगरानी में ही।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Menopur (menotropins for injection) prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=22c8db95-c3db-1770-8086-31356fbabe35"
+    },
+    {
+      "title": "DailyMed: Follistim AQ (follitropin) prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=48489027-e52b-4b10-ae74-4ba03839150c"
+    },
+    {
+      "title": "DailyMed: Chorionic gonadotropin for injection prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f93b2baa-03ac-4650-b35a-20b818d712d6"
+    }
+  ]
+}

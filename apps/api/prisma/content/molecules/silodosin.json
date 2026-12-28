@@ -1,0 +1,117 @@
+{
+  "slug": "silodosin",
+  "name": "Silodosin",
+  "therapeuticClass": "Selective alpha-1A blocker",
+  "category": "urology-nephrology",
+  "aliases": [],
+  "metaTitle": "Silodosin: Uses, Side Effects, Cautions",
+  "metaDescription": "Silodosin is an alpha-1A blocker for urinary symptoms of enlarged prostate (BPH). Ejaculation changes, dizziness and cataract surgery risk.",
+  "description": "Silodosin is a selective alpha-1A blocker used to relieve urinary symptoms of benign prostatic hyperplasia (enlarged prostate) in men, such as weak stream, urgency and night-time urination. It relaxes muscle but does not shrink the prostate. It is not a blood pressure medicine.",
+  "schedule": "",
+  "mechanism": "Alpha-1A receptors sit mainly on the smooth muscle of the prostate, bladder neck and urethra. Silodosin blocks them, so the muscle relaxes and urine flows more easily. High selectivity means less effect on blood vessels, but a marked effect on ejaculation.",
+  "uses": [
+    "Lower urinary tract symptoms of benign prostatic hyperplasia"
+  ],
+  "sideEffects": {
+    "common": [
+      "Reduced or absent semen on ejaculation",
+      "Dizziness",
+      "Diarrhoea",
+      "Headache",
+      "Stuffy nose"
+    ],
+    "serious": [
+      "Fainting from low blood pressure on standing",
+      "Intraoperative floppy iris syndrome",
+      "Allergic reactions",
+      "Liver function problems"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in severe kidney or severe liver impairment",
+    "Do not combine with strong CYP3A4 inhibitors such as ketoconazole or ritonavir",
+    "Tell the eye surgeon before cataract surgery",
+    "Rise slowly from bed or chair",
+    "Prostate cancer should be ruled out before treatment",
+    "Avoid doubling up with other alpha blockers",
+    "Pregnancy: not for use by women, so it is not to be taken in pregnancy",
+    "Breastfeeding: not for use by women, including while breastfeeding"
+  ],
+  "forms": "Commonly marketed in India as 4 mg and 8 mg capsules, and in combinations with dutasteride, tadalafil or mirabegron.",
+  "storage": "Store as directed on the pack, usually below 30°C, protected from moisture and light, and out of the reach of children.",
+  "tradeNote": "Silodosin is a urology product with a mostly older male patient base and long refills, prescribed by urologists and surgeons. It complements tamsulosin in a range; store capsules sealed and keep sales tied to prescriptions.",
+  "faq": [
+    {
+      "q": "What is silodosin used for?",
+      "a": "Urinary symptoms of an enlarged prostate, such as weak stream and frequent night urination."
+    },
+    {
+      "q": "Why is there little or no semen?",
+      "a": "Silodosin relaxes muscle involved in ejaculation. It is usually reversible after stopping. Discuss with your doctor if it matters."
+    },
+    {
+      "q": "Does silodosin reduce prostate size?",
+      "a": "No. Drugs like dutasteride reduce size; silodosin relaxes muscle for quicker relief."
+    },
+    {
+      "q": "Why tell the eye surgeon?",
+      "a": "Alpha blockers can make the iris floppy during cataract surgery. The surgeon can plan for it."
+    },
+    {
+      "q": "Can it cause dizziness?",
+      "a": "Yes, particularly on standing quickly. Be careful when you begin treatment."
+    }
+  ],
+  "hi": {
+    "name": "सिलोडोसिन",
+    "title": "सिलोडोसिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "सिलोडोसिन alpha-1A blocker है, जो बढ़े हुए प्रोस्टेट (BPH) के पेशाब से जुड़े लक्षण घटाती है। यह प्रोस्टेट को छोटा नहीं करती।",
+    "uses": [
+      "बढ़े प्रोस्टेट (BPH) के पेशाब से जुड़े लक्षण"
+    ],
+    "howItWorks": "यह प्रोस्टेट और मूत्राशय के मुंह की मांसपेशी ढीली करती है।",
+    "sideEffects": [
+      "वीर्य कम निकलना",
+      "चक्कर",
+      "दस्त",
+      "सिरदर्द",
+      "गंभीर: बेहोशी"
+    ],
+    "precautions": [
+      "गंभीर किडनी या लिवर रोग में न लें",
+      "मोतियाबिंद ऑपरेशन से पहले बताएं",
+      "धीरे उठें",
+      "ketoconazole या ritonavir जैसी दवा के साथ न लें",
+      "गर्भावस्था: यह महिलाओं के लिए नहीं है; गर्भावस्था में न लें",
+      "स्तनपान: महिलाओं के लिए नहीं; स्तनपान के दौरान न लें"
+    ],
+    "faq": [
+      {
+        "q": "किसलिए दी जाती है?",
+        "a": "बढ़े प्रोस्टेट के लक्षणों के लिए।"
+      },
+      {
+        "q": "वीर्य कम क्यों?",
+        "a": "दवा का असर है, आम तौर पर बंद करने पर लौटता है।"
+      },
+      {
+        "q": "क्या प्रोस्टेट घटता है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "आंख के ऑपरेशन से पहले?",
+        "a": "डॉक्टर को ज़रूर बताएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Silodosin capsules prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=365a86b3-748a-465d-b489-dba1479be670"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Silodosin",
+      "url": "https://medlineplus.gov/druginfo/meds/a609002.html"
+    }
+  ]
+}

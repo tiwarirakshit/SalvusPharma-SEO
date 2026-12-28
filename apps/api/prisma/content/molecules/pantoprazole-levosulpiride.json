@@ -1,0 +1,135 @@
+{
+  "slug": "pantoprazole-levosulpiride",
+  "name": "Pantoprazole + Levosulpiride",
+  "therapeuticClass": "PPI and dopamine-blocking prokinetic",
+  "category": "gastroenterology-antacids",
+  "aliases": [
+    "Levosulpiride and pantoprazole"
+  ],
+  "metaTitle": "Pantoprazole + Levosulpiride: Uses, Risks",
+  "metaDescription": "Pantoprazole with levosulpiride: what the prokinetic adds, neurological and hormone side effects, who should avoid it and Indian status.",
+  "components": [
+    "pantoprazole"
+  ],
+  "regulatoryNote": "The CDSCO approved FDC list includes pantoprazole 40 mg + levosulpiride 75 mg SR for short-term treatment of GERD in adults not responding to a PPI alone (27 January 2014). We did not find it in the prohibited lists checked in December 2026. Check the approval of any other strength.",
+  "description": "Pantoprazole with levosulpiride pairs an acid suppressant with a dopamine-blocking prokinetic. Indian doctors use it for reflux with bloating and early fullness from slow stomach emptying. Levosulpiride can cause movement disorders and hormone effects, so it needs a clear reason, a short plan and follow-up. It has no US FDA approval.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Pantoprazole reduces acid secretion by blocking the proton pump. Levosulpiride blocks D2 dopamine receptors and has serotonin 5-HT4 activity in the gut, which strengthens stomach and food pipe movement. Because it also acts in the brain, it can affect movement, mood and prolactin.",
+  "uses": [
+    "Short-term treatment of gastro-oesophageal reflux disease in adults who do not respond to a PPI alone"
+  ],
+  "sideEffects": {
+    "common": [
+      "Headache",
+      "Drowsiness",
+      "Breast tenderness or discharge",
+      "Menstrual changes",
+      "Diarrhoea or dry mouth"
+    ],
+    "serious": [
+      "Tremor, rigidity or involuntary movements",
+      "Neuroleptic malignant syndrome with fever and stiffness",
+      "High prolactin with sexual dysfunction",
+      "Problems of long-term PPI use"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in phaeochromocytoma",
+    "Avoid with gut bleeding, obstruction or perforation",
+    "Avoid in prolactin-dependent tumours such as some breast cancers",
+    "Care in Parkinson's disease, epilepsy and psychiatric illness",
+    "Not advised in pregnancy or breastfeeding",
+    "Alcohol and sedatives add to drowsiness"
+  ],
+  "forms": "Commonly marketed in India as capsules with pantoprazole 40 mg and levosulpiride 75 mg sustained release.",
+  "storage": "Keep below the temperature stated on the pack, away from damp and sunlight, and out of the reach of children.",
+  "tradeNote": "A gastroenterology combination prescribed by gastroenterologists and physicians. Supply only on prescription, keep records, and pass on any adverse event reports from chemists to the manufacturer.",
+  "faq": [
+    {
+      "q": "What does levosulpiride add to pantoprazole?",
+      "a": "It improves stomach emptying, which may help bloating and early fullness that acid reduction alone does not."
+    },
+    {
+      "q": "Why do some people get breast discharge on it?",
+      "a": "Levosulpiride raises prolactin. This can cause discharge, breast swelling or missed periods and should be reported."
+    },
+    {
+      "q": "Can it cause shaking or stiffness?",
+      "a": "Yes, dopamine blockers can. Stop and contact your doctor if you notice tremor, stiffness or odd movements, especially if elderly."
+    },
+    {
+      "q": "Is it better than the domperidone combination?",
+      "a": "Neither is automatically better. Their risks differ: levosulpiride more neurological, domperidone more cardiac. The doctor chooses."
+    },
+    {
+      "q": "Is it approved everywhere?",
+      "a": "No. It is marketed in India and some countries, but not approved by the US FDA."
+    }
+  ],
+  "hi": {
+    "name": "पैंटोप्राज़ोल + लेवोसल्पिराइड",
+    "title": "पैंटोप्राज़ोल + लेवोसल्पिराइड के उपयोग और सावधानियां",
+    "description": "इसमें एसिड घटाने वाली पैंटोप्राज़ोल और पेट की गति बढ़ाने वाली लेवोसल्पिराइड है। लेवोसल्पिराइड से कंपन या हार्मोन पर असर हो सकता है।",
+    "uses": [
+      "केवल PPI से ठीक न होने वाले वयस्कों के reflux (GERD) में थोड़े समय का इलाज"
+    ],
+    "howItWorks": "लेवोसल्पिराइड dopamine को रोककर पेट की गति बढ़ाती है, पैंटोप्राज़ोल एसिड घटाती है।",
+    "sideEffects": [
+      "नींद",
+      "स्तन में दर्द या स्राव",
+      "माहवारी में बदलाव",
+      "गंभीर: हाथ कांपना, अकड़न",
+      "तेज बुखार के साथ अकड़न"
+    ],
+    "precautions": [
+      "phaeochromocytoma, आंत में रक्तस्राव या रुकावट में न लें",
+      "गर्भावस्था और स्तनपान में न लें",
+      "Parkinson या मिर्गी हो तो बताएं",
+      "शराब से बचें"
+    ],
+    "faq": [
+      {
+        "q": "लेवोसल्पिराइड क्या करती है?",
+        "a": "पेट को जल्दी खाली होने में मदद करती है।"
+      },
+      {
+        "q": "कंपन हो तो?",
+        "a": "डॉक्टर से तुरंत संपर्क करें।"
+      },
+      {
+        "q": "क्या लंबे समय तक ले सकते हैं?",
+        "a": "नहीं, नियमित समीक्षा जरूरी है।"
+      },
+      {
+        "q": "माहवारी पर असर?",
+        "a": "हां, prolactin बढ़ने से बदलाव हो सकता है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Rwanda FDA: levosulpiride 25 mg summary of product characteristics",
+      "url": "https://rwandafda.gov.rw/wp-content/uploads/2025/09//MICROPRIDE-25-Levosulpiride25mgTablet-SmPC.pdf"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Pantoprazole",
+      "url": "https://medlineplus.gov/druginfo/meds/a601246.html"
+    },
+    {
+      "title": "CDSCO: consolidated list of drugs prohibited under Section 26A (status as on 22.11.2021)",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/Updated%20Banned%20Drugs%20List.pdf"
+    },
+    {
+      "title": "CDSCO: list of 156 prohibited FDCs dated 02.08.2024",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/List%20of%20Prohibited%20FDC%20drugs_%20156%20FDCs_%20dated%2002.08.2024.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to December 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/01.07.2021%20Approved%20FDC%20list%20till%2031st%20Dec%202019.pdf"
+    }
+  ]
+}

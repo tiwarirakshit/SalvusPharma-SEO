@@ -1,0 +1,127 @@
+{
+  "slug": "bisoprolol",
+  "name": "Bisoprolol",
+  "therapeuticClass": "Beta-1 selective blocker",
+  "category": "cardiovascular-hypertension",
+  "aliases": [
+    "Bisoprolol fumarate"
+  ],
+  "metaTitle": "Bisoprolol: Uses, Side Effects, Forms",
+  "metaDescription": "Bisoprolol is a selective beta blocker for hypertension, angina and heart failure. Read contraindications, side effects and strengths.",
+  "description": "Bisoprolol is a beta-1 selective beta blocker used for high blood pressure. European labelling also covers angina and stable chronic heart failure, under specialist guidance. It slows the heart, so it must not be used with certain heart blocks or cardiogenic shock, and should not be stopped suddenly.",
+  "schedule": "",
+  "mechanism": "Bisoprolol blocks beta-1 receptors mainly in the heart. Heart rate, force of contraction and renin release fall, which lowers blood pressure and the heart's oxygen demand. Its selectivity reduces but does not remove effects on the lungs at higher amounts.",
+  "uses": [
+    "High blood pressure, alone or with other medicines",
+    "Angina (European labelling)",
+    "Stable chronic heart failure with reduced function (European labelling)"
+  ],
+  "sideEffects": {
+    "common": [
+      "Tiredness",
+      "Dizziness",
+      "Slow pulse",
+      "Cold hands and feet",
+      "Diarrhoea",
+      "Headache"
+    ],
+    "serious": [
+      "Worsening heart failure",
+      "Heart block or very slow pulse",
+      "Bronchospasm",
+      "Rebound angina or heart attack after sudden stopping",
+      "Masking of low blood sugar"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in cardiogenic shock, overt heart failure, second or third degree AV block and marked bradycardia",
+    "Do not stop abruptly, especially with coronary disease",
+    "Care in asthma or COPD",
+    "Can hide signs of hypoglycaemia in diabetes and of hyperthyroidism",
+    "Do not combine with another beta blocker",
+    "Care with verapamil, diltiazem, clonidine and digoxin",
+    "Ask the doctor before use in pregnancy or breastfeeding"
+  ],
+  "forms": "Commonly marketed in India as 1.25 mg, 2.5 mg, 5 mg and 10 mg tablets, and in combinations with amlodipine or hydrochlorothiazide.",
+  "storage": "Keep dry and at room temperature in the original strip.",
+  "tradeNote": "Bisoprolol is a chronic cardiac line prescribed by cardiologists and physicians. Several strengths are needed because heart failure therapy is stepped up gradually. Sell on prescription and keep the full range available for continuity.",
+  "faq": [
+    {
+      "q": "Why is there a very small strength of bisoprolol?",
+      "a": "Heart failure treatment starts low and increases slowly under supervision. The small tablets allow that."
+    },
+    {
+      "q": "Can I stop bisoprolol if my pressure is normal?",
+      "a": "No. Sudden stopping can cause rebound angina or a fast heartbeat. The doctor tapers it if needed."
+    },
+    {
+      "q": "Is bisoprolol safe with asthma?",
+      "a": "It is relatively heart-selective, but it can still tighten airways. A doctor decides and watches closely."
+    },
+    {
+      "q": "Does bisoprolol cause tiredness?",
+      "a": "Tiredness is common early on and often settles. Report faintness or a very slow pulse."
+    },
+    {
+      "q": "What is the difference from metoprolol?",
+      "a": "Both are beta-1 selective blockers with different duration and approved uses. Switching needs a doctor's plan."
+    }
+  ],
+  "hi": {
+    "name": "बिसोप्रोलोल",
+    "title": "बिसोप्रोलोल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "बिसोप्रोलोल बीटा ब्लॉकर है, जो हाई BP, एंजाइना और स्थिर हार्ट फेल्योर में डॉक्टर की निगरानी में दी जाती है। अचानक बंद न करें।",
+    "uses": [
+      "हाई ब्लड प्रेशर",
+      "एंजाइना (यूरोपीय label)",
+      "स्थिर हार्ट फेल्योर (यूरोपीय label)"
+    ],
+    "howItWorks": "यह दिल के beta-1 रिसेप्टर रोककर धड़कन और दबाव घटाती है।",
+    "sideEffects": [
+      "थकान",
+      "चक्कर",
+      "धीमी नाड़ी",
+      "ठंडे हाथ-पैर",
+      "गंभीर: सांस में रुकावट"
+    ],
+    "precautions": [
+      "heart block, cardiogenic shock या बहुत धीमी नाड़ी में न लें",
+      "अचानक बंद न करें",
+      "अस्थमा और शुगर बताएं",
+      "दूसरी बीटा ब्लॉकर साथ न लें",
+      "गर्भावस्था या स्तनपान में लेने से पहले डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "धड़कन धीमी लगे तो?",
+        "a": "नाड़ी जांचकर डॉक्टर को बताएं।"
+      },
+      {
+        "q": "क्या BP सामान्य होने पर छोड़ सकते हैं?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "क्या शुगर मरीज ले सकते हैं?",
+        "a": "हां हो सकता है, पर कम शुगर के लक्षण छिप सकते हैं।"
+      },
+      {
+        "q": "क्या व्यायाम कर सकते हैं?",
+        "a": "डॉक्टर से पूछकर करें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Bisoprolol fumarate tablets prescribing information or drug label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=df37d337-9978-0c31-e053-2a95a90a3258"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Bisoprolol",
+      "url": "https://medlineplus.gov/druginfo/meds/a693024.html"
+    },
+    {
+      "title": "emc: Bisoprolol tablets SmPC (hypertension, angina, heart failure)",
+      "url": "https://www.medicines.org.uk/emc/product/14906/smpc"
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "slug": "gatifloxacin",
+  "name": "Gatifloxacin",
+  "therapeuticClass": "Fluoroquinolone antibiotic (eye)",
+  "category": "ophthalmology",
+  "aliases": [
+    "gatifloxacin eye drops"
+  ],
+  "metaTitle": "Gatifloxacin Eye Drops: Uses and Ban Status",
+  "metaDescription": "Gatifloxacin eye drops treat bacterial conjunctivitis. Gatifloxacin tablets and injections are prohibited in India since March 2011.",
+  "regulatoryNote": "Banned in part: gatifloxacin formulations for systemic use in humans by any route, including oral and injectable, are prohibited (GSR 218(E), 16 March 2011). Eye drops are outside that wording.",
+  "description": "Gatifloxacin tablets and injections are banned in India: systemic gatifloxacin formulations were prohibited under Section 26A in March 2011. Gatifloxacin remains in use as eye drops, a fluoroquinolone antibiotic for bacterial conjunctivitis, used only as prescribed by a registered medical practitioner.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Gatifloxacin blocks bacterial DNA gyrase and topoisomerase IV, so bacteria cannot copy their DNA. Applied to the eye it acts locally with little entry into the bloodstream. It does not act on viruses or fungi. Using it for the full prescribed period helps avoid resistant survivors.",
+  "uses": [
+    "Bacterial conjunctivitis caused by susceptible organisms (eye drops only)"
+  ],
+  "sideEffects": {
+    "common": [
+      "Eye irritation",
+      "Watering",
+      "Altered taste",
+      "Headache",
+      "Redness"
+    ],
+    "serious": [
+      "Allergic reaction including anaphylaxis",
+      "Overgrowth of resistant bacteria or fungi",
+      "Worsening eye infection",
+      "Corneal damage in severe infection left untreated"
+    ]
+  },
+  "precautions": [
+    "Systemic use is prohibited in India because of risk, including disturbed blood sugar",
+    "For the eye only and never injected into it",
+    "Do not wear contact lenses during an eye infection",
+    "Do not touch the dropper tip to the eye",
+    "Do not use after an allergic reaction to any quinolone; stop and seek care for rash, swelling, pain or reduced vision",
+    "Unnecessary use builds resistance",
+    "There are no human data for the eye drops in pregnancy, so use them only if a doctor advises",
+    "It is not known whether the eye drops reach breast milk, so tell the doctor if breastfeeding"
+  ],
+  "forms": "Marketed in India as 0.3% and 0.5% eye drops, and with loteprednol or prednisolone in some eye preparations.",
+  "storage": "Store at room temperature without freezing, and discard the bottle one month after opening or as the label states.",
+  "tradeNote": "An ophthalmology product sold on prescription under Schedule H. Stock only ophthalmic forms; any gatifloxacin tablet or infusion offered in trade is a prohibited product.",
+  "faq": [
+    {
+      "q": "Is gatifloxacin banned in India?",
+      "a": "Oral and injectable gatifloxacin are prohibited since March 2011. Eye drops are not covered by that prohibition."
+    },
+    {
+      "q": "Why were gatifloxacin tablets banned?",
+      "a": "Concerns included serious disturbances of blood sugar, both low and high, with systemic use."
+    },
+    {
+      "q": "Can I use the eye drops for viral conjunctivitis?",
+      "a": "An antibiotic does not act on viruses. An eye doctor can tell the difference."
+    },
+    {
+      "q": "Can contact lenses be worn while using it?",
+      "a": "No. Leave lenses out until the infection clears and the doctor allows them."
+    },
+    {
+      "q": "How long can an opened bottle be kept?",
+      "a": "Follow the label, commonly one month. Do not share it with anyone."
+    }
+  ],
+  "hi": {
+    "name": "गैटीफ्लोक्सासिन",
+    "title": "गैटीफ्लोक्सासिन आई ड्रॉप के उपयोग और सावधानियां",
+    "description": "भारत में गैटीफ्लोक्सासिन की गोली और injection मार्च 2011 से प्रतिबंधित हैं। आंख की drops बैक्टीरिया वाले conjunctivitis में डॉक्टर की पर्ची पर दी जाती हैं।",
+    "uses": [
+      "बैक्टीरिया वाला conjunctivitis (केवल eye drops)"
+    ],
+    "howItWorks": "यह बैक्टीरिया का DNA बनना रोकती है।",
+    "sideEffects": [
+      "आंख में जलन",
+      "पानी आना",
+      "स्वाद बदलना",
+      "गंभीर: सूजन या एलर्जी"
+    ],
+    "precautions": [
+      "केवल आंख में डालें",
+      "lens न पहनें",
+      "dropper की नोक न छुएं",
+      "नजर घटे तो तुरंत डॉक्टर",
+      "quinolone antibiotic से एलर्जी हो तो न डालें",
+      "गर्भावस्था में eye drops के मानव आंकड़े नहीं हैं, इसलिए डॉक्टर की सलाह पर ही डालें",
+      "यह पता नहीं कि eye drops की दवा मां के दूध में पहुंचती है या नहीं; स्तनपान हो तो डॉक्टर को बताएं"
+    ],
+    "faq": [
+      {
+        "q": "क्या गोली मिलती है?",
+        "a": "नहीं, वह प्रतिबंधित है।"
+      },
+      {
+        "q": "वायरल आंख आने में?",
+        "a": "फायदा नहीं।"
+      },
+      {
+        "q": "बोतल कब फेंकें?",
+        "a": "label के अनुसार।"
+      },
+      {
+        "q": "क्या दूसरे की drops डालें?",
+        "a": "नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Gatifloxacin ophthalmic solution prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2dc44fc5-b7fc-40ec-8e9b-d86fae1fc523"
+    },
+    {
+      "title": "CDSCO: Drugs prohibited under Section 26A, status as on 22.11.2021",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/Updated%20Banned%20Drugs%20List.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

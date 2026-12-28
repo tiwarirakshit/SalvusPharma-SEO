@@ -1,0 +1,125 @@
+{
+  "slug": "clotrimazole",
+  "name": "Clotrimazole",
+  "therapeuticClass": "Imidazole antifungal",
+  "category": "antifungals",
+  "aliases": [],
+  "metaTitle": "Clotrimazole: Uses, Side Effects, Forms",
+  "metaDescription": "Clotrimazole antifungal for ringworm, thrush and vaginal yeast infection: forms, side effects, steroid cream warning and condom caution.",
+  "description": "Clotrimazole is an azole antifungal applied to the skin, vagina or mouth. It treats ringworm, athlete's foot, jock itch, skin candidiasis, vaginal yeast infection and, as a lozenge, oral thrush. It does not treat bacterial infections. Plain clotrimazole differs from mixed creams that add a steroid, which can worsen fungal disease.",
+  "schedule": "",
+  "mechanism": "It blocks the enzyme that makes ergosterol, a key part of the fungal cell membrane. The membrane becomes leaky and the fungus stops growing.",
+  "uses": [
+    "Tinea corporis, cruris and pedis",
+    "Cutaneous candidiasis",
+    "Pityriasis versicolor",
+    "Vulvovaginal candidiasis",
+    "Oropharyngeal candidiasis (lozenge)"
+  ],
+  "sideEffects": {
+    "common": [
+      "Burning or stinging",
+      "Itching",
+      "Redness",
+      "Peeling",
+      "Nausea with lozenges"
+    ],
+    "serious": [
+      "Allergic contact reaction",
+      "Blistering or swelling",
+      "Raised liver enzymes with lozenges"
+    ]
+  },
+  "precautions": [
+    "Do not use with known azole allergy",
+    "Keep out of the eyes",
+    "Vaginal forms can weaken latex condoms and diaphragms",
+    "Lozenges can raise tacrolimus and sirolimus levels",
+    "See a doctor for first-time or frequent vaginal symptoms",
+    "Finish the advised duration even if the itch stops",
+    "Ask the doctor before use in pregnancy or breastfeeding"
+  ],
+  "forms": "Sold in India as 1% cream, lotion, dusting powder, vaginal tablets of 100 mg to 500 mg, ear drops, mouth paint and lozenges.",
+  "storage": "Store creams and powders below the label temperature and pessaries away from heat.",
+  "tradeNote": "A staple antifungal across dermatology, gynaecology and general practice, with many low-priced forms. Keep plain and steroid-combination packs separate so that a fungal complaint is not handed a steroid.",
+  "faq": [
+    {
+      "q": "Is clotrimazole good for ringworm?",
+      "a": "It is a standard topical antifungal. Extensive or recurring ringworm needs a doctor, who may add oral treatment."
+    },
+    {
+      "q": "Can I stop when itching stops?",
+      "a": "No. Continue for the advised period or the fungus may return."
+    },
+    {
+      "q": "Is clotrimazole safe in pregnancy?",
+      "a": "Topical use is commonly considered when needed, but ask a doctor first."
+    },
+    {
+      "q": "Why did my ringworm spread after a combination cream?",
+      "a": "Creams with strong steroids suppress local immunity. Stop only on medical advice and get examined."
+    },
+    {
+      "q": "Does it work on bacterial vaginosis?",
+      "a": "No. It acts on yeasts and fungi."
+    }
+  ],
+  "hi": {
+    "name": "क्लोट्रिमाज़ोल",
+    "title": "क्लोट्रिमाज़ोल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "क्लोट्रिमाज़ोल antifungal दवा है, जो दाद, पैर और जांघ के fungal संक्रमण, मुंह के thrush और योनि के yeast संक्रमण में काम आती है।",
+    "uses": [
+      "दाद (शरीर, जांघ और पैर)",
+      "त्वचा का candida",
+      "pityriasis versicolor",
+      "योनि का yeast संक्रमण",
+      "मुंह का thrush (lozenge)"
+    ],
+    "howItWorks": "यह fungus की झिल्ली बनाने वाले तत्व को रोकती है।",
+    "sideEffects": [
+      "जलन",
+      "खुजली",
+      "लाली",
+      "गंभीर: सूजन या छाले"
+    ],
+    "precautions": [
+      "आंख में न जाए",
+      "condom कमजोर हो सकता है",
+      "steroid वाली cream से अलग समझें",
+      "बताई अवधि पूरी करें",
+      "गर्भावस्था या स्तनपान में लेने से पहले डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "दाद के लिए सही है?",
+        "a": "हां, पर फैले दाद में डॉक्टर को दिखाएं।"
+      },
+      {
+        "q": "खुजली बंद होते ही रोकें?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "steroid मिली cream?",
+        "a": "बिना सलाह न लगाएं।"
+      },
+      {
+        "q": "bacterial संक्रमण पर?",
+        "a": "काम नहीं करती।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "MedlinePlus: Clotrimazole Topical",
+      "url": "https://medlineplus.gov/druginfo/meds/a618059.html"
+    },
+    {
+      "title": "MedlinePlus: Clotrimazole Vaginal",
+      "url": "https://medlineplus.gov/druginfo/meds/a682753.html"
+    },
+    {
+      "title": "MedlinePlus: Clotrimazole Lozenge",
+      "url": "https://medlineplus.gov/druginfo/meds/a618058.html"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "slug": "myo-inositol-d-chiro-inositol",
+  "name": "Myo-inositol + D-chiro-inositol",
+  "therapeuticClass": "Nutritional supplement (inositols)",
+  "category": "gynaecology",
+  "aliases": [
+    "Inositol PCOS supplement",
+    "मायो इनोसिटोल"
+  ],
+  "metaTitle": "Myo-inositol + D-chiro-inositol and PCOS",
+  "metaDescription": "Myo-inositol with D-chiro-inositol is a supplement marketed for PCOS. Read what the evidence shows, its limits, safety and label checks.",
+  "regulatoryNote": "Inositol products are commonly sold as nutraceuticals under food safety rules rather than as approved drugs. The DCG(I) approval list checked (to June 2019) showed inositol only inside multi-ingredient products, not this pair alone. Confirm the licence category on the pack before trading.",
+  "description": "Myo-inositol and D-chiro-inositol are naturally occurring compounds sold together, mostly as supplements for women with polycystic ovary syndrome (PCOS). The 2023 international PCOS guideline finds the evidence limited and treats it as experimental for infertility. It does not cure PCOS and should be taken on medical advice.",
+  "schedule": "",
+  "mechanism": "Inositols form messengers inside cells that are involved in insulin signalling. Because insulin resistance is common in PCOS, supplementing them is proposed to improve metabolic and ovulation measures. Studies vary in type, ratio and quality, so the size of any benefit is uncertain.",
+  "uses": [
+    "Nutritional supplement used by some clinicians in women with PCOS, with limited evidence"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Gas or bloating",
+      "Loose stools",
+      "Headache"
+    ],
+    "serious": [
+      "Allergic reaction",
+      "Delay of proven treatment if used in place of it"
+    ]
+  },
+  "precautions": [
+    "Not a substitute for diet, activity or prescribed PCOS treatment",
+    "No ratio or dose is established by the guideline",
+    "Diabetes medicines may need monitoring",
+    "Check for added folic acid, vitamins or herbs and avoid duplication",
+    "Irregular or very heavy periods need assessment",
+    "Pregnancy: tell your doctor if pregnant or trying to conceive, and continue only on advice",
+    "Breastfeeding: take only on a doctor's advice; data are not enough to judge"
+  ],
+  "forms": "Marketed in India as sachets and tablets, often in a 40:1 ratio of myo-inositol to D-chiro-inositol with folic acid or vitamins.",
+  "storage": "Store as directed on the pack, usually below 25 to 30 degrees C, dry and away from light, out of the reach of children.",
+  "tradeNote": "This sits in the gynaecology nutraceutical segment, advised by gynaecologists and endocrinologists. Check for the FSSAI licence number on food supplement packs, do not make disease cure claims and protect sachets from moisture.",
+  "faq": [
+    {
+      "q": "Does myo-inositol cure PCOS?",
+      "a": "No. PCOS is a long-term condition. Inositol may be tried by some clinicians, but proven benefit is limited."
+    },
+    {
+      "q": "What does the international guideline say about inositol?",
+      "a": "The 2023 guideline says it may be considered based on preference with limited clinical benefit, and calls it experimental for infertility in PCOS."
+    },
+    {
+      "q": "Is the 40:1 ratio proven?",
+      "a": "It is widely marketed, but the guideline does not recommend any particular type, dose or ratio."
+    },
+    {
+      "q": "Can it replace metformin?",
+      "a": "Not on your own. Your doctor weighs your glucose, weight, cycles and pregnancy plans before choosing."
+    },
+    {
+      "q": "Is it a drug or a food supplement?",
+      "a": "Many products are sold as nutraceuticals. Check the licence on the pack, and tell your doctor you are taking it."
+    }
+  ],
+  "hi": {
+    "name": "मायो-इनोसिटोल + D-chiro-इनोसिटोल",
+    "title": "मायो-इनोसिटोल + D-chiro-इनोसिटोल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह PCOS में अक्सर दिया जाने वाला पोषण पूरक है। अंतरराष्ट्रीय दिशानिर्देश के अनुसार इसके लाभ के प्रमाण सीमित हैं; यह PCOS का इलाज नहीं है।",
+    "uses": [
+      "PCOS में सहायक पूरक (सीमित प्रमाण)"
+    ],
+    "howItWorks": "यह insulin के संकेत से जुड़े पदार्थों को सहारा देता है, ऐसा माना जाता है।",
+    "sideEffects": [
+      "मितली, गैस",
+      "पतले दस्त",
+      "सिरदर्द"
+    ],
+    "precautions": [
+      "इलाज की जगह इसे न लें",
+      "गर्भधारण की योजना हो तो बताएं",
+      "शुगर की दवा लेते हों तो बताएं",
+      "लेबल पर सामग्री देखें",
+      "गर्भावस्था: गर्भवती हों या कोशिश कर रही हों तो बताएं; सलाह पर ही जारी रखें",
+      "स्तनपान: केवल डॉक्टर की सलाह पर; पर्याप्त जानकारी नहीं है"
+    ],
+    "faq": [
+      {
+        "q": "क्या इससे PCOS ठीक होता है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "क्या गर्भधारण में मदद करता है?",
+        "a": "प्रमाण अनिश्चित हैं; डॉक्टर से सलाह लें।"
+      },
+      {
+        "q": "क्या यह दवा है?",
+        "a": "अधिकतर पूरक के रूप में बिकता है।"
+      },
+      {
+        "q": "metformin की जगह लें?",
+        "a": "खुद से नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Monash University: International evidence-based PCOS guideline 2023, summary",
+      "url": "https://www.monash.edu/__data/assets/pdf_file/0003/3371133/PCOS-Guideline-Summary-2023.pdf"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to June 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalNewDrugs/dciApprovedfdc.pdf"
+    }
+  ]
+}

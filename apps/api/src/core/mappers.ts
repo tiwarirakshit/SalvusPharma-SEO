@@ -5,6 +5,7 @@ export const productInclude = {
   division: { select: { slug: true, name: true } },
   dosageForm: { select: { slug: true, name: true } },
   molecules: { select: { slug: true, name: true }, orderBy: { name: 'asc' as const } },
+  therapeuticCategory: { select: { slug: true, name: true } },
 } satisfies Prisma.ProductInclude;
 
 export type ProductRow = Prisma.ProductGetPayload<{ include: typeof productInclude }>;
@@ -27,6 +28,10 @@ export function mapProduct(p: ProductRow) {
     division: p.division,
     dosageForm: p.dosageForm,
     molecules: p.molecules,
+    therapeuticCategory: p.therapeuticCategory,
+    strength: p.strength,
+    featured: p.featured,
+    faq: (p.faq as unknown as { q: string; a: string }[]) || [],
     updatedAt: p.updatedAt,
   };
 }
@@ -40,6 +45,8 @@ export function mapPostSummary(p: PostRow) {
     title: p.title,
     excerpt: p.excerpt,
     type: p.type,
+    topic: p.topic,
+    lang: p.lang,
     publishedAt: p.publishedAt,
     readingMinutes: p.readingMinutes,
   };
@@ -58,6 +65,8 @@ export function mapPostDetail(p: PostRow) {
     metaDescription: p.metaDescription || p.excerpt,
     canonicalUrl: p.canonicalUrl,
     ogImage: p.ogImage,
+    translationOf: p.translationOf,
+    sources: (p.sources as unknown as { title: string; url: string }[]) || [],
     jsonLd: (p.jsonLd as unknown as object[]) || [],
     updatedAt: p.updatedAt,
   };

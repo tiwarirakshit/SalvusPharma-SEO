@@ -1,0 +1,138 @@
+{
+ "slug": "hydroxychloroquine",
+ "name": "Hydroxychloroquine",
+ "therapeuticClass": "Antimalarial and antirheumatic (DMARD)",
+ "category": "immunology-rheumatology",
+ "aliases": [
+  "hydroxychloroquine sulphate",
+  "HCQS",
+  "HCQ"
+ ],
+ "metaTitle": "Hydroxychloroquine: Uses, Side Effects, Forms",
+ "metaDescription": "Hydroxychloroquine is used for rheumatoid arthritis, lupus and some malaria. Labelled uses, eye monitoring, heart cautions and India Schedule H1.",
+ "regulatoryNote": "In India, retail sale of preparations containing hydroxychloroquine was placed under Schedule H1 conditions by gazette notification G.S.R. 219(E) of 26 March 2020. Check whether any later amendment applies before relying on this.",
+ "description": "Hydroxychloroquine is a 4-aminoquinoline medicine used in rheumatoid arthritis, lupus erythematosus and for preventing or treating some forms of malaria. It acts slowly in joint and autoimmune disease, and long-term users need eye checks because it can damage the retina.",
+ "schedule": "Schedule H1 (prescription only, separate sale register)",
+ "mechanism": "In autoimmune disease it raises the pH inside immune cell compartments and interferes with antigen processing and certain sensing pathways, which gradually dampens inflammation. In malaria it disrupts the parasite's handling of haem in the blood stage. The full effect in arthritis takes weeks to months.",
+ "uses": [
+  "Rheumatoid arthritis in adults",
+  "Systemic lupus erythematosus",
+  "Chronic discoid lupus erythematosus",
+  "Uncomplicated malaria from susceptible species",
+  "Malaria prevention where chloroquine resistance is not reported"
+ ],
+ "sideEffects": {
+  "common": [
+   "Nausea and abdominal discomfort",
+   "Diarrhoea",
+   "Headache",
+   "Dizziness",
+   "Skin rash or itching"
+  ],
+  "serious": [
+   "Irreversible retinal damage",
+   "QT prolongation and dangerous rhythm changes",
+   "Cardiomyopathy",
+   "Severe low blood sugar",
+   "Severe skin reactions",
+   "Muscle weakness and nerve effects"
+  ]
+ },
+ "precautions": [
+  "Not for people allergic to 4-aminoquinolines; G6PD deficiency, liver or kidney disease and psoriasis need a doctor's judgement",
+  "Baseline and periodic eye examination for long use",
+  "Risk of retinopathy rises with higher dose by body weight, longer use, kidney disease and tamoxifen",
+  "Caution with QT-prolonging medicines and low potassium or magnesium",
+  "May add to the glucose lowering of diabetes medicines",
+  "Accidental overdose is very dangerous for children",
+  "If pregnant or planning, do not stop it on your own; the treating doctor decides whether to continue",
+  "It passes into breast milk in low amounts, so discuss breastfeeding with the doctor"
+ ],
+ "forms": "Commonly marketed in India as 200 mg, 300 mg and 400 mg film-coated tablets of hydroxychloroquine sulphate.",
+ "storage": "Store strips at room temperature, dry and protected from light, well away from children.",
+ "tradeNote": "This is a steady refill product in rheumatology, prescribed by rheumatologists, physicians and dermatologists. Because it falls under Schedule H1 conditions, a retailer must record each supply with prescriber and patient details. Keep stock rotation simple and watch expiry.",
+ "faq": [
+  {
+   "q": "What is hydroxychloroquine used for?",
+   "a": "It is used for rheumatoid arthritis and lupus, and for preventing or treating certain types of malaria where the parasite is still sensitive to it."
+  },
+  {
+   "q": "Why do I need an eye test on hydroxychloroquine?",
+   "a": "Long-term use can damage the retina, often without early symptoms, and the damage may not reverse. Screening helps find changes early."
+  },
+  {
+   "q": "Is hydroxychloroquine a Schedule H1 drug in India?",
+   "a": "A March 2020 notification applied Schedule H1 sale conditions to it, so pharmacies record prescription sales in a separate register. Check current rules with your drugs control office."
+  },
+  {
+   "q": "How long does it take to work in arthritis?",
+   "a": "It is slow acting. Benefit may take several weeks to a few months, so do not stop it early without talking to your doctor."
+  },
+  {
+   "q": "Does hydroxychloroquine affect the heart?",
+   "a": "It can prolong the QT interval and rarely cause cardiomyopathy. Tell your doctor about heart disease and all other medicines."
+  }
+ ],
+ "hi": {
+  "name": "हाइड्रोक्सीक्लोरोक्वीन",
+  "title": "हाइड्रोक्सीक्लोरोक्वीन के उपयोग, साइड इफेक्ट और सावधानियां",
+  "description": "हाइड्रोक्सीक्लोरोक्वीन rheumatoid arthritis, lupus और कुछ प्रकार के malaria में दी जाने वाली दवा है। लंबे समय तक लेने वालों को आंखों की नियमित जांच करानी चाहिए। केवल डॉक्टर की पर्ची पर लें।",
+  "uses": [
+   "rheumatoid arthritis",
+   "lupus (SLE और discoid)",
+   "कुछ malaria का इलाज",
+   "कुछ क्षेत्रों में malaria से बचाव"
+  ],
+  "howItWorks": "यह immune cells की गतिविधि को धीरे-धीरे शांत करती है और malaria parasite को भी रोकती है।",
+  "sideEffects": [
+   "मतली और पेट खराब",
+   "सिरदर्द",
+   "त्वचा पर चकत्ते",
+   "गंभीर: नजर में बदलाव, धड़कन की गड़बड़ी, बहुत कम शुगर"
+  ],
+  "precautions": [
+   "आंखों की जांच कराएं",
+   "दिल की बीमारी बताएं",
+   "diabetes की दवा लेते हों तो शुगर देखें",
+   "बच्चों से दूर रखें",
+   "गर्भावस्था या उसकी योजना में खुद बंद न करें; जारी रखना है या नहीं, इलाज करने वाले डॉक्टर तय करें",
+   "यह कम मात्रा में मां के दूध में जाती है, इसलिए स्तनपान पर डॉक्टर से बात करें"
+  ],
+  "faq": [
+   {
+    "q": "यह दवा किस रोग में दी जाती है?",
+    "a": "गठिया (rheumatoid arthritis), lupus और कुछ malaria में।"
+   },
+   {
+    "q": "आंखों की जांच क्यों जरूरी है?",
+    "a": "लंबे इस्तेमाल से retina को स्थायी नुकसान हो सकता है, जो शुरू में महसूस नहीं होता।"
+   },
+   {
+    "q": "क्या यह बिना पर्ची मिलती है?",
+    "a": "नहीं। इस पर Schedule H1 की बिक्री शर्तें लगाई गई हैं।"
+   },
+   {
+    "q": "असर कब दिखता है?",
+    "a": "गठिया में कई हफ्ते लग सकते हैं।"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "title": "DailyMed: Hydroxychloroquine sulfate tablets prescribing information",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=04139607-f7c0-4fe1-a210-ffa5af347d56"
+  },
+  {
+   "title": "MedlinePlus: Hydroxychloroquine",
+   "url": "https://medlineplus.gov/druginfo/meds/a601240.html"
+  },
+  {
+   "title": "Medical Dialogues: Health Ministry gazette puts hydroxychloroquine in Schedule H1",
+   "url": "https://business.medicaldialogues.in/pharma-news/hydroxychloroquine-now-a-prescription-drug-health-ministry-gazette-puts-it-in-schedule-h1-of-dca-64277"
+  },
+  {
+   "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+   "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+  }
+ ]
+}

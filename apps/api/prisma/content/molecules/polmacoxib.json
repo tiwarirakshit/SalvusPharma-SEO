@@ -1,0 +1,118 @@
+{
+  "slug": "polmacoxib",
+  "name": "Polmacoxib",
+  "therapeuticClass": "COX-2 inhibitor NSAID",
+  "category": "analgesics-nsaids",
+  "aliases": [
+    "CG100649"
+  ],
+  "metaTitle": "Polmacoxib: Uses, Side Effects, Cautions",
+  "metaDescription": "Polmacoxib for hip and knee osteoarthritis: its COX-2 action, approval status, evidence limits, side effects and safety precautions.",
+  "description": "Polmacoxib is a newer COX-2 selective anti-inflammatory drug used for osteoarthritis of the hip and knee. It was approved in South Korea in 2015 and in India in 2023, but has no US FDA or EU approval. Its long-term heart safety is less studied than older NSAIDs, so usual NSAID cautions apply.",
+  "schedule": "",
+  "mechanism": "Polmacoxib blocks COX-2, the enzyme that makes prostaglandins in inflamed tissue. It also binds carbonic anhydrase, found in red blood cells, which is proposed to limit its action in the circulation and keep more effect in inflamed joints. The clinical benefit of this is not proven.",
+  "uses": [
+    "Osteoarthritis of the knee or hip in adults"
+  ],
+  "sideEffects": {
+    "common": [
+      "Indigestion",
+      "Nausea",
+      "Abdominal pain",
+      "Swelling of the feet",
+      "Raised blood pressure"
+    ],
+    "serious": [
+      "Heart attack or stroke",
+      "Stomach ulcer or bleeding",
+      "Kidney injury",
+      "Liver enzyme rise",
+      "Severe allergic or skin reaction"
+    ]
+  },
+  "precautions": [
+    "Avoid around heart bypass surgery, and in established heart disease or past stroke unless a specialist decides",
+    "Avoid with NSAID or aspirin allergy and active ulcer; tell the doctor about sulfonamide allergy",
+    "Care in kidney, liver disease and heart failure",
+    "Do not combine with other NSAIDs",
+    "Interactions with blood thinners and blood pressure drugs",
+    "Not for children",
+    "Avoid in pregnancy; while breastfeeding, do not take it unless your doctor advises"
+  ],
+  "forms": "Marketed in India as 2 mg capsules.",
+  "storage": "Store as printed on the pack, protected from moisture and light, out of the reach of children.",
+  "tradeNote": "A newer orthopaedic anti-inflammatory prescribed mainly by orthopaedic surgeons and physicians. Keep promotion within the approved osteoarthritis indication, supply on prescription and report suspected adverse reactions.",
+  "faq": [
+    {
+      "q": "What is polmacoxib used for?",
+      "a": "Osteoarthritis of the hip and knee in adults."
+    },
+    {
+      "q": "Is polmacoxib safer than other painkillers?",
+      "a": "It may spare the stomach like other COX-2 drugs, but there is not enough long-term evidence to call it safer overall."
+    },
+    {
+      "q": "How often is it taken?",
+      "a": "It is a long-acting once-daily drug. Take exactly what the doctor prescribes and do not add doses."
+    },
+    {
+      "q": "Is polmacoxib FDA approved?",
+      "a": "No. It is approved in South Korea and India."
+    },
+    {
+      "q": "Can heart patients take it?",
+      "a": "COX-2 inhibitors can raise clot and blood pressure risk. Tell the doctor your full heart history first."
+    }
+  ],
+  "hi": {
+    "name": "पोलमाकॉक्सिब",
+    "title": "पोलमाकॉक्सिब के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "पोलमाकॉक्सिब COX-2 वर्ग की सूजन-रोधी दवा है, जो घुटने और कूल्हे के osteoarthritis में दी जाती है। भारत में स्वीकृत है, FDA स्वीकृति नहीं है।",
+    "uses": [
+      "वयस्कों में घुटने या कूल्हे का osteoarthritis"
+    ],
+    "howItWorks": "यह सूजन वाले COX-2 enzyme को रोकती है।",
+    "sideEffects": [
+      "अपच",
+      "पेट दर्द",
+      "पैरों में सूजन",
+      "गंभीर: दिल का दौरा या stroke",
+      "पेट में रक्तस्राव"
+    ],
+    "precautions": [
+      "दिल रोग या stroke रहा हो तो बताएं",
+      "अल्सर में न लें",
+      "दूसरी NSAID साथ न लें",
+      "बच्चों को न दें",
+      "गर्भावस्था में न लें; स्तनपान के दौरान डॉक्टर की सलाह के बिना न लें"
+    ],
+    "faq": [
+      {
+        "q": "यह किस काम आती है?",
+        "a": "घुटने-कूल्हे के osteoarthritis में।"
+      },
+      {
+        "q": "क्या यह पूरी तरह सुरक्षित है?",
+        "a": "नहीं, NSAID वाले जोखिम रहते हैं।"
+      },
+      {
+        "q": "क्या FDA से स्वीकृत है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "क्या दिल के मरीज ले सकते हैं?",
+        "a": "डॉक्टर की सलाह जरूरी है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "PMC: polmacoxib, a review of the newer NSAID in osteoarthritis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11099947/"
+    },
+    {
+      "title": "PMC: polmacoxib 2 mg in hip and knee osteoarthritis, Indian open-label study",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12620752/"
+    }
+  ]
+}

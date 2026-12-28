@@ -1,0 +1,131 @@
+{
+  "slug": "sodium-feredetate-folic-acid-vitamin-b12",
+  "name": "Sodium Feredetate + Folic Acid + Vitamin B12",
+  "therapeuticClass": "Haematinic",
+  "category": "vitamins-minerals-nutraceuticals",
+  "aliases": [
+    "Sodium iron edetate",
+    "Sodium ferredetate"
+  ],
+  "metaTitle": "Sodium Feredetate + Folic Acid + B12: Uses",
+  "metaDescription": "Sodium feredetate with folic acid and vitamin B12 syrups and tablets for nutritional anaemia. Side effects, cautions and storage.",
+  "regulatoryNote": "We did not find this three-ingredient combination in the Section 26A prohibition lists checked in December 2026, and it was not seen in the DCG(I) approval list up to June 2019, so confirm its approval. Haematinic formulas with extra ingredients may be treated differently, so match the full composition against current CDSCO lists.",
+  "description": "Sodium feredetate with folic acid and vitamin B12 is a blood-building combination used for anaemia linked to iron, folate or B12 shortage, including in pregnancy when a doctor advises it. Sodium feredetate is a chelated iron that is gentle on teeth. The cause of anaemia should be confirmed by blood tests.",
+  "schedule": "",
+  "mechanism": "Sodium feredetate releases iron after absorption, which the body uses to make haemoglobin. Folic acid and vitamin B12 are needed for DNA synthesis so that red cells mature properly. Lacking any of the three can cause anaemia, though each produces a different blood picture.",
+  "uses": [
+    "Iron deficiency anaemia with possible folate or B12 shortage",
+    "Anaemia prevention or treatment in pregnancy as advised",
+    "Nutritional anaemia in children with suitable liquid strengths"
+  ],
+  "sideEffects": {
+    "common": [
+      "Dark or black stools",
+      "Nausea",
+      "Constipation or loose stools",
+      "Stomach pain",
+      "Loss of appetite"
+    ],
+    "serious": [
+      "Allergic reaction",
+      "Accidental iron overdose in children, which can be fatal",
+      "Masked nerve damage from untreated B12 deficiency"
+    ]
+  },
+  "precautions": [
+    "Not for haemochromatosis, haemosiderosis or repeated blood transfusion",
+    "Keep out of reach of children",
+    "Tea, milk, antacids, calcium and acid reducers lower iron absorption",
+    "Separate from tetracyclines, quinolones and levothyroxine",
+    "Folic acid can hide pernicious anaemia",
+    "Black stool can confuse occult blood testing",
+    "Pregnancy: in the first three months take it only after a doctor's assessment. Breastfeeding: take it on a doctor's advice"
+  ],
+  "forms": "Commonly marketed in India as syrups, drops and tablets. Elemental iron content differs between brands, so compare labels by elemental iron, not salt weight.",
+  "storage": "Store as directed on the pack, usually below 30°C, protected from moisture and light, and out of the reach of children.",
+  "tradeNote": "A regular line for gynaecologists, paediatricians and general physicians, with syrups leading in children. Check expiry and cap seals on liquids, and keep them away from heat and light.",
+  "faq": [
+    {
+      "q": "What is sodium feredetate?",
+      "a": "A chelated form of iron where the iron is bound until it is absorbed, so liquids do not stain teeth as ferrous salts can."
+    },
+    {
+      "q": "Why add B12 and folic acid?",
+      "a": "Red blood cells need both, and shortages often occur together with iron lack."
+    },
+    {
+      "q": "Why are my stools black?",
+      "a": "Unabsorbed iron darkens stools. Report tarry, sticky stools or pain, which may mean bleeding."
+    },
+    {
+      "q": "Can I take it with milk or tea?",
+      "a": "Better to keep a gap, because both reduce iron absorption."
+    },
+    {
+      "q": "How long will treatment last?",
+      "a": "Your doctor decides from repeat blood tests. Stores take longer to refill than haemoglobin takes to rise."
+    }
+  ],
+  "hi": {
+    "name": "सोडियम फेरेडेटेट + फोलिक एसिड + विटामिन B12",
+    "title": "सोडियम फेरेडेटेट + फोलिक एसिड + विटामिन B12 के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह खून की कमी में दी जाने वाली दवा है, जिसमें chelated iron, फोलिक एसिड और B12 होते हैं। कमी का कारण खून की जांच से तय करें।",
+    "uses": [
+      "iron की कमी वाली anaemia",
+      "गर्भावस्था में डॉक्टर की सलाह पर",
+      "बच्चों की पोषण संबंधी खून की कमी"
+    ],
+    "howItWorks": "iron हीमोग्लोबिन बनाता है; फोलिक एसिड और B12 लाल कोशिकाओं को ठीक से बनने में मदद करते हैं।",
+    "sideEffects": [
+      "काला मल",
+      "जी मिचलाना",
+      "कब्ज या दस्त",
+      "पेट दर्द",
+      "गंभीर: बच्चों में गलती से ज्यादा मात्रा (जानलेवा हो सकती है)"
+    ],
+    "precautions": [
+      "बच्चों की पहुंच से दूर रखें",
+      "iron overload वाले रोग में न लें",
+      "चाय-दूध से अंतर रखें",
+      "दूसरी दवाओं के बारे में बताएं",
+      "गर्भावस्था: पहले तीन महीनों में डॉक्टर की जांच-सलाह के बाद ही लें",
+      "स्तनपान: डॉक्टर की सलाह से लें"
+    ],
+    "faq": [
+      {
+        "q": "काला मल क्यों?",
+        "a": "बिना सोखे iron के कारण।"
+      },
+      {
+        "q": "बच्चों को दे सकते हैं?",
+        "a": "डॉक्टर की बताई मात्रा में।"
+      },
+      {
+        "q": "चाय के साथ?",
+        "a": "अंतर रखें।"
+      },
+      {
+        "q": "कितने दिन?",
+        "a": "जांच देखकर डॉक्टर तय करेंगे।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "EMC: Sytron (sodium feredetate) oral solution summary of product characteristics",
+      "url": "https://www.medicines.org.uk/emc/product/8791/smpc"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Folic acid",
+      "url": "https://medlineplus.gov/druginfo/meds/a682591.html"
+    },
+    {
+      "title": "CDSCO: Consolidated list of drugs prohibited under Section 26A",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/Updated%20Banned%20Drugs%20List.pdf"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to June 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalNewDrugs/dciApprovedfdc.pdf"
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "slug": "ramipril",
+  "name": "Ramipril",
+  "therapeuticClass": "ACE inhibitor",
+  "category": "cardiovascular-hypertension",
+  "aliases": [],
+  "metaTitle": "Ramipril: Uses, Side Effects, Precautions",
+  "metaDescription": "Ramipril is an ACE inhibitor for blood pressure, heart failure after heart attack and heart risk reduction. Uses, side effects, warnings.",
+  "description": "Ramipril is an angiotensin converting enzyme (ACE) inhibitor. It is used for high blood pressure, for heart failure after a heart attack, and to lower the risk of heart attack and stroke in selected high-risk adults aged 55 or older. It is a prescription medicine and must not be taken in pregnancy.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Ramipril is converted in the liver to ramiprilat, which blocks the enzyme that makes angiotensin II. Blood vessels relax and the body holds less salt and water. Blood pressure falls and the heart works against less resistance. The same enzyme breaks down bradykinin, which explains the dry cough some people get.",
+  "uses": [
+    "High blood pressure",
+    "Heart failure after a heart attack",
+    "Lowering risk of heart attack, stroke and cardiovascular death in high-risk adults"
+  ],
+  "sideEffects": {
+    "common": [
+      "Dry persistent cough",
+      "Dizziness",
+      "Headache",
+      "Tiredness",
+      "Low blood pressure"
+    ],
+    "serious": [
+      "Angioedema of face, tongue or throat",
+      "High potassium",
+      "Kidney function worsening",
+      "Severe low blood pressure",
+      "Liver injury with jaundice"
+    ]
+  },
+  "precautions": [
+    "Boxed warning: can injure or kill the unborn baby; do not use in pregnancy and stop as soon as it is detected",
+    "Do not use with a history of angioedema",
+    "Do not take with sacubitril-valsartan or within 36 hours of it",
+    "Do not combine with aliskiren in diabetes",
+    "Potassium supplements and potassium-sparing diuretics raise potassium",
+    "NSAIDs can reduce the effect and harm the kidneys",
+    "Kidney function and potassium need monitoring",
+    "Not recommended while breastfeeding"
+  ],
+  "forms": "Commonly marketed in India as tablets and capsules of 1.25 mg, 2.5 mg, 5 mg and 10 mg, and in combinations with hydrochlorothiazide, amlodipine or metoprolol.",
+  "storage": "Store as directed on the pack, usually below 30°C, protected from moisture and light, and out of the reach of children.",
+  "tradeNote": "Ramipril is a chronic cardiac product with steady repeat demand, prescribed by physicians, cardiologists, diabetologists and nephrologists. It is Schedule H, so sell only on prescription and keep batch-wise purchase and sale records.",
+  "faq": [
+    {
+      "q": "What is ramipril used for?",
+      "a": "Ramipril is used for high blood pressure, heart failure after a heart attack and to reduce heart and stroke risk in selected adults. A doctor decides whether it suits you."
+    },
+    {
+      "q": "Why does ramipril cause a dry cough?",
+      "a": "ACE inhibitors stop the breakdown of bradykinin, which can irritate the airway. Tell your doctor if the cough bothers you; another class of medicine may be considered."
+    },
+    {
+      "q": "Is ramipril safe in pregnancy?",
+      "a": "No. Ramipril carries a boxed warning for fetal injury and death. Tell your doctor at once if you are pregnant or planning a pregnancy."
+    },
+    {
+      "q": "Can ramipril be taken with potassium tablets?",
+      "a": "Only under medical advice. Ramipril raises potassium, and supplements, some diuretics and salt substitutes can push it to a dangerous level."
+    },
+    {
+      "q": "What should I do if my lips or tongue swell?",
+      "a": "Treat it as an emergency. Angioedema can block breathing. Go to a hospital immediately and do not take another dose."
+    }
+  ],
+  "hi": {
+    "name": "रैमिप्रिल",
+    "title": "रैमिप्रिल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "रैमिप्रिल ACE inhibitor वर्ग की दवा है, जो हाई ब्लड प्रेशर, हार्ट अटैक के बाद हार्ट फेल्योर और हृदय जोखिम घटाने में दी जाती है। गर्भावस्था में नहीं लेनी चाहिए।",
+    "uses": [
+      "हाई ब्लड प्रेशर",
+      "हार्ट अटैक के बाद हार्ट फेल्योर",
+      "उच्च जोखिम वालों में हार्ट अटैक और स्ट्रोक का खतरा घटाना"
+    ],
+    "howItWorks": "यह angiotensin II बनना रोककर रक्त नलियों को फैलाती है और दबाव घटाती है।",
+    "sideEffects": [
+      "सूखी खांसी",
+      "चक्कर",
+      "सिरदर्द",
+      "गंभीर: चेहरे या गले की सूजन",
+      "पोटैशियम बढ़ना"
+    ],
+    "precautions": [
+      "गर्भावस्था में न लें; गर्भ का पता चलते ही बंद करके डॉक्टर को बताएं",
+      "पहले angioedema हुआ हो तो न लें",
+      "sacubitril-valsartan के साथ या 36 घंटे के भीतर न लें",
+      "पोटैशियम और किडनी की जांच कराते रहें",
+      "स्तनपान में इसकी सलाह नहीं है"
+    ],
+    "faq": [
+      {
+        "q": "रैमिप्रिल किसलिए दी जाती है?",
+        "a": "ब्लड प्रेशर और हृदय से जुड़ी कुछ स्थितियों में, डॉक्टर की सलाह पर।"
+      },
+      {
+        "q": "इससे खांसी क्यों होती है?",
+        "a": "यह bradykinin का टूटना घटाती है, जिससे सूखी खांसी हो सकती है। डॉक्टर को बताएं।"
+      },
+      {
+        "q": "क्या गर्भावस्था में ले सकते हैं?",
+        "a": "नहीं। इससे गर्भस्थ शिशु को गंभीर नुकसान हो सकता है।"
+      },
+      {
+        "q": "होंठ या गला सूज जाए तो?",
+        "a": "तुरंत अस्पताल जाएं और अगली खुराक न लें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Ramipril capsules prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=45707435-4fc8-457e-9ff2-02d7be9b4a6e"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Ramipril",
+      "url": "https://medlineplus.gov/druginfo/meds/a692027.html"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules H and H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

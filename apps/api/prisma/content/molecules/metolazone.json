@@ -1,0 +1,124 @@
+{
+  "slug": "metolazone",
+  "name": "Metolazone",
+  "therapeuticClass": "Thiazide-like diuretic",
+  "category": "cardiovascular-hypertension",
+  "aliases": [
+    "Metolazone tablets",
+    "मेटोलाज़ोन"
+  ],
+  "metaTitle": "Metolazone: Uses, Side Effects and Cautions",
+  "metaDescription": "Metolazone is a thiazide-like water tablet for oedema and high blood pressure. Read electrolyte warnings, precautions and forms.",
+  "description": "Metolazone is a thiazide-like diuretic, or water tablet, used for swelling from heart failure or kidney disease and for high blood pressure. Because it can cause large losses of salt and potassium, it needs blood tests and a registered medical practitioner’s prescription.",
+  "schedule": "",
+  "mechanism": "Metolazone blocks sodium and chloride reabsorption in the distal tubule of the kidney, so more salt and water pass in the urine. Unlike many thiazides it can keep working when kidney function is reduced. Combined with a loop diuretic the effect can be very strong.",
+  "uses": [
+    "Oedema in congestive heart failure",
+    "Oedema in kidney disease, including nephrotic syndrome",
+    "Hypertension, alone or with other blood pressure medicines"
+  ],
+  "sideEffects": {
+    "common": [
+      "Dizziness",
+      "Headache",
+      "Muscle cramps",
+      "Frequent urination",
+      "Weakness"
+    ],
+    "serious": [
+      "Severe low potassium, sodium or magnesium",
+      "Irregular heartbeat",
+      "Dehydration and kidney injury",
+      "Severe skin reactions",
+      "Gout"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in anuria and hepatic coma or pre-coma",
+    "Check electrolytes and kidney function regularly",
+    "With furosemide, watch for excessive fluid and salt loss",
+    "Lithium levels can rise",
+    "Care with digoxin, diabetes and gout",
+    "Different metolazone formulations are not interchangeable; stand up slowly to avoid falls",
+    "Pregnancy: only if a doctor finds it clearly needed; it crosses the placenta",
+    "Breastfeeding: it appears in breast milk; do not breastfeed while taking it unless the doctor decides otherwise"
+  ],
+  "forms": "Marketed in India as tablets, commonly 2.5 mg and 5 mg, also in combination with other diuretics such as torsemide.",
+  "storage": "Store as directed on the pack, usually below 25 to 30 degrees C, dry and away from light, out of the reach of children.",
+  "tradeNote": "Metolazone is used by cardiologists, nephrologists and physicians, often as an add-on in resistant swelling. Supply on prescription and store dry. Keep combination packs distinct from single-ingredient stock.",
+  "faq": [
+    {
+      "q": "What is metolazone used for?",
+      "a": "It removes extra fluid in heart failure and kidney disease and can lower high blood pressure."
+    },
+    {
+      "q": "Why is metolazone given with furosemide?",
+      "a": "The two act at different parts of the kidney, so together they can clear fluid that one alone cannot. The pair needs close blood test monitoring."
+    },
+    {
+      "q": "What are signs of low potassium?",
+      "a": "Weakness, muscle cramps and palpitations can signal it. Report them and get a blood test."
+    },
+    {
+      "q": "Can metolazone cause gout?",
+      "a": "It can raise uric acid and trigger attacks in people prone to gout. Tell your doctor if you have had gout."
+    },
+    {
+      "q": "When should it be taken?",
+      "a": "Doctors commonly advise earlier in the day to avoid night-time urination, but follow your own prescription."
+    }
+  ],
+  "hi": {
+    "name": "मेटोलाज़ोन",
+    "title": "मेटोलाज़ोन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "मेटोलाज़ोन पेशाब बढ़ाने वाली (diuretic) दवा है, जो दिल या गुर्दे की बीमारी की सूजन और हाई BP में दी जाती है। खून की जांच के साथ डॉक्टर की निगरानी में लें।",
+    "uses": [
+      "हार्ट फेल्योर की सूजन",
+      "गुर्दे की बीमारी की सूजन",
+      "हाई ब्लड प्रेशर"
+    ],
+    "howItWorks": "यह गुर्दे से नमक और पानी बाहर निकालती है।",
+    "sideEffects": [
+      "चक्कर, कमजोरी",
+      "मांसपेशी में ऐंठन",
+      "पोटैशियम और सोडियम कम होना (गंभीर)",
+      "डिहाइड्रेशन"
+    ],
+    "precautions": [
+      "पेशाब बंद हो तो न लें",
+      "नियमित खून जांच कराएं",
+      "lithium या digoxin लेते हों तो बताएं",
+      "धीरे से खड़े हों",
+      "गर्भावस्था: डॉक्टर को साफ़ ज़रूरत लगे तभी; यह placenta पार करती है",
+      "स्तनपान: दवा दूध में जाती है; डॉक्टर अन्यथा न कहें तो दवा के साथ स्तनपान न कराएं"
+    ],
+    "faq": [
+      {
+        "q": "मेटोलाज़ोन किस काम आती है?",
+        "a": "शरीर में जमा पानी और हाई BP में।"
+      },
+      {
+        "q": "क्या जांच जरूरी है?",
+        "a": "हां, नमक, पोटैशियम और गुर्दे की।"
+      },
+      {
+        "q": "furosemide के साथ क्यों?",
+        "a": "ज्यादा असर के लिए, पर निगरानी जरूरी है।"
+      },
+      {
+        "q": "कमजोरी या ऐंठन हो तो?",
+        "a": "डॉक्टर को बताएं, पोटैशियम कम हो सकता है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Metolazone prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5c1e1f86-11e1-4e86-a752-56d24cecda80"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

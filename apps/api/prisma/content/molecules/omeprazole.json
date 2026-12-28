@@ -1,0 +1,126 @@
+{
+  "slug": "omeprazole",
+  "name": "Omeprazole",
+  "therapeuticClass": "Proton pump inhibitor",
+  "category": "gastroenterology-antacids",
+  "aliases": [
+    "Omeprazole magnesium"
+  ],
+  "metaTitle": "Omeprazole: Uses, Side Effects, Precautions",
+  "metaDescription": "Omeprazole for acid reflux, ulcers and H. pylori: how this PPI works, side effects, interactions such as clopidogrel, and capsule forms.",
+  "description": "Omeprazole is a proton pump inhibitor that reduces the amount of acid the stomach makes. Doctors use it for reflux disease, erosive damage to the food pipe, stomach and duodenal ulcers, Zollinger-Ellison syndrome and, with antibiotics, H. pylori infection. It is for heartburn that keeps returning, not for instant relief.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Omeprazole is activated inside the acid-producing parietal cells and binds the H+/K+ ATPase, the pump that releases acid. Acid output stays low until new pumps are made, so the effect outlasts the drug in the blood and builds over the first few days.",
+  "uses": [
+    "Gastro-oesophageal reflux disease",
+    "Healing and maintenance of erosive oesophagitis",
+    "Active duodenal and benign gastric ulcer",
+    "H. pylori eradication with antibiotics",
+    "Zollinger-Ellison syndrome and other high-acid states"
+  ],
+  "sideEffects": {
+    "common": [
+      "Headache",
+      "Abdominal pain",
+      "Nausea or vomiting",
+      "Diarrhoea",
+      "Flatulence"
+    ],
+    "serious": [
+      "Acute tubulointerstitial nephritis",
+      "C. difficile diarrhoea",
+      "Low magnesium",
+      "Fractures with long or high-dose use",
+      "Severe skin reactions",
+      "Vitamin B12 deficiency"
+    ]
+  },
+  "precautions": [
+    "Avoid with clopidogrel, since omeprazole can weaken its effect",
+    "Contraindicated with rilpivirine-containing medicines",
+    "Affects methotrexate and some antifungal and HIV drugs",
+    "Trouble swallowing, black stools or weight loss need investigation",
+    "Review long-term use periodically",
+    "Pregnancy and breastfeeding: take only on a doctor's advice; it may pass into milk. Liver disease also needs advice"
+  ],
+  "forms": "Commonly marketed in India as 20 mg and 40 mg gastro-resistant capsules, injection, and capsules combined with domperidone.",
+  "storage": "Store at room temperature, dry and away from light, as the pack directs, and out of the reach of children.",
+  "tradeNote": "A long-established acid-suppression line in the gastrointestinal segment, prescribed by general physicians, gastroenterologists and surgeons. Protect capsules from humidity, and supply against prescription with licence-required records.",
+  "faq": [
+    {
+      "q": "What is omeprazole used for?",
+      "a": "It lowers stomach acid to treat reflux disease, ulcers and high-acid conditions, and is part of H. pylori treatment along with antibiotics."
+    },
+    {
+      "q": "Why should omeprazole not be taken with clopidogrel?",
+      "a": "Omeprazole can reduce the activation of clopidogrel, which may lower its protection against clots. Ask your doctor about an alternative acid medicine."
+    },
+    {
+      "q": "Does omeprazole work immediately?",
+      "a": "No. It can take one to four days for the full effect. An antacid acts faster but for a much shorter time."
+    },
+    {
+      "q": "Is long-term omeprazole safe?",
+      "a": "Some people need it, but long use is linked to fractures, low magnesium, low B12 and gut infection, so it should be reviewed."
+    },
+    {
+      "q": "Can the capsule contents be chewed?",
+      "a": "No. The pellets are coated to get past stomach acid. Ask a pharmacist if you cannot swallow capsules."
+    }
+  ],
+  "hi": {
+    "name": "ओमेप्राज़ोल",
+    "title": "ओमेप्राज़ोल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "ओमेप्राज़ोल पेट का एसिड घटाने वाली PPI दवा है। यह reflux, पेट और आंत के अल्सर तथा H. pylori के इलाज में दी जाती है। तुरंत राहत की दवा नहीं है।",
+    "uses": [
+      "reflux (GERD)",
+      "भोजन नली के घाव",
+      "पेट और duodenum के अल्सर",
+      "antibiotics के साथ H. pylori",
+      "Zollinger-Ellison syndrome"
+    ],
+    "howItWorks": "यह एसिड छोड़ने वाले proton pump को रोकती है, इसलिए असर देर तक रहता है।",
+    "sideEffects": [
+      "सिरदर्द",
+      "पेट दर्द",
+      "दस्त",
+      "गंभीर: किडनी की सूजन",
+      "हड्डी टूटने का खतरा (लंबे उपयोग में)"
+    ],
+    "precautions": [
+      "clopidogrel लेते हों तो बताएं",
+      "काला मल या वजन घटे तो जांच कराएं",
+      "लंबे उपयोग की समीक्षा कराएं",
+      "गर्भावस्था में पूछकर लें",
+      "स्तनपान: दवा दूध में जा सकती है, डॉक्टर से पूछकर लें"
+    ],
+    "faq": [
+      {
+        "q": "ओमेप्राज़ोल कब दी जाती है?",
+        "a": "एसिड से जुड़ी बीमारियों और अल्सर में।"
+      },
+      {
+        "q": "क्या तुरंत असर करती है?",
+        "a": "नहीं, पूरा असर आने में कुछ दिन लगते हैं।"
+      },
+      {
+        "q": "clopidogrel के साथ ले सकते हैं?",
+        "a": "आम तौर पर बचा जाता है, डॉक्टर से पूछें।"
+      },
+      {
+        "q": "क्या कैप्सूल चबा सकते हैं?",
+        "a": "नहीं, पूरा निगलें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Omeprazole delayed-release capsules prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0fb314cb-6291-422c-98ff-24d8449992f6"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

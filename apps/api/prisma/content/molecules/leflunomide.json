@@ -1,0 +1,123 @@
+{
+  "slug": "leflunomide",
+  "name": "Leflunomide",
+  "therapeuticClass": "Disease-modifying antirheumatic drug",
+  "category": "immunology-rheumatology",
+  "aliases": [
+    "leflunomide tablets"
+  ],
+  "metaTitle": "Leflunomide: Uses, Warnings and Forms",
+  "metaDescription": "Leflunomide is a DMARD for active rheumatoid arthritis. Boxed warnings on pregnancy and liver injury, washout procedure, tests and side effects.",
+  "description": "Leflunomide is a disease-modifying medicine for active rheumatoid arthritis in adults. It carries boxed warnings for harm to the unborn baby and serious liver injury. It stays in the body for a very long time, so stopping it may need a washout procedure.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Its active metabolite, teriflunomide, blocks dihydro-orotate dehydrogenase, an enzyme needed to build pyrimidines. Activated lymphocytes depend on this supply, so their multiplication slows and joint inflammation and damage reduce over weeks.",
+  "uses": [
+    "Active rheumatoid arthritis in adults",
+    "Active psoriatic arthritis where the label includes it"
+  ],
+  "sideEffects": {
+    "common": [
+      "Diarrhoea",
+      "Hair thinning",
+      "Raised liver enzymes",
+      "Raised blood pressure",
+      "Rash"
+    ],
+    "serious": [
+      "Severe liver failure",
+      "Serious infections including tuberculosis reactivation",
+      "Interstitial lung disease",
+      "Low blood counts",
+      "Severe skin reactions",
+      "Peripheral nerve damage"
+    ]
+  },
+  "precautions": [
+    "Boxed warning: contraindicated in pregnancy. Do not breastfeed while taking it",
+    "Boxed warning: not for people with pre-existing liver disease",
+    "Exclude pregnancy and use contraception until drug levels are confirmed low",
+    "Accelerated elimination with cholestyramine or charcoal may be needed",
+    "Monitor liver enzymes, blood counts and blood pressure",
+    "Screen for latent tuberculosis",
+    "Methotrexate together adds liver risk"
+  ],
+  "forms": "Commonly marketed in India as 10 mg and 20 mg film-coated tablets.",
+  "storage": "Keep the tablets dry and below the labelled temperature.",
+  "tradeNote": "A rheumatology product prescribed by rheumatologists and orthopaedicians with monitoring. Demand is repeat based. Supply only on prescription and pass on the pregnancy warning on the label.",
+  "faq": [
+    {
+      "q": "What is leflunomide used for?",
+      "a": "To control active rheumatoid arthritis and slow joint damage. It is not a simple painkiller."
+    },
+    {
+      "q": "Can leflunomide be taken if planning pregnancy?",
+      "a": "No. It must be stopped, removed with a washout and blood levels checked before conception. Plan this with the doctor."
+    },
+    {
+      "q": "What is a leflunomide washout?",
+      "a": "A course of cholestyramine or activated charcoal that removes the drug much faster than waiting."
+    },
+    {
+      "q": "Which tests are needed?",
+      "a": "Liver enzymes, blood counts and blood pressure at the start and regularly after, plus tuberculosis screening beforehand."
+    },
+    {
+      "q": "Does leflunomide cause hair fall?",
+      "a": "Hair thinning is a known effect. Discuss it before changing or stopping treatment."
+    }
+  ],
+  "hi": {
+    "name": "लेफ्लुनोमाइड",
+    "title": "लेफ्लुनोमाइड के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "लेफ्लुनोमाइड rheumatoid arthritis की DMARD दवा है। गर्भावस्था में यह सख्त मना है और liver को गंभीर नुकसान कर सकती है। शरीर से निकलने में लंबा समय लगता है।",
+    "uses": [
+      "वयस्कों में सक्रिय rheumatoid arthritis",
+      "सक्रिय psoriatic arthritis, जहां label में हो"
+    ],
+    "howItWorks": "यह सक्रिय immune कोशिकाओं का बढ़ना धीमा करती है।",
+    "sideEffects": [
+      "दस्त",
+      "बाल पतले होना",
+      "BP बढ़ना",
+      "गंभीर: liver फेल होना, संक्रमण"
+    ],
+    "precautions": [
+      "गर्भावस्था और स्तनपान में न लें; गर्भनिरोधक जरूरी",
+      "liver रोग में न लें",
+      "नियमित जांच कराएं",
+      "TB का इतिहास बताएं"
+    ],
+    "faq": [
+      {
+        "q": "क्या गर्भधारण की योजना में ले सकते हैं?",
+        "a": "नहीं, पहले washout और जांच जरूरी है।"
+      },
+      {
+        "q": "washout क्या है?",
+        "a": "दवा को जल्दी शरीर से निकालने की प्रक्रिया।"
+      },
+      {
+        "q": "कौन सी जांच?",
+        "a": "liver, CBC और BP।"
+      },
+      {
+        "q": "क्या बाल झड़ते हैं?",
+        "a": "हो सकता है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Leflunomide tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=006b5bf4-97c0-48dc-8e5e-3c6f64d7bdc1"
+    },
+    {
+      "title": "MedlinePlus: Leflunomide",
+      "url": "https://medlineplus.gov/druginfo/meds/a600032.html"
+    },
+    {
+      "title": "CDSCO: Drugs Rules, 1945, compiled up to July 2024 (Schedules G and H)",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/drug_rules/Drugs%20Rules%201945_2024%2009.pdf"
+    }
+  ]
+}

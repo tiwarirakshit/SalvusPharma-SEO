@@ -1,0 +1,120 @@
+{
+  "slug": "lisinopril",
+  "name": "Lisinopril",
+  "therapeuticClass": "ACE inhibitor",
+  "category": "cardiovascular-hypertension",
+  "aliases": [
+    "lisinopril dihydrate"
+  ],
+  "metaTitle": "Lisinopril: Uses, Side Effects and Cautions",
+  "metaDescription": "Lisinopril is an ACE inhibitor for hypertension, heart failure and after heart attack. Pregnancy warning, angioedema, cough and potassium.",
+  "description": "Lisinopril is an ACE inhibitor used for high blood pressure, as add-on treatment in heart failure and after a heart attack. It must be stopped as soon as pregnancy is detected because it can injure or kill the fetus. Dry cough and, rarely, swelling of the face or throat can occur.",
+  "schedule": "",
+  "mechanism": "Lisinopril blocks angiotensin converting enzyme, so less of the vessel-tightening hormone angiotensin II is formed and less aldosterone is released. Blood pressure and strain on the heart fall. The same enzyme breaks down bradykinin, which explains cough and angioedema.",
+  "uses": [
+    "Hypertension in adults and children from six years",
+    "Add-on therapy in heart failure",
+    "Treatment of acute heart attack in stable patients"
+  ],
+  "sideEffects": {
+    "common": [
+      "Dry cough",
+      "Dizziness",
+      "Headache",
+      "Tiredness",
+      "Low blood pressure on first doses"
+    ],
+    "serious": [
+      "Angioedema",
+      "High potassium",
+      "Acute kidney injury",
+      "Liver injury starting with jaundice",
+      "Severe low blood pressure"
+    ]
+  },
+  "precautions": [
+    "Contraindicated with past angioedema, with sacubitril within 36 hours, and with aliskiren in diabetes",
+    "Avoid potassium supplements and salt substitutes without advice",
+    "NSAIDs can reduce the effect and harm kidneys",
+    "Lithium levels can rise",
+    "Check creatinine and potassium, with extra care if a kidney artery is narrowed",
+    "Can harm or kill the unborn baby: do not take in pregnancy, and contact the doctor at once if pregnancy occurs",
+    "Do not breastfeed while taking it"
+  ],
+  "forms": "Commonly marketed in India as 2.5 mg, 5 mg and 10 mg tablets, and combinations with other antihypertensives.",
+  "storage": "Keep tablets dry at room temperature.",
+  "tradeNote": "A chronic cardiovascular line prescribed by physicians, cardiologists and nephrologists with monthly refills. Supply on prescription and keep strengths clearly arranged.",
+  "faq": [
+    {
+      "q": "What is lisinopril used for?",
+      "a": "For high blood pressure, heart failure and protection soon after a heart attack, as prescribed."
+    },
+    {
+      "q": "Why does lisinopril cause cough?",
+      "a": "It lets bradykinin build up in the airways. A doctor can switch to another class if the cough is troublesome."
+    },
+    {
+      "q": "Can lisinopril be used in pregnancy?",
+      "a": "No. Tell your doctor immediately if you are pregnant or planning to be."
+    },
+    {
+      "q": "What is angioedema?",
+      "a": "Sudden swelling of the lips, tongue, face, throat or bowel. Throat swelling is an emergency."
+    },
+    {
+      "q": "Should I avoid potassium?",
+      "a": "Do not take potassium tablets or salt substitutes unless your doctor agrees, and have blood levels checked."
+    }
+  ],
+  "hi": {
+    "name": "लिसिनोप्रिल",
+    "title": "लिसिनोप्रिल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "लिसिनोप्रिल ACE inhibitor दवा है, जो high BP, heart failure और heart attack के बाद दी जाती है। गर्भावस्था में यह बच्चे को गंभीर नुकसान कर सकती है।",
+    "uses": [
+      "high blood pressure",
+      "heart failure में साथ की दवा",
+      "heart attack के बाद"
+    ],
+    "howItWorks": "यह नसें सिकोड़ने वाले angiotensin II को घटाती है।",
+    "sideEffects": [
+      "सूखी खांसी",
+      "चक्कर",
+      "गंभीर: चेहरे या गले में सूजन, potassium बढ़ना"
+    ],
+    "precautions": [
+      "पहले angioedema हुआ हो तो न लें",
+      "potassium supplement बिना सलाह न लें",
+      "creatinine जांच कराएं",
+      "गर्भस्थ शिशु को नुकसान या मृत्यु हो सकती है: गर्भावस्था में न लें, गर्भ ठहरे तो तुरंत डॉक्टर से मिलें",
+      "इसे लेते समय स्तनपान न कराएं"
+    ],
+    "faq": [
+      {
+        "q": "खांसी क्यों होती है?",
+        "a": "bradykinin जमा होने से।"
+      },
+      {
+        "q": "गर्भावस्था में?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "गले में सूजन हो तो?",
+        "a": "तुरंत अस्पताल जाएं।"
+      },
+      {
+        "q": "क्या potassium बढ़ सकता है?",
+        "a": "हां, जांच कराएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Lisinopril tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=021831ab-dfeb-40fc-aede-4aa1fbb8d918"
+    },
+    {
+      "title": "MedlinePlus: Lisinopril",
+      "url": "https://medlineplus.gov/druginfo/meds/a692051.html"
+    }
+  ]
+}

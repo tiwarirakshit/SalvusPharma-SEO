@@ -1,0 +1,127 @@
+{
+  "slug": "estradiol",
+  "name": "Estradiol",
+  "therapeuticClass": "Oestrogen hormone",
+  "category": "gynaecology",
+  "aliases": [
+    "oestradiol",
+    "estradiol valerate"
+  ],
+  "metaTitle": "Estradiol: Uses, Side Effects, Forms",
+  "metaDescription": "Estradiol is an oestrogen used for menopausal symptoms and low oestrogen states. Read its serious warnings, precautions and common forms.",
+  "description": "Estradiol is the main natural oestrogen, used as hormone therapy for menopausal hot flushes and vaginal dryness, and when the ovaries make too little oestrogen. It can raise the risk of clots, stroke and some cancers, so a registered medical practitioner must weigh benefit against risk and review it regularly.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Estradiol binds oestrogen receptors in the uterus, vagina, bone, brain and liver. It replaces the hormone the ovaries no longer supply, which calms temperature regulation, restores the vaginal lining and slows bone loss. It also raises liver production of some clotting factors.",
+  "uses": [
+    "Moderate to severe hot flushes and night sweats of menopause",
+    "Vulval and vaginal atrophy due to menopause",
+    "Low oestrogen from hypogonadism, ovary removal or primary ovarian failure",
+    "Prevention of postmenopausal osteoporosis in selected women",
+    "Palliative treatment of certain advanced breast and prostate cancers under specialist care"
+  ],
+  "sideEffects": {
+    "common": [
+      "Breast tenderness",
+      "Headache",
+      "Nausea",
+      "Bloating",
+      "Irregular spotting or bleeding"
+    ],
+    "serious": [
+      "Blood clot in leg or lung",
+      "Stroke or heart attack",
+      "Cancer of the womb lining",
+      "Breast cancer",
+      "Gallbladder disease"
+    ]
+  },
+  "precautions": [
+    "Unopposed oestrogen raises womb cancer risk, so women with a uterus usually also need a progestogen",
+    "Do not use with undiagnosed vaginal bleeding, known or suspected breast cancer, past clots, stroke, heart attack or liver disease",
+    "Report sudden breathlessness, leg swelling, weakness or vision loss at once",
+    "Thyroid medicine, some seizure drugs and rifampicin can interact",
+    "Should not be used to prevent heart disease or dementia",
+    "Do not use in pregnancy",
+    "It passes into breast milk and can reduce milk supply and quality, so use it while breastfeeding only on medical advice"
+  ],
+  "forms": "Commonly marketed in India as estradiol valerate tablets in 1 mg and 2 mg, and as transdermal gel or vaginal preparations.",
+  "storage": "Tablets and gels are kept at room temperature, capped or sealed, away from heat and children.",
+  "tradeNote": "Estradiol belongs to the women's health segment and is prescribed mainly by gynaecologists and endocrinologists. It is a Schedule H hormone, so supply on prescription and keep hormone stock separate and traceable by batch.",
+  "faq": [
+    {
+      "q": "What is estradiol used for?",
+      "a": "It is used mainly for menopausal symptoms and for replacing oestrogen when the ovaries fail or are removed. Specialists also use it for palliation in selected advanced cancers."
+    },
+    {
+      "q": "Why is a progestogen given with estradiol?",
+      "a": "Oestrogen alone thickens the womb lining and can lead to cancer. A progestogen protects the lining in women who still have a uterus."
+    },
+    {
+      "q": "Does estradiol increase clot risk?",
+      "a": "Yes. Clot and stroke risk rises, more so in smokers, older women and those with previous clots. Tell your doctor your full history."
+    },
+    {
+      "q": "Is estradiol a contraceptive?",
+      "a": "Menopausal hormone doses are not reliable contraception. Ask your doctor about birth control if pregnancy is still possible."
+    },
+    {
+      "q": "How long can hormone therapy continue?",
+      "a": "The usual advice is the lowest effective amount for the shortest time that meets your goals, with a review at least yearly."
+    }
+  ],
+  "hi": {
+    "name": "एस्ट्राडियोल",
+    "title": "एस्ट्राडियोल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "एस्ट्राडियोल एक oestrogen हार्मोन है, जो menopause के लक्षणों और हार्मोन की कमी में दिया जाता है। इसके गंभीर जोखिम हैं, इसलिए डॉक्टर की निगरानी जरूरी है।",
+    "uses": [
+      "menopause में गर्मी के दौरे",
+      "योनि का सूखापन",
+      "अंडाशय की कमी या हटाने के बाद",
+      "चुने हुए मामलों में हड्डी की कमजोरी",
+      "विशेषज्ञ की देखरेख में कुछ बढ़े हुए स्तन या prostate कैंसर में राहत के लिए"
+    ],
+    "howItWorks": "यह शरीर में घट चुके oestrogen की जगह लेता है।",
+    "sideEffects": [
+      "स्तन में दर्द",
+      "सिरदर्द",
+      "मितली",
+      "अनियमित रक्तस्राव",
+      "गंभीर: खून का थक्का या stroke"
+    ],
+    "precautions": [
+      "स्तन कैंसर, खून के थक्के, stroke, heart attack या liver रोग हो या पहले हुआ हो तो न लें",
+      "बिना कारण रक्तस्राव की पहले जांच कराएं",
+      "गर्भाशय हो तो progestogen के बारे में पूछें",
+      "गर्भावस्था में न लें",
+      "यह मां के दूध में जाती है और दूध की मात्रा व गुणवत्ता घटा सकती है; स्तनपान में डॉक्टर की सलाह पर ही लें"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह गर्भनिरोधक है?",
+        "a": "नहीं, इसे गर्भनिरोधक न मानें।"
+      },
+      {
+        "q": "क्या इससे कैंसर का खतरा है?",
+        "a": "कुछ कैंसर का खतरा बढ़ सकता है, डॉक्टर से चर्चा करें।"
+      },
+      {
+        "q": "पैर में सूजन हो तो?",
+        "a": "तुरंत अस्पताल जाएं।"
+      },
+      {
+        "q": "क्या खुद से बंद कर सकते हैं?",
+        "a": "पहले डॉक्टर से पूछें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Estradiol tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9333d92f-2585-4b99-aaea-87c01c95125e"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

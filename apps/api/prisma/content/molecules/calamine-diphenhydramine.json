@@ -1,0 +1,110 @@
+{
+  "slug": "calamine-diphenhydramine",
+  "name": "Calamine + Diphenhydramine",
+  "therapeuticClass": "Topical protectant and antihistamine",
+  "category": "dermatology",
+  "aliases": [
+    "Calamine with diphenhydramine"
+  ],
+  "metaTitle": "Calamine + Diphenhydramine: Status and Safety",
+  "metaDescription": "Calamine with diphenhydramine for itchy skin: the 2024 Indian ban on one formulation, safety in children, side effects and checks.",
+  "components": [
+    "calamine"
+  ],
+  "regulatoryNote": "Calamine + diphenhydramine hydrochloride + aloe + glycerine + camphor is prohibited in India (S.O. 3312(E), 2 August 2024). We did not find a plain two-ingredient product in that list, but that does not confirm approval. Check the current CDSCO list and the licence.",
+  "description": "Calamine with diphenhydramine is a skin lotion or cream that adds a topical antihistamine to calamine for itchy minor rashes and bites. A version with aloe, glycerine and camphor was prohibited in India in August 2024. Plain two-ingredient products need their own status check before trade.",
+  "schedule": "",
+  "mechanism": "Calamine dries and cools irritated skin. Diphenhydramine blocks H1 receptors at the site, which may ease itch. Applied over large or broken skin, diphenhydramine can be absorbed.",
+  "uses": [
+    "Short-term relief of itching from insect bites and minor skin irritation"
+  ],
+  "sideEffects": {
+    "common": [
+      "Local burning or dryness",
+      "Redness"
+    ],
+    "serious": [
+      "Allergic contact dermatitis from topical antihistamine",
+      "Drowsiness, confusion or hallucinations from absorption, especially in children"
+    ]
+  },
+  "precautions": [
+    "Do not use with other diphenhydramine products, including oral ones",
+    "Do not apply on large areas, broken or blistered skin",
+    "Avoid on chickenpox or measles without medical advice",
+    "Young children absorb more; ask a paediatrician",
+    "Stop if the rash worsens",
+    "External use only",
+    "Ask the doctor before use in pregnancy or breastfeeding"
+  ],
+  "forms": "Where marketed in India it is a lotion or cream; strengths vary by brand and should be read from the label.",
+  "storage": "Store closed at room temperature away from sunlight.",
+  "tradeNote": "Check the exact composition on every lot: the combination with aloe, glycerine and camphor must not be bought or sold. Ask the supplier for the licence for any two-ingredient product. Dermatologists and general practitioners are the likely prescribers.",
+  "faq": [
+    {
+      "q": "Is calamine with diphenhydramine banned in India?",
+      "a": "The formulation with aloe, glycerine and camphor was prohibited on 2 August 2024. Do not assume other compositions are approved; check the current CDSCO list."
+    },
+    {
+      "q": "Why add diphenhydramine to calamine?",
+      "a": "It aims to block histamine at the skin. The benefit over calamine alone is modest, and it can cause skin allergy."
+    },
+    {
+      "q": "Can children use it?",
+      "a": "Use extra caution. Absorption through damaged skin can cause sleepiness or agitation, so ask a paediatrician."
+    },
+    {
+      "q": "Can I take an antihistamine tablet and apply this too?",
+      "a": "Not diphenhydramine by both routes. Tell your doctor what you already take."
+    }
+  ],
+  "hi": {
+    "name": "कैलामाइन और डाइफेनहाइड्रामिन",
+    "title": "कैलामाइन-डाइफेनहाइड्रामिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "aloe, glycerine और camphor के साथ इसका मिश्रण भारत में अगस्त 2024 से प्रतिबंधित है। कैलामाइन के साथ diphenhydramine वाला लोशन खुजली के लिए है, पर इसकी स्थिति अलग से जांचें।",
+    "uses": [
+      "कीड़े के काटने और हल्की त्वचा जलन की खुजली में थोड़े समय की राहत"
+    ],
+    "howItWorks": "कैलामाइन ठंडक देती है और diphenhydramine histamine को रोकती है।",
+    "sideEffects": [
+      "जलन",
+      "लाली",
+      "गंभीर: त्वचा एलर्जी, बच्चों में सुस्ती या बेचैनी"
+    ],
+    "precautions": [
+      "बड़े या कटे हिस्से पर न लगाएं",
+      "diphenhydramine की गोली साथ न लें",
+      "बच्चों में डॉक्टर से पूछें",
+      "दाने बढ़ें तो बंद करें",
+      "गर्भावस्था या स्तनपान में लेने से पहले डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह भारत में प्रतिबंधित है?",
+        "a": "aloe, glycerine, camphor वाला मिश्रण प्रतिबंधित है।"
+      },
+      {
+        "q": "क्या चिकनपॉक्स में लगाएं?",
+        "a": "डॉक्टर की सलाह के बिना नहीं।"
+      },
+      {
+        "q": "क्या इसे निगल सकते हैं?",
+        "a": "नहीं, केवल बाहर लगाने के लिए।"
+      },
+      {
+        "q": "दुकानदार क्या जांचें?",
+        "a": "लेबल की पूरी सामग्री और लाइसेंस।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: List of 156 prohibited fixed dose combinations, 2 August 2024",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/List%20of%20Prohibited%20FDC%20drugs_%20156%20FDCs_%20dated%2002.08.2024.pdf"
+    },
+    {
+      "title": "DailyMed: Calamine and diphenhydramine hydrochloride cream prescribing information or drug label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5b4add17-6c3d-4093-826a-2edb41c1d1db"
+    }
+  ]
+}

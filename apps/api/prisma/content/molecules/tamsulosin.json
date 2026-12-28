@@ -1,0 +1,122 @@
+{
+  "slug": "tamsulosin",
+  "name": "Tamsulosin",
+  "therapeuticClass": "Alpha-1A blocker",
+  "category": "urology-nephrology",
+  "aliases": [
+    "Tamsulosin hydrochloride"
+  ],
+  "metaTitle": "Tamsulosin: Uses, Side Effects, Forms",
+  "metaDescription": "Tamsulosin relieves urinary symptoms of enlarged prostate. Dizziness, ejaculation changes, cataract surgery and sulfa allergy cautions.",
+  "description": "Tamsulosin is an alpha-1 blocker used to relieve urinary symptoms of benign prostatic hyperplasia in men, such as hesitancy, weak stream and night-time urination. It relaxes muscle in the prostate and bladder neck without shrinking the gland. It is not used to treat high blood pressure.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Tamsulosin blocks alpha-1A and alpha-1D receptors found in the prostate, bladder neck and urethra. Muscle tone falls and urine flows with less resistance. Because it is relatively selective for these subtypes, it affects blood pressure less than older alpha blockers.",
+  "uses": [
+    "Lower urinary tract symptoms of benign prostatic hyperplasia"
+  ],
+  "sideEffects": {
+    "common": [
+      "Dizziness",
+      "Abnormal ejaculation",
+      "Runny nose",
+      "Headache",
+      "Weakness"
+    ],
+    "serious": [
+      "Fainting on standing",
+      "Intraoperative floppy iris syndrome",
+      "Priapism",
+      "Serious skin or allergic reactions"
+    ]
+  },
+  "precautions": [
+    "Tell the eye surgeon before cataract or glaucoma surgery",
+    "Do not combine with other alpha blockers",
+    "Strong CYP3A4 inhibitors raise levels",
+    "Caution with PDE5 inhibitors and blood pressure medicines",
+    "Serious sulfa allergy needs caution",
+    "Rule out prostate cancer before and during treatment",
+    "Not meant for women, so it should not be taken in pregnancy",
+    "It is also not meant to be taken while breastfeeding"
+  ],
+  "forms": "Commonly marketed in India as 0.2 mg and 0.4 mg modified release capsules or tablets, and in combinations with dutasteride, finasteride, tadalafil or solifenacin.",
+  "storage": "Store as directed on the pack, usually below 30°C, protected from moisture and light, and out of the reach of children.",
+  "tradeNote": "A high-volume urology line with long refills, prescribed by urologists, surgeons and physicians. Tamsulosin with finasteride 0.4 mg/5 mg tablets appeared in the 2025 unapproved list, so check the approval of any combination.",
+  "faq": [
+    {
+      "q": "What is tamsulosin used for?",
+      "a": "Urinary symptoms of an enlarged prostate. It does not remove or shrink the gland."
+    },
+    {
+      "q": "Can I open the capsule?",
+      "a": "No. Modified release forms must be swallowed whole."
+    },
+    {
+      "q": "Why do I feel dizzy?",
+      "a": "It relaxes blood vessels a little. Stand up slowly, especially when starting."
+    },
+    {
+      "q": "Is ejaculation affected?",
+      "a": "Yes, less or no semen is common. It usually reverses after stopping."
+    },
+    {
+      "q": "Can women take it?",
+      "a": "It is not indicated for women in the standard label. Off label use is a specialist decision."
+    }
+  ],
+  "hi": {
+    "name": "टैम्सुलोसिन",
+    "title": "टैम्सुलोसिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "टैम्सुलोसिन बढ़े प्रोस्टेट (BPH) के पेशाब संबंधी लक्षण घटाने वाली alpha blocker दवा है।",
+    "uses": [
+      "बढ़े प्रोस्टेट (BPH) के पेशाब से जुड़े लक्षण"
+    ],
+    "howItWorks": "यह प्रोस्टेट और मूत्राशय के मुंह को ढीला करती है।",
+    "sideEffects": [
+      "चक्कर",
+      "वीर्य में बदलाव",
+      "नाक बहना",
+      "गंभीर: बेहोशी"
+    ],
+    "precautions": [
+      "आंख के ऑपरेशन से पहले बताएं",
+      "धीरे उठें",
+      "दूसरी alpha blocker के साथ न लें",
+      "कैप्सूल पूरा निगलें",
+      "यह महिलाओं के लिए नहीं है, इसलिए गर्भावस्था में न लें",
+      "स्तनपान के दौरान भी यह लेने के लिए नहीं है"
+    ],
+    "faq": [
+      {
+        "q": "किस काम की है?",
+        "a": "प्रोस्टेट के लक्षणों में।"
+      },
+      {
+        "q": "कैप्सूल खोलें?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "चक्कर क्यों?",
+        "a": "BP थोड़ा गिर सकता है।"
+      },
+      {
+        "q": "प्रोस्टेट छोटा होता है?",
+        "a": "नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Tamsulosin hydrochloride capsules prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7ab14f88-414a-448f-b7bf-de8c9e1b1eb3"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Tamsulosin",
+      "url": "https://medlineplus.gov/druginfo/meds/a698012.html"
+    },
+    {
+      "title": "CDSCO: DCGI letter of 11 April 2025 on unapproved fixed dose combinations",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadPublic_NoticesFiles/4-01-2023-DC.pdf"
+    }
+  ]
+}

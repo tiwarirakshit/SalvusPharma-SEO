@@ -1,0 +1,128 @@
+{
+  "slug": "cyproterone-ethinyl-estradiol",
+  "name": "Cyproterone + Ethinyl Estradiol",
+  "therapeuticClass": "Antiandrogen with oestrogen",
+  "category": "gynaecology",
+  "aliases": [
+    "co-cyprindiol",
+    "cyproterone acetate"
+  ],
+  "metaTitle": "Cyproterone + Ethinyl Estradiol: Uses, Risks",
+  "metaDescription": "Co-cyprindiol for hormonal acne and excess hair: approved uses, blood clot and meningioma warnings, contraindications and pack strength.",
+  "regulatoryNote": "CDSCO's approved FDC list (20 February 2003) records a combipack of 28 cyproterone acetate 2 mg tablets and 7 ethinyl estradiol 0.035 mg tablets, not the single combined tablet described here. We did not confirm Indian approval of the combined co-cyprindiol tablet. Approved in the UK and EU, not by FDA. Confirm the approval of the product.",
+  "description": "Cyproterone + Ethinyl Estradiol, called co-cyprindiol, combines an anti-androgen with an oestrogen. It treats moderate to severe androgen-related acne and excess hair growth in women of reproductive age, usually after other treatments fail. It also prevents ovulation, but should not be prescribed only for contraception. It raises the risk of blood clots.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Cyproterone blocks androgen receptors and lowers ovarian androgen output, reducing oil and hair follicle stimulation. Ethinyl estradiol raises the protein that binds testosterone and, with cyproterone, suppresses ovulation.",
+  "uses": [
+    "Moderate to severe acne related to androgen sensitivity after other treatments fail",
+    "Hirsutism in women of reproductive age"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Headache",
+      "Breast tenderness",
+      "Weight change",
+      "Mood change",
+      "Irregular spotting"
+    ],
+    "serious": [
+      "Deep vein thrombosis or pulmonary embolism",
+      "Stroke or heart attack",
+      "Meningioma with high cumulative cyproterone exposure",
+      "Liver tumours or injury",
+      "High blood pressure"
+    ]
+  },
+  "precautions": [
+    "Contraindicated with present or past venous or arterial thrombosis, a predisposition to clots, severe hypertension or diabetes with vascular disease",
+    "Contraindicated with meningioma, present or past liver tumours, severe liver disease, breast cancer or migraine with aura",
+    "Do not take with another hormonal contraceptive",
+    "Smoking, obesity, age and surgery raise clot risk",
+    "Not for pregnancy or breastfeeding",
+    "Enzyme inducers such as rifampicin and some seizure medicines reduce effect",
+    "Not with hepatitis C medicines containing ombitasvir/paritaprevir, glecaprevir/pibrentasvir or sofosbuvir/velpatasvir/voxilaprevir"
+  ],
+  "forms": "Usual tablet is cyproterone acetate 2 mg with ethinyl estradiol 35 micrograms, in cycle packs.",
+  "storage": "Store blister packs below the stated temperature, away from moisture.",
+  "tradeNote": "A dermatology and gynaecology line needing a screened prescription. Do not supply over the counter as a routine pill; pharmacists should pass on clot warning signs.",
+  "faq": [
+    {
+      "q": "Is this an ordinary contraceptive pill?",
+      "a": "No. It prevents ovulation, but it is meant for androgen-related skin and hair problems."
+    },
+    {
+      "q": "What are the clot warning signs?",
+      "a": "Painful swollen calf, sudden breathlessness, chest pain, severe headache or vision loss. Seek emergency care."
+    },
+    {
+      "q": "How soon does acne improve?",
+      "a": "It usually takes several months. The doctor reviews whether to continue."
+    },
+    {
+      "q": "Why is meningioma mentioned?",
+      "a": "Cyproterone has been linked to this usually benign brain tumour, mainly at higher cumulative doses."
+    },
+    {
+      "q": "Can smokers take it?",
+      "a": "Smoking adds to clot and stroke risk, especially over 35. Tell the doctor."
+    }
+  ],
+  "hi": {
+    "name": "साइप्रोटेरोन + एथिनिल एस्ट्राडियोल",
+    "title": "साइप्रोटेरोन + एथिनिल एस्ट्राडियोल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह हार्मोनल गोली महिलाओं में गंभीर मुंहासे और अनचाहे बालों के लिए है। खून के थक्के का खतरा रहता है।",
+    "uses": [
+      "दूसरे इलाज से ठीक न होने वाले, हार्मोन से जुड़े मध्यम से गंभीर मुंहासे",
+      "प्रजनन उम्र की महिलाओं में hirsutism (अनचाहे बाल)"
+    ],
+    "howItWorks": "यह पुरुष हार्मोन का असर घटाती और ovulation रोकती है।",
+    "sideEffects": [
+      "मतली",
+      "सिरदर्द",
+      "स्तन में दर्द",
+      "गंभीर: पैर में सूजन, सांस फूलना"
+    ],
+    "precautions": [
+      "थक्के या meningioma का इतिहास, थक्का बनने की प्रवृत्ति, गंभीर high BP या नसों को नुकसान वाली diabetes हो तो न लें",
+      "दूसरी हार्मोन गोली साथ न लें",
+      "धूम्रपान बताएं",
+      "गर्भावस्था में न लें",
+      "aura वाले migraine, लिवर tumour, गंभीर liver रोग या breast cancer में न लें",
+      "हेपेटाइटिस C की कुछ दवाओं (जैसे glecaprevir/pibrentasvir) के साथ न लें",
+      "स्तनपान में न लें"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह सामान्य गर्भनिरोधक है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "कितने समय में असर?",
+        "a": "कई महीने।"
+      },
+      {
+        "q": "खतरे के लक्षण?",
+        "a": "पैर में सूजन, सीने में दर्द।"
+      },
+      {
+        "q": "बिना पर्ची लें?",
+        "a": "नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "emc: Co-cyprindiol 2000/35 SmPC",
+      "url": "https://www.medicines.org.uk/emc/product/9760/smpc"
+    },
+    {
+      "title": "MHRA Drug Safety Update: co-cyprindiol benefits and risks",
+      "url": "https://www.gov.uk/drug-safety-update/cyproterone-acetate-with-ethinylestradiol-co-cyprindiol-balance-of-benefits-and-risks-remains-positive"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to December 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/01.07.2021%20Approved%20FDC%20list%20till%2031st%20Dec%202019.pdf"
+    }
+  ]
+}

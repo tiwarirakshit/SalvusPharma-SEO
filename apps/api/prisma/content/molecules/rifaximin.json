@@ -1,0 +1,121 @@
+{
+  "slug": "rifaximin",
+  "name": "Rifaximin",
+  "therapeuticClass": "Non-absorbed rifamycin antibiotic",
+  "category": "antibacterials-antibiotics",
+  "aliases": [],
+  "metaTitle": "Rifaximin: Uses, Side Effects, Precautions",
+  "metaDescription": "Rifaximin is a gut-acting antibiotic used for travellers diarrhoea, IBS with diarrhoea and hepatic encephalopathy. Uses and warnings.",
+  "description": "Rifaximin is an antibiotic that stays mostly inside the gut. It is used for travellers diarrhoea caused by non-invasive E. coli, to reduce recurrence of overt hepatic encephalopathy in adults, and for irritable bowel syndrome with diarrhoea. It is a prescription medicine and does not work for colds or other infections outside the intestine.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Rifaximin binds bacterial DNA-dependent RNA polymerase and stops bacteria from making proteins. Very little is absorbed, so it acts where the bacteria live. In liver disease it lowers gut bacteria that produce ammonia and other toxins affecting the brain. It is therefore of little use for infections that have spread beyond the bowel.",
+  "uses": [
+    "Travellers diarrhoea due to non-invasive Escherichia coli",
+    "Reducing recurrence of overt hepatic encephalopathy in adults",
+    "Irritable bowel syndrome with diarrhoea in adults"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Swelling of legs or abdomen (mainly in liver disease)",
+      "Dizziness",
+      "Tiredness",
+      "Headache"
+    ],
+    "serious": [
+      "Severe C. difficile diarrhoea",
+      "Allergic reactions including angioedema",
+      "Severe skin reactions",
+      "Worsening infection from resistant organisms"
+    ]
+  },
+  "precautions": [
+    "Not for diarrhoea with fever or blood in stool",
+    "Contraindicated with allergy to rifamycins such as rifampicin",
+    "Use caution in severe (Child-Pugh C) liver disease, where absorption rises",
+    "P-glycoprotein inhibitors such as ciclosporin raise levels",
+    "Warfarin users need INR checks",
+    "Pregnancy: may harm the unborn baby (animal data), so take only if your doctor advises. Breastfeeding: effects on the baby are unknown, so ask first"
+  ],
+  "forms": "Commonly marketed in India as 200 mg, 400 mg and 550 mg tablets. Fixed combinations also exist, and CDSCO flagged rifaximin with metronidazole 200 mg/400 mg tablets as unapproved in 2025.",
+  "storage": "Store as directed on the pack, usually below 30°C, protected from moisture and light, and out of the reach of children.",
+  "tradeNote": "Rifaximin belongs to the gastroenterology segment, prescribed by gastroenterologists, hepatologists and physicians, often for repeat courses in liver disease. Sell only on prescription and retain sale records as for other Schedule H antibacterials.",
+  "faq": [
+    {
+      "q": "What is rifaximin used for?",
+      "a": "It is used for travellers diarrhoea, to prevent repeat episodes of hepatic encephalopathy and for IBS with diarrhoea, as prescribed."
+    },
+    {
+      "q": "Is rifaximin absorbed into the blood?",
+      "a": "Only a very small amount in most people. Absorption increases in severe liver disease, so doctors are careful there."
+    },
+    {
+      "q": "Can it be used for food poisoning with fever?",
+      "a": "No. Fever or blood in the stool suggests an invasive germ that needs a different approach. See a doctor."
+    },
+    {
+      "q": "Why is it given in liver disease?",
+      "a": "It reduces gut bacteria that produce ammonia, which can cause confusion in advanced liver disease. It is often used with lactulose."
+    },
+    {
+      "q": "Can it colour body fluids orange like rifampicin?",
+      "a": "This is much less of an issue because so little is absorbed. Report any unusual change to your doctor."
+    }
+  ],
+  "hi": {
+    "name": "रिफैक्सिमिन",
+    "title": "रिफैक्सिमिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "रिफैक्सिमिन आंत में ही काम करने वाली antibiotic है, जो travellers diarrhoea, hepatic encephalopathy की पुनरावृत्ति रोकने और IBS-D में दी जाती है।",
+    "uses": [
+      "यात्रियों का दस्त",
+      "लिवर रोग में दिमागी असर दोबारा होने से रोकना",
+      "दस्त वाला IBS"
+    ],
+    "howItWorks": "यह आंत के बैक्टीरिया का प्रोटीन बनना रोकती है।",
+    "sideEffects": [
+      "जी मिचलाना",
+      "चक्कर",
+      "पैरों में सूजन",
+      "गंभीर: लगातार तेज़ दस्त"
+    ],
+    "precautions": [
+      "बुखार या खूनी दस्त में न लें",
+      "rifampicin से एलर्जी हो तो बताएं",
+      "warfarin लेने वाले INR जांचें",
+      "गंभीर लिवर रोग में सावधानी",
+      "गर्भावस्था: अजन्मे बच्चे को नुकसान हो सकता है (जानवरों के आंकड़े), इसलिए डॉक्टर की सलाह पर ही लें। स्तनपान: बच्चे पर असर ज्ञात नहीं, इसलिए पहले पूछें"
+    ],
+    "faq": [
+      {
+        "q": "यह किस काम की है?",
+        "a": "कुछ तरह के दस्त, IBS और लिवर से जुड़े दिमागी असर में।"
+      },
+      {
+        "q": "क्या यह सर्दी-ज़ुकाम में काम करती है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "लिवर रोग में क्यों देते हैं?",
+        "a": "अमोनिया बनाने वाले जीवाणु घटाने के लिए।"
+      },
+      {
+        "q": "खूनी दस्त में ले सकते हैं?",
+        "a": "नहीं, डॉक्टर को दिखाएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Xifaxan (rifaximin) tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c5e8e2fd-7087-4b78-9181-cc259c0be2f1"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Rifaximin",
+      "url": "https://medlineplus.gov/druginfo/meds/a604027.html"
+    },
+    {
+      "title": "CDSCO: DCGI letter of 11 April 2025 on unapproved fixed dose combinations",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadPublic_NoticesFiles/4-01-2023-DC.pdf"
+    }
+  ]
+}

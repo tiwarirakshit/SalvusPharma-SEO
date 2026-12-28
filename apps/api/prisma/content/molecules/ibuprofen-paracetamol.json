@@ -1,0 +1,131 @@
+{
+  "slug": "ibuprofen-paracetamol",
+  "name": "Ibuprofen + Paracetamol",
+  "therapeuticClass": "NSAID and analgesic combination",
+  "category": "analgesics-nsaids",
+  "aliases": [
+    "ibuprofen paracetamol",
+    "ibuprofen with acetaminophen"
+  ],
+  "metaTitle": "Ibuprofen + Paracetamol: Uses and Safety",
+  "metaDescription": "Why ibuprofen and paracetamol are combined, the pain and fever uses, stomach, kidney and liver cautions, and which related combinations are banned.",
+  "components": [
+    "ibuprofen",
+    "paracetamol"
+  ],
+  "regulatoryNote": "The plain ibuprofen and paracetamol combination was not found on the CDSCO prohibited lists checked in December 2026. Several combinations built on it are prohibited, including those adding magnesium trisilicate, colchicine, dextropropoxyphene, or phenylephrine with chlorpheniramine. Check the exact composition against the current list.",
+  "description": "Ibuprofen with paracetamol combines an anti-inflammatory NSAID and a non-NSAID pain reliever in one product. It is used for short-term pain and fever when one ingredient alone is not enough. Both carry dose ceilings, and the combination is unsuitable for many people with ulcer, kidney, heart or liver disease.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Ibuprofen blocks cyclo-oxygenase enzymes and lowers prostaglandins at injured tissue, which reduces pain, swelling and fever. Paracetamol works mostly in the central nervous system on pain and temperature. Using two different actions can add relief, but each drug keeps its own harms.",
+  "uses": [
+    "Short-term relief of mild to moderate pain, such as dental, muscle or joint pain",
+    "Fever, where prescribed"
+  ],
+  "sideEffects": {
+    "common": [
+      "Heartburn and stomach pain",
+      "Nausea",
+      "Dizziness",
+      "Headache",
+      "Constipation or diarrhoea"
+    ],
+    "serious": [
+      "Stomach ulcer or bleeding",
+      "Kidney injury",
+      "Heart attack and stroke risk with NSAIDs",
+      "Liver failure from excess paracetamol",
+      "Severe skin reactions",
+      "Asthma attack in NSAID-sensitive people"
+    ]
+  },
+  "precautions": [
+    "Contraindicated around coronary bypass surgery, with active ulcer or bleeding, and in NSAID allergy",
+    "Do not add other paracetamol or NSAID products",
+    "Blood thinners, steroids and low-dose aspirin raise bleeding risk or interact",
+    "Kidney, heart, liver disease and dehydration need medical advice",
+    "Dengue should be excluded before an NSAID is used for fever",
+    "Children need product and weight specific directions",
+    "Pregnancy: do not take in the last three months; avoid from around 20 weeks, and earlier use only on medical advice",
+    "Breastfeeding: ask a doctor before taking it"
+  ],
+  "forms": "Commonly marketed in India as tablets of ibuprofen 400 mg with paracetamol 325 mg, and as paediatric suspensions of lower strength.",
+  "storage": "Store below the labelled temperature; recap suspension bottles tightly and note the opening date.",
+  "tradeNote": "A high-turnover item in the pain and fever segment, prescribed by general physicians, dentists, orthopaedicians and paediatricians. Because ibuprofen is listed in Schedule H, keep prescription-based sale records and verify composition against banned-list updates.",
+  "faq": [
+    {
+      "q": "Is ibuprofen and paracetamol together safe?",
+      "a": "For many healthy adults short courses are used under advice, but the NSAID part is risky with ulcer, kidney, heart or blood thinner use. Ask a doctor or pharmacist first."
+    },
+    {
+      "q": "Is this combination banned in India?",
+      "a": "The two-ingredient product was not on the prohibited lists we checked. Some three or four ingredient versions are banned, so read the full composition."
+    },
+    {
+      "q": "Can it be used in dengue?",
+      "a": "No, not unless a doctor says so. Ibuprofen can increase bleeding risk in dengue. Fever with possible dengue needs medical evaluation."
+    },
+    {
+      "q": "Should it be taken on an empty stomach?",
+      "a": "Taking it with food is often advised to reduce stomach upset. Food does not remove the risk of ulcer or bleeding."
+    },
+    {
+      "q": "How is it different from paracetamol alone?",
+      "a": "It adds an anti-inflammatory effect, along with the added stomach, kidney and heart risks of an NSAID."
+    }
+  ],
+  "hi": {
+    "name": "इबुप्रोफेन + पैरासिटामोल",
+    "title": "इबुप्रोफेन + पैरासिटामोल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "इबुप्रोफेन और पैरासिटामोल का यह मिश्रण कम समय के दर्द और बुखार में लिया जाता है। एक सूजन घटाने वाली NSAID है, दूसरी दर्द और बुखार की दवा। अल्सर, गुर्दे या दिल की बीमारी में सावधानी जरूरी है।",
+    "uses": [
+      "हल्के से मध्यम दर्द में कम समय की राहत, जैसे दांत, मांसपेशी या जोड़ का दर्द",
+      "बुखार, डॉक्टर के लिखने पर"
+    ],
+    "howItWorks": "दो अलग तरीकों से दर्द और बुखार घटता है।",
+    "sideEffects": [
+      "पेट में जलन",
+      "मतली",
+      "पेट से खून आना (गंभीर)",
+      "गुर्दे या liver को नुकसान"
+    ],
+    "precautions": [
+      "पेट का अल्सर, रक्तस्राव या NSAID से एलर्जी/दमा हो तो न लें; blood thinner बताएं",
+      "साथ में दूसरी paracetamol न लें",
+      "dengue की आशंका में न लें",
+      "गर्भावस्था: आखिरी तीन महीनों में न लें; लगभग 20 हफ्ते से बचें, पहले भी डॉक्टर की सलाह पर ही",
+      "स्तनपान: लेने से पहले डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "क्या दोनों साथ लेना ठीक है?",
+        "a": "डॉक्टर की सलाह से कम दिनों के लिए लिया जाता है।"
+      },
+      {
+        "q": "क्या यह भारत में बैन है?",
+        "a": "दो दवाओं वाला मिश्रण जांची गई सूचियों में नहीं मिला, पर कुछ तीन-चार दवा वाले रूप बैन हैं।"
+      },
+      {
+        "q": "dengue में ले सकते हैं?",
+        "a": "नहीं, खून बहने का खतरा बढ़ सकता है।"
+      },
+      {
+        "q": "खाली पेट लें?",
+        "a": "आमतौर पर खाने के साथ लेने की सलाह दी जाती है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: Consolidated list of drugs prohibited under Section 26A",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/Updated%20Banned%20Drugs%20List.pdf"
+    },
+    {
+      "title": "MedlinePlus: Ibuprofen",
+      "url": "https://medlineplus.gov/druginfo/meds/a682159.html"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "slug": "ciprofloxacin-tinidazole",
+  "name": "Ciprofloxacin + Tinidazole",
+  "therapeuticClass": "Fluoroquinolone with nitroimidazole",
+  "category": "antibacterials-antibiotics",
+  "aliases": [],
+  "metaTitle": "Ciprofloxacin + Tinidazole: Uses and Cautions",
+  "metaDescription": "When ciprofloxacin and tinidazole are combined, the fluoroquinolone and alcohol warnings, and why the three-drug version is banned.",
+  "components": [
+    "ciprofloxacin"
+  ],
+  "regulatoryNote": "Not approved by FDA or EMA. Ciprofloxacin + tinidazole + dicyclomine is prohibited under Section 26A (S.O. 189(E), 2019). We found the two-drug form neither on the prohibition lists nor on the CDSCO approval list (1961 to 2019) checked in December 2026, so its approval is unconfirmed. Ask the supplier for it.",
+  "description": "Ciprofloxacin + Tinidazole is an oral combination of a fluoroquinolone antibiotic and an antiprotozoal. It is marketed in India for mixed infections, such as diarrhoea or dysentery where both bacteria and protozoa are suspected, and mixed pelvic or abdominal infections. It is not FDA or EMA approved, its CDSCO approval could not be confirmed, and it should not be used for simple loose motions.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Ciprofloxacin blocks bacterial DNA gyrase and topoisomerase IV. Tinidazole is activated inside anaerobes and protozoa such as Giardia and Entamoeba and damages their DNA. The combination therefore widens cover beyond what either drug gives alone.",
+  "uses": [
+    "Mixed bacterial and protozoal diarrhoea or dysentery",
+    "Mixed aerobic and anaerobic abdominal or pelvic infections, as judged by a doctor"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Metallic taste",
+      "Stomach pain",
+      "Diarrhoea",
+      "Dizziness",
+      "Dark urine"
+    ],
+    "serious": [
+      "Tendon rupture",
+      "Nerve damage that may be permanent",
+      "Seizures or confusion",
+      "Aortic aneurysm or dissection risk",
+      "Blood sugar disturbance",
+      "C. difficile colitis",
+      "Worsening of myasthenia gravis"
+    ]
+  },
+  "precautions": [
+    "No alcohol during treatment and for at least three days after",
+    "Avoid in pregnancy, especially the first trimester, and while breastfeeding",
+    "Fluoroquinolones are generally avoided in children and growing adolescents",
+    "Do not use with tizanidine",
+    "Antacids, calcium, iron and zinc reduce ciprofloxacin absorption",
+    "Warfarin effect may increase",
+    "Avoid in myasthenia gravis; care in epilepsy and past tendon disorders"
+  ],
+  "forms": "Commonly sold as tablets of ciprofloxacin 500 mg with tinidazole 600 mg.",
+  "storage": "Store in a cool dry place protected from light.",
+  "tradeNote": "This combination is prescribed by general physicians, surgeons and gynaecologists. Counter sale without prescription is not permitted, and distributors should never stock the banned versions with dicyclomine.",
+  "faq": [
+    {
+      "q": "Can I take it for loose motions?",
+      "a": "Most diarrhoea is viral and needs rehydration, not antibiotics. Use this only if a doctor prescribes it."
+    },
+    {
+      "q": "Why is alcohol forbidden?",
+      "a": "Tinidazole with alcohol can cause flushing, vomiting, cramps and headache."
+    },
+    {
+      "q": "Is ciprofloxacin + tinidazole + dicyclomine legal?",
+      "a": "No. That three-drug combination is prohibited in India under Section 26A."
+    },
+    {
+      "q": "What should make me stop and call a doctor?",
+      "a": "Tendon pain, tingling or numbness, severe diarrhoea, confusion or sudden chest, stomach or back pain."
+    },
+    {
+      "q": "Does it cover worms?",
+      "a": "No. It acts on bacteria, anaerobes and some protozoa, not intestinal worms."
+    }
+  ],
+  "hi": {
+    "name": "सिप्रोफ्लोक्सासिन + टिनिडाज़ोल",
+    "title": "सिप्रोफ्लोक्सासिन + टिनिडाज़ोल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह bacteria और protozoa के मिश्रित संक्रमण के लिए दो दवाओं का combination है। सामान्य दस्त में खुद से न लें। इसकी CDSCO मंज़ूरी की पुष्टि नहीं हो सकी।",
+    "uses": [
+      "bacteria और protozoa की मिश्रित पेचिश या दस्त",
+      "पेट या pelvis के मिश्रित (aerobic और anaerobic) संक्रमण, डॉक्टर के निर्णय पर"
+    ],
+    "howItWorks": "एक दवा bacteria के DNA enzyme रोकती है, दूसरी protozoa और anaerobes का DNA बिगाड़ती है।",
+    "sideEffects": [
+      "मतली",
+      "धातु जैसा स्वाद",
+      "पेट दर्द",
+      "गंभीर: नस में झनझनाहट, मांसपेशी-tendon दर्द"
+    ],
+    "precautions": [
+      "शराब बिल्कुल न पिएं",
+      "गर्भावस्था, स्तनपान और बच्चों में बचें",
+      "calcium-iron के साथ न लें",
+      "tizanidine के साथ नहीं",
+      "myasthenia gravis में न लें"
+    ],
+    "faq": [
+      {
+        "q": "क्या सामान्य दस्त में लें?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "शराब पी सकते हैं?",
+        "a": "नहीं, इलाज के 3 दिन बाद तक भी नहीं।"
+      },
+      {
+        "q": "dicyclomine वाला combination?",
+        "a": "वह प्रतिबंधित है।"
+      },
+      {
+        "q": "कब डॉक्टर को तुरंत बताएं?",
+        "a": "tendon दर्द या सुन्नपन होने पर।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "MedlinePlus: Ciprofloxacin",
+      "url": "https://medlineplus.gov/druginfo/meds/a688016.html"
+    },
+    {
+      "title": "MedlinePlus: Tinidazole",
+      "url": "https://medlineplus.gov/druginfo/meds/a604036.html"
+    },
+    {
+      "title": "CDSCO: updated list of banned drugs",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadConsumer/Updated%20Banned%20Drugs%20List%20(1).pdf"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to December 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/01.07.2021%20Approved%20FDC%20list%20till%2031st%20Dec%202019.pdf"
+    }
+  ]
+}

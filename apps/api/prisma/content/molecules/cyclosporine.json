@@ -1,0 +1,131 @@
+{
+  "slug": "cyclosporine",
+  "name": "Cyclosporine",
+  "therapeuticClass": "Calcineurin inhibitor immunosuppressant",
+  "category": "immunology-rheumatology",
+  "aliases": [
+    "ciclosporin"
+  ],
+  "metaTitle": "Cyclosporine: Uses, Side Effects, Monitoring",
+  "metaDescription": "Cyclosporine after organ transplant and in psoriasis, arthritis and dry eye: kidney, blood pressure and infection warnings, interactions.",
+  "description": "Cyclosporine, also spelt ciclosporin, is an immunosuppressant used to prevent rejection of transplanted kidneys, livers and hearts, and for severe rheumatoid arthritis and psoriasis. An eye emulsion treats a type of dry eye. Oral use needs specialist supervision, blood level and kidney checks, because formulations are not freely interchangeable.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "It binds cyclophilin inside T lymphocytes and blocks calcineurin, which stops production of interleukin-2 and other signals that activate the immune response.",
+  "uses": [
+    "Prevention of organ transplant rejection",
+    "Severe active rheumatoid arthritis",
+    "Severe plaque psoriasis",
+    "Increasing tear production in keratoconjunctivitis sicca (eye drops)"
+  ],
+  "sideEffects": {
+    "common": [
+      "High blood pressure",
+      "Tremor",
+      "Excess hair growth",
+      "Gum enlargement",
+      "Headache",
+      "Burning with eye drops"
+    ],
+    "serious": [
+      "Kidney damage",
+      "Serious infections",
+      "Lymphoma and skin cancers",
+      "High potassium",
+      "Liver injury",
+      "Seizures or other neurological effects"
+    ]
+  },
+  "precautions": [
+    "Modified and non-modified capsules are not bioequivalent, so do not switch without monitoring",
+    "Many drugs, including St John's wort, and grapefruit change blood levels; some statins must not be combined",
+    "Live vaccines are usually avoided",
+    "Psoriasis patients given PUVA, UVB or methotrexate have extra skin cancer risk",
+    "Check kidney function, pressure and potassium; people with rheumatoid arthritis or psoriasis must not take it with kidney impairment, uncontrolled high blood pressure or cancer",
+    "In pregnancy, a specialist must weigh risks, including raised blood pressure and preterm birth",
+    "Passes into breast milk with oral or injected use; breastfeeding needs a specialist's decision, also for eye drops"
+  ],
+  "forms": "Available as soft gelatin capsules of 25 mg, 50 mg and 100 mg, oral solution, injection and eye emulsion 0.05% or 0.1%.",
+  "storage": "Keep capsules in the blister at room temperature; do not refrigerate the oral solution.",
+  "tradeNote": "A specialist line for transplant, rheumatology, dermatology and ophthalmology. Never substitute brands without the prescriber, keep batch records and protect the supply continuity transplant patients depend on.",
+  "faq": [
+    {
+      "q": "What is cyclosporine used for?",
+      "a": "Preventing transplant rejection, severe psoriasis and rheumatoid arthritis, and as drops for some dry eye."
+    },
+    {
+      "q": "Can I change my cyclosporine brand?",
+      "a": "Only with your specialist, who will check blood levels, because absorption differs between products."
+    },
+    {
+      "q": "Why are blood tests done so often?",
+      "a": "To keep the level in range and catch kidney damage early."
+    },
+    {
+      "q": "Which fruit should I avoid?",
+      "a": "Grapefruit raises drug levels."
+    },
+    {
+      "q": "Are cyclosporine eye drops the same as capsules?",
+      "a": "Same drug, far lower exposure. The serious systemic warnings mainly concern oral and injected forms."
+    }
+  ],
+  "hi": {
+    "name": "साइक्लोस्पोरिन",
+    "title": "साइक्लोस्पोरिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "साइक्लोस्पोरिन प्रतिरक्षा दबाने वाली दवा है, जो organ transplant के बाद अस्वीकार रोकने और कुछ गंभीर रोगों में विशेषज्ञ देते हैं।",
+    "uses": [
+      "transplant rejection से बचाव",
+      "गंभीर psoriasis",
+      "गंभीर rheumatoid arthritis",
+      "सूखी आंख (eye drops)"
+    ],
+    "howItWorks": "यह T-cells को सक्रिय करने वाले संकेत रोकती है।",
+    "sideEffects": [
+      "BP बढ़ना",
+      "हाथ कांपना",
+      "मसूड़े बढ़ना",
+      "गंभीर: kidney को नुकसान, गंभीर संक्रमण"
+    ],
+    "precautions": [
+      "brand खुद न बदलें",
+      "grapefruit से बचें",
+      "kidney और BP जांच कराएं",
+      "live vaccine से पहले पूछें",
+      "गठिया या psoriasis में kidney की खराबी, बेकाबू BP या cancer हो तो न लें",
+      "गर्भावस्था में विशेषज्ञ जोखिम (जैसे BP बढ़ना, समय से पहले जन्म) तौलकर तय करें",
+      "गोली या इंजेक्शन से यह मां के दूध में जाता है; स्तनपान पर, आई ड्रॉप में भी, विशेषज्ञ तय करें"
+    ],
+    "faq": [
+      {
+        "q": "क्या brand बदल सकते हैं?",
+        "a": "केवल विशेषज्ञ की निगरानी में।"
+      },
+      {
+        "q": "कौन सी जांच?",
+        "a": "kidney, BP, potassium और दवा का स्तर।"
+      },
+      {
+        "q": "खुराक भूल जाएं तो?",
+        "a": "डॉक्टर के बताए तरीके से करें।"
+      },
+      {
+        "q": "संक्रमण के लक्षण पर?",
+        "a": "तुरंत डॉक्टर से मिलें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Cyclosporine capsules (modified) prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5baaf78c-90f6-abcf-52c8-814490f3cf9f"
+    },
+    {
+      "title": "DailyMed: Cyclosporine ophthalmic emulsion prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7bb2078d-17c2-4e6a-9f61-26c7ecbce945"
+    },
+    {
+      "title": "MedlinePlus: Cyclosporine",
+      "url": "https://medlineplus.gov/druginfo/meds/a601207.html"
+    }
+  ]
+}

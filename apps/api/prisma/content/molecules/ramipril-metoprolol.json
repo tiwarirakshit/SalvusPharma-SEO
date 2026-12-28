@@ -1,0 +1,128 @@
+{
+  "slug": "ramipril-metoprolol",
+  "name": "Ramipril + Metoprolol",
+  "therapeuticClass": "ACE inhibitor + beta blocker",
+  "category": "cardiovascular-hypertension",
+  "aliases": [],
+  "metaTitle": "Ramipril + Metoprolol: Uses and CDSCO Status",
+  "metaDescription": "Ramipril with metoprolol pairs an ACE inhibitor and a beta blocker. Read the CDSCO status of this fixed dose combination and key warnings.",
+  "components": [
+    "ramipril"
+  ],
+  "regulatoryNote": "CDSCO records conflict. The DCG(I) approved FDC list shows metoprolol succinate ER 25 mg or 50 mg with ramipril 2.5 mg or 5 mg tablets for essential hypertension (26 February 2007). A later DCGI letter of 11 April 2025 listed metoprolol succinate 23.75 mg (equal to metoprolol tartrate 25 mg) with ramipril 2.5 mg tablets among unapproved combinations whose licences were cancelled or surrendered. We did not find it in the Section 26A prohibition lists. Get CDSCO's current position on the exact product in writing before buying.",
+  "description": "Ramipril with metoprolol succinate combines an ACE inhibitor and a beta blocker for high blood pressure in people who need both. Check approval carefully: CDSCO listed metoprolol succinate 23.75 mg with ramipril 2.5 mg tablets among unapproved fixed dose combinations in April 2025.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Ramipril lowers angiotensin II, which widens blood vessels and protects a strained heart. Metoprolol blocks beta-1 receptors, which slows the heart and reduces its force and oxygen need. The two act on separate systems, so a doctor uses them together only when both actions are wanted.",
+  "uses": [
+    "High blood pressure in patients who need both an ACE inhibitor and a beta blocker, only with an approved product"
+  ],
+  "sideEffects": {
+    "common": [
+      "Dizziness",
+      "Tiredness",
+      "Dry cough",
+      "Slow pulse",
+      "Cold hands and feet"
+    ],
+    "serious": [
+      "Very slow heartbeat or heart block",
+      "Angioedema",
+      "High potassium and kidney injury",
+      "Worsening of heart failure or wheeze",
+      "Rebound angina or heart attack if stopped suddenly"
+    ]
+  },
+  "precautions": [
+    "Do not stop suddenly: boxed warning for metoprolol in coronary disease",
+    "Boxed warning for ramipril: harms the unborn baby, so stop as soon as pregnancy is detected",
+    "Not for marked bradycardia, heart block or decompensated heart failure",
+    "Caution in asthma and in diabetes, where low sugar signs may be hidden",
+    "Avoid with past angioedema or with sacubitril-valsartan",
+    "Verapamil and diltiazem add to slowing of the heart",
+    "Breastfeeding: not recommended because of the ramipril part"
+  ],
+  "forms": "Sold as tablets or capsules that pair ramipril with extended-release metoprolol succinate in India. Verify that the exact strength has Drugs Controller General approval.",
+  "storage": "Store as directed on the pack, usually below 30°C, protected from moisture and light, and out of the reach of children.",
+  "tradeNote": "Before stocking, ask the manufacturer for the CDSCO permission covering that strength, because a state manufacturing licence alone is not approval of a new fixed dose combination. Where approved, it sits in the cardiology segment and is Schedule H.",
+  "faq": [
+    {
+      "q": "Is ramipril with metoprolol approved in India?",
+      "a": "CDSCO records conflict. A 2007 approval entry exists for this pair, but the DCGI letter of 11 April 2025 named metoprolol succinate 23.75 mg with ramipril 2.5 mg as unapproved. Check the exact product with CDSCO."
+    },
+    {
+      "q": "When would a doctor use both medicines?",
+      "a": "When a person needs blood pressure control and also heart rate control or heart protection, for example with coronary disease."
+    },
+    {
+      "q": "Can I stop it if my pressure is normal?",
+      "a": "No. Stopping a beta blocker abruptly can cause severe angina or a heart attack. Any change should be tapered by a doctor."
+    },
+    {
+      "q": "Can asthma patients take it?",
+      "a": "Beta blockers can provoke wheeze even when they are beta-1 selective. Tell your doctor about any lung disease."
+    },
+    {
+      "q": "Is it different from taking two separate tablets?",
+      "a": "Separate tablets let a doctor adjust each dose. A fixed product is convenient but only appropriate when the ratio is approved and matches the patient."
+    }
+  ],
+  "hi": {
+    "name": "रैमिप्रिल + मेटोप्रोलोल",
+    "title": "रैमिप्रिल + मेटोप्रोलोल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "इसमें ACE inhibitor रैमिप्रिल और beta blocker मेटोप्रोलोल हैं। ध्यान दें: CDSCO ने अप्रैल 2025 में metoprolol succinate 23.75 mg + ramipril 2.5 mg टैबलेट को बिना मंज़ूरी वाले FDC में गिना है, जबकि 2007 की मंज़ूरी सूची में यह जोड़ है। मौजूदा स्थिति CDSCO से जांचें।",
+    "uses": [
+      "हाई ब्लड प्रेशर, जब दोनों दवाओं की ज़रूरत हो, और केवल मंज़ूर उत्पाद से"
+    ],
+    "howItWorks": "रैमिप्रिल नलियां फैलाती है और मेटोप्रोलोल धड़कन धीमी करती है।",
+    "sideEffects": [
+      "चक्कर",
+      "थकान",
+      "खांसी",
+      "गंभीर: धड़कन बहुत धीमी होना",
+      "गले में सूजन"
+    ],
+    "precautions": [
+      "अचानक बंद न करें",
+      "गर्भावस्था में न लें; गर्भ पता चलते ही दवा बंद कर डॉक्टर से मिलें",
+      "heart block या बहुत धीमी धड़कन में न लें; दमा हो तो बताएं",
+      "verapamil, diltiazem के साथ सावधानी",
+      "स्तनपान में लेने की सलाह नहीं है (ramipril के कारण)"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह भारत में मंज़ूर है?",
+        "a": "रिकॉर्ड में विरोध है: 2007 की सूची में यह जोड़ है, पर 2025 के पत्र में 23.75 + 2.5 mg को unapproved बताया गया। CDSCO से पुष्टि करें।"
+      },
+      {
+        "q": "अचानक बंद करने से क्या होता है?",
+        "a": "छाती में तेज़ दर्द या हार्ट अटैक का खतरा बढ़ता है।"
+      },
+      {
+        "q": "दमा के मरीज़ ले सकते हैं?",
+        "a": "डॉक्टर को पहले बताएं, सांस बिगड़ सकती है।"
+      },
+      {
+        "q": "क्या गर्भावस्था में ले सकते हैं?",
+        "a": "नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: DCGI letter of 11 April 2025 on unapproved fixed dose combinations",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadPublic_NoticesFiles/4-01-2023-DC.pdf"
+    },
+    {
+      "title": "DailyMed: Metoprolol succinate extended-release tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=26d22b60-4414-40e3-9157-5e67340a0106"
+    },
+    {
+      "title": "DailyMed: Ramipril capsules prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=45707435-4fc8-457e-9ff2-02d7be9b4a6e"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to June 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalNewDrugs/dciApprovedfdc.pdf"
+    }
+  ]
+}

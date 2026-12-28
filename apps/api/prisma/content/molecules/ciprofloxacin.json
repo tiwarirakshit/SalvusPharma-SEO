@@ -1,0 +1,123 @@
+{
+  "slug": "ciprofloxacin",
+  "description": "Ciprofloxacin is a fluoroquinolone antibiotic for certain bacterial infections. It carries major warnings for tendon rupture, nerve damage, effects on the brain and mood, and worsening of myasthenia gravis, some of which can be permanent. It is used only on a doctor's prescription, when the benefit justifies these risks.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Ciprofloxacin blocks two bacterial enzymes, DNA gyrase and topoisomerase IV, which bacteria need to copy their genetic material. This kills susceptible organisms. It is inactive against viruses, and resistance among common bacteria is a significant concern, so culture results often guide its use.",
+  "uses": [
+    "Susceptible urinary tract and kidney infections",
+    "Certain infectious diarrhoeas and abdominal infections",
+    "Bone and joint infections",
+    "Certain respiratory and skin infections",
+    "Enteric fever where the organism is susceptible"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Vomiting",
+      "Diarrhoea",
+      "Stomach pain or heartburn",
+      "Vaginal itching or discharge",
+      "Sleepiness or tiredness"
+    ],
+    "serious": [
+      "Tendinitis or tendon rupture, even months later",
+      "Nerve damage with numbness, tingling or burning, possibly permanent",
+      "Seizures, confusion, hallucinations, depression or suicidal thoughts",
+      "Muscle weakness or breathing failure in myasthenia gravis",
+      "Aortic aneurysm or tear with sudden chest, stomach or back pain",
+      "Heart rhythm changes, low blood sugar or severe allergy"
+    ]
+  },
+  "precautions": [
+    "Boxed-type major warning: stop and seek care at the first sign of tendon pain, nerve symptoms or mental changes",
+    "Tendon risk is higher above 60 years, with steroids, kidney disease or organ transplant",
+    "Avoid in myasthenia gravis",
+    "Tell the doctor about seizures, QT prolongation, aneurysm, connective tissue disorders or diabetes",
+    "Separate from antacids, calcium, iron, zinc and dairy as the pharmacist advises",
+    "Tell the doctor about tizanidine, theophylline, warfarin and other medicines, and limit caffeine",
+    "Generally avoided in children, pregnancy and breastfeeding unless a doctor decides otherwise"
+  ],
+  "forms": "Commonly seen as 250 mg and 500 mg tablets, intravenous infusion, eye and ear drops and combinations such as ciprofloxacin with tinidazole.",
+  "storage": "Store in a cool, dry place away from direct light, in the original pack, as directed on the label and out of reach of children.",
+  "tradeNote": "Ciprofloxacin is an anti-infective prescribed by physicians, surgeons, urologists and gastroenterologists; eye and ear forms serve ophthalmic and ENT demand. As a Schedule H drug, the pack carries the Rx warning and retail sale needs a registered medical practitioner's prescription; keep purchase and sale records with batch numbers as your drug licence requires.",
+  "faq": [
+    {
+      "q": "What is ciprofloxacin used for?",
+      "a": "It treats certain bacterial infections, including some urinary, abdominal, bone and joint infections. Because of serious possible side effects, a doctor weighs whether another antibiotic would be safer."
+    },
+    {
+      "q": "Can ciprofloxacin damage tendons?",
+      "a": "Yes. It can cause tendinitis or rupture, during treatment or months afterwards. Stop and contact a doctor at once if a tendon or joint becomes painful or swollen."
+    },
+    {
+      "q": "Can I take ciprofloxacin with milk or curd?",
+      "a": "Dairy and calcium-added drinks can reduce absorption. Keep a gap of at least 2 hours, or as your pharmacist advises."
+    },
+    {
+      "q": "Can ciprofloxacin be used for loose motions?",
+      "a": "Only if a doctor finds a bacterial cause that needs it. Most diarrhoea does not need antibiotics, and fluid replacement is the priority."
+    },
+    {
+      "q": "Can ciprofloxacin affect mood or sleep?",
+      "a": "Yes. Anxiety, confusion, sleeplessness, hallucinations or self-harm thoughts can occur, even after one dose. Stop and seek urgent medical help."
+    }
+  ],
+  "hi": {
+    "name": "सिप्रोफ्लोक्सासिन",
+    "title": "सिप्रोफ्लोक्सासिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "सिप्रोफ्लोक्सासिन फ्लोरोक्विनोलोन वर्ग की एंटीबायोटिक है। इससे टेंडन टूटने, नसों को नुकसान और मानसिक लक्षणों जैसा गंभीर खतरा हो सकता है। इसलिए इसे केवल डॉक्टर की सलाह और पर्चे पर ही लें।",
+    "uses": [
+      "पेशाब और किडनी का इन्फेक्शन",
+      "पेट और आंत के कुछ इन्फेक्शन",
+      "हड्डी और जोड़ के इन्फेक्शन",
+      "सांस और त्वचा के कुछ इन्फेक्शन"
+    ],
+    "howItWorks": "यह बैक्टीरिया का DNA कॉपी होना रोकती है, जिससे वे मर जाते हैं।",
+    "sideEffects": [
+      "मितली, उल्टी, दस्त, पेट दर्द",
+      "गंभीर: टेंडन में दर्द या टूटना",
+      "गंभीर: झनझनाहट, सुन्नपन",
+      "गंभीर: दौरे, भ्रम, अवसाद",
+      "गंभीर: अचानक सीने, पेट या पीठ में तेज दर्द"
+    ],
+    "precautions": [
+      "टेंडन दर्द, झनझनाहट या मानसिक बदलाव हो तो दवा रोकें और तुरंत डॉक्टर को दिखाएं",
+      "60 साल से ऊपर या स्टेरॉयड ले रहे हों तो बताएं",
+      "मायस्थीनिया ग्रेविस में न लें",
+      "दूध, कैल्शियम, आयरन और एंटासिड से अंतर रखें",
+      "बच्चों, गर्भावस्था और स्तनपान में आमतौर पर नहीं"
+    ],
+    "faq": [
+      {
+        "q": "सिप्रोफ्लोक्सासिन किस काम आती है?",
+        "a": "कुछ बैक्टीरियल इन्फेक्शन जैसे पेशाब, पेट और हड्डी के इन्फेक्शन में। डॉक्टर फायदे और खतरे को तौलकर देते हैं।"
+      },
+      {
+        "q": "क्या इससे टेंडन को नुकसान होता है?",
+        "a": "हो सकता है, इलाज के महीनों बाद भी। एड़ी या कंधे में दर्द हो तो तुरंत डॉक्टर को बताएं।"
+      },
+      {
+        "q": "क्या दूध के साथ ले सकते हैं?",
+        "a": "नहीं, कम से कम 2 घंटे का अंतर रखें।"
+      },
+      {
+        "q": "क्या हर दस्त में ले सकते हैं?",
+        "a": "नहीं। ज्यादातर दस्त में एंटीबायोटिक की जरूरत नहीं होती। ORS लें और डॉक्टर से पूछें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "MedlinePlus Drug Information: Ciprofloxacin",
+      "url": "https://medlineplus.gov/druginfo/meds/a688016.html"
+    },
+    {
+      "title": "NHS medicines guide: Ciprofloxacin",
+      "url": "https://www.nhs.uk/medicines/ciprofloxacin/"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act 1940 and Rules 1945 (Schedules H and H1, Rules 65 and 97)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

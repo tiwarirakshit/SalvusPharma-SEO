@@ -1,0 +1,121 @@
+{
+  "slug": "mupirocin",
+  "name": "Mupirocin",
+  "therapeuticClass": "Topical antibacterial",
+  "category": "dermatology",
+  "aliases": [
+    "Mupirocin ointment",
+    "म्यूपिरोसिन"
+  ],
+  "metaTitle": "Mupirocin: Ointment Uses and Side Effects",
+  "metaDescription": "Mupirocin is a topical antibiotic for impetigo and other superficial skin infections. Read how to use it safely, cautions and forms.",
+  "description": "Mupirocin is an antibiotic applied to the skin for bacterial infections such as impetigo caused by Staphylococcus aureus and Streptococcus pyogenes. It is for external use and should be used for a limited time, as advised by a registered medical practitioner, to avoid resistance.",
+  "schedule": "",
+  "mechanism": "Mupirocin blocks bacterial isoleucyl-tRNA synthetase, so the bacterium cannot make protein. This target differs from other antibiotic classes. Overuse on large areas or for long periods encourages resistant staphylococci.",
+  "uses": [
+    "Impetigo",
+    "Secondarily infected traumatic skin lesions (cream formulation)",
+    "Nasal carriage of MRSA in selected hospital settings (nasal formulation)"
+  ],
+  "sideEffects": {
+    "common": [
+      "Burning or stinging",
+      "Itching",
+      "Pain at the site",
+      "Headache"
+    ],
+    "serious": [
+      "Severe allergic reaction",
+      "Severe skin reaction",
+      "C. difficile diarrhoea (rare)",
+      "Overgrowth of resistant organisms"
+    ]
+  },
+  "precautions": [
+    "Not for eyes; use only the nasal preparation inside the nose",
+    "Avoid large raw areas or kidney impairment with polyethylene glycol ointment base",
+    "Stop if irritation is severe",
+    "See a doctor if not improving in a few days",
+    "Do not share the tube",
+    "Short courses only",
+    "Fever or spreading redness needs medical care",
+    "In pregnancy or breastfeeding, ask the doctor first; if applied on the breast or nipple, wash well before feeding"
+  ],
+  "forms": "Marketed in India as 2% ointment and cream, also in combination creams.",
+  "storage": "Store as directed on the pack, usually below 25 to 30 degrees C, dry and away from light, out of the reach of children.",
+  "tradeNote": "Mupirocin is prescribed by dermatologists, paediatricians and surgeons. Supply against prescription, discourage use for every minor cut and keep tubes below the labelled temperature.",
+  "faq": [
+    {
+      "q": "What is mupirocin used for?",
+      "a": "Superficial bacterial skin infections, especially impetigo, and in some hospital protocols for nasal MRSA carriage."
+    },
+    {
+      "q": "Does mupirocin treat fungal infection?",
+      "a": "No. It acts only on bacteria. Ringworm and similar rashes need antifungal treatment."
+    },
+    {
+      "q": "What is the difference between mupirocin cream and ointment?",
+      "a": "The bases differ, and labelled uses differ slightly. Your doctor chooses according to the site and the skin."
+    },
+    {
+      "q": "Can mupirocin be used on the face?",
+      "a": "It can be used on facial skin when prescribed, but keep it away from the eyes."
+    },
+    {
+      "q": "Why should I not use it for a long time?",
+      "a": "Prolonged use breeds resistant bacteria and allows fungi to overgrow."
+    }
+  ],
+  "hi": {
+    "name": "म्यूपिरोसिन",
+    "title": "म्यूपिरोसिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "म्यूपिरोसिन त्वचा पर लगाने वाली एंटीबायोटिक है, जो impetigo जैसे बैक्टीरियल संक्रमण में थोड़े समय के लिए दी जाती है।",
+    "uses": [
+      "impetigo",
+      "संक्रमित छोटे घाव",
+      "अस्पताल में नाक के MRSA के लिए (nasal रूप)"
+    ],
+    "howItWorks": "यह बैक्टीरिया का प्रोटीन बनना रोकती है।",
+    "sideEffects": [
+      "जलन, खुजली",
+      "तेज एलर्जी (गंभीर)",
+      "प्रतिरोधी जीव बढ़ना"
+    ],
+    "precautions": [
+      "आंख में न जाने दें",
+      "बड़े खुले घाव पर न लगाएं",
+      "कुछ दिन में सुधार न हो तो दिखाएं",
+      "ट्यूब साझा न करें",
+      "गर्भावस्था में लगाने से पहले डॉक्टर से पूछें",
+      "स्तनपान में डॉक्टर से पूछें; स्तन या निप्पल पर लगाया हो तो दूध पिलाने से पहले अच्छी तरह धोएं"
+    ],
+    "faq": [
+      {
+        "q": "क्या दाद में काम करती है?",
+        "a": "नहीं, यह केवल बैक्टीरिया पर काम करती है।"
+      },
+      {
+        "q": "कब तक लगाएं?",
+        "a": "डॉक्टर के बताए थोड़े समय तक।"
+      },
+      {
+        "q": "क्या हर कट पर लगाएं?",
+        "a": "नहीं, प्रतिरोध बढ़ता है।"
+      },
+      {
+        "q": "बुखार हो तो?",
+        "a": "डॉक्टर से मिलें, संक्रमण फैल सकता है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Mupirocin prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=62bca2f7-a1d1-da22-e063-6394a90a6af9"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

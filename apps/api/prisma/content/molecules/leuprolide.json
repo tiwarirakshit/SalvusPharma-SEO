@@ -1,0 +1,129 @@
+{
+ "slug": "leuprolide",
+ "name": "Leuprolide",
+ "therapeuticClass": "GnRH agonist",
+ "category": "oncology",
+ "aliases": [
+  "leuprorelin",
+  "leuprolide acetate depot"
+ ],
+ "metaTitle": "Leuprolide (Leuprorelin): Uses and Risks",
+ "metaDescription": "Leuprolide is a GnRH agonist injection for prostate cancer, endometriosis, fibroids and early puberty. Flare effect, bone and heart cautions.",
+ "description": "Leuprolide, also called leuprorelin, is a long-acting injection that eventually switches off sex hormone production. It is used in advanced prostate cancer, endometriosis, uterine fibroids and central precocious puberty, with different strengths for each. It is given under specialist care.",
+ "schedule": "Schedule H (prescription only)",
+ "mechanism": "Continuous stimulation of pituitary GnRH receptors first causes a short surge and then desensitises them. Luteinising and follicle stimulating hormones fall, so testosterone in men and oestrogen in women drop to very low levels until treatment stops.",
+ "uses": [
+  "Palliative treatment of advanced prostate cancer",
+  "Endometriosis, including pain relief",
+  "Anaemia from uterine fibroids before surgery, with iron",
+  "Central precocious puberty in children"
+ ],
+ "sideEffects": {
+  "common": [
+   "Hot flushes",
+   "Sweating",
+   "Injection site pain",
+   "Reduced libido or erectile difficulty",
+   "Headache and mood changes"
+  ],
+  "serious": [
+   "Tumour flare with bone pain, urinary blockage or spinal cord compression",
+   "Loss of bone density",
+   "QT prolongation",
+   "Higher risk of diabetes and heart disease in men",
+   "Pituitary apoplexy",
+   "Seizures"
+  ]
+ },
+ "precautions": [
+  "Contraindicated in hypersensitivity to GnRH analogues",
+  "Must not be used in pregnancy",
+  "Watch closely in the first weeks for flare in prostate cancer",
+  "Monitor sugar, lipids, ECG risk and bones",
+  "Courses for women are time limited unless add-back therapy is used",
+  "Depot products are not interchangeable by dividing doses",
+  "Do not breastfeed during treatment"
+ ],
+ "forms": "Commonly marketed in India as depot injections such as 3.75 mg monthly and 11.25 mg three-monthly, among others.",
+ "storage": "Store each depot kit as its own label requires; some need refrigeration.",
+ "tradeNote": "A specialist injectable used by oncologists, urologists, gynaecologists and paediatric endocrinologists. Confirm cold chain needs per brand, supply to prescription and record batch numbers.",
+ "faq": [
+  {
+   "q": "What is leuprolide used for?",
+   "a": "For advanced prostate cancer, endometriosis, fibroids before surgery and early puberty, each with its own strength and schedule."
+  },
+  {
+   "q": "Why can symptoms worsen at first?",
+   "a": "Hormone levels rise briefly before falling. In prostate cancer doctors may add an anti-androgen to limit this flare."
+  },
+  {
+   "q": "Is leuprolide chemotherapy?",
+   "a": "No. It is hormone therapy that lowers sex hormones."
+  },
+  {
+   "q": "Do periods return after stopping?",
+   "a": "Usually yes after the depot wears off, though timing varies. It is not a reliable contraceptive."
+  },
+  {
+   "q": "Does it weaken bones?",
+   "a": "It can, because sex hormones protect bone. Doctors limit duration or add protective treatment."
+  }
+ ],
+ "hi": {
+  "name": "ल्यूप्रोलाइड",
+  "title": "ल्यूप्रोलाइड के उपयोग, साइड इफेक्ट और सावधानियां",
+  "description": "ल्यूप्रोलाइड लंबे असर वाला injection है, जो sex hormones को घटा देता है। prostate कैंसर, endometriosis, fibroids और समय से पहले यौवन में विशेषज्ञ इसे देते हैं।",
+  "uses": [
+   "बढ़े हुए prostate कैंसर का इलाज",
+   "endometriosis",
+   "fibroid से anaemia में सर्जरी से पहले",
+   "बच्चों में early puberty"
+  ],
+  "howItWorks": "लगातार उत्तेजना से pituitary के हार्मोन बंद हो जाते हैं।",
+  "sideEffects": [
+   "गर्मी के झटके",
+   "पसीना",
+   "इंजेक्शन की जगह दर्द",
+   "गंभीर: शुरू में दर्द बढ़ना, हड्डी कमजोर होना"
+  ],
+  "precautions": [
+   "गर्भावस्था में न लें",
+   "शुगर और दिल की जांच",
+   "हड्डी पर निगरानी",
+   "पहले हफ्तों में लक्षण बताएं",
+   "इलाज के दौरान स्तनपान न कराएं"
+  ],
+  "faq": [
+   {
+    "q": "शुरू में लक्षण क्यों बढ़ते हैं?",
+    "a": "हार्मोन थोड़ी देर के लिए बढ़ते हैं।"
+   },
+   {
+    "q": "क्या यह chemotherapy है?",
+    "a": "नहीं, hormone therapy है।"
+   },
+   {
+    "q": "बाद में periods लौटते हैं?",
+    "a": "आमतौर पर हां।"
+   },
+   {
+    "q": "हड्डी पर असर?",
+    "a": "लंबे इलाज में घनत्व घट सकता है।"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "title": "DailyMed: Leuprolide acetate (Vabrinty) prescribing information",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=008776cc-83f1-4f8c-819b-6471425da15f"
+  },
+  {
+   "title": "MedlinePlus: Leuprolide injection",
+   "url": "https://medlineplus.gov/druginfo/meds/a685040.html"
+  },
+  {
+   "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+   "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+  }
+ ]
+}

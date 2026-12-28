@@ -1,0 +1,125 @@
+{
+  "slug": "eperisone",
+  "name": "Eperisone",
+  "therapeuticClass": "Centrally acting muscle relaxant",
+  "category": "orthopedics",
+  "aliases": [
+    "Eperisone hydrochloride"
+  ],
+  "metaTitle": "Eperisone: Uses, Side Effects, Forms",
+  "metaDescription": "Eperisone is a muscle relaxant for painful muscle stiffness and spasticity, approved in Japan. Side effects, precautions and forms.",
+  "regulatoryNote": "Eperisone is not approved by the US FDA or the EMA. It is approved in Japan, India and several Asian countries.",
+  "description": "Eperisone is a centrally acting muscle relaxant used for painful muscle tightness in neck, shoulder and low back conditions, and for spasticity after stroke or other nervous system disease. It was developed in Japan and is not FDA or EMA approved. It should be used only as prescribed by a registered medical practitioner.",
+  "schedule": "",
+  "mechanism": "Eperisone acts on the spinal cord to damp the reflexes that keep muscles tense, and it relaxes blood vessels, which may improve blood flow to tight muscles. It tends to cause less sleepiness than some older relaxants.",
+  "uses": [
+    "Muscle stiffness in neck, shoulder and arm syndrome",
+    "Periarthritis of the shoulder",
+    "Low back pain with muscle tightness",
+    "Spastic paralysis from stroke, spinal or cerebral disorders"
+  ],
+  "sideEffects": {
+    "common": [
+      "Drowsiness",
+      "Dizziness",
+      "Nausea",
+      "Loss of appetite",
+      "Stomach upset",
+      "Weakness"
+    ],
+    "serious": [
+      "Shock or anaphylaxis",
+      "Serious skin reactions",
+      "Liver function disturbance",
+      "Kidney function disturbance"
+    ]
+  },
+  "precautions": [
+    "Do not use with allergy to the ingredients",
+    "Caution in liver disorder",
+    "Avoid driving if drowsy or weak",
+    "Tell the doctor about other muscle relaxants, including methocarbamol",
+    "Alcohol and sedatives add to drowsiness",
+    "Pregnancy: only if a doctor finds the benefit outweighs the risk. Breastfeeding: better avoided; if the medicine is essential, do not breastfeed",
+    "Stop and seek advice if marked weakness appears"
+  ],
+  "forms": "Marketed in India as 50 mg tablets and 150 mg sustained-release tablets, and with analgesics.",
+  "storage": "Store at room temperature, protected from moisture.",
+  "tradeNote": "An orthopaedics and neurology line prescribed by orthopaedicians, physiatrists and neurologists. Check combination partners against CDSCO lists and keep prescription records.",
+  "faq": [
+    {
+      "q": "Is eperisone a painkiller?",
+      "a": "No. It relaxes muscle tone; pain relief comes from reducing tightness."
+    },
+    {
+      "q": "Does eperisone cause sleepiness?",
+      "a": "It can, though often mildly. Check your reaction before driving."
+    },
+    {
+      "q": "Is it used after stroke?",
+      "a": "Yes, for spastic muscle stiffness, along with physiotherapy."
+    },
+    {
+      "q": "Why is it not sold in the US?",
+      "a": "It has not been approved by the US FDA. Its approvals are mainly Japanese and other Asian ones."
+    },
+    {
+      "q": "How long can it be taken?",
+      "a": "A doctor sets the duration and reviews whether stiffness has improved."
+    }
+  ],
+  "hi": {
+    "name": "एपेरिसोन",
+    "title": "एपेरिसोन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "एपेरिसोन मांसपेशी की जकड़न घटाने वाली दवा है, जो गर्दन-कंधे और कमर के दर्द तथा stroke के बाद की spasticity में दी जाती है। यह FDA या EMA approved नहीं है।",
+    "uses": [
+      "गर्दन-कंधे की जकड़न",
+      "कंधे की periarthritis",
+      "जकड़न वाला कमर दर्द",
+      "spastic paralysis"
+    ],
+    "howItWorks": "यह spinal cord पर काम करके मांसपेशी का तनाव घटाती है।",
+    "sideEffects": [
+      "नींद",
+      "चक्कर",
+      "मितली",
+      "कमजोरी",
+      "गंभीर: तेज allergy, त्वचा प्रतिक्रिया"
+    ],
+    "precautions": [
+      "liver रोग में सावधानी",
+      "सुस्ती हो तो वाहन न चलाएं",
+      "शराब से बचें",
+      "गर्भावस्था: डॉक्टर फायदा जोखिम से ज्यादा समझें तभी लें",
+      "स्तनपान: न लेना बेहतर; दवा जरूरी हो तो स्तनपान न कराएं"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह painkiller है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "क्या नींद आती है?",
+        "a": "हो सकती है।"
+      },
+      {
+        "q": "stroke के बाद?",
+        "a": "जकड़न में, physiotherapy के साथ।"
+      },
+      {
+        "q": "कितने दिन लें?",
+        "a": "डॉक्टर तय करें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "NDF Singapore: Myonal (eperisone) 50 mg product information",
+      "url": "https://www.ndf.gov.sg/about-drugs/product-information/SIN06292P/"
+    },
+    {
+      "title": "PMDA: Eperisone interview form",
+      "url": "https://www.info.pmda.go.jp/go/interview/1/170033_1249009D1030_1_009_1F.pdf"
+    }
+  ]
+}

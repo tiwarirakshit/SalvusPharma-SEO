@@ -1,0 +1,128 @@
+{
+  "slug": "naproxen-domperidone",
+  "name": "Naproxen + Domperidone",
+  "therapeuticClass": "NSAID and antiemetic combination",
+  "category": "neurology-neuropathic-pain",
+  "aliases": [
+    "Domperidone and naproxen",
+    "नेप्रोक्सेन डोमपेरिडोन"
+  ],
+  "metaTitle": "Naproxen + Domperidone: Uses, Safety",
+  "metaDescription": "Naproxen with domperidone is used for migraine with nausea. Read what each does, heart warnings, side effects and regulatory notes.",
+  "regulatoryNote": "The CDSCO prohibition lists checked in December 2026 did not name Naproxen + Domperidone, though Naproxen + Paracetamol is prohibited. The pair was not seen in the DCG(I) approval list up to June 2019 that was checked, so confirm approval and current status with CDSCO or the manufacturing licence.",
+  "description": "Naproxen plus domperidone is a combination mainly used for migraine attacks with nausea or vomiting. Naproxen relieves pain and inflammation, and domperidone eases nausea and helps stomach emptying. We could not confirm its approval in the CDSCO list we checked. Both parts carry heart-related cautions, so use it only as prescribed by a registered medical practitioner.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Naproxen blocks cyclo-oxygenase and lowers prostaglandins involved in migraine pain. Domperidone blocks dopamine receptors in the gut and the vomiting trigger zone. Faster stomach emptying may also help the painkiller get absorbed during an attack.",
+  "uses": [
+    "Acute migraine attack with nausea or vomiting"
+  ],
+  "sideEffects": {
+    "common": [
+      "Acidity and stomach pain",
+      "Nausea",
+      "Dry mouth",
+      "Drowsiness or headache"
+    ],
+    "serious": [
+      "Stomach bleeding",
+      "Heart attack or stroke",
+      "QT prolongation and serious rhythm problems",
+      "Kidney injury",
+      "Severe allergic reaction"
+    ]
+  },
+  "precautions": [
+    "Domperidone is contraindicated with heart disease affecting conduction, significant liver impairment and QT-prolonging or strong CYP3A4 inhibiting medicines",
+    "Lowest dose for the shortest time",
+    "Avoid with ulcer, severe kidney or heart disease and around heart bypass surgery",
+    "Not for prevention of migraine",
+    "Frequent painkiller use can cause rebound headache; take care above 60 years",
+    "Pregnancy: avoid from about 20 weeks, and at other times take only on advice. Breastfeeding: both medicines can pass into milk, so take only if your doctor advises"
+  ],
+  "forms": "Marketed in India as tablets, commonly naproxen 250 mg or 500 mg with domperidone 10 mg.",
+  "storage": "Store as directed on the pack, usually below 25 to 30 degrees C, dry and away from light, out of the reach of children.",
+  "tradeNote": "This is a migraine and headache segment product for neurologists and physicians. It is Schedule H, so supply against prescription, keep records and do not suggest it for everyday headache at the counter.",
+  "faq": [
+    {
+      "q": "What is naproxen with domperidone used for?",
+      "a": "Mainly acute migraine with nausea or vomiting. It is not a preventive medicine."
+    },
+    {
+      "q": "Why is domperidone added?",
+      "a": "It reduces nausea and helps the stomach empty, which can matter during a migraine when digestion slows."
+    },
+    {
+      "q": "Is domperidone safe for the heart?",
+      "a": "European regulators restricted it because of rhythm risks. People with heart disease or on interacting medicines should not take it."
+    },
+    {
+      "q": "Can I use it for every headache?",
+      "a": "No. Frequent use of pain relievers can worsen headaches. See a doctor if headaches recur often."
+    },
+    {
+      "q": "Can it be taken with another NSAID?",
+      "a": "Avoid adding ibuprofen, diclofenac or aspirin painkillers without advice, as bleeding and kidney risks rise."
+    }
+  ],
+  "hi": {
+    "name": "नेप्रोक्सेन + डोमपेरिडोन",
+    "title": "नेप्रोक्सेन + डोमपेरिडोन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह माइग्रेन के साथ मितली-उल्टी में दी जाने वाली संयुक्त दवा है। जांची गई CDSCO सूची में इसकी मंज़ूरी की पुष्टि नहीं हुई। दोनों से दिल से जुड़ी सावधानी जरूरी है; डॉक्टर के पर्चे पर लें।",
+    "uses": [
+      "मितली या उल्टी के साथ माइग्रेन का दौरा"
+    ],
+    "howItWorks": "नेप्रोक्सेन दर्द घटाता है और डोमपेरिडोन मितली रोकता है।",
+    "sideEffects": [
+      "एसिडिटी, पेट दर्द",
+      "मुंह सूखना",
+      "धड़कन अनियमित (गंभीर)",
+      "पेट में रक्तस्राव"
+    ],
+    "precautions": [
+      "दिल की बीमारी में न लें",
+      "अल्सर या गुर्दे की बीमारी बताएं",
+      "बार-बार न लें",
+      "गर्भावस्था: लगभग 20 हफ़्ते के बाद न लें, बाकी समय केवल सलाह पर। स्तनपान: दोनों दवाएं दूध में जा सकती हैं, इसलिए डॉक्टर की सलाह पर ही लें"
+    ],
+    "faq": [
+      {
+        "q": "यह कब ली जाती है?",
+        "a": "माइग्रेन के दौरे में, डॉक्टर के अनुसार।"
+      },
+      {
+        "q": "क्या हर सिरदर्द में लें?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "दिल के मरीज ले सकते हैं?",
+        "a": "डॉक्टर के बिना नहीं।"
+      },
+      {
+        "q": "क्या रोज़ लें?",
+        "a": "नहीं, इससे सिरदर्द बढ़ सकता है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "EMA: Restrictions on the use of domperidone-containing medicines",
+      "url": "https://www.ema.europa.eu/en/documents/referral/domperidone-article-31-referral-restrictions-use-domperidone-containing-medicines_en.pdf"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to June 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalNewDrugs/dciApprovedfdc.pdf"
+    },
+    {
+      "title": "CDSCO: List of drugs prohibited for manufacture and sale",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadAlertsFiles/banneddrugs.pdf"
+    },
+    {
+      "title": "DailyMed: Naproxen prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=470496f5-a71d-40b2-bf11-3a8d3d790962"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

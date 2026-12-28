@@ -1,0 +1,140 @@
+{
+  "slug": "drotaverine-mefenamic-acid",
+  "name": "Drotaverine + Mefenamic Acid",
+  "therapeuticClass": "Antispasmodic and NSAID combination",
+  "category": "gynaecology",
+  "aliases": [
+    "Drotaverine + Mefenamic"
+  ],
+  "metaTitle": "Drotaverine + Mefenamic Acid: Uses, Risks",
+  "metaDescription": "Drotaverine with mefenamic acid is used mainly for period cramps and spasmodic pain. NSAID warnings, who should avoid it, and FDC status.",
+  "components": [
+    "drotaverine"
+  ],
+  "regulatoryNote": "We found this two-drug combination neither on the CDSCO prohibition lists nor on the CDSCO approval list (1961 to 2019) checked in December 2026, so its approval is unconfirmed. Ask the supplier for the CDSCO approval. Three-drug versions, including ones with paracetamol, need separate verification before trade.",
+  "description": "Drotaverine with mefenamic acid combines an antispasmodic with a fenamate NSAID, mostly for cramping period pain and other spasmodic pain. It is meant for short courses. Mefenamic acid can upset the stomach and harm kidneys, and diarrhoea is a signal to stop. Use only as prescribed by a registered medical practitioner. Its CDSCO approval could not be confirmed.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Drotaverine relaxes uterine and gut muscle by raising cyclic AMP. Mefenamic acid blocks prostaglandin production and also some prostaglandin action, which matters in period pain because prostaglandins make the womb contract.",
+  "uses": [
+    "Primary dysmenorrhoea (painful periods)",
+    "Short-term spasmodic abdominal pain"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Stomach pain",
+      "Diarrhoea",
+      "Dizziness",
+      "Headache"
+    ],
+    "serious": [
+      "Stomach ulcer or bleeding",
+      "Kidney injury",
+      "Blood disorders such as haemolytic anaemia with longer use",
+      "Seizures in mefenamic acid overdose",
+      "Severe skin reaction",
+      "Cardiovascular events"
+    ]
+  },
+  "precautions": [
+    "Stop if diarrhoea or rash appears and consult a doctor",
+    "Avoid with ulcer, inflammatory bowel disease or kidney impairment",
+    "Do not use after bypass surgery or with NSAID-sensitive asthma",
+    "Short courses only, usually a few days; ask the doctor before use while breastfeeding",
+    "Avoid from 20 weeks of pregnancy unless a doctor directs, and never in the third trimester",
+    "Care with anticoagulants and lithium"
+  ],
+  "forms": "Marketed in India as tablets, commonly drotaverine 80 mg with mefenamic acid 250 mg.",
+  "storage": "Keep strips dry at room temperature.",
+  "tradeNote": "A familiar gynaecology and general practice line for period pain. Read labels for hidden third ingredients, supply on prescription and keep records.",
+  "faq": [
+    {
+      "q": "Why is this used for period pain?",
+      "a": "Period cramps come from prostaglandin-driven womb contraction. Mefenamic acid cuts the prostaglandins and drotaverine eases the spasm."
+    },
+    {
+      "q": "How is it different from mefenamic acid alone?",
+      "a": "It adds a muscle relaxant. Whether that helps more varies, and a single drug may be enough for many."
+    },
+    {
+      "q": "Can it cause loose motions?",
+      "a": "Mefenamic acid can cause diarrhoea. Stop it and ask a doctor if this happens."
+    },
+    {
+      "q": "Should it be taken before the period starts?",
+      "a": "Do not self-schedule it. A doctor can advise when to begin for your pattern."
+    },
+    {
+      "q": "When should period pain be investigated?",
+      "a": "Pain that is new, worsening, or comes with heavy bleeding or fever needs a gynaecological check."
+    }
+  ],
+  "hi": {
+    "name": "ड्रोटावेरिन + मेफेनामिक एसिड",
+    "title": "ड्रोटावेरिन + मेफेनामिक एसिड के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह ऐंठन घटाने वाली दवा और NSAID का संयोजन है, जो ज्यादातर माहवारी के मरोड़ में थोड़े समय के लिए दिया जाता है। दस्त हों तो बंद कर डॉक्टर से मिलें। इसकी CDSCO मंज़ूरी की पुष्टि नहीं हो सकी।",
+    "uses": [
+      "माहवारी का दर्द (primary dysmenorrhoea)",
+      "पेट का मरोड़ वाला दर्द, थोड़े समय के लिए"
+    ],
+    "howItWorks": "ड्रोटावेरिन मांसपेशी ढीली करती है, मेफेनामिक एसिड prostaglandin घटाता है।",
+    "sideEffects": [
+      "मितली",
+      "पेट दर्द",
+      "दस्त",
+      "गंभीर: अल्सर, गुर्दे को नुकसान"
+    ],
+    "precautions": [
+      "अल्सर या गुर्दा रोग में न लें",
+      "दस्त या rash पर रोकें",
+      "कुछ दिन से ज्यादा न लें",
+      "blood thinner बताएं",
+      "गर्भावस्था में 20 हफ्ते के बाद बिना डॉक्टर की सलाह न लें",
+      "स्तनपान में लेने से पहले डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "माहवारी में क्यों?",
+        "a": "गर्भाशय की ऐंठन घटाती है।"
+      },
+      {
+        "q": "क्या दस्त हो सकते हैं?",
+        "a": "हां, तब बंद करें।"
+      },
+      {
+        "q": "पहले से लेना चाहिए?",
+        "a": "डॉक्टर से पूछें।"
+      },
+      {
+        "q": "जांच कब कराएं?",
+        "a": "दर्द बढ़े या भारी रक्तस्राव हो तो।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "MedlinePlus Drug Information: Mefenamic acid",
+      "url": "https://medlineplus.gov/druginfo/meds/a681028.html"
+    },
+    {
+      "title": "ANMDM Romania: Drotaverine injection SmPC",
+      "url": "https://anm.ro/_/_RCP/RCP_6973_10.10.14.pdf"
+    },
+    {
+      "title": "CDSCO: Updated list of banned drugs and prohibited combinations",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/Updated%20Banned%20Drugs%20List.pdf"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations page",
+      "url": "https://cdsco.gov.in/opencms/opencms/en/Drugs/FDC/"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to December 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/01.07.2021%20Approved%20FDC%20list%20till%2031st%20Dec%202019.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs Rules, 1945, compiled up to July 2024 (Schedules G and H)",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/drug_rules/Drugs%20Rules%201945_2024%2009.pdf"
+    }
+  ]
+}

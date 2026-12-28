@@ -1,0 +1,125 @@
+{
+  "slug": "terbinafine",
+  "name": "Terbinafine",
+  "therapeuticClass": "Allylamine antifungal",
+  "category": "antifungals",
+  "aliases": [
+    "Terbinafine hydrochloride"
+  ],
+  "metaTitle": "Terbinafine: Uses, Side Effects, Forms",
+  "metaDescription": "Terbinafine treats ringworm and fungal nail infections. Label-based uses, liver and taste warnings, drug interactions and forms sold in India.",
+  "regulatoryNote": "Single-ingredient terbinafine is an approved drug. Some skin mixtures that include it are prohibited, for example clobetasol with ofloxacin, ornidazole and terbinafine on the CDSCO Section 26A list. Check the current list before stocking any steroid-containing antifungal cream.",
+  "description": "Terbinafine is an antifungal used for dermatophyte infections: ringworm of the body, groin and feet as cream or tablets, and fungal nail infection as tablets. The tablets can, rarely, cause serious liver injury, so they are not for people with liver disease. Tablets need a doctor's prescription.",
+  "schedule": "",
+  "mechanism": "Terbinafine blocks squalene epoxidase, an enzyme fungi need to make ergosterol for their cell membrane. Ergosterol runs short and squalene builds up inside the fungal cell, which kills dermatophytes. The drug concentrates in skin, hair and nails, so it remains there after the last dose.",
+  "uses": [
+    "Fungal infection of toenails or fingernails caused by dermatophytes (tablets)",
+    "Ringworm of the body, groin or feet, with cream for limited areas and tablets when extent or severity justifies them"
+  ],
+  "sideEffects": {
+    "common": [
+      "Headache",
+      "Stomach upset",
+      "Diarrhoea",
+      "Rash",
+      "Taste disturbance",
+      "Mild irritation with cream"
+    ],
+    "serious": [
+      "Liver failure",
+      "Loss of taste or smell that may persist",
+      "Severe skin reactions such as Stevens-Johnson syndrome",
+      "Low blood cell counts",
+      "Lupus-like reaction",
+      "Depressive symptoms"
+    ]
+  },
+  "precautions": [
+    "Tablets are contraindicated in chronic or active liver disease",
+    "Liver tests before starting tablets",
+    "Stop and seek care for dark urine, jaundice or persistent nausea",
+    "It inhibits CYP2D6, raising levels of some antidepressants, beta blockers and antiarrhythmics",
+    "Cream is for skin only; report taste or smell change",
+    "Pregnancy: tablets are usually deferred; use cream only on advice. Breastfeeding: avoid tablets as terbinafine passes into milk, and do not apply cream to the breast"
+  ],
+  "forms": "Commonly marketed in India as 250 mg tablets (also other strengths) and 1% cream, gel, spray or powder.",
+  "storage": "Keep tablets protected from light and creams capped, away from heat.",
+  "tradeNote": "Demand is high in dermatology, especially in humid months. Keep plain terbinafine apart from steroid-containing skin mixtures on the shelf, and record tablet sales against prescriptions.",
+  "faq": [
+    {
+      "q": "Is terbinafine good for ringworm?",
+      "a": "It is a standard antifungal for ringworm. Resistant ringworm is now reported in India, so see a doctor if it does not clear."
+    },
+    {
+      "q": "Why do nail infections take so long?",
+      "a": "Nails grow slowly. The fungus can be killed before the nail looks normal, which may take months."
+    },
+    {
+      "q": "What are the warning signs on terbinafine tablets?",
+      "a": "Yellow eyes, dark urine, loss of appetite, severe rash or loss of taste need prompt medical attention."
+    },
+    {
+      "q": "Can terbinafine cream be used with a steroid cream?",
+      "a": "Mixing in a steroid can hide and spread ringworm. Use only what your doctor prescribes."
+    },
+    {
+      "q": "Can I drink alcohol with terbinafine tablets?",
+      "a": "Alcohol adds strain on the liver. Ask your doctor, and avoid tablets altogether if you have liver disease."
+    }
+  ],
+  "hi": {
+    "name": "टर्बिनाफ़ीन",
+    "title": "टर्बिनाफ़ीन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "टर्बिनाफ़ीन दाद, पैरों की फंगल इन्फेक्शन और नाखून की फफूंद में काम आने वाली antifungal दवा है। गोली से कभी-कभी लिवर को गंभीर नुकसान हो सकता है, इसलिए डॉक्टर की सलाह पर ही लें।",
+    "uses": [
+      "नाखून की फंगस (गोली)",
+      "शरीर, जांघ या पैरों का दाद"
+    ],
+    "howItWorks": "यह फफूंद की कोशिका झिल्ली बनने से रोकती है।",
+    "sideEffects": [
+      "सिरदर्द",
+      "पेट खराब",
+      "स्वाद बदलना",
+      "गंभीर: पीलिया, त्वचा पर फफोले"
+    ],
+    "precautions": [
+      "लिवर रोग में गोली न लें",
+      "पहले लिवर जांच",
+      "दूसरी दवाओं की जानकारी दें",
+      "steroid वाली क्रीम खुद न मिलाएं",
+      "गर्भावस्था: गोली आम तौर पर टाली जाती है; क्रीम भी सलाह पर लगाएं। स्तनपान: गोली न लें क्योंकि दवा दूध में जाती है, और स्तन पर क्रीम न लगाएं"
+    ],
+    "faq": [
+      {
+        "q": "दाद में कितने दिन लगाएं?",
+        "a": "डॉक्टर जितने दिन बताए; जल्दी बंद करने पर दाद लौट सकता है।"
+      },
+      {
+        "q": "गोली से स्वाद चला जाए तो?",
+        "a": "दवा रोककर तुरंत डॉक्टर से बात करें।"
+      },
+      {
+        "q": "क्या गर्भावस्था में गोली ले सकते हैं?",
+        "a": "आम तौर पर टाली जाती है, डॉक्टर से पूछें।"
+      },
+      {
+        "q": "नाखून कब ठीक दिखेगा?",
+        "a": "नया नाखून आने में कई महीने लगते हैं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Terbinafine tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cacf5fe4-8c24-47ed-9a2b-b70aa5d45ef2"
+    },
+    {
+      "title": "emc: Terbinafine 250 mg tablets SmPC",
+      "url": "https://www.medicines.org.uk/emc/product/102562/smpc"
+    },
+    {
+      "title": "CDSCO: Drugs prohibited under Section 26A (status as on 22 November 2021)",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/Updated%20Banned%20Drugs%20List.pdf"
+    }
+  ]
+}

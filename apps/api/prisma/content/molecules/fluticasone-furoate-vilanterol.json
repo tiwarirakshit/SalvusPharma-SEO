@@ -1,0 +1,121 @@
+{
+  "slug": "fluticasone-furoate-vilanterol",
+  "name": "Fluticasone Furoate + Vilanterol",
+  "therapeuticClass": "Inhaled corticosteroid with LABA",
+  "category": "respiratory-cold-cough",
+  "aliases": [
+    "vilanterol and fluticasone furoate inhaler"
+  ],
+  "metaTitle": "Fluticasone Furoate + Vilanterol Inhaler",
+  "metaDescription": "A once-daily inhaled steroid and long-acting bronchodilator for asthma and COPD. Not a rescue inhaler. See side effects and cautions.",
+  "description": "Fluticasone furoate with vilanterol is a once-daily maintenance inhaler combining a corticosteroid and a long-acting bronchodilator. It is used for asthma and chronic obstructive pulmonary disease (COPD). It is not for sudden breathlessness; a separate reliever is needed. Use it only as prescribed by a registered medical practitioner.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Fluticasone furoate reduces airway inflammation and mucus. Vilanterol stimulates beta-2 receptors to relax airway muscle for about a day. The steroid treats the underlying swelling while the bronchodilator widens the airways. The anti-inflammatory benefit builds with regular daily use. Neither replaces a quick reliever.",
+  "uses": [
+    "Maintenance treatment of asthma when an inhaled steroid with a long-acting beta agonist is appropriate, in the age group on the label",
+    "Maintenance treatment of COPD, including reducing flare-ups"
+  ],
+  "sideEffects": {
+    "common": [
+      "Cold-like symptoms",
+      "Headache",
+      "Oral thrush",
+      "Hoarseness",
+      "Back pain"
+    ],
+    "serious": [
+      "Pneumonia in COPD",
+      "Paradoxical bronchospasm",
+      "Adrenal suppression",
+      "Fast heartbeat or raised blood pressure",
+      "Glaucoma or cataract",
+      "Reduced bone density"
+    ]
+  },
+  "precautions": [
+    "Never use for an acute attack",
+    "Do not add another long-acting beta agonist",
+    "Rinse the mouth with water and spit after use",
+    "Contraindicated in severe milk protein allergy for the dry powder device",
+    "Strong CYP3A4 inhibitors such as ketoconazole increase exposure",
+    "Watch growth in children and eyes and bones in long use",
+    "Pregnancy and breastfeeding: tell your doctor before using this inhaler; use it only if the benefit is judged to outweigh the risk, and do not stop asthma treatment on your own"
+  ],
+  "forms": "Commonly marketed in India as dry powder inhalers or capsules for inhalation with fluticasone furoate 100 or 200 micrograms and vilanterol 25 micrograms.",
+  "storage": "Store dry, below the temperature on the pack; discard an opened device after the period printed on it.",
+  "tradeNote": "A respiratory maintenance device prescribed by chest physicians and physicians. It is Schedule H. Match inhalation capsules to the right device, keep them dry, and show patients where to get technique training.",
+  "faq": [
+    {
+      "q": "Can this inhaler be used during an attack?",
+      "a": "No. It works as daily prevention. Use the reliever your doctor gave and seek care if breathing does not improve."
+    },
+    {
+      "q": "Why rinse the mouth after use?",
+      "a": "Steroid left in the mouth can cause thrush and hoarseness. Rinsing and spitting lowers the chance."
+    },
+    {
+      "q": "Is once a day really enough?",
+      "a": "Both medicines act for about a day. Extra puffs do not help and increase side effects."
+    },
+    {
+      "q": "Does it raise pneumonia risk?",
+      "a": "In COPD, inhaled steroids can. Fever, more phlegm or new breathlessness needs prompt review."
+    },
+    {
+      "q": "Can I stop when breathing feels normal?",
+      "a": "Control is usually due to regular use. Stop or step down only after your doctor reviews you."
+    }
+  ],
+  "hi": {
+    "name": "फ्लुटिकासोन फ्यूरोएट + विलान्टेरोल",
+    "title": "फ्लुटिकासोन फ्यूरोएट + विलान्टेरोल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "दिन में एक बार लिया जाने वाला यह inhaler दमा और COPD को काबू में रखता है। अचानक सांस फूलने की दवा यह नहीं है।",
+    "uses": [
+      "दमा का रोज का इलाज, label पर लिखी उम्र में, जब steroid और long-acting bronchodilator दोनों की जरूरत हो",
+      "COPD का रोज का इलाज और उसके बिगड़ने से बचाव"
+    ],
+    "howItWorks": "एक दवा सूजन घटाती है, दूसरी सांस की नली खोलती है।",
+    "sideEffects": [
+      "सर्दी जैसे लक्षण",
+      "मुंह में फंगस",
+      "आवाज बैठना",
+      "सिरदर्द",
+      "गंभीर: निमोनिया"
+    ],
+    "precautions": [
+      "दौरे में reliever इस्तेमाल करें",
+      "इस्तेमाल के बाद कुल्ला करें",
+      "दूध प्रोटीन की गंभीर एलर्जी बताएं",
+      "दिन में एक से ज्यादा न लें",
+      "गर्भावस्था और स्तनपान: यह inhaler इस्तेमाल करने से पहले डॉक्टर को बताएं; लाभ जोखिम से ज्यादा माना जाए तभी लें, और अस्थमा का इलाज खुद बंद न करें"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह rescue inhaler है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "कुल्ला क्यों करें?",
+        "a": "मुंह के फंगस से बचने के लिए।"
+      },
+      {
+        "q": "क्या इसे अचानक बंद करें?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "तरीका गलत हो तो?",
+        "a": "दवा कम पहुंचती है, डॉक्टर से सीखें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Breo Ellipta (fluticasone furoate and vilanterol) prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=96428df1-ea05-431a-98d3-1ec2c4b63878"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

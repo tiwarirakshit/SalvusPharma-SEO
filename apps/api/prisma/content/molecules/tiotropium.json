@@ -1,0 +1,121 @@
+{
+  "slug": "tiotropium",
+  "name": "Tiotropium",
+  "therapeuticClass": "Long-acting antimuscarinic bronchodilator (LAMA)",
+  "category": "respiratory-cold-cough",
+  "aliases": [
+    "Tiotropium bromide"
+  ],
+  "metaTitle": "Tiotropium Inhaler: Uses, Side Effects",
+  "metaDescription": "Tiotropium is a once-daily inhaled bronchodilator for COPD maintenance, and for asthma with some inhalers. Side effects, cautions and device tips.",
+  "description": "Tiotropium is a long-acting inhaled bronchodilator taken once a day to keep airways open in chronic obstructive pulmonary disease (COPD) and to reduce flare-ups. Certain soft mist inhaler strengths are also approved as add-on treatment for asthma. It does not relieve a sudden attack. A doctor's prescription is needed.",
+  "schedule": "",
+  "mechanism": "Tiotropium blocks muscarinic M3 receptors on airway smooth muscle, so acetylcholine cannot make the airways tighten. It leaves the receptor very slowly, which gives a day-long effect from one inhalation. Little is absorbed into the body compared with a tablet.",
+  "uses": [
+    "Long-term maintenance treatment of COPD including chronic bronchitis and emphysema",
+    "Reducing COPD flare-ups",
+    "Add-on maintenance in asthma with specific soft mist inhaler products (per their label)"
+  ],
+  "sideEffects": {
+    "common": [
+      "Dry mouth",
+      "Sore throat",
+      "Cough",
+      "Constipation",
+      "Sinusitis"
+    ],
+    "serious": [
+      "Sudden tightening of airways after inhaling",
+      "Acute angle-closure glaucoma",
+      "Urinary retention",
+      "Allergic swelling of lips, tongue or throat",
+      "Fast or irregular heartbeat"
+    ]
+  },
+  "precautions": [
+    "Not a rescue inhaler for sudden breathlessness",
+    "Do not use if allergic to ipratropium or tiotropium",
+    "Caution in narrow-angle glaucoma and enlarged prostate",
+    "Avoid combining with other anticholinergic inhalers",
+    "Watch for effects in moderate or severe kidney impairment",
+    "Do not swallow inhalation capsules",
+    "Keep powder or mist out of the eyes",
+    "In pregnancy or breastfeeding, data are lacking; use only if a doctor advises"
+  ],
+  "forms": "Commonly marketed in India as 18 mcg dry powder capsules for inhalation and as metered dose inhalers, alone or with other inhaled medicines. Check the label for other devices and strengths.",
+  "storage": "Keep capsules sealed in the blister until the moment of use, as moisture spoils the powder.",
+  "tradeNote": "Respiratory demand rises in winter and polluted months. Pulmonologists and physicians prescribe it; stock the matching inhaler device with capsules and check that counter staff know the difference.",
+  "faq": [
+    {
+      "q": "Can tiotropium be used during an asthma or COPD attack?",
+      "a": "No. It acts too slowly. Use the reliever inhaler your doctor prescribed and seek care if it does not help."
+    },
+    {
+      "q": "Why is my mouth dry after using it?",
+      "a": "Dry mouth is the commonest effect of this class. Sipping water and rinsing the mouth helps."
+    },
+    {
+      "q": "Should the capsule be swallowed?",
+      "a": "Never. The capsule goes into the inhaler device, is pierced and the powder is breathed in."
+    },
+    {
+      "q": "Is tiotropium a steroid?",
+      "a": "No. It is an anticholinergic bronchodilator. Some people are prescribed a steroid inhaler separately."
+    },
+    {
+      "q": "Who should be careful with it?",
+      "a": "People with narrow-angle glaucoma, trouble passing urine or significant kidney disease should tell their doctor first."
+    }
+  ],
+  "hi": {
+    "name": "टियोट्रोपियम",
+    "title": "टियोट्रोपियम के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "टियोट्रोपियम दिन में एक बार लिया जाने वाला inhaler है, जो COPD में सांस की नलियां खुली रखता है और बार-बार बिगड़ने से बचाता है। अचानक दौरे में यह काम नहीं आता। डॉक्टर के पर्चे पर लें।",
+    "uses": [
+      "COPD का रोज़ाना इलाज",
+      "कुछ inhaler अस्थमा में add-on"
+    ],
+    "howItWorks": "यह नली की मांसपेशी को सिकुड़ने से रोकती है।",
+    "sideEffects": [
+      "मुंह सूखना",
+      "गले में खराश",
+      "कब्ज",
+      "गंभीर: आंख में तेज दर्द, पेशाब रुकना"
+    ],
+    "precautions": [
+      "अचानक दौरे के लिए नहीं",
+      "glaucoma या prostate की समस्या बताएं, ipratropium से एलर्जी हो तो न लें",
+      "capsule निगलें नहीं",
+      "आंख में पाउडर न जाने दें",
+      "गर्भावस्था या स्तनपान में पर्याप्त जानकारी नहीं; डॉक्टर की सलाह पर ही लें"
+    ],
+    "faq": [
+      {
+        "q": "क्या इसे जरूरत पड़ने पर लें?",
+        "a": "नहीं, रोज़ तय समय पर।"
+      },
+      {
+        "q": "capsule कैसे लें?",
+        "a": "inhaler में डालकर सांस से लें।"
+      },
+      {
+        "q": "क्या यह steroid है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "आंख धुंधली हो तो?",
+        "a": "तुरंत डॉक्टर को दिखाएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Tiotropium bromide inhalation powder prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=496b38ee-45b6-4bb2-a35e-9023c3b73719"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Tiotropium oral inhalation",
+      "url": "https://medlineplus.gov/druginfo/meds/a604018.html"
+    }
+  ]
+}

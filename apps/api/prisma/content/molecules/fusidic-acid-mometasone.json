@@ -1,0 +1,133 @@
+{
+  "slug": "fusidic-acid-mometasone",
+  "name": "Fusidic Acid + Mometasone",
+  "therapeuticClass": "Topical antibacterial with corticosteroid",
+  "category": "dermatology",
+  "aliases": [
+    "mometasone and fusidic acid cream"
+  ],
+  "metaTitle": "Fusidic Acid + Mometasone Cream: Uses, Risks",
+  "metaDescription": "Fusidic acid with mometasone is a short-course cream for infected inflamed skin. See resistance and steroid cautions before use.",
+  "regulatoryNote": "CDSCO's approved list shows mometasone 0.1% with fusidic acid 2% (April 2009) for dermatoses with secondary infection. The pair was not on the prohibited lists we checked in December 2026. Creams that add antifungals or other ingredients need a separate check, as many are prohibited.",
+  "description": "Fusidic acid with mometasone is a prescription cream combining an antibacterial with a potent corticosteroid. It is used briefly for inflamed skin that is also infected by susceptible bacteria, for example infected eczema. It should not be used on fungal or viral infections, or as a general itch cream.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Fusidic acid stops staphylococci from making protein. Mometasone furoate suppresses inflammatory signals in the skin, reducing redness and itch. The two tackle germ and reaction together, which only makes sense when both are present. Neither part has any useful action against fungi or viruses.",
+  "uses": [
+    "Short-term treatment of eczema and similar inflamed skin conditions with secondary bacterial infection"
+  ],
+  "sideEffects": {
+    "common": [
+      "Burning",
+      "Itching",
+      "Skin irritation",
+      "Dryness"
+    ],
+    "serious": [
+      "Skin thinning, stretch marks and colour change",
+      "Adrenal suppression with wide use",
+      "Bacterial resistance",
+      "Spread of untreated fungal or viral infection",
+      "Contact allergy"
+    ]
+  },
+  "precautions": [
+    "Not for ringworm, herpes, chickenpox, acne, rosacea or around the mouth",
+    "Keep out of the eyes, where steroids can raise pressure",
+    "Extended or repeated use breeds fusidic acid resistance",
+    "Children absorb more through the skin",
+    "Avoid large areas and covering dressings unless advised",
+    "Pregnancy: only if a doctor advises; avoid large areas and long use",
+    "Breastfeeding: only on a doctor's advice, and do not apply on the breasts"
+  ],
+  "forms": "Commonly marketed in India as cream containing fusidic acid 2% and mometasone furoate 0.1%.",
+  "storage": "Store the tube below the temperature on the label and close the cap after each use.",
+  "tradeNote": "A dermatology prescription product. As it carries a potent steroid and an antibiotic, sell only against prescription and do not substitute it for a plain emollient or antifungal request.",
+  "faq": [
+    {
+      "q": "Why combine an antibiotic with a steroid?",
+      "a": "The steroid settles the inflamed skin while the antibiotic treats bacteria growing on it. Without infection the antibiotic is unnecessary."
+    },
+    {
+      "q": "How long can this cream be used?",
+      "a": "Briefly, for the period the doctor writes. Topical fusidic acid courses are usually kept to about two weeks to limit resistance."
+    },
+    {
+      "q": "Is it a fairness or pimple cream?",
+      "a": "No. Using it for these can thin the skin, cause acne-like eruptions and dependence on the steroid effect."
+    },
+    {
+      "q": "Can it be used on a baby?",
+      "a": "Only on a paediatric or dermatology prescription, on small areas, since absorption is higher."
+    },
+    {
+      "q": "What if the rash spreads?",
+      "a": "Stop and see the doctor. A fungus or virus may be the real cause, which steroids worsen."
+    }
+  ],
+  "hi": {
+    "name": "फ्यूसिडिक एसिड + मोमेटासोन",
+    "title": "फ्यूसिडिक एसिड + मोमेटासोन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह antibiotic और steroid की क्रीम है, जो बैक्टीरिया वाली सूजी त्वचा पर थोड़े दिन लगाई जाती है। दाद, मुंहासे या गोरेपन के लिए नहीं।",
+    "uses": [
+      "बैक्टीरिया संक्रमण वाले eczema और ऐसी ही त्वचा की सूजन का कम समय का इलाज"
+    ],
+    "howItWorks": "एक बैक्टीरिया रोकता है, दूसरा सूजन।",
+    "sideEffects": [
+      "जलन",
+      "खुजली",
+      "सूखापन",
+      "त्वचा पतली होना"
+    ],
+    "precautions": [
+      "आंख से दूर रखें",
+      "लंबे समय न लगाएं",
+      "बच्चों में सावधानी",
+      "फंगस पर न लगाएं",
+      "गर्भावस्था: केवल डॉक्टर की सलाह पर; बड़े हिस्से पर या लंबे समय न लगाएं",
+      "स्तनपान: केवल डॉक्टर की सलाह पर; स्तनों पर न लगाएं"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह मुंहासों के लिए है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "कितने दिन लगाएं?",
+        "a": "डॉक्टर के अनुसार, आम तौर पर थोड़े दिन।"
+      },
+      {
+        "q": "क्या चेहरे पर लगाएं?",
+        "a": "डॉक्टर कहें तभी।"
+      },
+      {
+        "q": "रैश फैले तो?",
+        "a": "बंद करके डॉक्टर को दिखाएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "emc: Fucidin (fusidic acid) cream, Summary of Product Characteristics",
+      "url": "https://www.medicines.org.uk/emc/medicine/2374/SPC/Fucidin+Cream"
+    },
+    {
+      "title": "DailyMed: Mometasone furoate cream prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=831f7694-8153-4a79-a453-48020b26f035"
+    },
+    {
+      "title": "CDSCO: 156 fixed dose combinations prohibited, August 2024",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/List%20of%20Prohibited%20FDC%20drugs_%20156%20FDCs_%20dated%2002.08.2024.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to June 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalNewDrugs/dciApprovedfdc.pdf"
+    }
+  ],
+  "components": [
+    "mometasone"
+  ]
+}

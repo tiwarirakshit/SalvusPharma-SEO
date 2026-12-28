@@ -1,0 +1,126 @@
+{
+  "slug": "tofacitinib",
+  "name": "Tofacitinib",
+  "therapeuticClass": "Janus kinase (JAK) inhibitor",
+  "category": "immunology-rheumatology",
+  "aliases": [
+    "Tofacitinib citrate"
+  ],
+  "metaTitle": "Tofacitinib: Uses, Boxed Warnings, Forms",
+  "metaDescription": "Tofacitinib is a JAK inhibitor tablet for rheumatoid arthritis, psoriatic arthritis and ulcerative colitis. Serious infection, clot and cancer warnings.",
+  "description": "Tofacitinib is a Janus kinase inhibitor tablet that dampens immune signalling. It is used for rheumatoid arthritis and related conditions, and ulcerative colitis, usually after other treatment has not worked. It carries boxed warnings for serious infections, death, cancer, major heart events and blood clots. Specialist prescription only.",
+  "schedule": "",
+  "mechanism": "Many inflammatory cytokines signal into immune cells through Janus kinases, which switch on genes through STAT proteins. Tofacitinib blocks mainly JAK1 and JAK3, so those signals are weakened. Inflammation and joint damage fall, but so does part of the defence against infection.",
+  "uses": [
+    "Moderately to severely active rheumatoid arthritis after inadequate response to TNF blockers (US label)",
+    "Active psoriatic arthritis",
+    "Active ankylosing spondylitis",
+    "Moderately to severely active ulcerative colitis",
+    "Polyarticular juvenile arthritis from age 2 (US label)"
+  ],
+  "sideEffects": {
+    "common": [
+      "Upper respiratory infection",
+      "Headache",
+      "Diarrhoea",
+      "Raised cholesterol",
+      "Shingles"
+    ],
+    "serious": [
+      "Tuberculosis and other serious infections",
+      "Heart attack and stroke",
+      "Deep vein or lung clots",
+      "Lymphoma and other cancers",
+      "Gut perforation",
+      "Low blood counts and liver enzyme rise"
+    ]
+  },
+  "precautions": [
+    "Boxed warnings: serious infections, mortality, malignancy, major cardiovascular events and thrombosis",
+    "Screen for latent tuberculosis before starting, very relevant in India",
+    "Avoid live vaccines during treatment",
+    "Extra caution in smokers, people over 50 with heart risk and those with past clots",
+    "Do not combine with biologics or strong immunosuppressants",
+    "Avoid in pregnancy and breastfeeding, and check blood counts, lipids and liver tests regularly",
+    "Dose changes with kidney or liver disease and some antifungals; not used in severe liver disease"
+  ],
+  "forms": "Commonly marketed in India as 5 mg tablets, with some 11 mg extended-release tablets.",
+  "storage": "Keep strips in the carton, dry and at room temperature.",
+  "tradeNote": "A rheumatology and gastroenterology specialty product with repeat prescriptions and regular lab review. Sell only against a specialist prescription and keep refill records that help patients avoid gaps.",
+  "faq": [
+    {
+      "q": "What is tofacitinib used for?",
+      "a": "Rheumatoid arthritis, psoriatic arthritis, ankylosing spondylitis and ulcerative colitis, usually after other medicines have failed."
+    },
+    {
+      "q": "Is tofacitinib a steroid or a biologic?",
+      "a": "Neither. It is a small-molecule tablet that blocks Janus kinase enzymes inside cells."
+    },
+    {
+      "q": "Why is a TB test needed first?",
+      "a": "It can reactivate hidden tuberculosis. Screening and any needed TB treatment come before the first dose."
+    },
+    {
+      "q": "Which symptoms need urgent care?",
+      "a": "Fever, cough, chest pain, sudden breathlessness, a swollen leg, severe stomach pain or a painful blistering rash."
+    },
+    {
+      "q": "Can I take vaccines on tofacitinib?",
+      "a": "Live vaccines are avoided. Ask your doctor to plan vaccination, ideally before starting."
+    }
+  ],
+  "hi": {
+    "name": "टोफ़ासिटिनिब",
+    "title": "टोफ़ासिटिनिब के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "टोफ़ासिटिनिब immune system को दबाने वाली JAK inhibitor गोली है, जो रूमेटॉइड आर्थराइटिस और अल्सरेटिव कोलाइटिस जैसी बीमारियों में दी जाती है। गंभीर संक्रमण, TB, खून के थक्के और कैंसर की कड़ी चेतावनी है।",
+    "uses": [
+      "रूमेटॉइड आर्थराइटिस",
+      "psoriatic आर्थराइटिस",
+      "ankylosing spondylitis",
+      "अल्सरेटिव कोलाइटिस",
+      "बच्चों का polyarticular juvenile arthritis (US label)"
+    ],
+    "howItWorks": "यह सूजन के संकेत पहुंचाने वाले enzyme को रोकती है।",
+    "sideEffects": [
+      "सर्दी-खांसी",
+      "सिरदर्द",
+      "दस्त",
+      "गंभीर: TB, पैर में सूजन, सांस फूलना"
+    ],
+    "precautions": [
+      "शुरू करने से पहले TB जांच",
+      "live टीके न लगवाएं",
+      "धूम्रपान या थक्के की हिस्ट्री बताएं",
+      "नियमित खून जांच",
+      "गर्भावस्था और स्तनपान में न लें"
+    ],
+    "faq": [
+      {
+        "q": "बुखार आए तो?",
+        "a": "तुरंत डॉक्टर को बताएं।"
+      },
+      {
+        "q": "क्या यह दर्द की दवा है?",
+        "a": "नहीं, यह बीमारी की सक्रियता घटाती है।"
+      },
+      {
+        "q": "कौन सी जांच होती है?",
+        "a": "TB, blood count, लिवर और cholesterol।"
+      },
+      {
+        "q": "क्या गर्भावस्था की योजना हो तो ले सकते हैं?",
+        "a": "पहले विशेषज्ञ से सलाह लें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Tofacitinib tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f6cd934c-5e00-415d-b681-08a28ee70c8d"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Tofacitinib",
+      "url": "https://medlineplus.gov/druginfo/meds/a613025.html"
+    }
+  ]
+}

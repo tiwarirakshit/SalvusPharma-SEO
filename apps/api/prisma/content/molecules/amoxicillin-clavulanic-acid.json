@@ -1,0 +1,140 @@
+{
+  "slug": "amoxicillin-clavulanic-acid",
+  "name": "Amoxicillin + Clavulanic Acid",
+  "therapeuticClass": "Penicillin + beta-lactamase inhibitor",
+  "category": "antibacterials-antibiotics",
+  "aliases": [
+    "Amoxicillin clavulanate",
+    "Co-amoxiclav"
+  ],
+  "metaTitle": "Amoxicillin + Clavulanic Acid: Uses, Safety",
+  "metaDescription": "Co-amoxiclav pairs amoxicillin with clavulanic acid to beat some resistant bacteria. Read label uses, allergy and liver warnings, and forms.",
+  "components": [
+    "amoxicillin"
+  ],
+  "regulatoryNote": "Amoxicillin with clavulanic acid is widely marketed. Some mixtures that add a third ingredient are prohibited, for example amoxicillin + cefixime + potassium clavulanate (September 2018). Check the current CDSCO list for the exact strength and composition.",
+  "description": "Amoxicillin + clavulanic acid, also called co-amoxiclav, is an antibiotic combination. Amoxicillin kills bacteria, and clavulanic acid protects it from beta-lactamase enzymes that some bacteria make. It is used for infections of the ear, sinus, chest, skin and urine caused by susceptible germs. It does not work for colds or flu.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Amoxicillin is a penicillin that stops bacteria building their cell wall. Many bacteria destroy it with enzymes called beta-lactamases. Clavulanic acid has little antibacterial action of its own but binds these enzymes and inactivates them, so amoxicillin can reach its target. It does not overcome every type of resistance.",
+  "uses": [
+    "Lower respiratory tract infections due to beta-lactamase producing bacteria",
+    "Acute bacterial middle ear infection",
+    "Sinusitis",
+    "Skin and skin structure infections",
+    "Urinary tract infections due to susceptible bacteria"
+  ],
+  "sideEffects": {
+    "common": [
+      "Diarrhoea or loose stools",
+      "Nausea",
+      "Vomiting",
+      "Skin rash",
+      "Thrush"
+    ],
+    "serious": [
+      "Anaphylaxis",
+      "Severe skin reactions",
+      "Liver injury and jaundice",
+      "C. difficile colitis",
+      "Drug-induced enterocolitis syndrome, mainly in children"
+    ]
+  },
+  "precautions": [
+    "Not for history of serious penicillin or beta-lactam allergy",
+    "Not after jaundice or liver problems from this combination before",
+    "Avoid in infectious mononucleosis because of rash",
+    "Dose and strength choice change in kidney impairment",
+    "Tell the doctor about blood thinners, allopurinol, probenecid and oral contraceptives",
+    "Complete the course as prescribed and never share it",
+    "In pregnancy, use only if a doctor finds it clearly needed",
+    "It passes into breast milk and may sensitise the baby, so breastfeeding mothers should take it only on advice"
+  ],
+  "forms": "Commonly marketed in India as 375 mg, 625 mg and 1 g tablets, oral suspension, dry syrup and injection.",
+  "storage": "Store as directed on the pack, usually at room temperature, away from moisture, heat and direct light, and out of the reach of children.",
+  "tradeNote": "A core anti-infective prescribed across general practice, paediatrics, ENT and surgery. Clavulanate is highly moisture sensitive, so keep Alu-Alu strips intact and follow reconstituted suspension storage on the label. Sell only on prescription.",
+  "faq": [
+    {
+      "q": "Why is clavulanic acid added to amoxicillin?",
+      "a": "Some bacteria make an enzyme that destroys amoxicillin. Clavulanic acid blocks that enzyme."
+    },
+    {
+      "q": "Why does co-amoxiclav cause loose stools?",
+      "a": "It disturbs gut bacteria. Mild diarrhoea is common. Severe, watery or bloody diarrhoea needs a doctor quickly."
+    },
+    {
+      "q": "Can a person with penicillin allergy take it?",
+      "a": "No, not if the reaction was serious. Tell the doctor about any past antibiotic reaction."
+    },
+    {
+      "q": "Should it be taken with food?",
+      "a": "Taking it at the start of a meal can reduce stomach upset. Follow your prescription."
+    },
+    {
+      "q": "How should the dry syrup be stored after mixing?",
+      "a": "Follow the pack. Many suspensions need refrigeration and must be discarded after the stated number of days."
+    }
+  ],
+  "hi": {
+    "name": "एमोक्सिसिलिन + क्लैवुलैनिक एसिड",
+    "title": "एमोक्सिसिलिन + क्लैवुलैनिक एसिड के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह antibiotic combination है, जिसे co-amoxiclav भी कहते हैं। क्लैवुलैनिक एसिड एमोक्सिसिलिन को bacteria के enzyme से बचाती है। डॉक्टर की पर्ची पर ही लें।",
+    "uses": [
+      "फेफड़े के निचले हिस्से का संक्रमण",
+      "कान का संक्रमण",
+      "sinusitis",
+      "त्वचा संक्रमण",
+      "पेशाब का संक्रमण"
+    ],
+    "howItWorks": "एक दवा bacteria की दीवार बनना रोकती है, दूसरी प्रतिरोधी enzyme को निष्क्रिय करती है।",
+    "sideEffects": [
+      "दस्त",
+      "जी मिचलाना",
+      "rash",
+      "गंभीर: एलर्जी shock, पीलिया"
+    ],
+    "precautions": [
+      "penicillin या beta-lactam से गंभीर एलर्जी हो तो न लें",
+      "इस दवा से पहले पीलिया हुआ हो तो न लें, किडनी रोग बताएं",
+      "course पूरा करें",
+      "बची दवा या दूसरे की दवा न लें",
+      "गर्भावस्था में तभी लें जब डॉक्टर साफ तौर पर जरूरी मानें",
+      "यह मां के दूध में जाता है और शिशु में एलर्जी-संवेदनशीलता कर सकता है; स्तनपान में सलाह पर ही लें"
+    ],
+    "faq": [
+      {
+        "q": "क्या जुकाम में काम करती है?",
+        "a": "नहीं, virus पर antibiotic असर नहीं करती।"
+      },
+      {
+        "q": "दस्त हो तो?",
+        "a": "तेज़ या खून वाला हो तो तुरंत डॉक्टर से मिलें।"
+      },
+      {
+        "q": "भोजन के साथ लें?",
+        "a": "पेट के लिए भोजन की शुरुआत में बेहतर रहता है।"
+      },
+      {
+        "q": "syrup कैसे रखें?",
+        "a": "pack के निर्देश मानें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Amoxicillin and clavulanate potassium prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cc445a39-d84c-4b76-9fb8-ae302e7cd96b"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Amoxicillin and Clavulanic Acid",
+      "url": "https://medlineplus.gov/druginfo/meds/a685024.html"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    },
+    {
+      "title": "CDSCO: List of drugs prohibited under Section 26A",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadAlertsFiles/banneddrugs.pdf"
+    }
+  ]
+}

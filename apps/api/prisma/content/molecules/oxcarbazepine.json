@@ -1,0 +1,124 @@
+{
+  "slug": "oxcarbazepine",
+  "name": "Oxcarbazepine",
+  "therapeuticClass": "Antiepileptic",
+  "category": "neurology-neuropathic-pain",
+  "aliases": [
+    "Oxcarbazepine tablets"
+  ],
+  "metaTitle": "Oxcarbazepine: Uses, Side Effects, Warnings",
+  "metaDescription": "Oxcarbazepine for partial-onset seizures: mechanism, low sodium and skin reaction warnings, interactions with contraceptives, and forms.",
+  "description": "Oxcarbazepine is an antiepileptic medicine used for partial-onset (focal) seizures in adults and children, alone or with other medicines. It is related to carbamazepine but handled differently by the body. Important risks are low blood sodium, serious skin reactions and weakening of hormonal contraceptives. It should never be stopped suddenly.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Oxcarbazepine is converted to an active monohydroxy derivative that blocks voltage-sensitive sodium channels in nerve cells. This steadies over-excited membranes and limits the spread of the electrical discharge that causes a focal seizure. It also has some effect on potassium and calcium channels.",
+  "uses": [
+    "Partial-onset seizures, as single therapy in adults and children from 4 years",
+    "Partial-onset seizures, as add-on therapy in adults and children from 2 years"
+  ],
+  "sideEffects": {
+    "common": [
+      "Dizziness",
+      "Sleepiness",
+      "Double vision",
+      "Nausea and vomiting",
+      "Poor coordination",
+      "Tiredness"
+    ],
+    "serious": [
+      "Low blood sodium causing confusion or worse seizures",
+      "Stevens-Johnson syndrome and toxic epidermal necrolysis",
+      "Multi-organ hypersensitivity (DRESS)",
+      "Anaphylaxis and angioedema",
+      "Suicidal thoughts",
+      "Blood cell disorders"
+    ]
+  },
+  "precautions": [
+    "Contraindicated with allergy to oxcarbazepine or eslicarbazepine",
+    "Cross-reaction can occur after carbamazepine allergy",
+    "Hormonal contraceptives may fail; discuss other methods",
+    "Withdraw gradually under medical advice",
+    "Sodium levels need checking, especially with diuretics",
+    "HLA-B*1502 carriers have higher risk of severe skin reaction",
+    "Tell the doctor if pregnant or planning; drug levels can fall in pregnancy and need monitoring, so do not stop on your own",
+    "It passes into breast milk, so discuss breastfeeding with the doctor"
+  ],
+  "forms": "Commonly marketed in India as 150 mg, 300 mg and 600 mg tablets, modified-release tablets and oral suspension.",
+  "storage": "Keep in the original pack below the temperature printed on it, dry and out of the reach of children.",
+  "tradeNote": "A neurology product with long-term refills, prescribed by neurologists, paediatricians and physicians. Continuity of the same brand and strength matters to patients, so plan stock and supply only on prescription.",
+  "faq": [
+    {
+      "q": "What seizures does oxcarbazepine treat?",
+      "a": "Partial-onset or focal seizures. A neurologist decides whether it suits your seizure type."
+    },
+    {
+      "q": "Why are sodium tests needed?",
+      "a": "It can lower blood sodium, causing headache, confusion, drowsiness or more seizures. Early blood tests catch this."
+    },
+    {
+      "q": "Does it affect birth control pills?",
+      "a": "Yes. It can make hormonal contraceptives less reliable. Ask your doctor about an additional or different method."
+    },
+    {
+      "q": "Can I stop it if seizures are gone?",
+      "a": "Not on your own. Sudden stopping can trigger seizures. A doctor plans any gradual withdrawal."
+    },
+    {
+      "q": "Is it the same as carbamazepine?",
+      "a": "No. They are related, with different dosing and interactions. A past carbamazepine allergy must be told to the doctor."
+    }
+  ],
+  "hi": {
+    "name": "ऑक्सकार्बाज़ेपिन",
+    "title": "ऑक्सकार्बाज़ेपिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "ऑक्सकार्बाज़ेपिन मिर्गी के focal (आंशिक) दौरों की दवा है। इससे खून में सोडियम घट सकता है। इसे अचानक बंद न करें।",
+    "uses": [
+      "आंशिक दौरे: अकेली दवा के रूप में, वयस्क और 4 साल से बड़े बच्चे",
+      "आंशिक दौरे: दूसरी दवा के साथ, वयस्क और 2 साल से बड़े बच्चे"
+    ],
+    "howItWorks": "यह nerve cells के sodium channel को रोककर अनियमित विद्युत संकेत शांत करती है।",
+    "sideEffects": [
+      "चक्कर",
+      "नींद",
+      "दोहरा दिखना",
+      "गंभीर: त्वचा पर छाले या दाने",
+      "सोडियम कम होना"
+    ],
+    "precautions": [
+      "अचानक बंद न करें",
+      "गर्भनिरोधक गोली का असर घट सकता है",
+      "carbamazepine से एलर्जी रही हो तो बताएं",
+      "आत्महत्या के विचार आएं तो तुरंत मदद लें",
+      "गर्भावस्था या उसकी योजना बताएं; गर्भ में दवा का level घट सकता है और जांच जरूरी है, खुद बंद न करें",
+      "यह मां के दूध में जाती है, इसलिए स्तनपान पर डॉक्टर से बात करें"
+    ],
+    "faq": [
+      {
+        "q": "यह किस प्रकार के दौरों में दी जाती है?",
+        "a": "आंशिक या focal दौरों में।"
+      },
+      {
+        "q": "सोडियम की जांच क्यों?",
+        "a": "दवा सोडियम घटा सकती है।"
+      },
+      {
+        "q": "क्या खुद बंद कर सकते हैं?",
+        "a": "नहीं, इससे दौरे लौट सकते हैं।"
+      },
+      {
+        "q": "गर्भनिरोधक पर असर?",
+        "a": "हां, असर कम हो सकता है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Oxcarbazepine tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=59b0151c-b420-4265-99aa-0b0c218de860"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

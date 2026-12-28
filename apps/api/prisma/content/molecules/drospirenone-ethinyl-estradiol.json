@@ -1,0 +1,123 @@
+{
+  "slug": "drospirenone-ethinyl-estradiol",
+  "name": "Drospirenone + Ethinyl Estradiol",
+  "therapeuticClass": "Combined oral contraceptive",
+  "category": "gynaecology",
+  "aliases": [
+    "Drospirenone + Ethinylestradiol",
+    "DRSP/EE"
+  ],
+  "metaTitle": "Drospirenone + Ethinyl Estradiol Uses",
+  "metaDescription": "Drospirenone with ethinyl estradiol is a combined contraceptive pill. Read about potassium and clot warnings, contraindications and pack types.",
+  "regulatoryNote": "CDSCO's list of approved fixed dose combinations records drospirenone 3 mg with ethinyl estradiol 0.02 mg or 0.03 mg as an oral contraceptive (2008). The premenstrual dysphoric disorder and acne indications come from US labelling. Check the Indian pack insert for the approved indication.",
+  "description": "Drospirenone with ethinyl estradiol is a combined oral contraceptive pill. US labelling also covers premenstrual dysphoric disorder and moderate acne in women who want contraception. It carries a boxed warning on smoking and heart risk, can raise potassium, and raises clot risk. Use only as prescribed by a registered medical practitioner.",
+  "schedule": "",
+  "mechanism": "The hormones block ovulation and change cervical mucus and the womb lining. Drospirenone is related to spironolactone, so it has mild water-shedding and anti-androgen effects and tends to hold on to potassium.",
+  "uses": [
+    "Prevention of pregnancy"
+  ],
+  "sideEffects": {
+    "common": [
+      "Headache",
+      "Irregular bleeding",
+      "Breast pain",
+      "Nausea",
+      "Mood change"
+    ],
+    "serious": [
+      "Deep vein thrombosis or pulmonary embolism",
+      "Heart attack or stroke",
+      "High potassium",
+      "Liver disease and tumours",
+      "Raised blood pressure"
+    ]
+  },
+  "precautions": [
+    "Do not use if over 35 and smoking",
+    "Contraindicated in kidney impairment or adrenal insufficiency because of potassium",
+    "Contraindicated with clot history, migraine with aura, uncontrolled hypertension, breast cancer and liver disease",
+    "Check potassium if taking ACE inhibitors, ARBs, potassium-sparing diuretics or long-term NSAIDs",
+    "Enzyme-inducing medicines reduce protection, and some hepatitis C regimens are contraindicated with it",
+    "Do not take during pregnancy. While breastfeeding it can reduce milk supply, so another contraceptive method is advised until weaning"
+  ],
+  "forms": "Sold as cycle packs, commonly drospirenone 3 mg with ethinyl estradiol 0.02 mg or 0.03 mg, in 21+7 or 24+4 layouts.",
+  "storage": "Keep in the original blister carton at room temperature.",
+  "tradeNote": "A gynaecology product supplied as full cycle packs. Confirm whether a brand is 0.02 or 0.03 mg and 21 or 24 active tablets, and keep prescription records.",
+  "faq": [
+    {
+      "q": "How is drospirenone different from other progestins?",
+      "a": "It has a mild anti-androgen and anti-mineralocorticoid action, so potassium has to be considered in some women."
+    },
+    {
+      "q": "Who should have potassium tested?",
+      "a": "Women on medicines that raise potassium may need a test in the first cycle. Ask your doctor."
+    },
+    {
+      "q": "Does it help with PMDD?",
+      "a": "It is approved in the US for premenstrual dysphoric disorder in women who also want a contraceptive pill, not for ordinary premenstrual symptoms."
+    },
+    {
+      "q": "Is there a higher clot risk?",
+      "a": "Studies suggest the risk may be higher than with levonorgestrel pills. Both are lower than the risk during pregnancy and after delivery."
+    },
+    {
+      "q": "Why are there inactive tablets?",
+      "a": "They keep the daily habit while allowing a withdrawal bleed. Follow the pack order."
+    }
+  ],
+  "hi": {
+    "name": "ड्रोस्पिरेनोन + एथिनिल एस्ट्राडियोल",
+    "title": "ड्रोस्पिरेनोन + एथिनिल एस्ट्राडियोल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह मिश्रित गर्भनिरोधक गोली है, जो कुछ देशों में PMDD और मुंहासों के लिए भी स्वीकृत है। इससे खून के थक्के और potassium बढ़ने का खतरा हो सकता है। डॉक्टर की सलाह पर ही लें।",
+    "uses": [
+      "गर्भनिरोध"
+    ],
+    "howItWorks": "यह ovulation रोकती है; drospirenone का हल्का anti-androgen असर होता है।",
+    "sideEffects": [
+      "सिरदर्द",
+      "अनियमित रक्तस्राव",
+      "स्तन दर्द",
+      "गंभीर: खून का थक्का, stroke",
+      "potassium बढ़ना"
+    ],
+    "precautions": [
+      "35+ धूम्रपान करने वाली न लें",
+      "गुर्दे, adrenal या liver की बीमारी में न लें",
+      "BP या potassium बढ़ाने वाली दवा बताएं",
+      "थक्के, stroke, breast cancer या aura वाले migraine में न लें",
+      "गर्भावस्था में न लें। स्तनपान के दौरान यह दूध घटा सकती है, इसलिए दूध छुड़ाने तक गर्भनिरोध का दूसरा तरीका अपनाने की सलाह है"
+    ],
+    "faq": [
+      {
+        "q": "potassium क्यों जरूरी?",
+        "a": "drospirenone उसे रोक सकती है।"
+      },
+      {
+        "q": "क्या PMDD में काम आती है?",
+        "a": "US में इस उपयोग के लिए स्वीकृत है।"
+      },
+      {
+        "q": "थक्के का खतरा?",
+        "a": "कुछ गोलियों से अधिक हो सकता है।"
+      },
+      {
+        "q": "निष्क्रिय गोलियां क्यों?",
+        "a": "रोज की आदत बनाए रखने के लिए।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Nikki (drospirenone and ethinyl estradiol) prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4c31f28a-b0db-4762-a293-554118b2328f"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Estrogen and progestin oral contraceptives",
+      "url": "https://medlineplus.gov/druginfo/meds/a601050.html"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to December 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/01.07.2021%20Approved%20FDC%20list%20till%2031st%20Dec%202019.pdf"
+    }
+  ]
+}

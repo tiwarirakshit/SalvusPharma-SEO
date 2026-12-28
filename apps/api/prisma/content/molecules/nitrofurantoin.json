@@ -1,0 +1,119 @@
+{
+  "slug": "nitrofurantoin",
+  "name": "Nitrofurantoin",
+  "therapeuticClass": "Nitrofuran urinary antibacterial",
+  "category": "antibacterials-antibiotics",
+  "aliases": [
+    "Nitrofurantoin SR",
+    "नाइट्रोफ्यूरेंटॉइन"
+  ],
+  "metaTitle": "Nitrofurantoin: Uses for UTI, Safety",
+  "metaDescription": "Nitrofurantoin is an antibiotic for uncomplicated bladder infections. Read kidney, pregnancy and lung cautions and dosage forms.",
+  "description": "Nitrofurantoin is an antibiotic that concentrates in urine and is used mainly for uncomplicated lower urinary tract infections (cystitis). It is not suited to kidney infections or men with suspected prostate infection. It should be taken on a registered medical practitioner’s prescription, ideally guided by urine testing.",
+  "schedule": "",
+  "mechanism": "Bacteria convert nitrofurantoin into reactive molecules that damage their proteins, DNA and cell wall synthesis. Because several targets are hit, resistance has developed slowly. Blood and tissue levels stay low, which limits it to the lower urinary tract.",
+  "uses": [
+    "Acute uncomplicated cystitis caused by susceptible bacteria",
+    "Recurrent lower urinary infection prevention in selected patients, under medical supervision"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Headache",
+      "Loss of appetite",
+      "Flatulence",
+      "Harmless dark yellow or brown urine"
+    ],
+    "serious": [
+      "Acute or chronic lung reactions",
+      "Liver injury",
+      "Peripheral nerve damage",
+      "Haemolytic anaemia in G6PD deficiency",
+      "Severe skin reaction"
+    ]
+  },
+  "precautions": [
+    "Contraindicated with significantly reduced kidney function",
+    "Contraindicated in babies under one month; avoid with previous nitrofurantoin liver injury",
+    "Care in G6PD deficiency, older age and diabetes",
+    "Magnesium antacids reduce absorption",
+    "Long-term use needs lung and liver monitoring",
+    "Take with food",
+    "Pregnancy: contraindicated near term (38 to 42 weeks) and in labour; earlier only on advice. Breastfeeding: avoid if the baby is under one month old or has G6PD deficiency; otherwise ask your doctor"
+  ],
+  "forms": "Marketed in India as sustained-release capsules (commonly 100 mg), tablets (50 mg and 100 mg) and oral suspension.",
+  "storage": "Store as directed on the pack, usually below 25 to 30 degrees C, dry and away from light, out of the reach of children.",
+  "tradeNote": "Nitrofurantoin is a urology and general medicine staple prescribed by physicians, gynaecologists and urologists. Supply only on prescription to protect its usefulness, and keep records as per your licence.",
+  "faq": [
+    {
+      "q": "What is nitrofurantoin used for?",
+      "a": "Uncomplicated bladder infection caused by susceptible bacteria. It is not a treatment for kidney infection."
+    },
+    {
+      "q": "Why has my urine turned brown?",
+      "a": "The medicine can colour urine dark yellow or brown. This is expected. Jaundice with yellow eyes is different and needs attention."
+    },
+    {
+      "q": "Can pregnant women take it?",
+      "a": "Sometimes, but not near the due date or in labour because of risk to the baby. Only the doctor should decide."
+    },
+    {
+      "q": "Why does kidney function matter?",
+      "a": "Weak kidneys push too little drug into urine while blood levels rise, lowering effect and raising harm."
+    },
+    {
+      "q": "What symptoms need urgent care?",
+      "a": "Cough, breathlessness, fever, yellow eyes or numbness in hands and feet."
+    }
+  ],
+  "hi": {
+    "name": "नाइट्रोफ्यूरेंटॉइन",
+    "title": "नाइट्रोफ्यूरेंटॉइन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "नाइट्रोफ्यूरेंटॉइन पेशाब की थैली के साधारण संक्रमण (cystitis) का एंटीबायोटिक है। गुर्दे के संक्रमण में नहीं। डॉक्टर के पर्चे पर लें।",
+    "uses": [
+      "साधारण cystitis",
+      "चुने हुए मरीजों में बार-बार UTI की रोकथाम"
+    ],
+    "howItWorks": "यह बैक्टीरिया के कई हिस्सों को नुकसान पहुंचाती है।",
+    "sideEffects": [
+      "मितली, सिरदर्द",
+      "पेशाब का गहरा रंग",
+      "सांस में तकलीफ (गंभीर)",
+      "हाथ-पैर में सुन्नपन"
+    ],
+    "precautions": [
+      "कमजोर गुर्दे में न लें",
+      "G6PD की कमी बताएं",
+      "भोजन के साथ लें",
+      "गर्भावस्था: आखिरी हफ्तों (38 से 42) और प्रसव के समय वर्जित; पहले भी केवल सलाह पर। स्तनपान: बच्चा एक महीने से छोटा हो या उसमें G6PD की कमी हो तो न लें; अन्यथा डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "क्या पेशाब का रंग बदलना सामान्य है?",
+        "a": "हां, गहरा पीला या भूरा हो सकता है।"
+      },
+      {
+        "q": "क्या गुर्दे के संक्रमण में काम करती है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "गर्भावस्था में?",
+        "a": "डॉक्टर तय करें; आखिरी हफ्तों में नहीं।"
+      },
+      {
+        "q": "सांस फूले तो?",
+        "a": "तुरंत डॉक्टर से मिलें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Nitrofurantoin prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=249123fe-4100-4d2e-b75c-c0e2819c7b5d"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Nitrofurantoin",
+      "url": "https://medlineplus.gov/druginfo/meds/a682291.html"
+    }
+  ]
+}

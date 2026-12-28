@@ -1,0 +1,125 @@
+{
+  "slug": "clindamycin",
+  "name": "Clindamycin",
+  "therapeuticClass": "Lincosamide antibiotic",
+  "category": "antibacterials-antibiotics",
+  "aliases": [],
+  "metaTitle": "Clindamycin: Uses, Side Effects, Forms",
+  "metaDescription": "Clindamycin for anaerobic and Gram-positive infections, acne and vaginosis: colitis boxed warning, cautions and forms sold in India.",
+  "description": "Clindamycin is a lincosamide antibiotic used for serious infections caused by anaerobes, streptococci and staphylococci, often when penicillin cannot be used. Topical forms treat acne and vaginal forms treat bacterial vaginosis. It carries a boxed warning because it can cause severe, sometimes fatal, C. difficile colitis.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Clindamycin binds the 50S ribosomal subunit and stops bacterial protein synthesis, which also lowers toxin production. It penetrates bone and abscesses well but does not reach the cerebrospinal fluid in useful amounts.",
+  "uses": [
+    "Serious anaerobic infections of lung, abdomen, pelvis and soft tissue",
+    "Serious streptococcal and staphylococcal infections",
+    "Bone and joint infections",
+    "Acne vulgaris (topical)",
+    "Bacterial vaginosis (vaginal)"
+  ],
+  "sideEffects": {
+    "common": [
+      "Diarrhoea",
+      "Nausea",
+      "Abdominal pain",
+      "Rash",
+      "Skin dryness with topical use"
+    ],
+    "serious": [
+      "C. difficile colitis",
+      "Severe skin reactions",
+      "Anaphylaxis",
+      "Liver injury",
+      "Acute kidney injury"
+    ]
+  },
+  "precautions": [
+    "Not for people allergic to clindamycin or lincomycin",
+    "Past colitis needs great care",
+    "Stop and seek help for watery or bloody diarrhoea",
+    "May strengthen muscle relaxants used in anaesthesia",
+    "Take capsules with a full glass of water and stay upright",
+    "Vaginal cream weakens latex condoms and diaphragms",
+    "In pregnancy, especially the first three months, use capsules, injection or vaginal products only if a doctor finds it clearly needed",
+    "Capsules or injection pass into breast milk; tell the doctor if breastfeeding and watch the baby for diarrhoea or thrush"
+  ],
+  "forms": "Sold in India as 150 mg and 300 mg capsules, injection, 1% gel or lotion and vaginal cream or capsules.",
+  "storage": "Store capsules and gels at room temperature; do not refrigerate the oral solution if the label says so.",
+  "tradeNote": "Clindamycin spans surgery, dentistry, dermatology and gynaecology. Each form has its own prescribers; supply only on prescription and advise buyers that the colitis warning applies to systemic use.",
+  "faq": [
+    {
+      "q": "What is clindamycin mainly used for?",
+      "a": "Anaerobic, streptococcal and staphylococcal infections, and topically for acne."
+    },
+    {
+      "q": "Why is diarrhoea taken seriously with clindamycin?",
+      "a": "It can signal C. difficile colitis, which may be life threatening and can start weeks after the course."
+    },
+    {
+      "q": "Is clindamycin gel safe for acne alone?",
+      "a": "It is usually combined with benzoyl peroxide or a retinoid to slow resistance. Follow the dermatologist."
+    },
+    {
+      "q": "Can it be used if allergic to penicillin?",
+      "a": "Yes, it is one alternative that a doctor may choose."
+    },
+    {
+      "q": "Does it treat viral infections?",
+      "a": "No."
+    }
+  ],
+  "hi": {
+    "name": "क्लिंडामाइसिन",
+    "title": "क्लिंडामाइसिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "क्लिंडामाइसिन antibiotic गंभीर anaerobic और कुछ Gram-positive संक्रमण, मुंहासे और vaginal संक्रमण में दी जाती है। आंत की गंभीर सूजन कर सकती है।",
+    "uses": [
+      "गंभीर anaerobic संक्रमण",
+      "गंभीर streptococcal और staphylococcal संक्रमण",
+      "हड्डी-जोड़ संक्रमण",
+      "मुंहासे (लगाने वाली)",
+      "bacterial vaginosis (योनि में)"
+    ],
+    "howItWorks": "यह bacteria का protein निर्माण रोकती है।",
+    "sideEffects": [
+      "दस्त",
+      "मतली",
+      "दाने",
+      "गंभीर: खूनी दस्त, त्वचा पर छाले"
+    ],
+    "precautions": [
+      "lincomycin allergy में न लें",
+      "पहले colitis रहा हो तो बताएं",
+      "capsule पूरे गिलास पानी से लें",
+      "दस्त होने पर डॉक्टर से मिलें",
+      "गर्भावस्था में, खासकर पहले तीन महीनों में, capsule, injection या vaginal दवा डॉक्टर साफ जरूरी माने तभी लें",
+      "Capsule या injection की दवा मां के दूध में जाती है; स्तनपान हो तो डॉक्टर को बताएं और बच्चे में दस्त या मुंह के छाले पर नज़र रखें"
+    ],
+    "faq": [
+      {
+        "q": "दस्त क्यों गंभीर है?",
+        "a": "C. difficile colitis हो सकती है।"
+      },
+      {
+        "q": "penicillin allergy में?",
+        "a": "डॉक्टर विकल्प के रूप में दे सकते हैं।"
+      },
+      {
+        "q": "मुंहासे में अकेले लगाएं?",
+        "a": "आमतौर पर दूसरी दवा के साथ।"
+      },
+      {
+        "q": "वायरल में काम करती है?",
+        "a": "नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Clindamycin hydrochloride capsules prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c4249216-b919-488f-b925-a0cbd680c564"
+    },
+    {
+      "title": "MedlinePlus: Clindamycin",
+      "url": "https://medlineplus.gov/druginfo/meds/a682399.html"
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "slug": "fluoxetine",
+  "name": "Fluoxetine",
+  "therapeuticClass": "SSRI antidepressant",
+  "category": "psychiatry",
+  "aliases": [
+    "fluoxetine hydrochloride"
+  ],
+  "metaTitle": "Fluoxetine: Uses, Side Effects, Warnings",
+  "metaDescription": "Fluoxetine is an SSRI for depression, OCD, bulimia and panic disorder. Read the boxed suicide warning, interactions and precautions.",
+  "description": "Fluoxetine is a selective serotonin reuptake inhibitor (SSRI) used for major depression, obsessive compulsive disorder, bulimia nervosa and panic disorder. It carries a boxed warning about suicidal thoughts in children, adolescents and young adults. It takes weeks to work and must be prescribed and monitored by a registered medical practitioner.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Fluoxetine blocks the reuptake of serotonin in the brain, leaving more of it active between nerve cells. Longer term adjustments in receptors bring the clinical benefit. Its active form stays in the body for weeks, which affects interactions and stopping.",
+  "uses": [
+    "Major depressive disorder",
+    "Obsessive compulsive disorder",
+    "Bulimia nervosa",
+    "Panic disorder with or without agoraphobia",
+    "Depressive episodes of bipolar disorder together with olanzapine, under specialist care"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Insomnia or sleepiness",
+      "Anxiety or restlessness",
+      "Headache",
+      "Reduced sexual desire or delayed orgasm",
+      "Loss of appetite"
+    ],
+    "serious": [
+      "Suicidal thoughts or behaviour",
+      "Serotonin syndrome",
+      "Mania in bipolar disorder",
+      "Abnormal bleeding",
+      "Low sodium",
+      "Heart rhythm change"
+    ]
+  },
+  "precautions": [
+    "Boxed warning: watch for worsening mood and suicidal thinking, especially early and after dose changes",
+    "Contraindicated with MAO inhibitors (including linezolid and intravenous methylene blue), pimozide and thioridazine",
+    "Wait at least 5 weeks after stopping before starting an MAO inhibitor",
+    "It raises levels of several drugs through CYP2D6",
+    "Bleeding risk rises with aspirin, NSAIDs and warfarin",
+    "Pregnancy: do not start or stop without the doctor; late pregnancy use can affect the newborn",
+    "Breastfeeding: it passes into milk and effects in babies are reported; the doctor decides"
+  ],
+  "forms": "Commonly marketed in India as 10 mg, 20 mg, 40 mg and 60 mg capsules or tablets.",
+  "storage": "Keep capsules dry at room temperature in a place others cannot reach.",
+  "tradeNote": "A psychiatry line prescribed by psychiatrists and physicians. It is Schedule H; dispense only the prescribed quantity and record sales, and never advise on starting or stopping at the counter.",
+  "faq": [
+    {
+      "q": "How long does fluoxetine take to work?",
+      "a": "Some changes appear in two weeks, but full benefit can take four to eight weeks or longer for OCD. Keep follow-up visits."
+    },
+    {
+      "q": "What is the suicide warning about?",
+      "a": "Early in treatment, some young people have more suicidal thoughts. Family should watch for agitation or mood change and seek help at once."
+    },
+    {
+      "q": "Can I stop it when I feel better?",
+      "a": "Stop only with your doctor's plan. Stopping early can bring relapse, though its long action makes withdrawal milder than with some drugs."
+    },
+    {
+      "q": "Is it safe with painkillers?",
+      "a": "NSAIDs and aspirin raise bleeding risk, and tramadol raises seizure and serotonin risk. Ask before combining."
+    },
+    {
+      "q": "Is fluoxetine addictive?",
+      "a": "It does not cause craving like sedatives or opioids. Symptoms can still occur on stopping, so taper under advice."
+    }
+  ],
+  "hi": {
+    "name": "फ्लुओक्सेटीन",
+    "title": "फ्लुओक्सेटीन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "फ्लुओक्सेटीन अवसाद, OCD और panic disorder की SSRI दवा है। कम उम्र में आत्महत्या के विचार की चेतावनी है, डॉक्टर की निगरानी जरूरी है।",
+    "uses": [
+      "अवसाद",
+      "OCD",
+      "bulimia",
+      "panic disorder",
+      "bipolar के अवसाद में olanzapine के साथ, विशेषज्ञ की देखरेख में"
+    ],
+    "howItWorks": "यह दिमाग में serotonin की मात्रा बढ़ाती है।",
+    "sideEffects": [
+      "मितली",
+      "नींद न आना",
+      "बेचैनी",
+      "सिरदर्द",
+      "यौन इच्छा में कमी",
+      "गंभीर: खुद को नुकसान के विचार"
+    ],
+    "precautions": [
+      "MAO inhibitor, linezolid, pimozide या thioridazine के साथ न लें",
+      "मन में खतरनाक विचार हों तो तुरंत मदद लें",
+      "खून पतला करने की दवा बताएं",
+      "अचानक बंद न करें",
+      "गर्भावस्था: डॉक्टर से पूछे बिना शुरू या बंद न करें; आखिरी महीनों में लेने से नवजात पर असर हो सकता है",
+      "स्तनपान: दवा दूध में जाती है और बच्चों में असर बताए गए हैं; डॉक्टर तय करें"
+    ],
+    "faq": [
+      {
+        "q": "कब असर होता है?",
+        "a": "कुछ हफ्तों में।"
+      },
+      {
+        "q": "क्या आदत पड़ती है?",
+        "a": "नशे जैसी नहीं, फिर भी डॉक्टर के अनुसार बंद करें।"
+      },
+      {
+        "q": "युवाओं में क्या ध्यान रखें?",
+        "a": "व्यवहार और मूड पर नजर रखें।"
+      },
+      {
+        "q": "गर्भावस्था में?",
+        "a": "डॉक्टर से चर्चा किए बिना शुरू या बंद न करें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Fluoxetine capsules prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=32afb28a-dc4c-4a7e-9701-1825f805e7df"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

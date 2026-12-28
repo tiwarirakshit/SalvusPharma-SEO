@@ -1,0 +1,117 @@
+{
+  "slug": "hpmc",
+  "name": "Hydroxypropyl Methylcellulose (HPMC)",
+  "therapeuticClass": "Ocular lubricant",
+  "category": "ophthalmology",
+  "aliases": [
+    "hypromellose",
+    "hydroxypropyl methylcellulose"
+  ],
+  "metaTitle": "HPMC (Hypromellose) Eye Drops: Uses",
+  "metaDescription": "HPMC or hypromellose eye drops lubricate dry eyes; higher strengths are used in eye surgery. See precautions and storage.",
+  "description": "Hydroxypropyl methylcellulose (HPMC), also called hypromellose, is a water-holding polymer used as lubricating eye drops for dryness and irritation. A thicker sterile 2% solution is used by surgeons as a viscoelastic aid during eye operations. Persistent pain, redness or blurred vision needs an eye examination.",
+  "schedule": "",
+  "mechanism": "HPMC forms a clear film that holds water on the eye surface and reduces friction from blinking. The thick surgical grade keeps space in the front of the eye and protects corneal cells during procedures. It does not treat infection or the cause of dryness.",
+  "uses": [
+    "Relief of dryness and irritation of the eye (lubricant drops)",
+    "Viscoelastic aid in cataract and other anterior segment surgery (2% grade)"
+  ],
+  "sideEffects": {
+    "common": [
+      "Temporary blurred vision",
+      "Mild stinging",
+      "Sticky eyelids"
+    ],
+    "serious": [
+      "Allergy to the drop or its preservative",
+      "Raised eye pressure if surgical viscoelastic is left behind",
+      "Infection from a contaminated bottle"
+    ]
+  },
+  "precautions": [
+    "Surgical 2% solution is for use by eye surgeons only",
+    "Remove contact lenses before preserved drops",
+    "Separate from other eye drops by several minutes",
+    "Do not touch the nozzle",
+    "Stop and consult for pain, vision change or continuing redness",
+    "Dry eye can signal thyroid, autoimmune or lid disease",
+    "Pregnancy: lubricant drops can generally be used; tell your eye doctor, and surgical use is the surgeon's decision",
+    "Breastfeeding: lubricant drops can generally be used; check the product label"
+  ],
+  "forms": "Commonly marketed in India as 0.3% lubricating eye drops and 2% ophthalmic viscosurgical solution in syringes or vials.",
+  "storage": "Store at room temperature, away from freezing, and discard an opened bottle within the labelled period.",
+  "tradeNote": "Lubricant drops are prescribed by ophthalmologists and bought for screen-related dryness; surgical grade goes to eye hospitals. Check the licence class printed on each product and keep sterile units undamaged.",
+  "faq": [
+    {
+      "q": "Is HPMC the same as hypromellose?",
+      "a": "Yes, hypromellose is the common pharmacopoeial name for HPMC."
+    },
+    {
+      "q": "Can lubricant drops be used every day?",
+      "a": "Many people do. Frequent need should lead to an eye check, and preservative-free options may suit heavy users."
+    },
+    {
+      "q": "Why is vision blurry after the drop?",
+      "a": "The film is slightly thick. It usually clears within a few minutes."
+    },
+    {
+      "q": "Can I wear contact lenses with these drops?",
+      "a": "Some preserved drops need the lenses removed. Read the label and ask your eye doctor."
+    },
+    {
+      "q": "What is HPMC 2% used for?",
+      "a": "It is a surgical aid in eye operations, not a home lubricant."
+    }
+  ],
+  "hi": {
+    "name": "एचपीएमसी (हाइप्रोमेलोज़)",
+    "title": "HPMC आई ड्रॉप के उपयोग और सावधानियां",
+    "description": "HPMC या hypromellose आंखों के सूखेपन के लिए चिकनाई देने वाली drops है। गाढ़ी 2% मात्रा eye surgery में काम आती है।",
+    "uses": [
+      "आंख के सूखेपन और जलन से राहत (drops)",
+      "cataract और आंख के अगले हिस्से की surgery में सहायक (2%)"
+    ],
+    "howItWorks": "यह आंख की सतह पर पानी रोकने वाली परत बनाती है।",
+    "sideEffects": [
+      "थोड़ी देर धुंधलापन",
+      "हल्की चुभन",
+      "पलक चिपकना"
+    ],
+    "precautions": [
+      "surgical 2% घर पर न डालें",
+      "lens निकालें",
+      "nozzle न छुएं",
+      "दर्द या नजर घटे तो डॉक्टर",
+      "गर्भावस्था: lubricant drops आम तौर पर इस्तेमाल की जा सकती हैं; डॉक्टर को बताएं, surgery में निर्णय surgeon का",
+      "स्तनपान: lubricant drops आम तौर पर इस्तेमाल की जा सकती हैं; लेबल देखें"
+    ],
+    "faq": [
+      {
+        "q": "क्या रोज डाल सकते हैं?",
+        "a": "हां, पर जरूरत बनी रहे तो जांच कराएं।"
+      },
+      {
+        "q": "दूसरी drops साथ?",
+        "a": "कुछ मिनट का अंतर रखें।"
+      },
+      {
+        "q": "धुंधलापन क्यों?",
+        "a": "परत गाढ़ी होती है।"
+      },
+      {
+        "q": "खुली बोतल कब तक?",
+        "a": "label के अनुसार।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Hypromellose ophthalmic solution 2% label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3142c6df-77ac-ec41-e063-6294a90aee47"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

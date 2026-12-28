@@ -1,0 +1,135 @@
+{
+  "slug": "losartan-hydrochlorothiazide",
+  "name": "Losartan + Hydrochlorothiazide",
+  "therapeuticClass": "ARB and thiazide diuretic combination",
+  "category": "cardiovascular-hypertension",
+  "aliases": [
+    "losartan H",
+    "losartan HCTZ"
+  ],
+  "metaTitle": "Losartan + Hydrochlorothiazide: Uses, Risks",
+  "metaDescription": "Losartan with hydrochlorothiazide treats hypertension and lowers stroke risk in LVH. Electrolytes, gout, pregnancy and sulfa cautions.",
+  "components": [
+    "losartan"
+  ],
+  "regulatoryNote": "This combination has US approval and was not found on the CDSCO prohibited lists checked in December 2026. The separate triple of hydrochlorothiazide, ramipril and losartan is prohibited under S.O. 259(E).",
+  "description": "Losartan with hydrochlorothiazide combines a blood pressure medicine that blocks angiotensin II with a thiazide water pill. It is used for hypertension and to lower stroke risk in people with high blood pressure and left ventricular hypertrophy. It must not be taken in pregnancy.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Losartan relaxes blood vessels and reduces aldosterone. Hydrochlorothiazide removes salt and water through the kidney. The diuretic increases the response to losartan, while losartan offsets part of the potassium loss the diuretic would cause.",
+  "uses": [
+    "Hypertension not controlled by one medicine",
+    "Initial therapy in some cases of severe hypertension",
+    "Stroke risk reduction in hypertension with left ventricular hypertrophy"
+  ],
+  "sideEffects": {
+    "common": [
+      "Dizziness",
+      "Upper respiratory infection",
+      "Back pain",
+      "Cough",
+      "Tiredness"
+    ],
+    "serious": [
+      "Fetal injury or death",
+      "Low sodium or abnormal potassium",
+      "Acute kidney injury",
+      "Acute angle-closure glaucoma",
+      "Gout attack",
+      "Non-melanoma skin cancer risk with long hydrochlorothiazide exposure"
+    ]
+  },
+  "precautions": [
+    "Boxed warning: fetal toxicity",
+    "Contraindicated with no urine output, allergy to either drug or to sulfonamide-derived medicines, and aliskiren in diabetes",
+    "Monitor electrolytes, kidney function, sugar and uric acid",
+    "Lithium is generally avoided",
+    "NSAIDs reduce effect and add kidney risk; protect skin from sun",
+    "The benefit for stroke reduction may not apply to Black patients",
+    "Pregnancy: do not take; it can harm or kill the unborn baby, so stop and contact the doctor as soon as pregnancy is detected",
+    "Breastfeeding: not recommended; ask the doctor for an alternative"
+  ],
+  "forms": "Commonly marketed in India as tablets of losartan 50 mg with hydrochlorothiazide 12.5 mg, and higher strengths.",
+  "storage": "Store at room temperature, tightly closed against moisture.",
+  "tradeNote": "A long-term cardiovascular refill product prescribed by physicians and cardiologists. Distinguish it on the shelf from plain losartan, since a suffix letter is easy to miss, and supply on prescription.",
+  "faq": [
+    {
+      "q": "What does adding hydrochlorothiazide do?",
+      "a": "It removes extra salt and water, which strengthens the blood pressure lowering of losartan."
+    },
+    {
+      "q": "Will I urinate more with this tablet?",
+      "a": "Possibly, mainly early on. Morning intake is commonly advised to protect sleep."
+    },
+    {
+      "q": "Can people with gout take it?",
+      "a": "With caution. The diuretic can raise uric acid and trigger attacks, so tell your doctor."
+    },
+    {
+      "q": "Why protect my skin from the sun?",
+      "a": "Long-term hydrochlorothiazide use is linked to higher risk of certain non-melanoma skin cancers."
+    },
+    {
+      "q": "What should I do during vomiting or diarrhoea?",
+      "a": "Contact your doctor, as dehydration with this combination can injure the kidneys and upset salts."
+    }
+  ],
+  "hi": {
+    "name": "लोसार्टन + हाइड्रोक्लोरोथियाज़ाइड",
+    "title": "लोसार्टन + हाइड्रोक्लोरोथियाज़ाइड के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "इसमें BP की दवा लोसार्टन और पेशाब बढ़ाने वाली hydrochlorothiazide है। high BP में दी जाती है। गर्भावस्था में सख्त मना है।",
+    "uses": [
+      "एक दवा से नियंत्रित न होने वाला BP",
+      "गंभीर BP में शुरुआती इलाज",
+      "LVH वाले मरीजों में stroke का खतरा घटाना"
+    ],
+    "howItWorks": "एक नसें ढीली करता है, दूसरा नमक और पानी निकालता है।",
+    "sideEffects": [
+      "चक्कर",
+      "थकान",
+      "गंभीर: sodium या potassium बिगड़ना, आंख में दर्द, gout"
+    ],
+    "precautions": [
+      "पेशाब न बनने पर या sulfonamide वाली दवा से एलर्जी में न लें",
+      "नियमित blood test",
+      "धूप से बचाव",
+      "गर्भावस्था: न लें; बच्चे को गंभीर नुकसान हो सकता है, पता चलते ही दवा रोककर डॉक्टर से मिलें",
+      "स्तनपान: सलाह नहीं दी जाती; डॉक्टर से विकल्प पूछें"
+    ],
+    "faq": [
+      {
+        "q": "पेशाब ज्यादा क्यों?",
+        "a": "diuretic के कारण।"
+      },
+      {
+        "q": "gout वाले ले सकते हैं?",
+        "a": "सावधानी से, डॉक्टर को बताएं।"
+      },
+      {
+        "q": "उल्टी-दस्त में?",
+        "a": "डॉक्टर से संपर्क करें।"
+      },
+      {
+        "q": "धूप से क्यों बचें?",
+        "a": "लंबे समय में त्वचा कैंसर का कुछ खतरा।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Losartan potassium and hydrochlorothiazide tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=03c0ec8d-9daf-43e8-8a4e-a2ddc3573ca7"
+    },
+    {
+      "title": "MedlinePlus: Losartan",
+      "url": "https://medlineplus.gov/druginfo/meds/a695008.html"
+    },
+    {
+      "title": "CDSCO: Consolidated list of drugs prohibited under Section 26A",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/Updated%20Banned%20Drugs%20List.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

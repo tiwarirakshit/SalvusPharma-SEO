@@ -1,0 +1,139 @@
+{
+  "slug": "diclofenac-paracetamol",
+  "name": "Diclofenac + Paracetamol",
+  "therapeuticClass": "NSAID and analgesic combination",
+  "category": "analgesics-nsaids",
+  "aliases": [],
+  "metaTitle": "Diclofenac + Paracetamol: Uses and Safety",
+  "metaDescription": "What paracetamol adds to diclofenac, when doctors use the pair, key liver, stomach and heart risks, and which related FDCs India bans.",
+  "components": [
+    "diclofenac",
+    "paracetamol"
+  ],
+  "regulatoryNote": "CDSCO's list of approved fixed dose combinations records oral diclofenac 50 mg with paracetamol 500 mg (2008) and 25 mg with 325 mg (2011). The injection of this pair is prohibited (S.O. 4421, 2018), as are several larger mixes, including paracetamol + diclofenac potassium + caffeine (S.O. 3417(E), 2024). Confirm any other strength.",
+  "description": "Diclofenac with paracetamol combines an anti-inflammatory painkiller with a second painkiller that acts mainly in the nervous system. Doctors use the oral form for short-term painful and inflamed conditions. The injection of this pair is prohibited in India. It should be taken only as prescribed by a registered medical practitioner.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Diclofenac blocks cyclo-oxygenase and lowers prostaglandins at the site of injury. Paracetamol raises the pain threshold mainly through central actions and lowers fever. Using two different actions can give more relief than one drug alone for some kinds of pain.",
+  "uses": [
+    "Acute pain and inflammation in osteoarthritis, rheumatoid arthritis and ankylosing spondylitis",
+    "Other short-term painful, inflamed conditions of muscles and joints"
+  ],
+  "sideEffects": {
+    "common": [
+      "Indigestion or acidity",
+      "Nausea",
+      "Abdominal pain",
+      "Dizziness",
+      "Headache"
+    ],
+    "serious": [
+      "Stomach bleeding or ulcer",
+      "Heart attack or stroke risk from diclofenac",
+      "Kidney injury",
+      "Liver injury, especially with excess paracetamol",
+      "Severe skin and allergic reactions"
+    ]
+  },
+  "precautions": [
+    "Count all paracetamol from cold and fever products to avoid overdose",
+    "Avoid in established heart disease, stroke, active ulcer, around bypass surgery or after asthma with aspirin or another NSAID",
+    "Caution in liver disease and regular alcohol use",
+    "Caution in kidney disease, dehydration and older age",
+    "Avoid from 20 weeks of pregnancy unless a doctor directs",
+    "Interacts with blood thinners, lithium, methotrexate and some blood pressure medicines",
+    "Ask the doctor before use while breastfeeding"
+  ],
+  "forms": "Marketed in India as oral tablets, commonly diclofenac 50 mg with paracetamol 325 mg or 500 mg. Check the strength against the approved list.",
+  "storage": "Store at room temperature, dry, in the original strip and away from children.",
+  "tradeNote": "A fast-moving analgesic prescribed by general practitioners, dentists and orthopaedicians. Never stock the prohibited injection, check three-drug variants against the prohibition lists, and supply against prescription with proper records.",
+  "faq": [
+    {
+      "q": "Why add paracetamol to diclofenac?",
+      "a": "The two relieve pain by different routes, so a doctor may get better relief without raising the diclofenac dose."
+    },
+    {
+      "q": "Is diclofenac with paracetamol banned?",
+      "a": "The injection is prohibited. Several larger combinations are also prohibited. The plain tablet is not on the prohibited lists checked, and CDSCO's approved list records two strengths."
+    },
+    {
+      "q": "Can I take extra paracetamol for fever with it?",
+      "a": "Not without advice. The tablet already contains paracetamol and doubling up can harm the liver."
+    },
+    {
+      "q": "Should it be taken with food?",
+      "a": "Taking it after food may reduce stomach upset, though it does not remove the bleeding risk. Follow your prescription."
+    },
+    {
+      "q": "Who should avoid this combination?",
+      "a": "People with ulcers, significant heart, kidney or liver disease, or NSAID-triggered asthma should not use it unless a doctor decides otherwise."
+    }
+  ],
+  "hi": {
+    "name": "डाइक्लोफेनैक + पैरासिटामोल",
+    "title": "डाइक्लोफेनैक + पैरासिटामोल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह सूजन घटाने वाली और दर्द-बुखार की दो दवाओं का संयोजन है, जो थोड़े समय के दर्द में दिया जाता है। इसका injection भारत में प्रतिबंधित है। डॉक्टर की सलाह पर ही लें।",
+    "uses": [
+      "osteoarthritis, rheumatoid arthritis और ankylosing spondylitis में तेज दर्द और सूजन",
+      "मांसपेशी और जोड़ के सूजन वाले दर्द में थोड़े समय के लिए"
+    ],
+    "howItWorks": "डाइक्लोफेनैक सूजन घटाता है और पैरासिटामोल दर्द महसूस होने को कम करता है।",
+    "sideEffects": [
+      "एसिडिटी",
+      "मितली",
+      "चक्कर",
+      "गंभीर: पेट से खून, गुर्दे या liver को नुकसान"
+    ],
+    "precautions": [
+      "दूसरी paracetamol वाली दवा साथ न लें",
+      "अल्सर या हृदय रोग हो तो बचें",
+      "गर्भावस्था में 20 हफ्ते के बाद बिना डॉक्टर की सलाह न लें",
+      "blood thinner लेते हों तो बताएं",
+      "NSAID से asthma होता हो तो न लें",
+      "स्तनपान में लेने से पहले डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "दोनों को साथ क्यों देते हैं?",
+        "a": "अलग तरीके से दर्द घटाते हैं।"
+      },
+      {
+        "q": "क्या यह banned है?",
+        "a": "injection प्रतिबंधित है; सादी tablet की कुछ strength CDSCO की स्वीकृत सूची में हैं।"
+      },
+      {
+        "q": "क्या साथ में और paracetamol लें?",
+        "a": "बिना सलाह नहीं।"
+      },
+      {
+        "q": "किसे नहीं लेनी चाहिए?",
+        "a": "अल्सर, गंभीर हृदय, गुर्दा या liver रोग वालों को।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: Updated list of banned drugs and prohibited combinations",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/Updated%20Banned%20Drugs%20List.pdf"
+    },
+    {
+      "title": "CDSCO: List of 156 prohibited FDCs dated 02.08.2024",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/List%20of%20Prohibited%20FDC%20drugs_%20156%20FDCs_%20dated%2002.08.2024.pdf"
+    },
+    {
+      "title": "DailyMed: Diclofenac potassium tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4f482f98-ef10-45d7-8e9f-9cf291d93092"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Acetaminophen",
+      "url": "https://medlineplus.gov/druginfo/meds/a681004.html"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to December 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/01.07.2021%20Approved%20FDC%20list%20till%2031st%20Dec%202019.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs Rules, 1945, compiled up to July 2024 (Schedules G and H)",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/drug_rules/Drugs%20Rules%201945_2024%2009.pdf"
+    }
+  ]
+}

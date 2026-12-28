@@ -1,0 +1,129 @@
+{
+  "slug": "trypsin-chymotrypsin",
+  "name": "Trypsin + Chymotrypsin",
+  "therapeuticClass": "Proteolytic enzyme combination",
+  "category": "orthopedics",
+  "aliases": [
+    "Chymotrypsin trypsin",
+    "Trypsin-chymotrypsin enzyme tablets"
+  ],
+  "metaTitle": "Trypsin-Chymotrypsin: Uses and Cautions",
+  "metaDescription": "Trypsin-chymotrypsin enzyme tablets for swelling after injury or surgery: Indian labelled uses, limited evidence, allergy and bleeding cautions.",
+  "regulatoryNote": "Trypsin-chymotrypsin is marketed in India. Combinations containing it have been targeted: lornoxicam + paracetamol + trypsin is on the Section 26A prohibited list, and in April 2025 CDSCO asked states to stop several unapproved trypsin-chymotrypsin mixtures with diclofenac, paracetamol or other agents. Check the current CDSCO list for the exact composition.",
+  "description": "Trypsin + chymotrypsin is a combination of two protein-digesting enzymes, sold in India to reduce swelling after injury, surgery or dental work. It is not approved by the US FDA or the European Medicines Agency for this use, and modern evidence of benefit is limited. Use it only as a doctor advises.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Trypsin and chymotrypsin are pancreatic enzymes that break down proteins. Given in enteric-coated tablets, a small fraction is thought to be absorbed and to help clear fibrin and protein debris at inflamed sites, which may ease oedema. How much intact enzyme reaches tissues remains debated.",
+  "uses": [
+    "Swelling and bruising after surgery, including dental extraction (Indian labelling)",
+    "Swelling after injury such as sprains and fractures (Indian labelling)"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Bloating",
+      "Loose stools",
+      "Itching",
+      "Skin rash"
+    ],
+    "serious": [
+      "Anaphylaxis and severe allergy",
+      "Swelling of lips or throat",
+      "Bleeding tendency",
+      "Liver injury"
+    ]
+  },
+  "precautions": [
+    "Not for people allergic to the enzymes",
+    "Avoid in severe liver or kidney impairment and peptic ulcer",
+    "Avoid with bleeding disorders and anticoagulants",
+    "Caution in children and older people",
+    "May raise levels of some penicillin-type antibiotics",
+    "Not a substitute for wound care, antibiotics or pain assessment; tell your surgeon before an operation",
+    "Pregnancy: use with caution and only on a doctor's advice",
+    "Breastfeeding: use with caution and only on a doctor's advice"
+  ],
+  "forms": "Commonly marketed in India as enteric-coated tablets labelled by enzyme activity (Armour units), for example 50,000 and 100,000 AU.",
+  "storage": "Enzymes lose activity with heat and moisture, so follow the pack temperature strictly and keep the strip intact.",
+  "tradeNote": "Prescribed by surgeons, orthopaedists and dentists. Many three and four drug enzyme painkiller mixtures have faced regulatory action, so check composition line by line and keep prescription sale records.",
+  "faq": [
+    {
+      "q": "What is trypsin-chymotrypsin used for?",
+      "a": "Indian labels list swelling and bruising after surgery, injury or dental work. It is an add-on, not a main treatment."
+    },
+    {
+      "q": "Does it really reduce swelling?",
+      "a": "Some older studies suggest so, but high-quality evidence is limited. Ask your doctor whether it is needed."
+    },
+    {
+      "q": "Are trypsin-chymotrypsin combinations banned?",
+      "a": "Several mixtures with other drugs have been prohibited or flagged. The two enzymes alone are a different product; check each composition."
+    },
+    {
+      "q": "Can it be taken with blood thinners?",
+      "a": "The manufacturer information advises against this. Tell your doctor about warfarin or antiplatelet drugs."
+    },
+    {
+      "q": "Should the tablet be crushed?",
+      "a": "No. The enteric coat protects the enzymes from stomach acid."
+    }
+  ],
+  "hi": {
+    "name": "ट्रिप्सिन + काइमोट्रिप्सिन",
+    "title": "ट्रिप्सिन + काइमोट्रिप्सिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "ट्रिप्सिन और काइमोट्रिप्सिन प्रोटीन तोड़ने वाले enzyme हैं, जो भारत में चोट, ऑपरेशन या दांत निकालने के बाद की सूजन के लिए दिए जाते हैं। फायदे का आधुनिक प्रमाण सीमित है और FDA या EMA मंजूरी नहीं है।",
+    "uses": [
+      "ऑपरेशन या दांत निकालने के बाद सूजन और नील",
+      "मोच या fracture जैसी चोट के बाद सूजन"
+    ],
+    "howItWorks": "माना जाता है कि ये सूजन वाली जगह के प्रोटीन कचरे को साफ करने में मदद करते हैं।",
+    "sideEffects": [
+      "मितली",
+      "पेट फूलना",
+      "खुजली",
+      "गंभीर: तेज एलर्जी, खून बहना"
+    ],
+    "precautions": [
+      "खून पतला करने की दवा के साथ न लें",
+      "लिवर, किडनी या अल्सर रोग में बचें",
+      "गोली न तोड़ें",
+      "गर्भावस्था: सावधानी से, केवल डॉक्टर की सलाह पर",
+      "स्तनपान: सावधानी से, केवल डॉक्टर की सलाह पर"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह painkiller है?",
+        "a": "नहीं, यह enzyme है।"
+      },
+      {
+        "q": "कब लें?",
+        "a": "पर्चे पर लिखे समय पर, अक्सर भोजन से पहले।"
+      },
+      {
+        "q": "क्या इसके सभी कॉम्बिनेशन ठीक हैं?",
+        "a": "नहीं, कई मिश्रणों पर रोक लगी है।"
+      },
+      {
+        "q": "एलर्जी के लक्षण हों तो?",
+        "a": "दवा रोकें और तुरंत डॉक्टर के पास जाएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Torrent: Chymoral (trypsin-chymotrypsin) abbreviated prescribing information",
+      "url": "https://www.torrentpharma.com/assets/2620_1ad2ff9e60.pdf"
+    },
+    {
+      "title": "BusinessToday: list of 35 FDCs halted by CDSCO (April 2025)",
+      "url": "https://www.businesstoday.in/india/story/explained-india-halts-35-drug-combinations-over-health-risks-heres-the-full-list-and-what-it-means-for-you-472424-2025-04-17"
+    },
+    {
+      "title": "CDSCO: Drugs prohibited under Section 26A (status as on 22 November 2021)",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/Updated%20Banned%20Drugs%20List.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (schedules)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

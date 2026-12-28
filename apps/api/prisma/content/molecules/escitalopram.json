@@ -1,0 +1,131 @@
+{
+  "slug": "escitalopram",
+  "name": "Escitalopram",
+  "therapeuticClass": "SSRI antidepressant",
+  "category": "psychiatry",
+  "aliases": [
+    "Escitalopram oxalate"
+  ],
+  "metaTitle": "Escitalopram: Uses, Side Effects, Forms",
+  "metaDescription": "Escitalopram is an SSRI for major depression and generalised anxiety. Suicide risk warning, QT caution, interactions and forms.",
+  "description": "Escitalopram is a selective serotonin reuptake inhibitor (SSRI) used for major depressive disorder in adults and adolescents from 12, and for generalised anxiety disorder. It carries a boxed warning about suicidal thoughts in young people. It should be taken only as prescribed by a registered medical practitioner, with regular follow-up.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Escitalopram is the active S-form of citalopram. It blocks the serotonin transporter so serotonin stays longer between nerve cells. Relief of symptoms builds over several weeks as brain signalling adapts.",
+  "uses": [
+    "Major depressive disorder in adults and in adolescents aged 12 and above",
+    "Generalised anxiety disorder in adults"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Sleeplessness or sleepiness",
+      "Ejaculation or libido problems",
+      "Sweating",
+      "Fatigue",
+      "Dry mouth"
+    ],
+    "serious": [
+      "Suicidal thoughts",
+      "Serotonin syndrome",
+      "QT prolongation",
+      "Low sodium",
+      "Bleeding",
+      "Activation of mania",
+      "Angle-closure glaucoma"
+    ]
+  },
+  "precautions": [
+    "Never with MAO inhibitors, including linezolid, or with pimozide",
+    "Caution with other QT-prolonging drugs or low potassium",
+    "Lower limits apply in older people and liver disease",
+    "NSAIDs and anticoagulants raise bleeding risk",
+    "Do not stop suddenly",
+    "Discuss pregnancy and breastfeeding",
+    "Watch for agitation early in treatment"
+  ],
+  "forms": "Marketed in India as tablets of 5 mg, 10 mg and 20 mg, and combinations with clonazepam or etizolam, whose approval should be verified individually.",
+  "storage": "Store at room temperature, dry.",
+  "tradeNote": "A high-volume psychiatry line prescribed by psychiatrists and physicians. Verify combination products separately, as some are restricted or prohibited, and supply only on prescription.",
+  "faq": [
+    {
+      "q": "When does escitalopram start working?",
+      "a": "Sleep or appetite may change early, but mood usually needs a few weeks."
+    },
+    {
+      "q": "Is escitalopram addictive?",
+      "a": "It does not cause craving like sedatives, but stopping suddenly can bring discontinuation symptoms."
+    },
+    {
+      "q": "Can it be taken with painkillers?",
+      "a": "Paracetamol is generally a different matter from NSAIDs; NSAIDs increase bleeding risk. Ask before using them regularly."
+    },
+    {
+      "q": "Why is an ECG sometimes advised?",
+      "a": "It can prolong the QT interval, so people at risk may need heart monitoring."
+    },
+    {
+      "q": "What should families watch?",
+      "a": "Worsening mood, agitation, unusual behaviour or talk of self-harm needs urgent contact with a doctor."
+    }
+  ],
+  "hi": {
+    "name": "एस्किटालोप्राम",
+    "title": "एस्किटालोप्राम के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "एस्किटालोप्राम SSRI antidepressant है, जो depression और generalised anxiety में दी जाती है। युवाओं में आत्महत्या के विचारों की चेतावनी है। डॉक्टर की निगरानी जरूरी है।",
+    "uses": [
+      "12 साल से ऊपर और वयस्कों में major depression",
+      "वयस्कों में generalised anxiety"
+    ],
+    "howItWorks": "यह दिमाग में serotonin की मात्रा बढ़ाती है।",
+    "sideEffects": [
+      "मितली",
+      "नींद में बदलाव",
+      "यौन दुष्प्रभाव",
+      "पसीना",
+      "गंभीर: आत्महत्या के विचार, धड़कन पर असर"
+    ],
+    "precautions": [
+      "MAO inhibitor या pimozide के साथ न लें",
+      "QT बढ़ाने वाली दवा बताएं",
+      "अचानक बंद न करें",
+      "गर्भावस्था में पूछें",
+      "स्तनपान में लेने से पहले डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "असर कब?",
+        "a": "कुछ हफ्तों में।"
+      },
+      {
+        "q": "क्या आदत लगती है?",
+        "a": "craving नहीं, पर अचानक बंद न करें।"
+      },
+      {
+        "q": "ECG क्यों?",
+        "a": "धड़कन पर असर हो सकता है।"
+      },
+      {
+        "q": "परिवार क्या देखे?",
+        "a": "बेचैनी या खुद को नुकसान की बात।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Escitalopram tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1b2ec266-be5b-9265-e063-6294a90a10e3"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Escitalopram",
+      "url": "https://medlineplus.gov/druginfo/meds/a603005.html"
+    },
+    {
+      "title": "CDSCO: Updated list of banned drugs and prohibited combinations",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/Updated%20Banned%20Drugs%20List.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs Rules, 1945, compiled up to July 2024 (Schedules G and H)",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/drug_rules/Drugs%20Rules%201945_2024%2009.pdf"
+    }
+  ]
+}

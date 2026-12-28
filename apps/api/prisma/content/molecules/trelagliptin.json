@@ -1,0 +1,122 @@
+{
+  "slug": "trelagliptin",
+  "name": "Trelagliptin",
+  "therapeuticClass": "Once-weekly DPP-4 inhibitor",
+  "category": "antidiabetics",
+  "aliases": [
+    "Trelagliptin succinate"
+  ],
+  "metaTitle": "Trelagliptin: Weekly Diabetes Tablet Facts",
+  "metaDescription": "Trelagliptin is a once-a-week DPP-4 inhibitor for type 2 diabetes, first approved in Japan. Uses, kidney cautions, side effects and Indian status.",
+  "description": "Trelagliptin is a DPP-4 inhibitor taken once a week to lower blood sugar in adults with type 2 diabetes. It was first approved in Japan in 2015. In India a CDSCO expert committee recommended approval in November 2024, so confirm the status of each product. It has no US FDA or EU approval. Kidney function affects the dose and suitability. Prescription only.",
+  "schedule": "",
+  "mechanism": "Trelagliptin binds tightly and selectively to the DPP-4 enzyme and leaves the body slowly, so enzyme blockade lasts about a week. The gut hormones GLP-1 and GIP stay active longer after meals, raising glucose-dependent insulin release and lowering glucagon.",
+  "uses": [
+    "Type 2 diabetes in adults, with diet and exercise, alone or with other oral diabetes medicines"
+  ],
+  "sideEffects": {
+    "common": [
+      "Low blood sugar (mainly with other antidiabetics)",
+      "Sore throat or cold symptoms",
+      "Constipation",
+      "Rash"
+    ],
+    "serious": [
+      "Acute pancreatitis",
+      "Blistering skin reaction (bullous pemphigoid, class warning)",
+      "Intestinal obstruction",
+      "Severe hypoglycaemia in combination",
+      "Allergic reaction"
+    ]
+  },
+  "precautions": [
+    "Not for type 1 diabetes or ketoacidosis",
+    "Kidney function decides the strength; some labels exclude severe impairment or dialysis, so follow the Indian pack insert",
+    "Never take it daily",
+    "The effect persists after stopping, which matters when switching drugs",
+    "Caution with sulfonylureas or insulin",
+    "Report severe abdominal pain or blisters",
+    "Pregnancy: data are limited; use only if a doctor advises, and tell the doctor early",
+    "Breastfeeding: data are limited; only on a doctor's advice"
+  ],
+  "forms": "Once-weekly tablets of 25 mg, 50 mg and 100 mg were considered by the CDSCO expert committee. Check the label and approval of the strength you handle.",
+  "storage": "Store the weekly strip in its pouch, dry, at the temperature on the label.",
+  "tradeNote": "A newer niche within the diabetes segment, mostly from diabetologists and physicians. Counsel counter staff that one tablet lasts a week, and record the strength dispensed.",
+  "faq": [
+    {
+      "q": "How often is trelagliptin taken?",
+      "a": "Once a week, on the same day. Taking it daily would be a serious error."
+    },
+    {
+      "q": "What if I miss the weekly tablet?",
+      "a": "Contact your doctor or follow the pack insert. Do not take two close together."
+    },
+    {
+      "q": "Is trelagliptin available in India?",
+      "a": "A CDSCO expert committee recommended approval of 25 mg, 50 mg and 100 mg tablets in November 2024. Confirm the current status and brand details with CDSCO or your pharmacist."
+    },
+    {
+      "q": "Is it safe with kidney disease?",
+      "a": "It depends on how severe. Some labels exclude severe impairment, others use a much lower dose. Your doctor must check kidney tests first."
+    },
+    {
+      "q": "Is it better than a daily gliptin?",
+      "a": "Weekly dosing is convenient, but that does not make it stronger or right for everyone, and long-term evidence is limited."
+    }
+  ],
+  "hi": {
+    "name": "ट्रेलाग्लिप्टिन",
+    "title": "ट्रेलाग्लिप्टिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "ट्रेलाग्लिप्टिन टाइप 2 डायबिटीज़ की DPP-4 inhibitor गोली है, जो हफ्ते में केवल एक बार ली जाती है। यह जापान में मंजूर है, अमेरिका और यूरोप में नहीं। भारत में CDSCO की समिति ने नवंबर 2024 में मंजूरी की सिफारिश की थी, हर brand की स्थिति जांचें। किडनी की स्थिति देखकर डॉक्टर खुराक तय करते हैं।",
+    "uses": [
+      "वयस्कों में टाइप 2 डायबिटीज़, खान-पान और व्यायाम के साथ"
+    ],
+    "howItWorks": "यह खाने के बाद के आंत हार्मोन को पूरे हफ्ते सक्रिय रखने में मदद करती है।",
+    "sideEffects": [
+      "शुगर गिरना (अन्य दवा के साथ)",
+      "सर्दी",
+      "कब्ज",
+      "गंभीर: तेज पेट दर्द, फफोले"
+    ],
+    "precautions": [
+      "रोज़ न लें",
+      "किडनी जांच जरूरी",
+      "टाइप 1 में नहीं",
+      "गर्भावस्था: जानकारी सीमित है; डॉक्टर कहें तभी, और जल्दी बताएं",
+      "स्तनपान: जानकारी सीमित है; केवल डॉक्टर की सलाह पर"
+    ],
+    "faq": [
+      {
+        "q": "कब लें?",
+        "a": "हफ्ते में एक तय दिन।"
+      },
+      {
+        "q": "गलती से रोज़ ले ली तो?",
+        "a": "तुरंत डॉक्टर से संपर्क करें और शुगर जांचें।"
+      },
+      {
+        "q": "क्या insulin के साथ ले सकते हैं?",
+        "a": "केवल डॉक्टर की निगरानी में।"
+      },
+      {
+        "q": "क्या dialysis में ले सकते हैं?",
+        "a": "देश के लेबल अलग हैं; डॉक्टर और भारतीय pack insert देखें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "PMDA: trelagliptin review document",
+      "url": "https://www.pmda.go.jp/files/000231402.pdf"
+    },
+    {
+      "title": "UMKC: Introducing once weekly DPP-4 inhibitor trelagliptin in India",
+      "url": "https://research.umkc.edu/segal/publications/introducing-novel-once-weekly-dipeptidyl-peptidase-4-inhibitor-trelagliptin-india"
+    },
+    {
+      "title": "CDSCO: SEC Endocrinology and Metabolism recommendations, 13.11.2024",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadCommitteeFiles/Recommendations%20Endocrinology%20%20Metabolism%20dated%2013.11.2024.pdf"
+    }
+  ],
+  "regulatoryNote": "A CDSCO expert committee recommended approval of trelagliptin 25 mg, 50 mg and 100 mg tablets for one applicant in November 2024, with a post-marketing study for the 25 mg and 50 mg strengths. We have not confirmed the final permission, so check the current CDSCO status of each product."
+}

@@ -1,0 +1,130 @@
+{
+  "slug": "atorvastatin-aspirin",
+  "name": "Atorvastatin + Aspirin",
+  "therapeuticClass": "Statin + antiplatelet",
+  "category": "cardiovascular-hypertension",
+  "aliases": [
+    "Aspirin and atorvastatin",
+    "Atorvastatin acetylsalicylic acid"
+  ],
+  "metaTitle": "Atorvastatin + Aspirin: Uses and Safety",
+  "metaDescription": "Atorvastatin with aspirin lowers LDL and reduces clotting in artery disease. Read who it suits, bleeding and muscle warnings and forms.",
+  "components": [
+    "atorvastatin"
+  ],
+  "regulatoryNote": "CDSCO's approved fixed dose combination list records atorvastatin 10 mg + aspirin 75 mg or 150 mg capsules (January 2008). We did not find the two-drug pair in the Section 26A prohibition lists checked in December 2026. Some larger mixtures with atorvastatin are prohibited.",
+  "description": "Atorvastatin + aspirin is a capsule for people who already have, or are at high risk from, atherosclerotic artery disease. Atorvastatin lowers LDL cholesterol and aspirin stops platelets from clumping. It is for long-term use on a doctor's prescription and is not meant for everyone with high cholesterol.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Atorvastatin blocks HMG-CoA reductase, the rate-limiting step in cholesterol synthesis, so the liver takes more LDL out of the blood. Aspirin permanently inactivates cyclo-oxygenase in platelets, lowering thromboxane for the life of each platelet. One slows plaque build-up and the other reduces clot formation on plaques.",
+  "uses": [
+    "Dyslipidaemia with atherosclerotic arterial disease, to lower the risk of heart attack or stroke"
+  ],
+  "sideEffects": {
+    "common": [
+      "Indigestion and acidity",
+      "Muscle aches",
+      "Nausea",
+      "Diarrhoea",
+      "Easy bruising"
+    ],
+    "serious": [
+      "Stomach or brain bleeding",
+      "Muscle breakdown (rhabdomyolysis)",
+      "Liver injury",
+      "Severe aspirin-triggered asthma or allergy",
+      "Raised blood sugar"
+    ]
+  },
+  "precautions": [
+    "Not with active ulcer or bleeding disorders",
+    "Not for aspirin or NSAID sensitive asthma",
+    "Not for children or teenagers, because of Reye's syndrome with aspirin",
+    "Not for active liver disease",
+    "Pregnancy: generally not used; tell the doctor as soon as you are pregnant, and aspirin is risky in later pregnancy. Breastfeeding: not recommended",
+    "Clarithromycin, itraconazole and some HIV medicines raise statin levels, and blood thinners add bleeding risk",
+    "Tell surgeons and dentists about aspirin"
+  ],
+  "forms": "Commonly marketed in India as capsules with atorvastatin 10 mg and aspirin 75 mg or 150 mg.",
+  "storage": "Store as directed on the pack, usually at room temperature, away from moisture, heat and direct light, and out of the reach of children.",
+  "tradeNote": "A cardiac secondary-prevention combination prescribed by cardiologists, physicians and neurologists. Aspirin degrades with moisture, so keep strips intact. Refill continuity helps adherence, and supply should be on prescription.",
+  "faq": [
+    {
+      "q": "Who should take atorvastatin with aspirin?",
+      "a": "Mainly people with established heart, brain or leg artery disease. A doctor weighs clot benefit against bleeding risk."
+    },
+    {
+      "q": "Can I start it just to prevent a first heart attack?",
+      "a": "Do not start on your own. For many healthy people aspirin's bleeding risk can outweigh benefit."
+    },
+    {
+      "q": "What muscle symptoms matter?",
+      "a": "Unexplained pain, tenderness or weakness, especially with fever or dark urine, needs prompt medical review."
+    },
+    {
+      "q": "Can I take ibuprofen with it?",
+      "a": "Ask first. Ibuprofen can reduce aspirin's protective effect and increases stomach bleeding risk."
+    },
+    {
+      "q": "Is the combination approved in India?",
+      "a": "CDSCO's approved list records atorvastatin 10 mg with aspirin 75 or 150 mg capsules from January 2008."
+    }
+  ],
+  "hi": {
+    "name": "एटोरवास्टेटिन + एस्पिरिन",
+    "title": "एटोरवास्टेटिन + एस्पिरिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह दिल और धमनियों के रोग वालों के लिए combination capsule है। एटोरवास्टेटिन LDL घटाती है और एस्पिरिन खून का थक्का बनने से रोकती है।",
+    "uses": [
+      "धमनी रोग के साथ बढ़ा cholesterol, heart attack और stroke का खतरा घटाने के लिए"
+    ],
+    "howItWorks": "एक लिवर में cholesterol बनना घटाती है, दूसरी platelets को जुड़ने से रोकती है।",
+    "sideEffects": [
+      "अपच",
+      "मांसपेशी दर्द",
+      "जी मिचलाना",
+      "गंभीर: खून बहना, मांसपेशी टूटना"
+    ],
+    "precautions": [
+      "अल्सर, खून बहने की बीमारी, सक्रिय लिवर रोग या aspirin से होने वाले asthma में न लें",
+      "बच्चों को न दें",
+      "गर्भावस्था में आम तौर पर नहीं दी जाती; गर्भ पता चलते ही डॉक्टर को बताएं, और बाद के महीनों में aspirin जोखिम भरी है",
+      "दर्द की गोली पूछकर लें",
+      "स्तनपान के दौरान लेने की सलाह नहीं दी जाती"
+    ],
+    "faq": [
+      {
+        "q": "किसे लेनी चाहिए?",
+        "a": "मुख्य रूप से जिन्हें धमनी रोग है।"
+      },
+      {
+        "q": "खुद से शुरू करें?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "मांसपेशी दर्द हो तो?",
+        "a": "डॉक्टर को बताएं।"
+      },
+      {
+        "q": "काला मल हो तो?",
+        "a": "तुरंत अस्पताल जाएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: List of approved fixed dose combinations up to December 2019",
+      "url": "https://www.cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/lApproved%20FD%20list%20till%2031st%20Dec2019.pdf"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Aspirin",
+      "url": "https://medlineplus.gov/druginfo/meds/a682878.html"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Atorvastatin",
+      "url": "https://medlineplus.gov/druginfo/meds/a600045.html"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "slug": "pantoprazole",
+  "description": "Pantoprazole is a proton pump inhibitor (PPI) that reduces stomach acid. It is used for acid reflux disease (GERD), healing of erosive oesophagitis, Zollinger-Ellison syndrome and, on a doctor's judgement, stomach ulcers. Long-term use needs review. It should be taken as prescribed by a registered medical practitioner.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Stomach acid is pumped out by an enzyme system called the proton pump (H+/K+ ATPase) in the parietal cells. Pantoprazole becomes active in the acidic space around these cells and binds the pump, switching it off until new pumps are made. This gives longer acid suppression than antacids, which only neutralise acid already present.",
+  "uses": [
+    "Gastro-oesophageal reflux disease (GERD)",
+    "Healing of erosive oesophagitis and keeping it healed",
+    "Zollinger-Ellison syndrome and other excess acid conditions",
+    "Stomach ulcers, when a doctor considers it suitable"
+  ],
+  "sideEffects": {
+    "common": [
+      "Headache",
+      "Diarrhoea",
+      "Nausea or vomiting",
+      "Gas or stomach pain",
+      "Dizziness",
+      "Joint pain"
+    ],
+    "serious": [
+      "Kidney inflammation (tubulointerstitial nephritis)",
+      "Severe diarrhoea from C. difficile",
+      "Low magnesium with cramps, seizures or irregular heartbeat",
+      "Bone fractures with long or high-dose use",
+      "Severe skin reactions or lupus-like illness",
+      "Vitamin B12 deficiency and fundic gland polyps with long use"
+    ]
+  },
+  "precautions": [
+    "Contraindicated with known hypersensitivity to pantoprazole or other benzimidazole PPIs, and with rilpivirine-containing medicines",
+    "Relief of symptoms does not rule out stomach cancer; warning signs such as weight loss or black stools need evaluation",
+    "Long-term use should be reviewed for fracture, low magnesium and B12 risk",
+    "Can affect absorption of iron and some medicines; tell the doctor if you take methotrexate, warfarin or HIV medicines",
+    "Pregnancy: UK labelling says it is preferable to avoid it; use only if a doctor advises",
+    "Breastfeeding: it passes into breast milk; the doctor should decide whether to stop breastfeeding or the medicine"
+  ],
+  "forms": "Commonly marketed in India as 20 mg and 40 mg gastro-resistant tablets, injection, and combination capsules with domperidone or itopride.",
+  "storage": "Store as directed on the pack, usually at room temperature, away from moisture, heat and direct light, and out of the reach of children.",
+  "tradeNote": "Pantoprazole is one of the largest selling products in the gastrointestinal segment, especially in combinations. Usual prescribers include general physicians, gastroenterologists, surgeons and orthopaedicians. It is a Schedule H medicine, so supply only against a valid prescription and keep the purchase and sale records that your drug licence requires.",
+  "faq": [
+    {
+      "q": "What is pantoprazole used for?",
+      "a": "Pantoprazole reduces stomach acid and is used for acid reflux, erosive oesophagitis, Zollinger-Ellison syndrome and some ulcers. It is not an instant antacid. Frequent acidity should be checked by a doctor."
+    },
+    {
+      "q": "Why is pantoprazole usually taken before food?",
+      "a": "The proton pumps are most active after a meal begins, so doctors and labels commonly advise taking it before food. Follow the instruction on your own prescription."
+    },
+    {
+      "q": "Can I take pantoprazole daily for a long time?",
+      "a": "Only under medical review. Long use is linked with fractures, low magnesium, low vitamin B12, kidney inflammation and gut infection. Ask your doctor if you still need it."
+    },
+    {
+      "q": "What is the difference between pantoprazole and an antacid?",
+      "a": "An antacid neutralises acid already in the stomach and acts quickly for a short time. Pantoprazole reduces acid production and takes longer to act but lasts longer."
+    },
+    {
+      "q": "Can pantoprazole harm the kidneys?",
+      "a": "It can rarely cause a kidney inflammation at any time during treatment. Tell your doctor about reduced urine, blood in urine, swelling, fever or unusual tiredness."
+    }
+  ],
+  "hi": {
+    "name": "पैंटोप्राज़ोल",
+    "title": "पैंटोप्राज़ोल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "पैंटोप्राज़ोल पेट में एसिड कम करने वाली PPI दवा है, जो reflux (GERD), भोजन नली की सूजन और अल्सर में दी जाती है। डॉक्टर की सलाह पर ही लें।",
+    "uses": [
+      "GERD (एसिड ऊपर आना)",
+      "भोजन नली के घाव भरना",
+      "Zollinger-Ellison syndrome",
+      "डॉक्टर की सलाह पर पेट के अल्सर"
+    ],
+    "howItWorks": "यह पेट की कोशिकाओं के proton pump को बंद करती है, जिससे एसिड कम बनता है।",
+    "sideEffects": [
+      "सिरदर्द",
+      "दस्त",
+      "गैस या मतली",
+      "गंभीर: लगातार पतले दस्त",
+      "magnesium कम होना, हड्डी टूटने का खतरा"
+    ],
+    "precautions": [
+      "pantoprazole या दूसरे benzimidazole PPI से एलर्जी हो, या rilpivirine वाली दवा चल रही हो तो न लें",
+      "आराम मिलने से पेट के कैंसर की संभावना खत्म नहीं होती; वजन घटने या काले मल जैसे लक्षण की जांच कराएं",
+      "लंबे इस्तेमाल में फ्रैक्चर, magnesium और B12 के खतरे की समीक्षा कराएं",
+      "आयरन और कुछ दवाओं का अवशोषण बदल सकती है; methotrexate, warfarin या HIV की दवा लेते हों तो बताएं",
+      "गर्भावस्था: UK लेबल के अनुसार न लेना बेहतर है; डॉक्टर कहें तभी लें",
+      "स्तनपान: दवा दूध में जाती है; स्तनपान रोकना है या दवा, यह डॉक्टर तय करें"
+    ],
+    "faq": [
+      {
+        "q": "पैंटोप्राज़ोल किस काम आती है?",
+        "a": "एसिडिटी से जुड़ी बीमारियों जैसे reflux और अल्सर में। डॉक्टर की सलाह पर ही लें।"
+      },
+      {
+        "q": "इसे खाने से पहले क्यों लेते हैं?",
+        "a": "आम तौर पर खाने से पहले लेने पर असर बेहतर होता है। अपने डॉक्टर का निर्देश मानें।"
+      },
+      {
+        "q": "क्या रोज लंबे समय तक ले सकते हैं?",
+        "a": "बिना डॉक्टर की निगरानी के नहीं।"
+      },
+      {
+        "q": "क्या यह antacid जैसी है?",
+        "a": "नहीं। antacid तुरंत एसिड को बेअसर करती है, पैंटोप्राज़ोल एसिड बनना घटाती है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Pantoprazole sodium prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=014f9762-6948-46b7-8659-5c89f35ad8bf"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Pantoprazole",
+      "url": "https://medlineplus.gov/druginfo/meds/a601246.html"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

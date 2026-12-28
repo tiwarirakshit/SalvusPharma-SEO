@@ -1,0 +1,123 @@
+{
+  "slug": "acebrophylline-erdosteine",
+  "name": "Acebrophylline + Erdosteine",
+  "therapeuticClass": "Bronchodilator mucoregulator + mucolytic",
+  "category": "respiratory-cold-cough",
+  "aliases": [
+    "Acebrofylline and erdosteine"
+  ],
+  "metaTitle": "Acebrophylline + Erdosteine: Uses and Safety",
+  "metaDescription": "Acebrophylline with erdosteine is a chest combination for thick mucus and narrowed airways. Read what each adds, cautions and India status.",
+  "components": [
+    "acebrophylline",
+    "erdosteine"
+  ],
+  "regulatoryNote": "CDSCO Pulmonary Subject Expert Committee records of 2023 and 2024 discuss acebrophylline 100 mg + erdosteine 300 mg. Approval is given applicant by applicant, so verify the permission for the specific product. We did not find it in the prohibition lists checked in December 2026.",
+  "description": "Acebrophylline + erdosteine is a two-medicine combination used in India for airway disease with excess, sticky mucus. Acebrophylline regulates mucus and mildly widens the airways. Erdosteine is converted in the body into active compounds that thin mucus. A doctor may use it in chronic bronchitis or COPD along with other treatment.",
+  "schedule": "",
+  "mechanism": "Erdosteine is inactive as swallowed. The liver converts it into metabolites with free thiol groups, which break bonds in mucus and make it less viscous, and which also have antioxidant activity. Acebrophylline supplies ambroxol, which influences mucus quality and surfactant, and a xanthine derivative with a mild airway relaxing effect.",
+  "uses": [
+    "Chronic bronchitis or COPD with thick, sticky mucus, alongside other treatment"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Stomach pain",
+      "Altered taste",
+      "Diarrhoea",
+      "Headache"
+    ],
+    "serious": [
+      "Allergic skin reactions",
+      "Severe blistering skin reactions linked to ambroxol",
+      "Breathing difficulty or swelling"
+    ]
+  },
+  "precautions": [
+    "Not for people with an active peptic ulcer",
+    "Erdosteine is not advised in severe liver failure or severe kidney impairment",
+    "Avoid in homocystinuria, as erdosteine affects methionine metabolism",
+    "Not for people allergic to xanthines, ambroxol or erdosteine",
+    "Adults only unless a specialist advises otherwise",
+    "Not recommended in pregnancy or breastfeeding, as erdosteine has not been studied in either"
+  ],
+  "forms": "Commonly marketed in India as film coated tablets with acebrophylline 100 mg and erdosteine 300 mg.",
+  "storage": "Store as directed on the pack, usually at room temperature, away from moisture, heat and direct light, and out of the reach of children.",
+  "tradeNote": "A respiratory segment combination, mostly prescribed by pulmonologists and physicians. It reached the market more recently than older cough combinations, so ask the supplier for the approval copy for the exact product. Sell against a prescription and maintain batch records.",
+  "faq": [
+    {
+      "q": "How is erdosteine different from acetylcysteine?",
+      "a": "Both are thiol type mucus thinners. Erdosteine is a prodrug that becomes active after the liver processes it. Do not take both together unless a doctor advises."
+    },
+    {
+      "q": "Who should avoid acebrophylline with erdosteine?",
+      "a": "People with an active stomach ulcer, severe liver or kidney disease, homocystinuria or allergy to either medicine should not take it without specialist advice."
+    },
+    {
+      "q": "Is it a cure for COPD?",
+      "a": "No. It helps with mucus and symptoms. COPD care also needs stopping smoking, inhaled medicines, vaccination and follow-up as advised."
+    },
+    {
+      "q": "Is this combination approved in India?",
+      "a": "CDSCO expert committee records from 2023 and 2024 discuss acebrophylline 100 mg with erdosteine 300 mg. Approval is manufacturer specific, so check the approval for the brand you handle."
+    },
+    {
+      "q": "Can children take it?",
+      "a": "Erdosteine capsules are labelled abroad for adults, and this fixed combination is not a children's medicine. Ask a paediatrician."
+    }
+  ],
+  "hi": {
+    "name": "एसेब्रोफिलिन + एर्डोस्टीन",
+    "title": "एसेब्रोफिलिन + एर्डोस्टीन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह सांस की बीमारी में गाढ़े बलगम के लिए संयुक्त दवा है। एसेब्रोफिलिन बलगम और सांस नली पर काम करती है, एर्डोस्टीन बलगम पतला करती है। approval हर निर्माता के लिए अलग होती है, इसलिए उसे जांचें। डॉक्टर की सलाह पर लें।",
+    "uses": [
+      "गाढ़े बलगम वाली पुरानी bronchitis या COPD में, अन्य इलाज के साथ"
+    ],
+    "howItWorks": "एर्डोस्टीन लिवर में सक्रिय रूप में बदलकर mucus के बंधन तोड़ती है। एसेब्रोफिलिन mucus को संतुलित करती है।",
+    "sideEffects": [
+      "जी मिचलाना",
+      "पेट दर्द",
+      "स्वाद बदलना",
+      "गंभीर: त्वचा पर गंभीर rash, सांस में तकलीफ"
+    ],
+    "precautions": [
+      "पेट में सक्रिय अल्सर हो तो न लें",
+      "लिवर या किडनी की गंभीर बीमारी में न लें",
+      "homocystinuria में न लें",
+      "बच्चों को न दें जब तक specialist न कहे",
+      "गर्भावस्था और स्तनपान में लेने की सलाह नहीं है, क्योंकि erdosteine पर इनका अनुभव नहीं है"
+    ],
+    "faq": [
+      {
+        "q": "एर्डोस्टीन क्या है?",
+        "a": "बलगम पतला करने वाली दवा, जो शरीर में जाकर सक्रिय होती है।"
+      },
+      {
+        "q": "क्या यह COPD ठीक कर देती है?",
+        "a": "नहीं, यह लक्षणों में मदद करती है। पूरा इलाज डॉक्टर तय करते हैं।"
+      },
+      {
+        "q": "किसे नहीं लेनी चाहिए?",
+        "a": "अल्सर, गंभीर लिवर या किडनी रोग और दवा से एलर्जी वाले लोगों को।"
+      },
+      {
+        "q": "भारत में स्थिति क्या है?",
+        "a": "CDSCO की समिति में इस combination पर विचार दर्ज है। अपने brand की approval जांचें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO SEC (Pulmonary) meeting recommendations, 04.07.2024",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadCommitteeFiles/Recommendations%20Pulmonary%20dated%20on%20%2004.07.2024.pdf"
+    },
+    {
+      "title": "emc: Erdotin (erdosteine) 300 mg capsules SmPC",
+      "url": "https://www.medicines.org.uk/emc/product/287/smpc"
+    },
+    {
+      "title": "CDSCO: List of drugs prohibited under Section 26A",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadAlertsFiles/banneddrugs.pdf"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "slug": "amlodipine",
+  "description": "Amlodipine is a calcium channel blocker used to treat high blood pressure, certain types of angina (chest pain) and coronary artery disease. It relaxes blood vessels so the heart does not have to pump as hard. It controls blood pressure over time but does not cure it.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Amlodipine blocks calcium from entering the muscle cells in blood vessel walls. The vessels relax and widen, which lowers blood pressure and improves blood supply to the heart muscle. It acts gradually and for a long time, so it is not a treatment for sudden chest pain.",
+  "uses": [
+    "High blood pressure",
+    "Chronic stable angina",
+    "Vasospastic (variant) angina",
+    "Coronary artery disease"
+  ],
+  "sideEffects": {
+    "common": [
+      "Swelling of the ankles, feet or hands",
+      "Flushing",
+      "Dizziness or lightheadedness",
+      "Drowsiness or tiredness",
+      "Nausea or stomach pain"
+    ],
+    "serious": [
+      "More frequent or more severe chest pain",
+      "Rapid, pounding or irregular heartbeat",
+      "Fainting",
+      "Serious allergic reaction with swelling of face or throat"
+    ]
+  },
+  "precautions": [
+    "Not for people allergic to amlodipine",
+    "Tell the doctor about heart failure, other heart disease or liver disease; liver impairment may need closer monitoring",
+    "Avoid grapefruit and grapefruit juice",
+    "Tell the doctor about simvastatin and other medicines",
+    "Discuss pregnancy or breastfeeding with the doctor",
+    "Do not stop it on your own even if you feel well"
+  ],
+  "forms": "Commonly seen as 2.5 mg, 5 mg and 10 mg tablets, and in fixed-dose combinations with telmisartan, atenolol or other blood pressure medicines.",
+  "storage": "Store in a cool, dry place away from direct light, in the original pack, as directed on the label and out of reach of children.",
+  "tradeNote": "Amlodipine is a chronic cardiac therapy product prescribed by general physicians, cardiologists, diabetologists and nephrologists, so demand is largely repeat prescriptions. As a Schedule H drug, the pack carries the Rx warning and retail sale needs a registered medical practitioner's prescription; keep purchase and sale records with batch numbers as your drug licence requires.",
+  "faq": [
+    {
+      "q": "What is amlodipine used for?",
+      "a": "It is used for high blood pressure, some types of angina and coronary artery disease. It lowers pressure and improves blood flow to the heart, but it needs to be taken as prescribed over the long term."
+    },
+    {
+      "q": "Why do my ankles swell with amlodipine?",
+      "a": "Ankle and foot swelling is a known side effect, caused by the widening of small blood vessels. Tell your doctor rather than stopping the medicine. The doctor may review the strength or choice of medicine."
+    },
+    {
+      "q": "Can I stop amlodipine once my blood pressure is normal?",
+      "a": "Do not stop on your own. A normal reading often means the medicine is working. Your doctor can decide whether any change is safe after reviewing your readings."
+    },
+    {
+      "q": "Can I eat grapefruit while on amlodipine?",
+      "a": "It is better to avoid grapefruit and grapefruit juice, because they can raise amlodipine levels and increase side effects."
+    },
+    {
+      "q": "Does amlodipine relieve sudden chest pain?",
+      "a": "No. It helps prevent angina when taken regularly but does not stop an attack that has started. Sudden or severe chest pain needs emergency care."
+    }
+  ],
+  "hi": {
+    "name": "एम्लोडिपिन",
+    "title": "एम्लोडिपिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "एम्लोडिपिन हाई ब्लड प्रेशर (BP) और कुछ तरह के एंजाइना (सीने में दर्द) की दवा है। यह खून की नलियों को ढीला करती है। यह BP को कंट्रोल करती है, ठीक नहीं करती। डॉक्टर की सलाह पर ही लें।",
+    "uses": [
+      "हाई ब्लड प्रेशर",
+      "एंजाइना (सीने में दर्द)",
+      "कोरोनरी आर्टरी डिजीज"
+    ],
+    "howItWorks": "यह खून की नलियों की मांसपेशियों में कैल्शियम जाने से रोकती है, जिससे नलियां चौड़ी होती हैं और BP घटता है।",
+    "sideEffects": [
+      "टखनों और पैरों में सूजन",
+      "चेहरा लाल होना, गर्मी लगना",
+      "चक्कर, थकान, नींद",
+      "गंभीर: सीने का दर्द बढ़ना, धड़कन तेज या अनियमित होना, बेहोशी"
+    ],
+    "precautions": [
+      "दिल या लिवर की बीमारी हो तो डॉक्टर को बताएं",
+      "ग्रेपफ्रूट और उसका जूस न लें",
+      "अपनी मर्जी से दवा बंद न करें",
+      "गर्भावस्था या स्तनपान में डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "एम्लोडिपिन किस काम आती है?",
+        "a": "यह हाई BP, एंजाइना और दिल की नलियों की बीमारी में दी जाती है। इसे डॉक्टर के बताए अनुसार नियमित लेना होता है।"
+      },
+      {
+        "q": "इससे पैरों में सूजन क्यों आती है?",
+        "a": "यह इस दवा का जाना-पहचाना साइड इफेक्ट है। दवा खुद बंद न करें, डॉक्टर को बताएं।"
+      },
+      {
+        "q": "BP नॉर्मल हो जाए तो क्या दवा बंद कर दें?",
+        "a": "नहीं। अक्सर BP दवा की वजह से ही नॉर्मल रहता है। कोई भी बदलाव डॉक्टर से पूछकर करें।"
+      },
+      {
+        "q": "क्या इससे अचानक सीने का दर्द ठीक होता है?",
+        "a": "नहीं। अचानक या तेज सीने का दर्द हो तो तुरंत अस्पताल जाएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "MedlinePlus Drug Information: Amlodipine",
+      "url": "https://medlineplus.gov/druginfo/meds/a692044.html"
+    },
+    {
+      "title": "NHS medicines guide: Amlodipine",
+      "url": "https://www.nhs.uk/medicines/amlodipine/"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act 1940 and Rules 1945 (Schedules H and H1, Rules 65 and 97)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

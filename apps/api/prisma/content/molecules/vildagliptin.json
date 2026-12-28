@@ -1,0 +1,116 @@
+{
+  "slug": "vildagliptin",
+  "name": "Vildagliptin",
+  "therapeuticClass": "DPP-4 inhibitor",
+  "category": "antidiabetics",
+  "aliases": [
+    "Vildagliptin tablets"
+  ],
+  "metaTitle": "Vildagliptin: Uses, Side Effects, Cautions",
+  "metaDescription": "Vildagliptin is a DPP-4 inhibitor for type 2 diabetes. Liver test monitoring, kidney and heart failure cautions, side effects and forms in India.",
+  "description": "Vildagliptin is a DPP-4 inhibitor tablet that lowers blood sugar in adults with type 2 diabetes, alone or with other medicines. Liver tests are recommended before and during treatment. It is approved in the EU and India but not by the US FDA. A doctor's prescription is needed.",
+  "schedule": "",
+  "mechanism": "Vildagliptin binds the DPP-4 enzyme and keeps the incretin hormones GLP-1 and GIP active between meals and after them. The pancreas then senses glucose better: insulin rises when sugar is high and glucagon falls. It does not usually cause weight gain.",
+  "uses": [
+    "Type 2 diabetes in adults, with diet and exercise, alone where metformin is unsuitable or with other diabetes medicines including insulin"
+  ],
+  "sideEffects": {
+    "common": [
+      "Dizziness",
+      "Headache",
+      "Nausea",
+      "Tremor",
+      "Swelling of ankles"
+    ],
+    "serious": [
+      "Liver dysfunction and hepatitis",
+      "Acute pancreatitis",
+      "Bullous pemphigoid",
+      "Angioedema, more with ACE inhibitors",
+      "Hypoglycaemia with sulfonylureas or insulin"
+    ]
+  },
+  "precautions": [
+    "Not for hepatic impairment, including raised ALT or AST above the label threshold",
+    "Liver tests before starting, about three-monthly in the first year, then periodically",
+    "Lower dose in moderate or severe kidney impairment",
+    "Limited experience in advanced heart failure",
+    "Not for type 1 diabetes",
+    "Stop if pancreatitis is suspected",
+    "Should not be used in pregnancy or breastfeeding, as data are lacking"
+  ],
+  "forms": "Commonly marketed in India as 50 mg tablets and 100 mg sustained-release tablets, plus metformin and other combinations.",
+  "storage": "The tablets are sensitive to moisture, so keep them in the original blister.",
+  "tradeNote": "A large oral antidiabetic line prescribed by physicians and diabetologists. Separate immediate and sustained-release packs when receiving stock and keep sale records.",
+  "faq": [
+    {
+      "q": "What is vildagliptin used for?",
+      "a": "Lowering blood sugar in adults with type 2 diabetes."
+    },
+    {
+      "q": "Why does my doctor ask for liver tests?",
+      "a": "Rare liver problems have been reported, so labels advise checking liver enzymes before and during treatment."
+    },
+    {
+      "q": "Is vildagliptin approved in the US?",
+      "a": "No. It is used in the EU, India and many other countries."
+    },
+    {
+      "q": "Can it cause low sugar?",
+      "a": "Uncommon on its own, more likely with sulfonylureas or insulin."
+    },
+    {
+      "q": "Does vildagliptin affect weight?",
+      "a": "It is generally considered weight neutral."
+    }
+  ],
+  "hi": {
+    "name": "विल्डाग्लिप्टिन",
+    "title": "विल्डाग्लिप्टिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "विल्डाग्लिप्टिन टाइप 2 डायबिटीज़ की DPP-4 inhibitor दवा है। इलाज से पहले और दौरान लिवर जांच कराने की सलाह है। यह यूरोप और भारत में मंजूर है, अमेरिका में नहीं।",
+    "uses": [
+      "वयस्कों में टाइप 2 डायबिटीज़, अकेले जब metformin ठीक न हो, या insulin सहित दूसरी शुगर दवाओं के साथ"
+    ],
+    "howItWorks": "यह आंत के incretin हार्मोन को ज्यादा देर सक्रिय रखती है।",
+    "sideEffects": [
+      "चक्कर",
+      "सिरदर्द",
+      "मितली",
+      "गंभीर: पीलिया, तेज पेट दर्द, फफोले"
+    ],
+    "precautions": [
+      "लिवर रोग में न लें",
+      "नियमित लिवर जांच",
+      "किडनी रोग में खुराक घट सकती है",
+      "गर्भावस्था और स्तनपान में न लें"
+    ],
+    "faq": [
+      {
+        "q": "क्या लिवर जांच जरूरी है?",
+        "a": "हां, शुरू करने से पहले और बीच-बीच में।"
+      },
+      {
+        "q": "क्या वजन बढ़ाती है?",
+        "a": "आम तौर पर नहीं।"
+      },
+      {
+        "q": "SR गोली तोड़ सकते हैं?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "पीलिया जैसे लक्षण हों तो?",
+        "a": "दवा के बारे में तुरंत डॉक्टर से बात करें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Medsafe: Galvus (vildagliptin) data sheet",
+      "url": "https://www.medsafe.govt.nz/Profs/Datasheet/g/galvustab.pdf"
+    },
+    {
+      "title": "emc: Vildagliptin SmPC",
+      "url": "https://www.medicines.org.uk/emc/product/6225/smpc"
+    }
+  ]
+}

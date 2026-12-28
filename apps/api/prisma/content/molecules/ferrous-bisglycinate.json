@@ -1,0 +1,115 @@
+{
+  "slug": "ferrous-bisglycinate",
+  "name": "Ferrous Bisglycinate",
+  "therapeuticClass": "Iron supplement",
+  "category": "vitamins-minerals-nutraceuticals",
+  "aliases": [
+    "iron bisglycinate"
+  ],
+  "metaTitle": "Ferrous Bisglycinate: Uses and Precautions",
+  "metaDescription": "Ferrous bisglycinate is iron bound to the amino acid glycine. Learn its uses, what evidence says about tolerance and key precautions.",
+  "description": "Ferrous bisglycinate is an iron supplement in which iron is bound to two glycine molecules. It is used to prevent or correct iron deficiency. It is often promoted as gentler on the stomach, but evidence for a clear advantage is limited. Confirm deficiency by blood tests and follow medical advice on use.",
+  "schedule": "",
+  "mechanism": "The glycine ring around the iron is thought to shield it from food substances that block absorption. Once absorbed, the iron is used like any other iron, mainly for haemoglobin, myoglobin and enzymes. The gut still controls how much is taken up, depending on body stores.",
+  "uses": [
+    "Prevention of iron deficiency",
+    "Treatment of iron deficiency, with or without anaemia"
+  ],
+  "sideEffects": {
+    "common": [
+      "Dark stools",
+      "Constipation",
+      "Nausea",
+      "Abdominal discomfort"
+    ],
+    "serious": [
+      "Iron poisoning from overdose, mainly in children",
+      "Allergic reaction",
+      "Iron overload with needless long use"
+    ]
+  },
+  "precautions": [
+    "Check the elemental iron amount, not only the salt weight",
+    "Avoid in iron overload disorders and repeated transfusions",
+    "Keep out of children's reach",
+    "Separate from levothyroxine, levodopa, tetracyclines and quinolones",
+    "Anaemia that does not improve needs a search for blood loss or other causes",
+    "Pregnancy and breastfeeding: take only as your doctor advises, as the amount of iron needed differs from person to person"
+  ],
+  "forms": "Commonly marketed in India as tablets, capsules and syrups, usually with folic acid, zinc or vitamins.",
+  "storage": "Store capped and dry at room temperature, away from children.",
+  "tradeNote": "Positioned in the nutraceutical and antenatal segment. Some products are licensed as food supplements under FSSAI and others as drugs, so check the label and hold the matching licence.",
+  "faq": [
+    {
+      "q": "Is ferrous bisglycinate better than ferrous sulphate?",
+      "a": "Some people tolerate it better, but studies are limited and the elemental iron dose differs. The cheapest tolerated iron that works is often reasonable."
+    },
+    {
+      "q": "What does elemental iron mean?",
+      "a": "It is the actual iron in the tablet. The compound weight on the label is larger because it includes glycine."
+    },
+    {
+      "q": "Can anyone take it for tiredness?",
+      "a": "Tiredness has many causes. Iron without deficiency does not help and can cause harm, so test first."
+    },
+    {
+      "q": "Can I take it with calcium?",
+      "a": "Calcium can reduce iron absorption. Ask your pharmacist how to space them."
+    },
+    {
+      "q": "What if a child swallows several tablets?",
+      "a": "Treat it as an emergency and go to hospital with the pack, even if the child seems well."
+    }
+  ],
+  "hi": {
+    "name": "फेरस बिसग्लाइसिनेट",
+    "title": "फेरस बिसग्लाइसिनेट के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह glycine से जुड़ा iron supplement है, जो iron की कमी से बचाव या इलाज में लिया जाता है। पेट पर हल्के होने के दावे का प्रमाण सीमित है।",
+    "uses": [
+      "iron की कमी से बचाव",
+      "iron की कमी का इलाज, anaemia हो या न हो"
+    ],
+    "howItWorks": "glycine आवरण iron के अवशोषण में मदद कर सकता है।",
+    "sideEffects": [
+      "काला मल",
+      "कब्ज",
+      "मितली",
+      "पेट में तकलीफ"
+    ],
+    "precautions": [
+      "बच्चों से दूर रखें",
+      "iron overload में न लें",
+      "thyroid की दवा से अलग लें",
+      "पहले जांच कराएं",
+      "गर्भावस्था और स्तनपान: केवल डॉक्टर की सलाह के अनुसार लें, क्योंकि आयरन की जरूरत हर व्यक्ति में अलग होती है"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह दूसरे iron से बेहतर है?",
+        "a": "कुछ लोगों को आसान लगता है, पर प्रमाण सीमित है।"
+      },
+      {
+        "q": "elemental iron क्या है?",
+        "a": "गोली में असली iron की मात्रा।"
+      },
+      {
+        "q": "थकान में ले लें?",
+        "a": "पहले जांच कराएं।"
+      },
+      {
+        "q": "बच्चा ज्यादा निगल ले तो?",
+        "a": "तुरंत अस्पताल जाएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "MedlinePlus: Iron supplements",
+      "url": "https://medlineplus.gov/druginfo/meds/a682778.html"
+    },
+    {
+      "title": "CDSCO: Fixed Dose Combinations page",
+      "url": "https://cdsco.gov.in/opencms/opencms/en/Drugs/FDC/"
+    }
+  ]
+}

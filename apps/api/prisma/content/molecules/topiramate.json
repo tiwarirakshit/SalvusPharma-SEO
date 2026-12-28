@@ -1,0 +1,129 @@
+{
+  "slug": "topiramate",
+  "name": "Topiramate",
+  "therapeuticClass": "Antiepileptic and migraine preventive",
+  "category": "neurology-neuropathic-pain",
+  "aliases": [
+    "Topiramate tablets"
+  ],
+  "metaTitle": "Topiramate: Uses, Side Effects, Precautions",
+  "metaDescription": "Topiramate is used for epilepsy and migraine prevention. Eye, kidney stone, acidosis and pregnancy warnings, interactions and forms in India.",
+  "description": "Topiramate is an antiseizure medicine also used to prevent migraine. It can cause birth defects, sudden eye problems, kidney stones, slowed thinking and changes in blood chemistry, so it needs monitoring and should not be stopped suddenly. It is a prescription medicine for use under a doctor's supervision.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Topiramate acts in several ways: it blocks voltage-gated sodium channels, boosts the calming effect of GABA, dampens one type of glutamate receptor and weakly inhibits carbonic anhydrase. Together these make nerve cells less likely to fire in bursts.",
+  "uses": [
+    "Epilepsy with partial-onset or primary generalised tonic-clonic seizures from age 2",
+    "Add-on treatment for seizures of Lennox-Gastaut syndrome",
+    "Preventive treatment of migraine from age 12"
+  ],
+  "sideEffects": {
+    "common": [
+      "Tingling in hands and feet",
+      "Tiredness",
+      "Weight loss and poor appetite",
+      "Word-finding difficulty",
+      "Dizziness",
+      "Altered taste"
+    ],
+    "serious": [
+      "Acute myopia and angle-closure glaucoma",
+      "Metabolic acidosis",
+      "Reduced sweating and overheating, especially in children",
+      "Kidney stones",
+      "Suicidal thoughts",
+      "High ammonia",
+      "Birth defects"
+    ]
+  },
+  "precautions": [
+    "Weakens hormonal contraceptives at higher doses, so discuss reliable contraception",
+    "Do not stop suddenly, as seizures can return",
+    "Drink adequate fluid to lower stone risk",
+    "Check bicarbonate levels",
+    "Caution with valproate (ammonia) and other carbonic anhydrase inhibitors",
+    "Report eye pain or sudden blurred vision at once",
+    "Can harm the unborn baby, including cleft lip or palate; never use for migraine prevention in pregnancy, and tell the doctor before planning",
+    "It passes into breast milk; discuss breastfeeding and watch the baby for diarrhoea or sleepiness"
+  ],
+  "forms": "Commonly marketed in India as 25 mg, 50 mg and 100 mg tablets, and sprinkle capsules.",
+  "storage": "Store protected from moisture, which affects the tablets.",
+  "tradeNote": "A neurology line with long, steady refills from neurologists, physicians and paediatricians. Record sales against prescription and discourage strength substitution at the counter.",
+  "faq": [
+    {
+      "q": "Is topiramate used for migraine?",
+      "a": "Yes, to prevent attacks in adults and adolescents. It does not stop a headache already under way."
+    },
+    {
+      "q": "Can topiramate cause weight loss?",
+      "a": "Appetite and weight can fall. It should not be taken just to lose weight without medical advice."
+    },
+    {
+      "q": "Why do hands tingle on topiramate?",
+      "a": "Tingling is a common effect linked to its action on carbonic anhydrase. Tell your doctor if it bothers you."
+    },
+    {
+      "q": "Is it safe if I am planning pregnancy?",
+      "a": "It can harm the baby. Speak to your doctor before conceiving, and do not stop the medicine on your own."
+    },
+    {
+      "q": "Why should I drink more water?",
+      "a": "Good fluid intake lowers the chance of kidney stones and helps prevent overheating."
+    }
+  ],
+  "hi": {
+    "name": "टोपिरामेट",
+    "title": "टोपिरामेट के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "टोपिरामेट मिर्गी की दवा है, जो माइग्रेन रोकने में भी दी जाती है। इससे जन्म दोष, आंख की अचानक समस्या, पथरी और सोचने में धीमापन हो सकता है। डॉक्टर से पूछे बिना बंद न करें।",
+    "uses": [
+      "मिर्गी के दौरे (2 साल की उम्र से)",
+      "Lennox-Gastaut syndrome के दौरे में अतिरिक्त दवा",
+      "माइग्रेन से बचाव (12 साल की उम्र से)"
+    ],
+    "howItWorks": "यह दिमाग की कोशिकाओं की अति सक्रियता घटाती है।",
+    "sideEffects": [
+      "झनझनाहट",
+      "थकान",
+      "वजन घटना",
+      "गंभीर: आंख में दर्द, पथरी"
+    ],
+    "precautions": [
+      "गर्भनिरोधक गोली का असर घट सकता है",
+      "पर्याप्त पानी पिएं",
+      "अचानक बंद न करें",
+      "गर्भस्थ शिशु को नुकसान (कटे होंठ या तालू सहित) हो सकता है; गर्भावस्था में माइग्रेन के लिए न लें और योजना पहले बताएं",
+      "यह मां के दूध में जाती है; स्तनपान पर डॉक्टर से बात करें और बच्चे में दस्त या ज्यादा नींद देखें"
+    ],
+    "faq": [
+      {
+        "q": "क्या सिरदर्द होने पर तुरंत लें?",
+        "a": "नहीं, यह रोकथाम की दवा है।"
+      },
+      {
+        "q": "क्या याददाश्त पर असर होता है?",
+        "a": "शब्द याद आने में दिक्कत हो सकती है, डॉक्टर को बताएं।"
+      },
+      {
+        "q": "आंख धुंधली हो जाए तो?",
+        "a": "तुरंत आंख के डॉक्टर को दिखाएं।"
+      },
+      {
+        "q": "क्या बच्चों को दी जाती है?",
+        "a": "हां, डॉक्टर की निगरानी में तय उम्र से।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Topiramate tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4087eb3c-96e9-4d0a-b80b-663e1c86d256"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Topiramate",
+      "url": "https://medlineplus.gov/druginfo/meds/a697012.html"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (schedules)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

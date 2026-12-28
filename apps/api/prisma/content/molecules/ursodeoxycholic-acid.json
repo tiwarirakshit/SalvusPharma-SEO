@@ -1,0 +1,118 @@
+{
+  "slug": "ursodeoxycholic-acid",
+  "description": "Ursodeoxycholic acid (ursodiol) is a bile acid used to dissolve certain cholesterol gallstones, to prevent gallstones during rapid weight loss and to treat primary biliary cholangitis, a chronic liver disease. It does not dissolve all gallstones. It is taken only as prescribed by a registered medical practitioner.",
+  "schedule": "",
+  "mechanism": "Ursodeoxycholic acid reduces the liver's release of cholesterol into bile and the absorption of cholesterol from the gut. Bile becomes less saturated, so cholesterol stones can slowly dissolve and new ones are less likely. In cholestatic liver disease it replaces some of the more toxic bile acids that damage liver cells.",
+  "uses": [
+    "Dissolving small non-calcified cholesterol gallstones in a working gallbladder",
+    "Gallstones where surgery is not chosen or carries high risk",
+    "Preventing gallstones during rapid weight loss",
+    "Primary biliary cholangitis (PBC)"
+  ],
+  "sideEffects": {
+    "common": [
+      "Diarrhoea or soft stools",
+      "Stomach pain or indigestion",
+      "Nausea or vomiting",
+      "Dizziness",
+      "Headache",
+      "Hair thinning"
+    ],
+    "serious": [
+      "Severe allergic reaction",
+      "Worsening of liver disease in advanced cases",
+      "Gallstone complications such as severe pain, fever or jaundice"
+    ]
+  },
+  "precautions": [
+    "Not for calcified or radio-opaque stones or bile pigment stones",
+    "Not for acute cholecystitis, cholangitis, bile duct obstruction, gallstone pancreatitis or biliary fistula, which need other treatment",
+    "Contraindicated in bile acid allergy; discuss variceal bleeding and bowel disease with a doctor, as liver tests and ultrasound follow-up may be needed",
+    "Aluminium antacids, cholestyramine and colestipol reduce absorption",
+    "Oestrogens, oral contraceptives and clofibrate may work against gallstone dissolution",
+    "Pregnancy: UK labelling says it must not be used; rule out pregnancy first, use reliable contraception, and stop and consult the doctor if pregnancy occurs",
+    "Breastfeeding: UK labelling says not to take it while breastfeeding"
+  ],
+  "forms": "Commonly marketed in India as 150 mg, 300 mg and 600 mg tablets or capsules and as oral suspension.",
+  "storage": "Store as directed on the pack, usually at room temperature, away from moisture, heat and direct light, and out of the reach of children.",
+  "tradeNote": "Ursodeoxycholic acid is a hepatobiliary product with long treatment courses. Usual prescribers include gastroenterologists, hepatologists, surgeons and physicians. Supply as advised by a registered medical practitioner, keep batch and expiry records, and confirm the current schedule status with your State Drugs Control authority.",
+  "faq": [
+    {
+      "q": "What is ursodeoxycholic acid used for?",
+      "a": "It is used to dissolve some cholesterol gallstones, to prevent stones during rapid weight loss and to treat primary biliary cholangitis. Doctors may use it in other liver conditions after assessment."
+    },
+    {
+      "q": "Can UDCA dissolve all gallbladder stones?",
+      "a": "No. It works only on certain cholesterol stones that are not calcified, in a functioning gallbladder. Many patients still need surgery, and stones can return after treatment stops."
+    },
+    {
+      "q": "How long does it take to dissolve gallstones?",
+      "a": "It usually takes many months, with ultrasound checks to see progress. Your doctor decides whether to continue or stop based on the response."
+    },
+    {
+      "q": "Is UDCA useful for fatty liver?",
+      "a": "It is not an approved treatment for fatty liver in the label referred to here. Ask your doctor what has evidence for your condition."
+    },
+    {
+      "q": "Can UDCA cause diarrhoea?",
+      "a": "Yes, loose stools and stomach upset can occur. Tell your doctor if they are severe or continue, and seek care for fever, severe abdominal pain or jaundice."
+    }
+  ],
+  "hi": {
+    "name": "उर्सोडिऑक्सीकोलिक एसिड",
+    "title": "उर्सोडिऑक्सीकोलिक एसिड (UDCA) के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "उर्सोडिऑक्सीकोलिक एसिड एक bile acid दवा है, जो कुछ cholesterol वाली पित्त की पथरी गलाने और PBC नाम की लिवर बीमारी में दी जाती है। डॉक्टर की सलाह पर ही लें।",
+    "uses": [
+      "कुछ छोटी cholesterol वाली पथरी गलाना",
+      "जहां operation न चुना जाए या जोखिम भरा हो",
+      "तेजी से वजन घटाते समय पथरी रोकना",
+      "primary biliary cholangitis"
+    ],
+    "howItWorks": "यह bile में cholesterol घटाती है, जिससे पथरी धीरे-धीरे घुल सकती है और लिवर को नुकसान करने वाले bile acid कम होते हैं।",
+    "sideEffects": [
+      "दस्त",
+      "पेट दर्द",
+      "मतली",
+      "सिरदर्द",
+      "बाल पतले होना",
+      "गंभीर: तेज दर्द, बुखार या पीलिया"
+    ],
+    "precautions": [
+      "calcified या X-ray में दिखने वाली पथरी और bile pigment पथरी के लिए नहीं",
+      "acute cholecystitis, cholangitis, पित्त नली में रुकावट, gallstone pancreatitis या biliary fistula में न लें; इनका अलग इलाज होता है",
+      "bile acid से एलर्जी हो तो न लें; variceal bleeding और आंत की बीमारी पर डॉक्टर से बात करें, लिवर जांच और ultrasound follow-up लग सकता है",
+      "aluminium वाले antacid, cholestyramine और colestipol अवशोषण घटाते हैं",
+      "oestrogen, गर्भनिरोधक गोली और clofibrate पथरी घुलने के खिलाफ काम कर सकते हैं",
+      "गर्भावस्था: UK लेबल के अनुसार न लें; पहले गर्भ न होने की पुष्टि करें, भरोसेमंद गर्भनिरोधक अपनाएं, और गर्भ ठहरे तो बंद करके डॉक्टर से मिलें",
+      "स्तनपान: UK लेबल के अनुसार स्तनपान के दौरान न लें"
+    ],
+    "faq": [
+      {
+        "q": "UDCA किस काम आती है?",
+        "a": "कुछ पित्त की पथरी और लिवर की बीमारी में। डॉक्टर की सलाह पर ही लें।"
+      },
+      {
+        "q": "क्या इससे हर पथरी गल जाती है?",
+        "a": "नहीं, केवल कुछ cholesterol वाली पथरी। कई मामलों में operation जरूरी होता है।"
+      },
+      {
+        "q": "पथरी गलने में कितना समय लगता है?",
+        "a": "अक्सर कई महीने, और ultrasound से जांच होती रहती है।"
+      },
+      {
+        "q": "क्या दस्त हो सकते हैं?",
+        "a": "हां। ज्यादा हो तो डॉक्टर को बताएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Ursodiol capsules prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00c47258-aef0-53f6-e063-6294a90af96f"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Ursodiol",
+      "url": "https://medlineplus.gov/druginfo/meds/a699047.html"
+    }
+  ]
+}

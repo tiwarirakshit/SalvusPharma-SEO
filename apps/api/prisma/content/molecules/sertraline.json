@@ -1,0 +1,143 @@
+{
+  "slug": "sertraline",
+  "name": "Sertraline",
+  "therapeuticClass": "Selective serotonin reuptake inhibitor (SSRI)",
+  "category": "psychiatry",
+  "aliases": [
+    "Sertraline hydrochloride"
+  ],
+  "metaTitle": "Sertraline: Uses, Side Effects, Warnings",
+  "metaDescription": "Sertraline is an SSRI for depression, OCD, panic, PTSD and social anxiety. Read the boxed suicide risk warning and drug interactions.",
+  "description": "Sertraline is a selective serotonin reuptake inhibitor (SSRI) antidepressant. It is used for major depressive disorder, obsessive compulsive disorder, panic disorder, post-traumatic stress disorder, social anxiety disorder and premenstrual dysphoric disorder. It needs a prescription and follow up, especially in the first weeks.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Nerve cells release serotonin and then take it back through a transporter. Sertraline blocks that reuptake, so more serotonin stays between nerve cells. Mood and anxiety improve gradually over several weeks as the brain adapts, which is why early effects can be slow.",
+  "uses": [
+    "Major depressive disorder",
+    "Obsessive compulsive disorder",
+    "Panic disorder",
+    "Post-traumatic stress disorder",
+    "Social anxiety disorder",
+    "Premenstrual dysphoric disorder"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Loose stools",
+      "Sleeplessness or sleepiness",
+      "Dry mouth",
+      "Sweating",
+      "Sexual problems"
+    ],
+    "serious": [
+      "Suicidal thoughts in young people",
+      "Serotonin syndrome",
+      "Bleeding",
+      "Switch into mania",
+      "Low sodium, especially in older people"
+    ]
+  },
+  "precautions": [
+    "Boxed warning: suicidal thoughts and behaviour in children, adolescents and young adults, so watch closely",
+    "Do not use with MAO inhibitors or within 14 days of them, or with pimozide",
+    "NSAIDs, aspirin and anticoagulants raise bleeding risk",
+    "Triptans, tramadol, linezolid and other serotonergic drugs can cause serotonin syndrome",
+    "Do not stop suddenly",
+    "Tell the doctor about liver disease",
+    "Discuss pregnancy with the doctor and do not stop on your own; use late in pregnancy can affect the newborn and raise bleeding after delivery",
+    "Low levels pass into breast milk, so the doctor should weigh breastfeeding"
+  ],
+  "forms": "Commonly marketed in India as 25 mg, 50 mg and 100 mg tablets.",
+  "storage": "Store as directed on the pack, usually below 30°C, protected from moisture and light, and out of the reach of children.",
+  "tradeNote": "Sertraline is a psychiatry line prescribed mainly by psychiatrists, neurologists and physicians. Confidentiality and prescription checks matter at the counter; keep Schedule H records and never advise a customer to change the dose.",
+  "faq": [
+    {
+      "q": "What is sertraline used for?",
+      "a": "Depression, OCD, panic disorder, PTSD, social anxiety and premenstrual dysphoric disorder, under medical care."
+    },
+    {
+      "q": "How long before sertraline works?",
+      "a": "Some change may show in a couple of weeks, but full effect often takes several weeks. Keep follow-up visits."
+    },
+    {
+      "q": "Is it addictive?",
+      "a": "It is not considered habit forming like sleeping pills, but stopping suddenly can cause dizziness and irritability. Taper with your doctor."
+    },
+    {
+      "q": "What if thoughts of self-harm appear?",
+      "a": "Contact a doctor or emergency service at once, or call India mental health helpline Tele-MANAS on 14416."
+    },
+    {
+      "q": "Can I drink alcohol with it?",
+      "a": "It is best avoided, since alcohol can worsen mood and drowsiness."
+    },
+    {
+      "q": "Can it be combined with clonazepam in one tablet?",
+      "a": "Sertraline 50 mg with clonazepam 0.25 mg or 0.5 mg tablets were listed by CDSCO as unapproved combinations in April 2025."
+    }
+  ],
+  "hi": {
+    "name": "सर्ट्रालीन",
+    "title": "सर्ट्रालीन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "सर्ट्रालीन SSRI वर्ग की antidepressant है, जो depression, OCD, panic, PTSD और social anxiety में डॉक्टर की निगरानी में दी जाती है।",
+    "uses": [
+      "depression",
+      "OCD",
+      "panic disorder",
+      "PTSD",
+      "social anxiety",
+      "premenstrual dysphoric disorder (PMDD)"
+    ],
+    "howItWorks": "यह दिमाग में serotonin की उपलब्धता बढ़ाती है।",
+    "sideEffects": [
+      "जी मिचलाना",
+      "नींद में बदलाव",
+      "मुंह सूखना",
+      "यौन समस्या",
+      "गंभीर: आत्महत्या के विचार"
+    ],
+    "precautions": [
+      "युवाओं में शुरू के हफ्तों में नज़र रखें",
+      "MAO inhibitor के साथ या उन्हें बंद करने के 14 दिन के भीतर न लें; pimozide के साथ न लें",
+      "खून पतला करने वाली दवा हो तो बताएं",
+      "अचानक बंद न करें",
+      "गर्भावस्था पर डॉक्टर से बात करें और खुद बंद न करें; आखिरी महीनों में लेने से नवजात पर असर और प्रसव के बाद रक्तस्राव बढ़ सकता है",
+      "कम मात्रा में मां के दूध में जाती है, इसलिए स्तनपान पर डॉक्टर से सलाह लें"
+    ],
+    "faq": [
+      {
+        "q": "असर कब दिखता है?",
+        "a": "कुछ हफ्तों में।"
+      },
+      {
+        "q": "क्या लत लगती है?",
+        "a": "आदत वाली दवा नहीं मानी जाती, पर अचानक बंद न करें।"
+      },
+      {
+        "q": "आत्महत्या के विचार आएं तो?",
+        "a": "तुरंत डॉक्टर या Tele-MANAS 14416 से बात करें।"
+      },
+      {
+        "q": "शराब ले सकते हैं?",
+        "a": "बचें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Sertraline tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8f5a71b2-2821-46a0-ac65-28d9b2db73ec"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Sertraline",
+      "url": "https://medlineplus.gov/druginfo/meds/a697048.html"
+    },
+    {
+      "title": "CDSCO: DCGI letter of 11 April 2025 on unapproved fixed dose combinations",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadPublic_NoticesFiles/4-01-2023-DC.pdf"
+    },
+    {
+      "title": "Tele-MANAS: National Tele Mental Health Programme",
+      "url": "https://telemanas.mohfw.gov.in/"
+    }
+  ]
+}

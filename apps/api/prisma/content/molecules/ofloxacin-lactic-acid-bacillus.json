@@ -1,0 +1,141 @@
+{
+  "slug": "ofloxacin-lactic-acid-bacillus",
+  "name": "Ofloxacin + Lactic Acid Bacillus",
+  "therapeuticClass": "Fluoroquinolone with probiotic",
+  "category": "antibacterials-antibiotics",
+  "aliases": [
+    "Ofloxacin with lactobacillus",
+    "ओफ्लोक्सासिन लैक्टिक एसिड बैसिलस"
+  ],
+  "metaTitle": "Ofloxacin + Lactic Acid Bacillus: Safety",
+  "metaDescription": "Ofloxacin with a probiotic bacillus: what each part does, limits of evidence, fluoroquinolone warnings and regulatory checks.",
+  "components": [
+    "ofloxacin"
+  ],
+  "regulatoryNote": "The CDSCO prohibition lists checked in December 2026 did not name the plain Ofloxacin + Lactic Acid Bacillus pair, and it was not seen in the DCG(I) approval list up to June 2019. Absence from a ban list is not approval. Confirm the licence and current CDSCO status before trading.",
+  "description": "Ofloxacin plus lactic acid bacillus pairs a fluoroquinolone antibiotic with a probiotic meant to support gut bacteria. The antibiotic does the treating; probiotic benefit depends on strain and is not certain. Approval for this exact pair should be verified, and it needs a registered medical practitioner’s prescription.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Ofloxacin blocks bacterial DNA gyrase and topoisomerase IV, killing susceptible bacteria. Lactic acid bacillus is added with the aim of reducing antibiotic-linked diarrhoea, though an antibiotic can also act on the probiotic and results vary by strain.",
+  "uses": [
+    "Susceptible bacterial infections that call for ofloxacin, as the doctor decides"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Diarrhoea",
+      "Headache",
+      "Dizziness",
+      "Trouble sleeping",
+      "Gas"
+    ],
+    "serious": [
+      "Tendon rupture",
+      "Peripheral neuropathy",
+      "Confusion or mood changes",
+      "QT prolongation",
+      "Blood sugar disturbance",
+      "C. difficile diarrhoea"
+    ]
+  },
+  "precautions": [
+    "Fluoroquinolone boxed warnings apply",
+    "Avoid in myasthenia gravis and after serious earlier fluoroquinolone reactions",
+    "Not generally for children; in pregnancy use only if a doctor finds benefit outweighs risk",
+    "Probiotics carry infection risk in severely immunocompromised people",
+    "Antacids, iron and zinc reduce ofloxacin absorption",
+    "Care above 60 and with steroids",
+    "Complete the course as prescribed",
+    "Ofloxacin passes into breast milk; the doctor must choose between nursing and the medicine"
+  ],
+  "forms": "Marketed in India, where approved, as tablets or capsules with ofloxacin 200 mg and spores or lactobacillus in varying counts.",
+  "storage": "Store as directed on the pack, usually below 25 to 30 degrees C, dry and away from light, out of the reach of children.",
+  "tradeNote": "This is an anti-infective line for physicians. Verify the product licence before stocking, follow any special storage for the probiotic on the label and supply only against prescription with records.",
+  "faq": [
+    {
+      "q": "Why is lactic acid bacillus added to ofloxacin?",
+      "a": "It is intended to lessen antibiotic-related upset of gut bacteria. The benefit is not certain and depends on the organism used."
+    },
+    {
+      "q": "Is this combination approved in India?",
+      "a": "It was not seen in the DCG(I) approval list up to June 2019 checked for this page. Ask the supplier for the approval and verify it with CDSCO."
+    },
+    {
+      "q": "Is it needed for simple diarrhoea?",
+      "a": "Usually not. Antibiotics do not help viral diarrhoea and fluoroquinolones carry serious risks."
+    },
+    {
+      "q": "Can the probiotic protect me from side effects?",
+      "a": "It does not prevent tendon, nerve or rhythm effects of ofloxacin."
+    },
+    {
+      "q": "What should make me stop and call a doctor?",
+      "a": "Tendon pain, tingling, confusion, palpitations or severe watery diarrhoea."
+    }
+  ],
+  "hi": {
+    "name": "ओफ्लोक्सासिन + लैक्टिक एसिड बैसिलस",
+    "title": "ओफ्लोक्सासिन + लैक्टिक एसिड बैसिलस के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह fluoroquinolone एंटीबायोटिक और प्रोबायोटिक का जोड़ है। इलाज एंटीबायोटिक करता है; प्रोबायोटिक का लाभ निश्चित नहीं। इस जोड़ की मंज़ूरी जांचें और पर्चे पर ही लें।",
+    "uses": [
+      "ओफ्लोक्सासिन के योग्य बैक्टीरियल संक्रमण"
+    ],
+    "howItWorks": "एक भाग बैक्टीरिया मारता है, दूसरा आंत के अच्छे जीवाणु को सहारा देने के लिए है।",
+    "sideEffects": [
+      "मितली, दस्त",
+      "सिरदर्द, नींद में बाधा",
+      "tendon या नस पर असर (गंभीर)",
+      "धड़कन अनियमित"
+    ],
+    "precautions": [
+      "myasthenia gravis में न लें",
+      "बच्चों में आम तौर पर नहीं; गर्भावस्था में डॉक्टर लाभ को जोखिम से ज्यादा मानें तभी",
+      "कमजोर प्रतिरक्षा हो तो बताएं",
+      "एंटासिड से दूरी रखें",
+      "ofloxacin मां के दूध में जाता है; स्तनपान या दवा, डॉक्टर तय करें"
+    ],
+    "faq": [
+      {
+        "q": "प्रोबायोटिक क्यों जोड़ा गया?",
+        "a": "पेट के जीवाणु संतुलन के लिए, पर लाभ निश्चित नहीं।"
+      },
+      {
+        "q": "क्या हर दस्त में लें?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "क्या मंज़ूरी है?",
+        "a": "DCG(I) की जांची गई सूची में नहीं दिखा; सप्लायर से प्रमाण लें।"
+      },
+      {
+        "q": "tendon दर्द हो तो?",
+        "a": "तुरंत डॉक्टर से मिलें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to June 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalNewDrugs/dciApprovedfdc.pdf"
+    },
+    {
+      "title": "CDSCO: List of drugs prohibited for manufacture and sale",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadAlertsFiles/banneddrugs.pdf"
+    },
+    {
+      "title": "EMA: Fluoroquinolone and quinolone antibiotics, restrictions for disabling side effects",
+      "url": "https://www.ema.europa.eu/en/documents/referral/quinolone-and-fluoroquinolone-article-31-referral-disabling-and-potentially-permanent-side-effects-lead-suspension-or-restrictions-quinolone-and-fluoroquinolone-antibiotics_en.pdf"
+    },
+    {
+      "title": "NCCIH: Probiotics, usefulness and safety",
+      "url": "https://www.nccih.nih.gov/health/probiotics-usefulness-and-safety"
+    },
+    {
+      "title": "DailyMed: Ofloxacin prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=93ed9f70-b44f-496b-bdfc-c1bd5f1c260b"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

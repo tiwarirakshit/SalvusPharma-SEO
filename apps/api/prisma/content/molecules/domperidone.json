@@ -1,0 +1,119 @@
+{
+  "slug": "domperidone",
+  "description": "Domperidone is an anti-sickness medicine used for short-term relief of nausea and vomiting. It carries a small risk of serious heart rhythm problems (QT prolongation), especially over 60 years, with higher doses or with interacting medicines. It should be taken only on a doctor's advice for the shortest time.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Domperidone blocks dopamine receptors in the trigger area for vomiting and in the gut. This reduces nausea and helps the stomach empty faster. It enters the brain only to a limited degree, but it can affect the heart's electrical rhythm.",
+  "uses": [
+    "Short-term relief of nausea",
+    "Short-term relief of vomiting",
+    "Nausea and vomiting linked to some medicines, as a doctor advises",
+    "Symptom support where a specialist judges benefit outweighs heart risk"
+  ],
+  "sideEffects": {
+    "common": [
+      "Dry mouth",
+      "Sleepiness",
+      "Headache",
+      "Loose stools"
+    ],
+    "serious": [
+      "Very fast or unusual heartbeat, fainting or sudden cardiac death",
+      "Seizures",
+      "Uncontrolled movements of eyes, tongue or neck",
+      "Severe allergic reaction",
+      "Swelling of hands or feet"
+    ]
+  },
+  "precautions": [
+    "Major warning: not with QT-prolonging medicines or strong CYP3A4 inhibitors such as some antifungals and antibiotics",
+    "Not in significant heart disease, heart failure or conduction problems, or severe liver disease; cardiac risk is higher above 60 years and with higher daily amounts",
+    "Not in gut bleeding or blockage, phaeochromocytoma or prolactin-secreting tumour",
+    "UK regulators no longer license it for children under 12 years or under 35 kg",
+    "Usually short term, about one week",
+    "Pregnancy: use only if a doctor finds the benefit justifies it",
+    "Breastfeeding: it passes into breast milk and effects on the baby's heart cannot be ruled out; the doctor should decide whether to stop breastfeeding or the medicine"
+  ],
+  "forms": "Commonly seen as 10 mg tablets, dispersible tablets, suspension and combinations with pantoprazole, rabeprazole or omeprazole.",
+  "storage": "Store in a cool, dry place away from direct light, in the original pack, as directed on the label and out of reach of children.",
+  "tradeNote": "Domperidone is a gastrointestinal product, often in combinations with acid-suppressing medicines, prescribed by gastroenterologists and physicians. As a Schedule H drug, the pack carries the Rx warning and retail sale needs a registered medical practitioner's prescription; keep purchase and sale records with batch numbers as your drug licence requires.",
+  "faq": [
+    {
+      "q": "What is domperidone used for?",
+      "a": "It is used for short-term relief of nausea and vomiting. It is not meant for long-term self-treatment of gas or acidity."
+    },
+    {
+      "q": "Can domperidone affect the heart?",
+      "a": "Yes, there is a small risk of serious rhythm problems. It is higher in people over 60, with higher amounts, heart disease or interacting medicines."
+    },
+    {
+      "q": "Can domperidone be given to children?",
+      "a": "UK regulators no longer license it for children under 12 years or under 35 kg because it did not work better than placebo and has heart risks. Ask a paediatrician; never give an adult medicine to a child."
+    },
+    {
+      "q": "How long can domperidone be taken?",
+      "a": "Usually only for a few days, generally not beyond one week unless a doctor specifically advises. Continuing vomiting needs medical assessment."
+    },
+    {
+      "q": "Can I take domperidone with antifungal or antibiotic medicines?",
+      "a": "Some, such as fluconazole and erythromycin, can raise heart rhythm risk. Show your doctor the full list of medicines before taking it."
+    }
+  ],
+  "hi": {
+    "name": "डोम्पेरिडोन",
+    "title": "डोम्पेरिडोन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "डोम्पेरिडोन मितली और उल्टी रोकने की दवा है, जो थोड़े समय के लिए दी जाती है। इससे दिल की धड़कन बिगड़ने (QT) का छोटा पर गंभीर खतरा है। इसे डॉक्टर की सलाह पर ही लें।",
+    "uses": [
+      "मितली से थोड़े समय की राहत",
+      "उल्टी से थोड़े समय की राहत",
+      "कुछ दवाओं से होने वाली उल्टी (डॉक्टर की सलाह पर)"
+    ],
+    "howItWorks": "यह उल्टी वाले डोपामिन रिसेप्टर को रोकती है और पेट को जल्दी खाली होने में मदद करती है।",
+    "sideEffects": [
+      "मुंह सूखना, नींद, सिर दर्द",
+      "गंभीर: धड़कन तेज या अनियमित, बेहोशी",
+      "गंभीर: दौरे, मांसपेशियों की अनैच्छिक हरकत",
+      "गंभीर: एलर्जी"
+    ],
+    "precautions": [
+      "बड़ी चेतावनी: QT बढ़ाने वाली दवाओं या तेज CYP3A4 inhibitor (कुछ antifungal और antibiotic) के साथ न लें",
+      "दिल की गंभीर बीमारी, हार्ट फेल्योर, conduction की गड़बड़ी या गंभीर लिवर रोग में न लें; 60 साल से ऊपर और ज्यादा दैनिक मात्रा में दिल का खतरा अधिक है",
+      "पेट-आंत में ब्लीडिंग या रुकावट, phaeochromocytoma या prolactin बनाने वाले ट्यूमर में न लें",
+      "UK में 12 साल से कम या 35 किलो से कम वजन के बच्चों के लिए यह अब लाइसेंस्ड नहीं है",
+      "आम तौर पर थोड़े समय, लगभग एक हफ्ते के लिए",
+      "गर्भावस्था: डॉक्टर फायदा जरूरी मानें तभी लें",
+      "स्तनपान: दवा दूध में जाती है और बच्चे के दिल पर असर से इनकार नहीं किया जा सकता; स्तनपान रोकना है या दवा, यह डॉक्टर तय करें"
+    ],
+    "faq": [
+      {
+        "q": "डोम्पेरिडोन किस काम आती है?",
+        "a": "थोड़े समय के लिए मितली और उल्टी रोकने में।"
+      },
+      {
+        "q": "क्या इससे दिल पर असर होता है?",
+        "a": "धड़कन बिगड़ने का छोटा खतरा है, बुजुर्गों और दिल के मरीजों में ज्यादा।"
+      },
+      {
+        "q": "क्या बच्चों को दे सकते हैं?",
+        "a": "बिना बाल रोग विशेषज्ञ की सलाह के नहीं।"
+      },
+      {
+        "q": "कितने दिन ले सकते हैं?",
+        "a": "आमतौर पर कुछ ही दिन। उल्टी जारी रहे तो डॉक्टर को दिखाएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "NHS medicines guide: Domperidone",
+      "url": "https://www.nhs.uk/medicines/domperidone/"
+    },
+    {
+      "title": "MHRA Drug Safety Update: Domperidone, risks of cardiac side effects",
+      "url": "https://www.gov.uk/drug-safety-update/domperidone-risks-of-cardiac-side-effects"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act 1940 and Rules 1945 (Schedules H and H1, Rules 65 and 97)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

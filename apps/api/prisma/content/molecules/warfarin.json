@@ -1,0 +1,126 @@
+{
+  "slug": "warfarin",
+  "description": "Warfarin is an anticoagulant, or blood thinner, used to prevent and treat harmful blood clots, including in atrial fibrillation and with mechanical heart valves. It can cause major or fatal bleeding, needs regular INR blood tests and interacts with many medicines and foods. It is strictly a prescription medicine under medical supervision.",
+  "schedule": "",
+  "mechanism": "Warfarin blocks the recycling of vitamin K, which the liver needs to make clotting factors II, VII, IX and X. Blood therefore clots more slowly. Its effect builds over days and persists after stopping. The response varies with genes, diet, illness and other medicines, so it is monitored using the INR test.",
+  "uses": [
+    "Prevention and treatment of deep vein thrombosis and pulmonary embolism",
+    "Preventing clots in atrial fibrillation",
+    "Preventing clots with prosthetic heart valves",
+    "Reducing risk of recurrent clot events after a heart attack"
+  ],
+  "sideEffects": {
+    "common": [
+      "Easy bruising",
+      "Bleeding gums or longer bleeding from cuts",
+      "Gas or bloating",
+      "Change in taste",
+      "Hair loss"
+    ],
+    "serious": [
+      "Major or fatal bleeding, including in the brain or gut",
+      "Skin or tissue death (necrosis)",
+      "Purple toe syndrome and cholesterol emboli",
+      "Kidney injury from excessive anticoagulation",
+      "Allergic reaction"
+    ]
+  },
+  "precautions": [
+    "Boxed warning: can cause major or fatal bleeding; INR must be monitored regularly",
+    "Pregnancy: contraindicated, except in certain women with mechanical heart valves at high clot risk",
+    "Contraindicated with active bleeding, recent or planned surgery of brain, spine or eye, bleeding tendencies and uncontrolled severe hypertension",
+    "Many medicines change its effect, including NSAIDs, aspirin, many antibiotics and antifungals, and herbals such as ginkgo, garlic and St John's wort; tell every doctor and dentist you take warfarin",
+    "Keep vitamin K intake from green leafy vegetables steady rather than changing suddenly",
+    "Seek urgent care for a head injury, black stools, blood in urine or severe headache",
+    "Breastfeeding: use only on a doctor's advice, and watch the baby for bruising or bleeding"
+  ],
+  "forms": "Commonly marketed in India as tablets in strengths such as 1 mg, 2 mg, 3 mg and 5 mg.",
+  "storage": "Store as directed on the pack, usually at room temperature, away from moisture, heat and direct light, and out of the reach of children.",
+  "tradeNote": "Warfarin is a low-cost, high-risk cardiac product where correct strength dispensing is critical. Usual prescribers include cardiologists, cardiac surgeons, physicians and neurologists. Supply as advised by a registered medical practitioner, keep batch and expiry records, and confirm the current schedule status with your State Drugs Control authority.",
+  "faq": [
+    {
+      "q": "What is warfarin used for?",
+      "a": "Warfarin prevents and treats blood clots, for example in the legs or lungs, in atrial fibrillation and with mechanical heart valves. It does not dissolve all clots and must be monitored by a doctor."
+    },
+    {
+      "q": "What is INR and why is it tested?",
+      "a": "INR shows how long your blood takes to clot. It tells the doctor whether warfarin is giving too little protection or too much bleeding risk, so regular testing is essential."
+    },
+    {
+      "q": "Which food should be avoided with warfarin?",
+      "a": "You need not ban green vegetables, but keep their intake steady because vitamin K changes warfarin's effect. Ask about grapefruit, cranberry, alcohol and supplements before changing your diet."
+    },
+    {
+      "q": "Can I take a painkiller with warfarin?",
+      "a": "Do not take aspirin, ibuprofen, diclofenac, naproxen or other NSAIDs without your doctor's approval, because bleeding risk rises. Ask which pain medicine is safe for you."
+    },
+    {
+      "q": "What should I do if I bleed while on warfarin?",
+      "a": "For heavy bleeding, black stools, vomiting blood, a head injury or sudden severe headache, go to emergency care at once. Report smaller bleeds to your doctor promptly."
+    },
+    {
+      "q": "Can warfarin be taken during pregnancy?",
+      "a": "It can harm the baby and is generally contraindicated, with limited exceptions for mechanical heart valves. Tell your doctor immediately if pregnancy is possible."
+    }
+  ],
+  "hi": {
+    "name": "वारफेरिन",
+    "title": "वारफेरिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "वारफेरिन खून पतला करने वाली (anticoagulant) दवा है, जो खून के थक्के रोकने और इलाज में दी जाती है। इससे गंभीर ब्लीडिंग हो सकती है और INR जांच जरूरी है। केवल डॉक्टर की सलाह और निगरानी में लें।",
+    "uses": [
+      "पैर या फेफड़े की नसों के थक्के",
+      "atrial fibrillation में थक्के रोकना",
+      "mechanical heart valve",
+      "heart attack के बाद थक्के का खतरा घटाना"
+    ],
+    "howItWorks": "यह vitamin K से बनने वाले clotting factors को घटाती है, जिससे खून देर से जमता है।",
+    "sideEffects": [
+      "आसानी से नील पड़ना",
+      "मसूड़ों से खून",
+      "गैस",
+      "गंभीर: काला मल, पेशाब में खून, तेज सिरदर्द",
+      "त्वचा का काला पड़ना"
+    ],
+    "precautions": [
+      "बॉक्स्ड चेतावनी: गंभीर या जानलेवा ब्लीडिंग हो सकती है; INR की नियमित जांच जरूरी है",
+      "गर्भावस्था: न लें; केवल mechanical heart valve वाली, थक्के के ज्यादा खतरे वाली कुछ महिलाएं अपवाद हैं",
+      "सक्रिय ब्लीडिंग, दिमाग, रीढ़ या आंख की हाल की अथवा होने वाली सर्जरी, खून बहने की प्रवृत्ति और बेकाबू गंभीर BP में न लें",
+      "कई दवाएं इसका असर बदलती हैं, जैसे NSAID, aspirin, कई antibiotic व antifungal, और ginkgo, लहसुन, St John's wort जैसी जड़ी-बूटियां; हर डॉक्टर और दंत चिकित्सक को बताएं",
+      "हरी पत्तेदार सब्जियों से मिलने वाले vitamin K की मात्रा अचानक न बदलें",
+      "सिर की चोट, काला मल, पेशाब में खून या तेज सिरदर्द हो तो तुरंत इलाज लें",
+      "स्तनपान: डॉक्टर की सलाह पर ही लें और बच्चे में नील या ब्लीडिंग पर नजर रखें"
+    ],
+    "faq": [
+      {
+        "q": "वारफेरिन किस काम आती है?",
+        "a": "खून के थक्के रोकने और उनके इलाज में। डॉक्टर की निगरानी में ही लें।"
+      },
+      {
+        "q": "INR टेस्ट क्यों जरूरी है?",
+        "a": "इससे पता चलता है कि दवा का असर कम है या ज्यादा।"
+      },
+      {
+        "q": "क्या हरी सब्जी बंद करनी होती है?",
+        "a": "बंद नहीं, पर मात्रा एक जैसी रखें और डॉक्टर से पूछें।"
+      },
+      {
+        "q": "क्या इसके साथ दर्द की दवा ले सकते हैं?",
+        "a": "बिना पूछे नहीं, ब्लीडिंग का खतरा बढ़ता है।"
+      },
+      {
+        "q": "दांत निकलवाना हो तो?",
+        "a": "डॉक्टर और dentist दोनों को बताएं कि आप वारफेरिन लेते हैं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Warfarin sodium tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0cbce382-9c88-4f58-ae0f-532a841e8f95"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Warfarin",
+      "url": "https://medlineplus.gov/druginfo/meds/a682277.html"
+    }
+  ]
+}

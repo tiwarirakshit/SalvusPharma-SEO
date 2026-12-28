@@ -1,0 +1,116 @@
+{
+  "slug": "calcium-dobesilate",
+  "name": "Calcium Dobesilate",
+  "therapeuticClass": "Vasoprotective agent",
+  "category": "cardiovascular-hypertension",
+  "aliases": [
+    "Dobesilate calcium"
+  ],
+  "metaTitle": "Calcium Dobesilate: Uses and Side Effects",
+  "metaDescription": "Calcium dobesilate is used for venous insufficiency and as an add-on in diabetic retinopathy. See agranulocytosis warning and forms.",
+  "description": "Calcium dobesilate is a vasoprotective medicine that acts on small blood vessels. Some countries approve it for symptoms of chronic venous insufficiency, haemorrhoids and as an adjunct in diabetic retinopathy. Evidence of benefit is debated and it can rarely cause agranulocytosis. It is not FDA approved.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Calcium dobesilate is thought to strengthen capillary walls, reduce leakage and lower the stickiness of blood. The exact way it helps is not fully established.",
+  "uses": [
+    "Symptoms of chronic venous insufficiency such as heaviness, pain and swelling",
+    "Adjunct in diabetic retinopathy",
+    "Haemorrhoidal symptoms"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Diarrhoea",
+      "Headache",
+      "Rash",
+      "Joint pain"
+    ],
+    "serious": [
+      "Agranulocytosis (very rare)",
+      "Severe allergic reaction",
+      "Fever"
+    ]
+  },
+  "precautions": [
+    "Do not use in hypersensitivity to calcium dobesilate",
+    "Stop and get a blood count for fever, sore throat or mouth ulcers",
+    "Severe kidney impairment needs dose review",
+    "It can interfere with creatinine tests",
+    "Use in pregnancy only if a doctor judges it necessary, as safety is not established",
+    "Diabetic eye disease still needs regular retina examination and sugar control",
+    "While breastfeeding, either the medicine or breastfeeding should be stopped, as the doctor advises"
+  ],
+  "forms": "Commonly marketed in India as 500 mg capsules or tablets, also in creams with other agents for haemorrhoids.",
+  "storage": "Store dry at room temperature, protected from light.",
+  "tradeNote": "Calcium dobesilate appears in vascular, ophthalmic and surgical lists. Ophthalmologists, surgeons and physicians prescribe it. It is in Schedule H; report blood disorder suspicions to the pharmacovigilance programme.",
+  "faq": [
+    {
+      "q": "What is calcium dobesilate used for?",
+      "a": "It is used for venous symptoms, haemorrhoids and as an add-on in diabetic eye disease, depending on the country's label."
+    },
+    {
+      "q": "Can it reverse diabetic retinopathy?",
+      "a": "Do not expect that. Sugar and pressure control plus eye treatment matter most."
+    },
+    {
+      "q": "Is calcium dobesilate a calcium supplement?",
+      "a": "No. The calcium is only part of the salt; it does not replace calcium tablets."
+    },
+    {
+      "q": "What warning signs matter?",
+      "a": "Sudden fever, sore throat or mouth ulcers can signal low white cells. Stop and see a doctor urgently."
+    }
+  ],
+  "hi": {
+    "name": "कैल्शियम डोबेसिलेट",
+    "title": "कैल्शियम डोबेसिलेट के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "कैल्शियम डोबेसिलेट छोटी रक्त नलिकाओं पर काम करने वाली दवा है, जो नसों की कमजोरी, बवासीर और diabetic retinopathy में सहायक के रूप में दी जाती है। दुर्लभ रूप से सफेद कोशिकाएं घटा सकती है।",
+    "uses": [
+      "नसों की कमजोरी (chronic venous insufficiency) के लक्षण",
+      "diabetic retinopathy में सहायक",
+      "बवासीर के लक्षण"
+    ],
+    "howItWorks": "माना जाता है कि यह केशिकाओं की दीवार मजबूत कर रिसाव घटाती है।",
+    "sideEffects": [
+      "मितली",
+      "दस्त",
+      "सिरदर्द",
+      "गंभीर: agranulocytosis"
+    ],
+    "precautions": [
+      "बुखार या गले में खराश पर तुरंत खून जांच",
+      "किडनी रोग बताएं",
+      "जांच से पहले दवा के बारे में बताएं",
+      "आंख की नियमित जांच जारी रखें",
+      "गर्भावस्था में सुरक्षा स्थापित नहीं; डॉक्टर जरूरी मानें तभी लें",
+      "स्तनपान में डॉक्टर की सलाह से दवा या स्तनपान में से एक रोकें"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह कैल्शियम की गोली है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "क्या आंख का इलाज इससे पूरा है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "बुखार आए तो?",
+        "a": "दवा रोककर डॉक्टर से मिलें।"
+      },
+      {
+        "q": "क्या गर्भावस्था में लें?",
+        "a": "सुरक्षा स्थापित नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Doxium 500 (calcium dobesilate) product information",
+      "url": "https://www.e-lactancia.org/media/papers/Dobesilate-DS-OMPharma2018.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules H and H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

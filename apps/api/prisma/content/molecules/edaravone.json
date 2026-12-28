@@ -1,0 +1,120 @@
+{
+  "slug": "edaravone",
+  "name": "Edaravone",
+  "therapeuticClass": "Free radical scavenger (neuroprotective)",
+  "category": "neurology-neuropathic-pain",
+  "aliases": [],
+  "metaTitle": "Edaravone: Uses, Side Effects, Forms",
+  "metaDescription": "Edaravone is used for ALS and, in Japan, acute ischaemic stroke. Kidney and allergy warnings, sulfite reactions, and infusion forms.",
+  "description": "Edaravone is a free radical scavenger. The US FDA approves it for amyotrophic lateral sclerosis (ALS), while Japan, where it was developed, first approved the injection for acute ischaemic stroke. It may slow functional decline in selected ALS patients but is not a cure. It is given only under specialist supervision. Its approved indication in India should be checked on the pack insert.",
+  "schedule": "",
+  "mechanism": "Edaravone mops up reactive oxygen molecules that damage nerve cells and blood vessel lining. This is thought to limit oxidative injury in ALS and in brain tissue after a stroke; the exact reason for benefit in ALS is not fully known.",
+  "uses": [
+    "Amyotrophic lateral sclerosis (ALS)",
+    "Acute ischaemic stroke, where approved (Japanese labelling)"
+  ],
+  "sideEffects": {
+    "common": [
+      "Bruising",
+      "Difficulty walking",
+      "Headache",
+      "Dermatitis",
+      "Fatigue with oral form"
+    ],
+    "serious": [
+      "Anaphylaxis and hypersensitivity",
+      "Sulfite allergy reactions including asthma attacks",
+      "Acute kidney injury, reported in stroke use",
+      "Liver injury",
+      "Low platelets"
+    ]
+  },
+  "precautions": [
+    "Japanese labelling contraindicates it in severe kidney impairment",
+    "Monitor kidney and liver function in stroke patients",
+    "Sulfite content matters for asthma or sulfite sensitivity",
+    "Hydration and drug interactions should be reviewed",
+    "Pregnancy: may harm the unborn baby, based on animal studies; a specialist must decide. Breastfeeding: no human data, so the specialist must weigh it",
+    "Infusion needs monitoring for reactions",
+    "Stroke treatment must not delay clot-removal therapy assessment"
+  ],
+  "forms": "Available as infusion (vials or bags, commonly 30 mg strengths in India) and, in some markets, as oral suspension.",
+  "storage": "Protect infusion packs from light and store as printed; discard damaged overwraps.",
+  "tradeNote": "A hospital neurology product prescribed by neurologists. Protect from light, keep lot records and confirm the pack indication before supply to hospitals.",
+  "faq": [
+    {
+      "q": "Does edaravone cure ALS?",
+      "a": "No. In selected patients it may slow decline in daily function; the disease still progresses."
+    },
+    {
+      "q": "Why is it used after stroke in Japan?",
+      "a": "Japan approved it to reduce nerve damage after acute ischaemic stroke. Availability and indications differ elsewhere."
+    },
+    {
+      "q": "Is it a clot-dissolving drug?",
+      "a": "No. It does not open blocked arteries. Stroke needs urgent hospital assessment for clot treatment."
+    },
+    {
+      "q": "Why is the kidney checked?",
+      "a": "Serious kidney injury has been reported, especially in ill older stroke patients."
+    },
+    {
+      "q": "Can it be given at home?",
+      "a": "Only under arrangements made by a specialist, with trained staff able to handle reactions."
+    }
+  ],
+  "hi": {
+    "name": "एडारावोन",
+    "title": "एडारावोन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "एडारावोन ALS में (US) और acute ischaemic stroke में (जापान) स्वीकृत दवा है। यह ALS को ठीक नहीं करती; विशेषज्ञ की निगरानी में दी जाती है। भारत में स्वीकृत उपयोग pack insert पर जांचें।",
+    "uses": [
+      "ALS (amyotrophic lateral sclerosis)",
+      "acute ischaemic stroke, जहां स्वीकृत हो (जापान का label)"
+    ],
+    "howItWorks": "यह नसों को नुकसान पहुंचाने वाले free radical को घटाती है।",
+    "sideEffects": [
+      "नील पड़ना",
+      "सिरदर्द",
+      "त्वचा में सूजन",
+      "गंभीर: तेज allergy",
+      "गुर्दे को नुकसान"
+    ],
+    "precautions": [
+      "गंभीर गुर्दा रोग में न दें",
+      "sulfite allergy बताएं",
+      "गुर्दे और liver की जांच",
+      "stroke में clot इलाज में देर न करें",
+      "गर्भावस्था: जानवरों के अध्ययन के अनुसार भ्रूण को नुकसान हो सकता है; विशेषज्ञ तय करें",
+      "स्तनपान: इंसानी जानकारी नहीं है, विशेषज्ञ से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "क्या ALS ठीक होता है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "क्या यह clot घोलती है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "गुर्दे की जांच क्यों?",
+        "a": "गंभीर चोट की रिपोर्ट है।"
+      },
+      {
+        "q": "क्या घर पर दें?",
+        "a": "विशेषज्ञ की व्यवस्था पर ही।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Radicava (edaravone) prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0ce2c1c4-2a40-485c-b7cb-96a9b85d9d11"
+    },
+    {
+      "title": "PMDA: Radicut (edaravone) review report",
+      "url": "https://www.pmda.go.jp/files/000212453.pdf"
+    }
+  ],
+  "regulatoryNote": "US approval covers ALS only. Japan approved it first for acute ischaemic stroke and later for ALS. We did not confirm the Indian approval or indication, so check the Indian pack insert and CDSCO."
+}

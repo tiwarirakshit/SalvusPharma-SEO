@@ -1,0 +1,126 @@
+{
+  "slug": "vancomycin",
+  "name": "Vancomycin",
+  "therapeuticClass": "Glycopeptide antibacterial",
+  "category": "antibacterials-antibiotics",
+  "aliases": [
+    "Vancomycin hydrochloride"
+  ],
+  "metaTitle": "Vancomycin: Uses, Side Effects, Forms",
+  "metaDescription": "Vancomycin treats serious MRSA and other Gram-positive infections by drip, and C. difficile diarrhoea by mouth. Kidney, hearing and infusion risks.",
+  "description": "Vancomycin is a glycopeptide antibiotic for serious Gram-positive infections, including MRSA. By intravenous drip it treats blood, heart, bone, lung and skin infections. Taken by mouth it stays in the gut and treats C. difficile diarrhoea. The two routes are not interchangeable. Prescription only.",
+  "schedule": "",
+  "mechanism": "Vancomycin binds to the building blocks (D-alanyl-D-alanine ends) of the bacterial cell wall and stops them being joined together. The wall weakens and the bacteria die or stop growing. It works only on Gram-positive organisms and is poorly absorbed from the gut.",
+  "uses": [
+    "Serious MRSA and other susceptible Gram-positive infections, including bloodstream, bone, skin and lower respiratory tract infections (injection)",
+    "Infective endocarditis (injection)",
+    "C. difficile-associated diarrhoea (oral)",
+    "Staphylococcal enterocolitis (oral)"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea (oral)",
+      "Abdominal pain",
+      "Low potassium",
+      "Vein irritation at drip site",
+      "Fever or chills"
+    ],
+    "serious": [
+      "Kidney injury",
+      "Hearing loss or ringing",
+      "Flushing reaction with rapid infusion",
+      "Severe skin reactions",
+      "Low white cell or platelet counts",
+      "Anaphylaxis"
+    ]
+  },
+  "precautions": [
+    "Infuse slowly, never as a rapid injection",
+    "Blood levels and kidney function need monitoring with intravenous therapy",
+    "Higher kidney risk with piperacillin-tazobactam, aminoglycosides and NSAIDs",
+    "Intravenous form does not treat C. difficile diarrhoea, and the oral form does not treat infections elsewhere",
+    "Dose adjustment in kidney disease",
+    "Use only for confirmed or strongly suspected bacterial infection to limit resistance",
+    "Use in pregnancy only if the doctor finds it clearly needed",
+    "Injected vancomycin passes into breast milk, so the doctor should decide about breastfeeding"
+  ],
+  "forms": "Commonly marketed in India as 500 mg and 1 g vials for infusion, with 125 mg and 250 mg capsules.",
+  "storage": "Keep vials at the labelled temperature and use reconstituted solution within the time in the pack insert.",
+  "tradeNote": "Mainly hospital and ICU supply. Buyers ask for batch certificates and dependable expiry, so keep purchase and sale records and supply only to licensed outlets.",
+  "faq": [
+    {
+      "q": "What is vancomycin used for?",
+      "a": "Serious infections from resistant Gram-positive bacteria, and by mouth for C. difficile diarrhoea."
+    },
+    {
+      "q": "Why is it given slowly?",
+      "a": "A fast drip can cause flushing, itching and low blood pressure."
+    },
+    {
+      "q": "Why are blood tests needed?",
+      "a": "Levels and kidney function guide the dose so that the drug works without harming the kidneys."
+    },
+    {
+      "q": "Can oral vancomycin treat a blood infection?",
+      "a": "No. It is barely absorbed from the gut."
+    },
+    {
+      "q": "Is it an antibiotic for colds?",
+      "a": "No. It has no action on viruses and is reserved for serious bacterial infections."
+    }
+  ],
+  "hi": {
+    "name": "वैंकोमाइसिन",
+    "title": "वैंकोमाइसिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "वैंकोमाइसिन गंभीर Gram-positive संक्रमण, जैसे MRSA, की antibiotic है। नस से यह खून, दिल, हड्डी और फेफड़े के संक्रमण में, और मुंह से C. difficile के दस्त में दी जाती है।",
+    "uses": [
+      "MRSA और दूसरे Gram-positive bacteria के गंभीर संक्रमण: खून, हड्डी, त्वचा, फेफड़े (injection)",
+      "endocarditis (injection)",
+      "C. difficile दस्त (मुंह से)",
+      "staphylococcal enterocolitis (मुंह से)"
+    ],
+    "howItWorks": "यह बैक्टीरिया की कोशिका दीवार बनने से रोकती है।",
+    "sideEffects": [
+      "मितली",
+      "नस में जलन",
+      "बुखार",
+      "गंभीर: किडनी या सुनने पर असर"
+    ],
+    "precautions": [
+      "धीरे-धीरे drip से दें",
+      "किडनी और दवा के level की जांच",
+      "सुनने में कमी बताएं",
+      "डॉक्टर के बिना न लें",
+      "गर्भावस्था में डॉक्टर साफ जरूरी माने तभी दें",
+      "Injection वाली vancomycin मां के दूध में जाती है, इसलिए स्तनपान पर डॉक्टर निर्णय लें"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह घर पर ले सकते हैं?",
+        "a": "drip निगरानी में दी जाती है।"
+      },
+      {
+        "q": "चेहरा लाल हो जाए तो?",
+        "a": "तुरंत नर्स को बताएं, drip की गति घटानी पड़ सकती है।"
+      },
+      {
+        "q": "क्या capsule और injection एक जैसे हैं?",
+        "a": "नहीं, काम अलग हैं।"
+      },
+      {
+        "q": "क्या वायरल बुखार में काम करती है?",
+        "a": "नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Vancomycin hydrochloride for injection prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1bda7fa4-fdee-410a-a216-02cfbf91632f"
+    },
+    {
+      "title": "DailyMed: Vancomycin hydrochloride for oral solution prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e1008de0-8530-4998-8f8e-7d302e437e4f"
+    }
+  ]
+}

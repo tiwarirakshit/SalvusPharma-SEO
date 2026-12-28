@@ -1,0 +1,121 @@
+{
+  "slug": "olmesartan",
+  "name": "Olmesartan",
+  "therapeuticClass": "Angiotensin II receptor blocker",
+  "category": "cardiovascular-hypertension",
+  "aliases": [
+    "Olmesartan medoxomil",
+    "ओल्मेसार्टन"
+  ],
+  "metaTitle": "Olmesartan: Uses, Side Effects, Precautions",
+  "metaDescription": "Olmesartan is an ARB for high blood pressure. Read the pregnancy warning, rare severe diarrhoea, interactions and forms.",
+  "description": "Olmesartan medoxomil is an angiotensin II receptor blocker (ARB) used to treat high blood pressure in adults and children aged 6 years and above. It can injure or kill an unborn baby, so it must be stopped as soon as pregnancy is detected. It needs a registered medical practitioner’s prescription.",
+  "schedule": "",
+  "mechanism": "Olmesartan blocks the AT1 receptor for angiotensin II, so blood vessels relax and less aldosterone is released, holding less salt and water. It does not cause the cough typical of ACE inhibitors as often.",
+  "uses": [
+    "Hypertension in adults",
+    "Hypertension in children aged 6 years and above"
+  ],
+  "sideEffects": {
+    "common": [
+      "Dizziness",
+      "Headache",
+      "Back pain",
+      "Flu-like symptoms"
+    ],
+    "serious": [
+      "Fetal harm",
+      "Sprue-like enteropathy with chronic diarrhoea and weight loss",
+      "Low blood pressure in volume depletion",
+      "Kidney impairment",
+      "High potassium",
+      "Angioedema"
+    ]
+  },
+  "precautions": [
+    "Do not use in pregnancy; stop as soon as pregnancy is detected and see the doctor",
+    "Do not combine with aliskiren in diabetes",
+    "Avoid routine use with ACE inhibitors",
+    "Check potassium and creatinine",
+    "Correct dehydration before starting",
+    "NSAIDs can reduce effect and harm kidneys",
+    "Breastfeeding is generally not advised",
+    "Report severe long-lasting diarrhoea"
+  ],
+  "forms": "Marketed in India as tablets of 10 mg, 20 mg and 40 mg, and in combinations with amlodipine, chlorthalidone or hydrochlorothiazide.",
+  "storage": "Store as directed on the pack, usually below 25 to 30 degrees C, dry and away from light, out of the reach of children.",
+  "tradeNote": "Olmesartan is a chronic cardiac product prescribed by physicians, cardiologists and nephrologists. Refill demand is regular, so keep strengths distinct and records complete, and supply against prescription.",
+  "faq": [
+    {
+      "q": "What is olmesartan used for?",
+      "a": "Lowering high blood pressure, which reduces the risk of stroke and heart attack."
+    },
+    {
+      "q": "Can olmesartan be taken in pregnancy?",
+      "a": "No. Drugs acting on the renin-angiotensin system can cause fetal injury and death. Tell your doctor at once if pregnant."
+    },
+    {
+      "q": "How is olmesartan different from telmisartan?",
+      "a": "Both are ARBs with different approved uses and durations of action. A doctor should handle any switch."
+    },
+    {
+      "q": "Can olmesartan cause diarrhoea?",
+      "a": "Rarely it causes severe chronic diarrhoea with weight loss, sometimes months or years after starting. See your doctor."
+    },
+    {
+      "q": "Do I need blood tests?",
+      "a": "Usually yes, to check kidney function and potassium, particularly in older people or kidney disease."
+    }
+  ],
+  "hi": {
+    "name": "ओल्मेसार्टन",
+    "title": "ओल्मेसार्टन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "ओल्मेसार्टन हाई BP की ARB दवा है। गर्भावस्था में यह शिशु को नुकसान पहुंचा सकती है, इसलिए गर्भ पता चलते ही डॉक्टर से बात कर बंद करें।",
+    "uses": [
+      "हाई ब्लड प्रेशर (वयस्क)",
+      "6 साल से ऊपर के बच्चों में हाई BP"
+    ],
+    "howItWorks": "यह angiotensin II का असर रोककर नलियों को ढीला करती है।",
+    "sideEffects": [
+      "चक्कर, सिरदर्द",
+      "लंबा गंभीर दस्त (दुर्लभ)",
+      "पोटैशियम बढ़ना",
+      "गुर्दे पर असर"
+    ],
+    "precautions": [
+      "गर्भावस्था में न लें; गर्भ का पता चलते ही बंद करके डॉक्टर को बताएं",
+      "खून की जांच कराएं",
+      "दर्द की दवा से पहले पूछें",
+      "लंबे दस्त हों तो बताएं",
+      "स्तनपान में इसकी आम तौर पर सलाह नहीं"
+    ],
+    "faq": [
+      {
+        "q": "गर्भावस्था में ले सकते हैं?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "क्या अचानक बंद करें?",
+        "a": "डॉक्टर से पूछकर ही।"
+      },
+      {
+        "q": "क्या जांच चाहिए?",
+        "a": "गुर्दे और पोटैशियम की।"
+      },
+      {
+        "q": "लंबे दस्त हों तो?",
+        "a": "डॉक्टर को तुरंत बताएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Olmesartan medoxomil prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7835d2b0-8e5d-4d3f-a95f-9252fb65025b"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Olmesartan",
+      "url": "https://medlineplus.gov/druginfo/meds/a603006.html"
+    }
+  ]
+}

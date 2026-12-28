@@ -1,0 +1,122 @@
+{
+  "slug": "tacrolimus",
+  "name": "Tacrolimus",
+  "therapeuticClass": "Calcineurin inhibitor immunosuppressant",
+  "category": "immunology-rheumatology",
+  "aliases": [
+    "FK506"
+  ],
+  "metaTitle": "Tacrolimus: Uses, Risks and Monitoring",
+  "metaDescription": "Tacrolimus prevents organ transplant rejection and, as ointment, treats atopic dermatitis. Boxed warnings, blood levels and interactions.",
+  "description": "Tacrolimus is an immunosuppressant used mainly to prevent rejection after kidney, liver, heart or lung transplants. As an ointment it is used for moderate to severe atopic dermatitis when other treatments are unsuitable. Oral use needs specialist care and blood level monitoring because it raises infection and cancer risk.",
+  "schedule": "",
+  "mechanism": "Tacrolimus binds a protein inside T cells and blocks calcineurin, an enzyme needed to switch on interleukin-2. Without that signal, T cells do not multiply well, so the body attacks the transplanted organ or inflamed skin less. The margin between too little and too much is narrow.",
+  "uses": [
+    "Preventing rejection in kidney, liver, heart and lung transplants, with other immunosuppressants",
+    "Moderate to severe atopic dermatitis as ointment, second line"
+  ],
+  "sideEffects": {
+    "common": [
+      "Tremor",
+      "Headache",
+      "High blood pressure",
+      "Diarrhoea and nausea",
+      "Burning at the site with ointment"
+    ],
+    "serious": [
+      "Serious infections",
+      "Lymphoma and skin cancers",
+      "Kidney toxicity",
+      "Nervous system toxicity including seizures",
+      "New diabetes and high potassium"
+    ]
+  },
+  "precautions": [
+    "Boxed warning: malignancies and serious infections",
+    "Formulations (immediate, extended release) are not interchangeable without supervision",
+    "Grapefruit and many CYP3A drugs change levels sharply",
+    "Avoid live vaccines; the ointment is not for children under 2 years",
+    "QT prolonging drugs add rhythm risk",
+    "Protect skin from sun",
+    "Pregnancy: can harm the unborn baby, so plan it with the specialist. Breastfeeding: it passes into milk, so ask the specialist first"
+  ],
+  "forms": "Commonly marketed in India as 0.25 mg, 0.5 mg, 1 mg and 2 mg capsules, extended release forms, injection, and 0.03% and 0.1% ointment.",
+  "storage": "Store as directed on the pack, away from moisture and heat. Do not remove capsules from blisters until use.",
+  "tradeNote": "A high-value specialist product tied to transplant centres and dermatologists. Never substitute one brand or release form for another at the counter, supply only on specialist prescription and record batches carefully.",
+  "faq": [
+    {
+      "q": "What is tacrolimus used for?",
+      "a": "Mainly to stop organ rejection, and as an ointment for stubborn eczema."
+    },
+    {
+      "q": "Why are blood tests needed so often?",
+      "a": "Too little risks rejection and too much damages kidneys and nerves, so levels are measured."
+    },
+    {
+      "q": "Can I change brands?",
+      "a": "Not without the transplant team. Small differences in absorption matter."
+    },
+    {
+      "q": "Why avoid grapefruit?",
+      "a": "It raises tacrolimus levels and can cause toxicity."
+    },
+    {
+      "q": "Is the ointment safe long term?",
+      "a": "Use it only as advised, in short or intermittent courses, and protect treated skin from sunlight."
+    }
+  ],
+  "hi": {
+    "name": "टैक्रोलिमस",
+    "title": "टैक्रोलिमस के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "टैक्रोलिमस प्रतिरक्षा दबाने वाली दवा है, जो अंग प्रत्यारोपण के बाद rejection रोकने और ointment के रूप में एक्ज़िमा में दी जाती है।",
+    "uses": [
+      "किडनी, लिवर, हृदय या फेफड़े के प्रत्यारोपण में rejection रोकना",
+      "गंभीर atopic dermatitis (ointment)"
+    ],
+    "howItWorks": "यह T cell के सक्रिय होने का संकेत रोकती है।",
+    "sideEffects": [
+      "कंपन",
+      "सिरदर्द",
+      "BP बढ़ना",
+      "ointment से जलन",
+      "गंभीर: संक्रमण",
+      "लिम्फोमा और त्वचा कैंसर का खतरा; किडनी को नुकसान"
+    ],
+    "precautions": [
+      "खुद brand न बदलें",
+      "grapefruit न लें",
+      "live vaccine से बचें",
+      "धूप से बचें",
+      "गर्भावस्था: अजन्मे बच्चे को नुकसान हो सकता है; पहले विशेषज्ञ से योजना बनाएं",
+      "स्तनपान: दवा दूध में जाती है, पहले विशेषज्ञ से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "किस काम की है?",
+        "a": "प्रत्यारोपण के बाद और एक्ज़िमा में।"
+      },
+      {
+        "q": "बार-बार खून की जांच क्यों?",
+        "a": "सही स्तर रखने के लिए।"
+      },
+      {
+        "q": "brand बदल सकते हैं?",
+        "a": "डॉक्टर के बिना नहीं।"
+      },
+      {
+        "q": "बुखार आए तो?",
+        "a": "तुरंत transplant टीम से संपर्क करें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Tacrolimus capsules prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=34ec4989-6933-4237-ae1e-50a0cb90a2fe"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Tacrolimus",
+      "url": "https://medlineplus.gov/druginfo/meds/a601117.html"
+    }
+  ]
+}

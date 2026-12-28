@@ -1,0 +1,127 @@
+{
+  "slug": "alfuzosin-dutasteride",
+  "name": "Alfuzosin + Dutasteride",
+  "therapeuticClass": "Alpha-1 blocker + 5-alpha reductase inhibitor",
+  "category": "urology-nephrology",
+  "aliases": [
+    "Dutasteride and alfuzosin"
+  ],
+  "metaTitle": "Alfuzosin + Dutasteride: Uses and Safety",
+  "metaDescription": "Alfuzosin with dutasteride treats BPH with an enlarged prostate. Read what each does, PSA and pregnancy warnings, forms and India approval.",
+  "components": [
+    "alfuzosin",
+    "dutasteride"
+  ],
+  "regulatoryNote": "CDSCO's approved fixed dose combination list records alfuzosin 10 mg extended release + dutasteride 0.5 mg for BPH in men with an enlarged prostate (June 2007). We did not find it in the Section 26A prohibition lists checked in December 2026.",
+  "description": "Alfuzosin + dutasteride is a combination for men with benign prostatic hyperplasia and an enlarged prostate. Alfuzosin relaxes muscle for quicker symptom relief, and dutasteride slowly shrinks the gland. A doctor uses both when symptoms are bothersome and the prostate is large. Women and children must not take it.",
+  "schedule": "",
+  "mechanism": "Alfuzosin blocks alpha-1 receptors in the prostate and bladder neck, easing the muscular part of the blockage. Dutasteride inhibits both types of 5-alpha reductase, the enzymes that convert testosterone to dihydrotestosterone, which drives prostate growth. The gland shrinks over several months, lowering the longer-term risk of urinary retention.",
+  "uses": [
+    "Benign prostatic hyperplasia (BPH) in men with an enlarged prostate"
+  ],
+  "sideEffects": {
+    "common": [
+      "Dizziness",
+      "Erectile difficulty",
+      "Reduced libido",
+      "Ejaculation changes",
+      "Breast tenderness or enlargement",
+      "Headache"
+    ],
+    "serious": [
+      "Fainting from low blood pressure",
+      "Possible higher risk of high-grade prostate cancer",
+      "Priapism",
+      "Severe allergic or skin reaction",
+      "Floppy iris syndrome at cataract surgery"
+    ]
+  },
+  "precautions": [
+    "Not for women. Contraindicated in pregnancy, as dutasteride can harm a male fetus, and not for use while breastfeeding. Women who are or may be pregnant must not handle broken or leaking capsules",
+    "Dutasteride lowers PSA by about half, so tell the doctor reviewing PSA",
+    "Do not donate blood during treatment and for six months after",
+    "Not in moderate or severe liver impairment",
+    "Not with strong CYP3A4 inhibitors or other alpha blockers",
+    "Care with blood pressure medicines and erectile dysfunction drugs"
+  ],
+  "forms": "Commonly marketed in India as tablets or capsules with alfuzosin 10 mg prolonged release and dutasteride 0.5 mg.",
+  "storage": "Store as directed on the pack, usually at room temperature, away from moisture, heat and direct light, and out of the reach of children.",
+  "tradeNote": "A urology combination prescribed by urologists and surgeons for long-term use. Store and dispatch intact packs, and handle damaged dutasteride capsules carefully, especially where staff include women. Sell on prescription.",
+  "faq": [
+    {
+      "q": "Why take alfuzosin and dutasteride together?",
+      "a": "One relaxes muscle and helps fairly soon. The other shrinks the gland over months. Together they suit men with an enlarged prostate."
+    },
+    {
+      "q": "When will I notice the effect?",
+      "a": "Urine flow may improve within days or weeks from alfuzosin. The shrinking effect of dutasteride can take three to six months."
+    },
+    {
+      "q": "Does it change the PSA blood test?",
+      "a": "Yes. Dutasteride lowers PSA by around half. Your doctor will interpret results with this in mind."
+    },
+    {
+      "q": "Why should women not touch the capsules?",
+      "a": "Dutasteride can be absorbed through skin from a damaged capsule and may affect a male baby."
+    },
+    {
+      "q": "Is it approved in India?",
+      "a": "CDSCO's approved list records alfuzosin 10 mg extended release with dutasteride 0.5 mg for BPH from June 2007."
+    }
+  ],
+  "hi": {
+    "name": "अल्फुज़ोसिन + ड्यूटास्टेराइड",
+    "title": "अल्फुज़ोसिन + ड्यूटास्टेराइड के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह बढ़े हुए prostate वाले पुरुषों के BPH की दवा है। एक घटक पेशाब की रुकावट जल्दी घटाता है, दूसरा धीरे-धीरे prostate छोटा करता है।",
+    "uses": [
+      "बढ़े हुए prostate वाले पुरुषों में BPH"
+    ],
+    "howItWorks": "अल्फुज़ोसिन मांसपेशी ढीली करती है और ड्यूटास्टेराइड DHT बनना घटाती है।",
+    "sideEffects": [
+      "चक्कर",
+      "यौन इच्छा घटना",
+      "स्तन में तकलीफ",
+      "गंभीर: बेहोशी, एलर्जी"
+    ],
+    "precautions": [
+      "महिलाओं के लिए नहीं। गर्भावस्था में वर्जित, क्योंकि dutasteride पुरुष भ्रूण को नुकसान कर सकती है; गर्भवती महिलाएं टूटी capsule न छुएं",
+      "PSA जांच से पहले दवा बताएं",
+      "इलाज और छह महीने बाद तक रक्तदान न करें",
+      "मध्यम या गंभीर लिवर रोग में न लें",
+      "ketoconazole, ritonavir या दूसरी alpha blocker के साथ न लें",
+      "स्तनपान के दौरान महिलाएं इसका सेवन न करें"
+    ],
+    "faq": [
+      {
+        "q": "असर कब दिखता है?",
+        "a": "कुछ राहत जल्दी, size घटने में कुछ महीने।"
+      },
+      {
+        "q": "PSA पर असर?",
+        "a": "लगभग आधा हो जाता है।"
+      },
+      {
+        "q": "महिलाएं क्यों न छुएं?",
+        "a": "लड़के शिशु को नुकसान हो सकता है।"
+      },
+      {
+        "q": "भारत में स्वीकृत?",
+        "a": "हां, CDSCO सूची में 2007 से।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: List of approved fixed dose combinations up to December 2019",
+      "url": "https://www.cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/lApproved%20FD%20list%20till%2031st%20Dec2019.pdf"
+    },
+    {
+      "title": "DailyMed: Alfuzosin extended-release tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=98fa10c2-7c12-44aa-9112-e2fd6fa71d06"
+    },
+    {
+      "title": "DailyMed: Dutasteride capsules prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=50924a17-b21d-40ca-b702-aa61bac7af90"
+    }
+  ]
+}

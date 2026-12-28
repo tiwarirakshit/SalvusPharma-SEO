@@ -1,0 +1,114 @@
+{
+  "slug": "acarbose",
+  "name": "Acarbose",
+  "therapeuticClass": "Alpha-glucosidase inhibitor",
+  "category": "antidiabetics",
+  "aliases": [],
+  "metaTitle": "Acarbose: Uses, Side Effects and Precautions",
+  "metaDescription": "Acarbose slows carbohydrate digestion to reduce the sugar rise after meals in type 2 diabetes. Read uses, side effects, warnings and forms.",
+  "description": "Acarbose is an oral diabetes medicine that slows the digestion of starches and sugars in the intestine, so blood glucose rises less after a meal. It is used with diet and exercise in adults with type 2 diabetes, alone or with other medicines, as prescribed by a registered medical practitioner.",
+  "schedule": "",
+  "mechanism": "Acarbose blocks alpha-glucosidase enzymes in the lining of the small intestine, and also pancreatic alpha-amylase. These enzymes break complex carbohydrates and sucrose into absorbable sugars. Delaying this step spreads glucose absorption over a longer time. Very little of the medicine itself is absorbed, and it does not push the pancreas to release more insulin.",
+  "uses": [
+    "Type 2 diabetes in adults, with diet and exercise, alone or with other diabetes medicines"
+  ],
+  "sideEffects": {
+    "common": [
+      "Flatulence",
+      "Diarrhoea",
+      "Abdominal pain or discomfort"
+    ],
+    "serious": [
+      "Raised liver enzymes and rare severe liver injury",
+      "Paralytic ileus or subileus",
+      "Pneumatosis cystoides intestinalis (gas in the bowel wall)",
+      "Low blood sugar when combined with insulin or a sulfonylurea"
+    ]
+  },
+  "precautions": [
+    "Not for diabetic ketoacidosis or cirrhosis",
+    "Not for inflammatory bowel disease, colonic ulcers, or actual or likely intestinal obstruction",
+    "Treat low blood sugar with glucose, because table sugar is absorbed too slowly",
+    "Liver enzyme monitoring is advised, especially early in treatment",
+    "Not recommended in significant kidney impairment",
+    "Digestive enzyme preparations and intestinal adsorbents can weaken its effect",
+    "Safety in pregnancy is not established; doctors usually prefer insulin, so tell the doctor if pregnant",
+    "Do not use while breastfeeding, as the US label advises against it"
+  ],
+  "forms": "Commonly marketed in India as 25 mg and 50 mg tablets, including chewable or mouth-dissolving forms, and in combination with metformin.",
+  "storage": "Store as directed on the pack, usually at room temperature, away from moisture, heat and direct light, and out of the reach of children.",
+  "tradeNote": "Acarbose sits in the oral antidiabetic segment, mainly as an add-on for after-meal sugar control. Prescribers are physicians, diabetologists and endocrinologists. Supply against a prescription and check the schedule warning printed on the pack.",
+  "faq": [
+    {
+      "q": "What is acarbose used for?",
+      "a": "It is used in adults with type 2 diabetes to lower the rise in blood sugar after meals, along with diet and exercise, and sometimes with other diabetes medicines."
+    },
+    {
+      "q": "Why does acarbose cause gas?",
+      "a": "Carbohydrate that is not digested in the small intestine reaches the large intestine, where bacteria ferment it. This produces gas and sometimes loose stools. It often eases with time."
+    },
+    {
+      "q": "What should I take if my sugar drops while on acarbose?",
+      "a": "Use glucose. Acarbose slows the breakdown of cane sugar, so ordinary sugar may work too slowly. Ask your doctor to explain how to recognise and treat low sugar."
+    },
+    {
+      "q": "Is acarbose safe in liver disease?",
+      "a": "It is contraindicated in cirrhosis, and it can raise liver enzymes. Anyone with liver disease needs a doctor's assessment before using it."
+    },
+    {
+      "q": "Does acarbose cause low blood sugar on its own?",
+      "a": "It does not usually do so by itself. The risk appears when it is used with insulin or a sulfonylurea."
+    }
+  ],
+  "hi": {
+    "name": "एकार्बोज़",
+    "title": "एकार्बोज़ के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "एकार्बोज़ type 2 डायबिटीज़ की दवा है जो आंत में कार्बोहाइड्रेट का पाचन धीमा करती है, जिससे भोजन के बाद ब्लड शुगर कम बढ़ती है। इसे डॉक्टर की सलाह पर ही लें।",
+    "uses": [
+      "वयस्कों में type 2 डायबिटीज़, खान-पान और व्यायाम के साथ, अकेले या दूसरी शुगर दवाओं के साथ"
+    ],
+    "howItWorks": "यह आंत के उन enzymes को रोकती है जो स्टार्च और चीनी को glucose में तोड़ते हैं, इसलिए शुगर धीरे-धीरे खून में पहुंचती है।",
+    "sideEffects": [
+      "पेट में गैस",
+      "दस्त",
+      "पेट दर्द",
+      "गंभीर: लिवर पर असर, आंत में रुकावट"
+    ],
+    "precautions": [
+      "cirrhosis, आंत की सूजन वाली बीमारी या रुकावट में न लें",
+      "शुगर गिरने पर चीनी नहीं, glucose लें",
+      "लिवर जांच कराते रहें",
+      "किडनी की गंभीर बीमारी में इसकी सलाह नहीं दी जाती",
+      "गर्भावस्था में इसकी सुरक्षा सिद्ध नहीं है; डॉक्टर आम तौर पर insulin चुनते हैं, इसलिए गर्भ हो तो बताएं",
+      "स्तनपान के दौरान न लें; US label इसकी सलाह नहीं देता"
+    ],
+    "faq": [
+      {
+        "q": "एकार्बोज़ कब ली जाती है?",
+        "a": "आम तौर पर भोजन के साथ, पर मात्रा और समय डॉक्टर तय करते हैं।"
+      },
+      {
+        "q": "इससे गैस क्यों बनती है?",
+        "a": "बिना पचा कार्बोहाइड्रेट बड़ी आंत में पहुंचकर fermentation से गैस बनाता है।"
+      },
+      {
+        "q": "शुगर कम हो जाए तो क्या करें?",
+        "a": "glucose लें और डॉक्टर को बताएं। साधारण चीनी धीरे असर करती है।"
+      },
+      {
+        "q": "क्या अकेली एकार्बोज़ से शुगर बहुत गिरती है?",
+        "a": "आम तौर पर नहीं। insulin या sulfonylurea के साथ खतरा रहता है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Acarbose tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=067c0adc-7322-489d-9baa-1d061b37be36"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Acarbose",
+      "url": "https://medlineplus.gov/druginfo/meds/a696015.html"
+    }
+  ]
+}

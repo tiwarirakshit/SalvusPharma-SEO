@@ -1,0 +1,141 @@
+{
+  "slug": "propranolol-flunarizine",
+  "name": "Propranolol + Flunarizine",
+  "therapeuticClass": "Migraine preventive combination",
+  "category": "neurology-neuropathic-pain",
+  "aliases": [
+    "Flunarizine and propranolol"
+  ],
+  "metaTitle": "Propranolol + Flunarizine: Migraine Use",
+  "metaDescription": "Propranolol with flunarizine for migraine prevention: what each adds, who should avoid it, depression and movement risks, Indian status.",
+  "components": [
+    "propranolol"
+  ],
+  "regulatoryNote": "The CDSCO approved FDC list includes propranolol 40 mg SR + flunarizine 5 mg or 10 mg capsules for migraine prophylaxis (16 March 2010). We did not find it in the prohibited lists checked in December 2026. Flunarizine + paracetamol + domperidone and some propranolol mixes (with hydralazine, or with hydrochlorothiazide and dihydralazine) are prohibited. Flunarizine is not FDA approved. Verify approval of other strengths.",
+  "description": "Propranolol with flunarizine is used in India to prevent frequent migraine when one preventive has not been enough. Propranolol is a beta blocker and flunarizine a calcium channel blocker. It does not stop an attack already under way. People with asthma, depression or Parkinson-like illness should not take it.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Propranolol dampens sympathetic activity and nerve excitability. Flunarizine blocks calcium entry into cells and has antihistamine and some antidopamine action. Both are thought to make the brain less likely to start an attack; flunarizine's dopamine effect also causes its movement side effects.",
+  "uses": [
+    "Prevention of migraine"
+  ],
+  "sideEffects": {
+    "common": [
+      "Drowsiness",
+      "Weight gain",
+      "Tiredness",
+      "Slow pulse",
+      "Cold hands and feet"
+    ],
+    "serious": [
+      "Depression",
+      "Parkinson-like stiffness or tremor",
+      "Severe bronchospasm",
+      "Heart block or heart failure",
+      "Marked low blood pressure"
+    ]
+  },
+  "precautions": [
+    "Not in asthma, heart block or marked slow pulse",
+    "Not with current or recurrent depression",
+    "Not with Parkinson's disease or other movement disorders",
+    "Older people are more prone to movement effects",
+    "Do not stop suddenly; propranolol needs tapering",
+    "Sedatives and alcohol add to drowsiness",
+    "Pregnancy: avoid unless a specialist advises; the beta blocker can affect the baby",
+    "Breastfeeding: not recommended"
+  ],
+  "forms": "Commonly marketed in India as capsules or tablets with propranolol 20 mg or 40 mg and flunarizine 5 mg or 10 mg.",
+  "storage": "Keep in the pack, below the label temperature, away from moisture and out of the reach of children.",
+  "tradeNote": "A neurology combination prescribed by neurologists and physicians. Verify approved strengths before stocking and supply only on prescription, since each component carries contraindications that need a doctor's screening.",
+  "faq": [
+    {
+      "q": "Does this combination stop a migraine attack?",
+      "a": "No. It is taken regularly to reduce how often attacks occur. Acute attacks need different treatment."
+    },
+    {
+      "q": "Why is flunarizine usually taken at night?",
+      "a": "It commonly causes drowsiness. Follow your doctor's timing."
+    },
+    {
+      "q": "Can it cause depression?",
+      "a": "Flunarizine can. Report low mood early, and do not take it if you have recurrent depression."
+    },
+    {
+      "q": "Can I take it with asthma?",
+      "a": "No, because propranolol can tighten the airways."
+    },
+    {
+      "q": "How long should it be taken?",
+      "a": "Preventives are reviewed after some months. Your doctor decides when to taper."
+    }
+  ],
+  "hi": {
+    "name": "प्रोप्रानोलोल + फ्लूनारिज़ीन",
+    "title": "प्रोप्रानोलोल + फ्लूनारिज़ीन के उपयोग और सावधानियां",
+    "description": "यह बार-बार होने वाले migraine से बचाव का संयोजन है। चल रहे दौरे को नहीं रोकता। दमा, डिप्रेशन या Parkinson जैसी समस्या में न लें।",
+    "uses": [
+      "migraine से बचाव"
+    ],
+    "howItWorks": "दोनों दवाएं दिमाग और रक्त नलियों की अति-संवेदनशीलता घटाती हैं।",
+    "sideEffects": [
+      "नींद",
+      "वजन बढ़ना",
+      "थकान",
+      "धीमी नाड़ी",
+      "गंभीर: डिप्रेशन",
+      "कंपन-अकड़न"
+    ],
+    "precautions": [
+      "दमा में न लें",
+      "डिप्रेशन, Parkinson या heart block हो तो न लें",
+      "अचानक बंद न करें",
+      "शराब से बचें",
+      "गर्भावस्था: विशेषज्ञ न कहें तो न लें; beta blocker बच्चे पर असर कर सकता है",
+      "स्तनपान: सलाह नहीं दी जाती"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह दौरा तुरंत रोकती है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "वजन बढ़ सकता है?",
+        "a": "हां, flunarizine से।"
+      },
+      {
+        "q": "मन उदास रहे तो?",
+        "a": "तुरंत डॉक्टर को बताएं।"
+      },
+      {
+        "q": "कब तक लें?",
+        "a": "डॉक्टर की समीक्षा के अनुसार।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Propranolol hydrochloride extended-release capsules prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=efd11401-802b-4ef1-93b2-f646daf598b3"
+    },
+    {
+      "title": "HPRA Ireland: flunarizine product information",
+      "url": "https://assets.hpra.ie/products/Human/20804/Licence_PA22612-011-001_17082020174859.pdf"
+    },
+    {
+      "title": "CDSCO: consolidated list of drugs prohibited under Section 26A (status as on 22.11.2021)",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/Updated%20Banned%20Drugs%20List.pdf"
+    },
+    {
+      "title": "CDSCO: list of 156 prohibited FDCs dated 02.08.2024",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/List%20of%20Prohibited%20FDC%20drugs_%20156%20FDCs_%20dated%2002.08.2024.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to December 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/01.07.2021%20Approved%20FDC%20list%20till%2031st%20Dec%202019.pdf"
+    }
+  ]
+}

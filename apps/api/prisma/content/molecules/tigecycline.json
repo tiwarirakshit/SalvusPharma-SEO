@@ -1,0 +1,122 @@
+{
+  "slug": "tigecycline",
+  "name": "Tigecycline",
+  "therapeuticClass": "Glycylcycline antibacterial",
+  "category": "antibacterials-antibiotics",
+  "aliases": [
+    "Tigecycline for injection"
+  ],
+  "metaTitle": "Tigecycline Injection: Uses and Warnings",
+  "metaDescription": "Tigecycline is a reserve intravenous antibiotic for complicated skin, abdominal infections and pneumonia. Boxed mortality warning and precautions.",
+  "description": "Tigecycline is an intravenous antibiotic of the tetracycline family, reserved for serious infections when other options are unsuitable. It covers many resistant bacteria, but trials showed higher all-cause death than with comparator drugs, which led to a boxed warning. It is used only in hospitals on a specialist's prescription.",
+  "schedule": "",
+  "mechanism": "Tigecycline binds the 30S part of bacterial ribosomes and stops protein synthesis. A bulky side chain lets it avoid many of the efflux pumps and ribosome protection tricks that defeat older tetracyclines. It is mainly bacteriostatic, spreads widely into tissues and gives low blood levels.",
+  "uses": [
+    "Complicated skin and skin structure infections in adults",
+    "Complicated intra-abdominal infections in adults",
+    "Community-acquired bacterial pneumonia in adults"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Vomiting",
+      "Diarrhoea",
+      "Abdominal pain",
+      "Raised liver enzymes"
+    ],
+    "serious": [
+      "Higher all-cause mortality",
+      "Liver injury",
+      "Pancreatitis",
+      "Low fibrinogen and clotting problems",
+      "Anaphylaxis",
+      "C. difficile colitis"
+    ]
+  },
+  "precautions": [
+    "Boxed warning: all-cause mortality, use only when alternatives are not suitable",
+    "Not indicated for diabetic foot infection or hospital-acquired or ventilator pneumonia",
+    "Poor choice for bloodstream infection because blood levels are low",
+    "Monitor fibrinogen and liver tests",
+    "Pregnancy and young children: can permanently stain developing teeth, so avoid unless there is no alternative. Breastfeeding: ask the doctor; avoid feeding if the course runs beyond three weeks",
+    "May affect warfarin",
+    "Dose adjustment in severe liver impairment"
+  ],
+  "forms": "Commonly marketed in India as 50 mg lyophilised powder in vials for intravenous infusion.",
+  "storage": "Unopened vials are kept at the labelled room temperature; reconstituted solution has a limited hold time set in the pack insert.",
+  "tradeNote": "A hospital reserve antibiotic bought by ICUs and tenders, with slow and unpredictable offtake. Track expiry closely, supply only to licensed hospital channels and support the buyer's antibiotic stewardship records.",
+  "faq": [
+    {
+      "q": "When do doctors use tigecycline?",
+      "a": "For certain serious infections, often resistant ones, when better-suited antibiotics cannot be used."
+    },
+    {
+      "q": "Why does tigecycline carry a boxed warning?",
+      "a": "Pooled trials found slightly more deaths than with other antibiotics. The reason is not fully understood, so it is kept in reserve."
+    },
+    {
+      "q": "Can tigecycline be taken as a tablet?",
+      "a": "No. It is given only by intravenous infusion."
+    },
+    {
+      "q": "Is it safe in pregnancy and children?",
+      "a": "It can harm developing teeth and bone, so it is generally avoided in pregnancy and children unless there is no alternative."
+    },
+    {
+      "q": "Why is nausea so common?",
+      "a": "Nausea and vomiting are the most frequent effects. The hospital team may give anti-sickness medicine."
+    }
+  ],
+  "hi": {
+    "name": "टिगेसाइक्लिन",
+    "title": "टिगेसाइक्लिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "टिगेसाइक्लिन अस्पताल में नस से दी जाने वाली reserve antibiotic है, जो गंभीर संक्रमण में तब दी जाती है जब दूसरे विकल्प ठीक न हों। परीक्षणों में मृत्यु दर थोड़ी ज्यादा दिखने की वजह से इस पर कड़ी चेतावनी है।",
+    "uses": [
+      "वयस्कों में जटिल त्वचा संक्रमण",
+      "वयस्कों में पेट के अंदर का जटिल संक्रमण",
+      "वयस्कों में अस्पताल के बाहर हुआ बैक्टीरियल निमोनिया"
+    ],
+    "howItWorks": "यह बैक्टीरिया को प्रोटीन बनाने से रोकती है।",
+    "sideEffects": [
+      "मितली",
+      "उल्टी",
+      "दस्त",
+      "गंभीर: पीलिया, pancreas में सूजन"
+    ],
+    "precautions": [
+      "विकल्प हो तो दूसरी दवा",
+      "गर्भावस्था और छोटे बच्चों में टालें, दांत स्थायी रूप से दागदार हो सकते हैं",
+      "खून जमने की जांच",
+      "लिवर रोग बताएं",
+      "स्तनपान: डॉक्टर से पूछें; इलाज तीन हफ्ते से लंबा हो तो स्तनपान न कराएं"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह घर पर ली जा सकती है?",
+        "a": "आम तौर पर अस्पताल में निगरानी के साथ दी जाती है।"
+      },
+      {
+        "q": "इस पर चेतावनी क्यों है?",
+        "a": "अध्ययनों में मृत्यु का जोखिम थोड़ा ज्यादा दिखा।"
+      },
+      {
+        "q": "क्या बच्चों को दी जाती है?",
+        "a": "आम तौर पर नहीं।"
+      },
+      {
+        "q": "क्या यह वायरल बुखार में काम करती है?",
+        "a": "नहीं, केवल बैक्टीरिया पर।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Tigecycline for injection prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6e9a34af-8dee-4ba2-9157-2f5cb46958a9"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (schedules)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

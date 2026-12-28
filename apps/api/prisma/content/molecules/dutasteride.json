@@ -1,0 +1,117 @@
+{
+  "slug": "dutasteride",
+  "name": "Dutasteride",
+  "therapeuticClass": "5-alpha-reductase inhibitor",
+  "category": "urology-nephrology",
+  "aliases": [],
+  "metaTitle": "Dutasteride: Uses, Side Effects, Forms",
+  "metaDescription": "Dutasteride shrinks an enlarged prostate in men with BPH. Sexual side effects, PSA change, pregnancy handling warning and forms.",
+  "description": "Dutasteride is a 5-alpha-reductase inhibitor used for symptoms of an enlarged prostate (benign prostatic hyperplasia) in men, alone or with tamsulosin. It takes months to work and lowers PSA results. Women who are or may be pregnant must not handle broken capsules. Use only as prescribed by a registered medical practitioner.",
+  "schedule": "",
+  "mechanism": "It blocks both forms of the enzyme that turns testosterone into dihydrotestosterone, the hormone that drives prostate growth. The gland gradually shrinks, improving urine flow and lowering the chance of retention and surgery.",
+  "uses": [
+    "Symptomatic benign prostatic hyperplasia with an enlarged prostate, alone or with tamsulosin",
+    "Reducing the risk of acute urinary retention and prostate surgery in these men"
+  ],
+  "sideEffects": {
+    "common": [
+      "Erection difficulty",
+      "Reduced libido",
+      "Ejaculation changes",
+      "Breast tenderness or enlargement"
+    ],
+    "serious": [
+      "Allergic reactions including swelling",
+      "Serious skin reaction",
+      "Increased detection of high-grade prostate cancer in trials of this drug class",
+      "Male breast cancer reported rarely"
+    ]
+  },
+  "precautions": [
+    "Not for women or children",
+    "Pregnant women should not touch leaking capsules because of risk to a male foetus",
+    "PSA is roughly halved, so doctors adjust interpretation",
+    "Do not donate blood during treatment and for 6 months after",
+    "Liver disease needs caution; CYP3A4 inhibitors may raise levels",
+    "Urinary symptoms need cancer and other causes excluded",
+    "Pregnancy: contraindicated; it can harm a male fetus, and it is not for use by women",
+    "Breastfeeding: not for use by women, so it must not be taken while breastfeeding"
+  ],
+  "forms": "Marketed as 0.5 mg soft capsules and as capsules combined with tamsulosin.",
+  "storage": "Store at room temperature; heat can soften and leak capsules.",
+  "tradeNote": "A urology chronic-use product, often co-prescribed with alpha blockers. Protect soft capsules from heat in transit and do not repack damaged ones.",
+  "faq": [
+    {
+      "q": "How long before dutasteride works?",
+      "a": "Improvement usually takes a few months, and full benefit may take about six months."
+    },
+    {
+      "q": "Is it a hair loss medicine?",
+      "a": "Its approved use in the US is for enlarged prostate. Use for hair loss is not a listed indication here."
+    },
+    {
+      "q": "Why must my doctor know before a PSA test?",
+      "a": "The drug lowers PSA, which could hide a warning sign if not taken into account."
+    },
+    {
+      "q": "Why can I not donate blood?",
+      "a": "Donated blood could expose a pregnant recipient, so wait at least six months after the last dose."
+    },
+    {
+      "q": "Will side effects stop after I quit?",
+      "a": "Many sexual side effects improve, but some men report that they persist. Discuss concerns with your doctor."
+    }
+  ],
+  "hi": {
+    "name": "डुटास्टेराइड",
+    "title": "डुटास्टेराइड के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "डुटास्टेराइड बढ़े prostate (BPH) के लक्षणों में पुरुषों को दी जाती है। असर में महीने लगते हैं और PSA घट जाता है। गर्भवती महिला टूटा capsule न छुए।",
+    "uses": [
+      "बढ़े prostate वाले BPH के लक्षण, अकेले या tamsulosin के साथ",
+      "इन मरीजों में अचानक पेशाब रुकने और prostate सर्जरी का खतरा घटाना"
+    ],
+    "howItWorks": "यह DHT हार्मोन बनना रोककर prostate को छोटा करती है।",
+    "sideEffects": [
+      "erection में दिक्कत",
+      "कामेच्छा घटना",
+      "स्तन में सूजन",
+      "गंभीर: allergy, त्वचा प्रतिक्रिया"
+    ],
+    "precautions": [
+      "महिलाएं और बच्चे न लें",
+      "PSA जांच से पहले बताएं",
+      "इलाज और 6 महीने बाद तक रक्तदान न करें",
+      "liver रोग बताएं",
+      "गर्भावस्था: बिल्कुल नहीं; पुरुष भ्रूण को नुकसान हो सकता है, गर्भवती महिलाएं रिसता capsule न छुएं",
+      "स्तनपान: यह महिलाओं के लिए नहीं है; स्तनपान के दौरान न लें"
+    ],
+    "faq": [
+      {
+        "q": "असर कब?",
+        "a": "कुछ महीनों में।"
+      },
+      {
+        "q": "क्या बाल झड़ने की दवा है?",
+        "a": "इसका बताया उपयोग prostate के लिए है।"
+      },
+      {
+        "q": "PSA क्यों बताएं?",
+        "a": "दवा उसे घटाती है।"
+      },
+      {
+        "q": "रक्तदान क्यों नहीं?",
+        "a": "गर्भवती मरीज को खतरा हो सकता है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Dutasteride capsules prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b32611f3-50ec-45bb-a671-ea10cec7829d"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Dutasteride",
+      "url": "https://medlineplus.gov/druginfo/meds/a603001.html"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "slug": "polyethylene-glycol-3350",
+  "name": "Polyethylene Glycol 3350",
+  "therapeuticClass": "Osmotic laxative",
+  "category": "gastroenterology-antacids",
+  "aliases": [
+    "PEG 3350",
+    "Macrogol 3350"
+  ],
+  "metaTitle": "Polyethylene Glycol 3350: Uses and Safety",
+  "metaDescription": "Polyethylene glycol 3350 powder for constipation: how this osmotic laxative works, when to see a doctor, side effects and forms.",
+  "description": "Polyethylene glycol 3350, also called macrogol, is a powder dissolved in liquid to relieve constipation. It holds water in the bowel, softening stool without being absorbed to any useful extent. It usually works in one to three days. It should not be used if a bowel blockage is possible.",
+  "schedule": "",
+  "mechanism": "PEG 3350 is a large molecule that stays in the gut and keeps water with it by osmosis. Stool becomes bulkier and softer and moves more easily. Bacteria do not ferment it much, so it tends to cause less gas than some sugar-based laxatives.",
+  "uses": [
+    "Constipation, occasional or, under medical advice, chronic",
+    "Bowel cleansing before procedures (higher-volume preparations with electrolytes)"
+  ],
+  "sideEffects": {
+    "common": [
+      "Bloating",
+      "Abdominal cramps",
+      "Nausea",
+      "Wind",
+      "Loose stools"
+    ],
+    "serious": [
+      "Severe diarrhoea with dehydration or salt imbalance",
+      "Allergic reaction",
+      "Rectal bleeding or worsening pain that signals another problem"
+    ]
+  },
+  "precautions": [
+    "Do not use with known or suspected bowel obstruction",
+    "Do not use if allergic to polyethylene glycol",
+    "Ask a doctor first in kidney disease or irritable bowel",
+    "Sudden change in bowel habit lasting two weeks needs review",
+    "Do not mix into starch-thickened liquids for people with swallowing difficulty",
+    "Do not continue beyond the label period without advice",
+    "If pregnant, ask a doctor before using it",
+    "If breastfeeding, ask a doctor before using it"
+  ],
+  "forms": "Sold in India as powder in sachets or jars, and with electrolytes for bowel preparation.",
+  "storage": "Keep the powder container tightly closed and dry; use a mixed solution promptly.",
+  "tradeNote": "A constipation line prescribed by physicians, gastroenterologists, surgeons and paediatricians. Plain PEG and electrolyte bowel preparations are different products; label shelves to avoid mix-ups and keep powder dry.",
+  "faq": [
+    {
+      "q": "How long does PEG 3350 take to work?",
+      "a": "Usually one to three days. It is not an instant purge."
+    },
+    {
+      "q": "Is PEG 3350 habit forming?",
+      "a": "It does not stimulate bowel nerves, but long-term use should still be reviewed so that the cause of constipation is not missed."
+    },
+    {
+      "q": "Can children take it?",
+      "a": "Only on a doctor's advice, especially for young children."
+    },
+    {
+      "q": "Is it the same as colonoscopy preparation powder?",
+      "a": "No. Preparation kits use much larger amounts with added salts under instructions."
+    },
+    {
+      "q": "When should I see a doctor instead?",
+      "a": "With blood in stool, vomiting, severe pain, weight loss or a new persistent change in bowel habit."
+    }
+  ],
+  "hi": {
+    "name": "पॉलीएथिलीन ग्लाइकॉल 3350",
+    "title": "पॉलीएथिलीन ग्लाइकॉल 3350 के उपयोग और सावधानियां",
+    "description": "पॉलीएथिलीन ग्लाइकॉल 3350 (macrogol) कब्ज का पाउडर है, जिसे पानी में घोलकर लिया जाता है। यह आंत में पानी रोककर मल नरम करता है।",
+    "uses": [
+      "कब्ज: कभी-कभार, या डॉक्टर की सलाह पर पुराना",
+      "जांच या ऑपरेशन से पहले आंत की सफाई (electrolytes वाली तैयारी)"
+    ],
+    "howItWorks": "यह खुद अवशोषित हुए बिना आंत में पानी बनाए रखता है।",
+    "sideEffects": [
+      "पेट फूलना",
+      "मरोड़",
+      "गैस",
+      "पतले दस्त",
+      "गंभीर: पानी की कमी"
+    ],
+    "precautions": [
+      "आंत में रुकावट हो तो न लें",
+      "किडनी रोग में पूछें",
+      "मल में खून हो तो जांच कराएं",
+      "बच्चों में डॉक्टर से पूछें",
+      "गर्भावस्था में लेने से पहले डॉक्टर से पूछें",
+      "स्तनपान के दौरान लेने से पहले डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "असर कब होता है?",
+        "a": "आम तौर पर 1 से 3 दिन में।"
+      },
+      {
+        "q": "क्या आदत पड़ती है?",
+        "a": "लंबे उपयोग की समीक्षा कराएं।"
+      },
+      {
+        "q": "क्या बच्चों को दें?",
+        "a": "डॉक्टर की सलाह पर।"
+      },
+      {
+        "q": "कब डॉक्टर के पास जाएं?",
+        "a": "तेज दर्द, खून या वजन घटने पर।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Polyethylene glycol 3350 powder for solution prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=48488531-5d04-4af6-e063-6294a90afe4b"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Polyethylene glycol 3350",
+      "url": "https://medlineplus.gov/druginfo/meds/a603032.html"
+    }
+  ]
+}

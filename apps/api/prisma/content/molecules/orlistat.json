@@ -1,0 +1,118 @@
+{
+  "slug": "orlistat",
+  "name": "Orlistat",
+  "therapeuticClass": "Lipase inhibitor (anti-obesity)",
+  "category": "endocrinology-hormones",
+  "aliases": [
+    "Tetrahydrolipstatin"
+  ],
+  "metaTitle": "Orlistat: Uses, Side Effects, Precautions",
+  "metaDescription": "Orlistat for weight management with diet: how it blocks fat absorption, oily stool side effects, liver and kidney warnings, interactions.",
+  "description": "Orlistat is a weight-management medicine that reduces how much dietary fat the gut absorbs. It is used with a reduced-calorie diet and physical activity in people with obesity, or with overweight plus a related health problem. It is not a substitute for diet, and it can lower absorption of fat-soluble vitamins and some medicines.",
+  "schedule": "",
+  "mechanism": "Orlistat blocks gastric and pancreatic lipases, the enzymes that split dietary fat. Unsplit fat cannot be absorbed and leaves the body in the stool. It acts inside the gut and very little is absorbed, so it does not work through appetite or the brain.",
+  "uses": [
+    "Weight reduction and maintenance, with a reduced-calorie diet, in obesity or in overweight with a related risk such as diabetes, high blood pressure or abnormal lipids"
+  ],
+  "sideEffects": {
+    "common": [
+      "Oily spotting",
+      "Wind with discharge",
+      "Urgent or oily stools",
+      "More frequent bowel movements",
+      "Faecal incontinence"
+    ],
+    "serious": [
+      "Severe liver injury",
+      "Kidney stones or kidney damage from oxalate",
+      "Gallstones",
+      "Serious allergic reaction"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in chronic malabsorption and cholestasis",
+    "Do not take in pregnancy, as weight loss is not advised then; stop if you become pregnant",
+    "Can reduce ciclosporin, levothyroxine, warfarin, amiodarone, epilepsy and HIV medicine effects",
+    "Take a multivitamin at a separate time as advised",
+    "Report dark urine, itching or yellow eyes",
+    "Care in kidney disease or past oxalate stones",
+    "Do not take while breastfeeding (contraindicated in European labelling)"
+  ],
+  "forms": "Commonly marketed in India as 60 mg and 120 mg capsules.",
+  "storage": "Keep in the original pack below the temperature printed on it, dry and out of the reach of children.",
+  "tradeNote": "A weight-management product in the metabolic segment, prescribed by physicians and endocrinologists. Avoid slimming-product style promotion, keep capsules away from heat, and check what your licence and the label require for sale.",
+  "faq": [
+    {
+      "q": "How does orlistat help with weight loss?",
+      "a": "It stops part of the fat in food from being absorbed. It works only alongside a lower-calorie diet and activity."
+    },
+    {
+      "q": "Why are my stools oily on orlistat?",
+      "a": "The unabsorbed fat leaves with the stool. Effects are stronger after fatty meals and are the most common side effect."
+    },
+    {
+      "q": "Do I need vitamins with orlistat?",
+      "a": "It lowers absorption of vitamins A, D, E and K and beta carotene. Doctors often advise a multivitamin taken apart from the dose."
+    },
+    {
+      "q": "Who should not take orlistat?",
+      "a": "People with malabsorption, blocked bile flow, allergy to it, or who are pregnant should not take it."
+    },
+    {
+      "q": "Can orlistat affect other medicines?",
+      "a": "Yes. Thyroid hormone, ciclosporin, warfarin, anti-epileptic and HIV medicines can lose effect. Show your full list to the doctor."
+    }
+  ],
+  "hi": {
+    "name": "ऑर्लिस्टेट",
+    "title": "ऑर्लिस्टेट के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "ऑर्लिस्टेट वजन प्रबंधन की दवा है जो भोजन की चर्बी का पाचन और अवशोषण घटाती है। इसे कम कैलोरी वाले भोजन और व्यायाम के साथ लिया जाता है।",
+    "uses": [
+      "कम कैलोरी वाले भोजन के साथ मोटापे में, या शुगर, BP जैसे जोखिम वाले अधिक वजन में, वजन घटाना और बनाए रखना"
+    ],
+    "howItWorks": "यह आंत के lipase enzyme को रोकती है, जिससे कुछ चर्बी मल से निकल जाती है।",
+    "sideEffects": [
+      "तैलीय मल",
+      "गैस के साथ रिसाव",
+      "बार-बार शौच",
+      "गंभीर: लिवर को नुकसान",
+      "किडनी में पथरी"
+    ],
+    "precautions": [
+      "गर्भावस्था, malabsorption या पित्त रुकावट (cholestasis) में न लें",
+      "थायरॉइड या blood thinner दवा लेते हों तो बताएं",
+      "पीलिया के लक्षण पर तुरंत रुकें",
+      "विटामिन की सलाह लें",
+      "गर्भावस्था में न लें; गर्भ ठहरे तो बंद करें",
+      "स्तनपान में न लें (यूरोपीय लेबल में मना है)"
+    ],
+    "faq": [
+      {
+        "q": "यह कैसे काम करती है?",
+        "a": "भोजन की कुछ चर्बी पचने से रोकती है।"
+      },
+      {
+        "q": "क्या बिना diet के असर होगा?",
+        "a": "नहीं, भोजन और व्यायाम जरूरी हैं।"
+      },
+      {
+        "q": "तैलीय मल क्यों होता है?",
+        "a": "न पची चर्बी मल में निकलती है।"
+      },
+      {
+        "q": "क्या विटामिन कम हो सकते हैं?",
+        "a": "हां, A, D, E, K का अवशोषण घट सकता है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Orlistat capsules prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f81dfaeb-46d5-47ce-9ef6-19259f5ac61c"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

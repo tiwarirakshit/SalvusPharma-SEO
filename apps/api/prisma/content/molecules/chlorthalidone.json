@@ -1,0 +1,135 @@
+{
+  "slug": "chlorthalidone",
+  "name": "Chlorthalidone",
+  "therapeuticClass": "Thiazide-like diuretic",
+  "category": "cardiovascular-hypertension",
+  "aliases": [
+    "chlortalidone"
+  ],
+  "metaTitle": "Chlorthalidone: Uses, Side Effects, Forms",
+  "metaDescription": "Chlorthalidone for high blood pressure and fluid swelling: labelled uses, low salt and potassium risks, interactions and common strengths.",
+  "regulatoryNote": "Chlorthalidone alone is permitted. The three-drug combination olmesartan + hydrochlorothiazide + chlorthalidone is prohibited under Section 26A.",
+  "description": "Chlorthalidone is a long-acting thiazide-like water pill. It is used to lower high blood pressure, alone or with other medicines, and to reduce swelling from heart failure, liver cirrhosis, some kidney disorders and steroid or oestrogen therapy. Blood salts and kidney function need monitoring during treatment.",
+  "schedule": "Schedule G (take only under medical supervision)",
+  "mechanism": "It blocks sodium and chloride reabsorption in the distal tubule of the kidney, so more salt and water pass into urine. Over weeks, blood vessels also relax, which keeps blood pressure lower. Its action lasts longer than that of hydrochlorothiazide.",
+  "uses": [
+    "High blood pressure",
+    "Oedema with congestive heart failure",
+    "Oedema with liver cirrhosis",
+    "Oedema with kidney conditions such as nephrotic syndrome",
+    "Oedema linked to corticosteroid or oestrogen therapy"
+  ],
+  "sideEffects": {
+    "common": [
+      "Frequent urination",
+      "Dizziness on standing",
+      "Weakness",
+      "Nausea",
+      "Sensitivity to sunlight"
+    ],
+    "serious": [
+      "Low potassium with irregular heartbeat",
+      "Low sodium with confusion",
+      "Gout attack",
+      "Rise in blood sugar",
+      "Kidney function worsening",
+      "Severe allergic or skin reaction"
+    ]
+  },
+  "precautions": [
+    "Contraindicated when no urine is produced and in sulfonamide-type hypersensitivity",
+    "Check sodium, potassium and creatinine periodically",
+    "Lithium levels can become toxic",
+    "Digoxin toxicity is more likely with low potassium",
+    "Not routinely used for swelling in pregnancy; ask the doctor before use in pregnancy or breastfeeding",
+    "Diabetes and gout need extra monitoring"
+  ],
+  "forms": "Commonly marketed in India as 6.25 mg, 12.5 mg and 25 mg tablets, and in combinations with other blood pressure medicines.",
+  "storage": "Store at room temperature in a dry place away from sunlight.",
+  "tradeNote": "A core antihypertensive for physicians and cardiologists, usually repeat-prescribed for long periods. Keep strengths clearly separated, as low-dose variants look alike, and dispense against prescription.",
+  "faq": [
+    {
+      "q": "What is chlorthalidone used for?",
+      "a": "Mainly high blood pressure, and fluid build-up from heart, liver or kidney conditions."
+    },
+    {
+      "q": "How is it different from hydrochlorothiazide?",
+      "a": "Chlorthalidone lasts longer in the body. The two are not interchangeable without a doctor changing the prescription."
+    },
+    {
+      "q": "Why are blood tests needed?",
+      "a": "It can lower potassium and sodium and raise uric acid and sugar, which may not cause early symptoms."
+    },
+    {
+      "q": "Should it be taken at night?",
+      "a": "Prescribers usually advise morning use so that urination does not disturb sleep."
+    },
+    {
+      "q": "Can I stop it once blood pressure is normal?",
+      "a": "No. The reading is normal partly because of the medicine. Ask your doctor before any change."
+    }
+  ],
+  "hi": {
+    "name": "क्लोर्थैलिडोन",
+    "title": "क्लोर्थैलिडोन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "क्लोर्थैलिडोन लंबे असर वाली पेशाब बढ़ाने की दवा है, जो high blood pressure और शरीर की सूजन में दी जाती है।",
+    "uses": [
+      "high blood pressure",
+      "हृदय रोग की सूजन",
+      "liver cirrhosis की सूजन",
+      "kidney रोग की सूजन",
+      "steroid या oestrogen दवा से हुई सूजन"
+    ],
+    "howItWorks": "यह kidney से ज़्यादा नमक और पानी निकलवाती है।",
+    "sideEffects": [
+      "बार-बार पेशाब",
+      "चक्कर",
+      "कमजोरी",
+      "गंभीर: बेहोशी, भ्रम, धड़कन अनियमित"
+    ],
+    "precautions": [
+      "पेशाब बंद हो तो न लें",
+      "sodium-potassium जांच कराएं",
+      "lithium या digoxin लेते हों तो बताएं",
+      "gout और diabetes बताएं",
+      "sulfonamide allergy हो तो न लें",
+      "गर्भावस्था या स्तनपान में लेने से पहले डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "यह किस लिए दी जाती है?",
+        "a": "BP और सूजन के लिए।"
+      },
+      {
+        "q": "कब लें?",
+        "a": "आम तौर पर सुबह, डॉक्टर के अनुसार।"
+      },
+      {
+        "q": "क्या जांच ज़रूरी है?",
+        "a": "हां, खून के लवण और kidney।"
+      },
+      {
+        "q": "BP ठीक होने पर बंद करें?",
+        "a": "डॉक्टर से पूछे बिना नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Chlorthalidone tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bf09d68f-af7a-4057-92f1-13f1ef85d532"
+    },
+    {
+      "title": "MedlinePlus: Chlorthalidone",
+      "url": "https://medlineplus.gov/druginfo/meds/a682342.html"
+    },
+    {
+      "title": "CDSCO: updated list of banned drugs",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadConsumer/Updated%20Banned%20Drugs%20List%20(1).pdf"
+    },
+    {
+      "title": "CDSCO: Drugs Rules, 1945, compiled up to July 2024 (Schedules G and H)",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/drug_rules/Drugs%20Rules%201945_2024%2009.pdf"
+    }
+  ]
+}

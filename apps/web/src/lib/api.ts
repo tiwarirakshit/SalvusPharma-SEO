@@ -6,20 +6,29 @@ import type {
 
 const REVALIDATE = 300;
 
-/** Typed server fetch with ISR. Returns null on 404 or any failure (build-safe). */
+const INTERNAL = process.env.INTERNAL_API_KEY ? { 'x-internal-key': process.env.INTERNAL_API_KEY } : undefined;
+const BUILDING = process.env.NEXT_PHASE === 'phase-production-build';
+
+/**
+ * Typed server fetch with ISR. Returns null ONLY for a genuine 404 (so the page can notFound()).
+ * Any other failure (429, 5xx, network) throws, so Next never caches a transient API error as "not found".
+ * During `next build` failures return null so a cold API cannot break the build.
+ */
 export async function apiGet<T>(path: string, revalidate = REVALIDATE): Promise<T | null> {
   try {
-    const res = await fetch(`${API_URL}${path}`, { next: { revalidate }, signal: AbortSignal.timeout(8000) });
-    if (!res.ok) return null;
+    const res = await fetch(`${API_URL}${path}`, { next: { revalidate }, headers: INTERNAL, signal: AbortSignal.timeout(8000) });
+    if (res.status === 404) return null;
+    if (!res.ok) throw new Error(`API ${res.status} ${path}`);
     return (await res.json()) as T;
-  } catch {
-    return null;
+  } catch (e) {
+    if (BUILDING) return null;
+    throw e;
   }
 }
 
 export async function apiText(path: string, revalidate = REVALIDATE): Promise<{ body: string; type: string } | null> {
   try {
-    const res = await fetch(`${API_URL}${path}`, { next: { revalidate }, signal: AbortSignal.timeout(8000) });
+    const res = await fetch(`${API_URL}${path}`, { next: { revalidate }, headers: INTERNAL, signal: AbortSignal.timeout(8000) });
     if (!res.ok) return null;
     return { body: await res.text(), type: res.headers.get('content-type') ?? 'text/plain' };
   } catch {
@@ -45,7 +54,7 @@ export const api = {
   states: async () => (await apiGet<StateSummary[]>('/locations/states')) ?? [],
   state: (s: string) => apiGet<StateDetail>(`/locations/states/${encodeURIComponent(s)}`),
   district: (s: string, d: string) => apiGet<DistrictDetail>(`/locations/${encodeURIComponent(s)}/${encodeURIComponent(d)}`),
-  posts: (q: { type?: string; page?: number; limit?: number } = {}) => apiGet<Paged<PostSummary>>(`/posts${qs(q)}`),
+  posts: (q: { type?: string; topic?: string; lang?: string; page?: number; limit?: number } = {}) => apiGet<Paged<PostSummary>>(`/posts${qs(q)}`),
   post: (slug: string) => apiGet<Post>(`/posts/${encodeURIComponent(slug)}`),
 };
 

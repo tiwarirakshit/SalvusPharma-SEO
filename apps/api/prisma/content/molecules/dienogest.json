@@ -1,0 +1,119 @@
+{
+  "slug": "dienogest",
+  "name": "Dienogest",
+  "therapeuticClass": "Progestogen for endometriosis",
+  "category": "gynaecology",
+  "aliases": [
+    "Dienogest 2 mg"
+  ],
+  "metaTitle": "Dienogest: Uses in Endometriosis, Side Effects",
+  "metaDescription": "Dienogest is an oral progestogen used to treat endometriosis. Read about bleeding changes, bone density, contraindications and forms.",
+  "description": "Dienogest is an oral progestogen used to treat endometriosis and the pelvic pain it causes. It is taken continuously, without monthly breaks, and commonly changes the bleeding pattern. It is not a contraceptive on its own at the endometriosis dose, so it should be used only as prescribed by a registered medical practitioner.",
+  "schedule": "",
+  "mechanism": "Dienogest acts on progesterone receptors and lowers the body's own oestradiol moderately. Endometriosis tissue depends on oestrogen, so it becomes less active and can shrink over time. It also has anti-androgenic activity.",
+  "uses": [
+    "Treatment of endometriosis, including its pelvic pain"
+  ],
+  "sideEffects": {
+    "common": [
+      "Irregular bleeding or spotting",
+      "Headache",
+      "Breast discomfort",
+      "Low mood",
+      "Acne",
+      "Weight change",
+      "Sleep disturbance"
+    ],
+    "serious": [
+      "Heavy prolonged bleeding leading to anaemia",
+      "Loss of bone mineral density, a particular concern in adolescents",
+      "Depression",
+      "Venous clots",
+      "Ectopic pregnancy if pregnancy occurs"
+    ]
+  },
+  "precautions": [
+    "Not to be used with active venous thrombosis, arterial disease, diabetes with vascular damage, severe liver disease, liver tumours or hormone-dependent cancer",
+    "Use non-hormonal contraception if contraception is needed",
+    "Assess osteoporosis risk before long use",
+    "CYP3A4 inducers and inhibitors change drug levels",
+    "Report unexplained vaginal bleeding",
+    "Do not take in pregnancy; exclude pregnancy before starting",
+    "Not recommended while breastfeeding; the doctor will decide between feeding and treatment"
+  ],
+  "forms": "Marketed in India mainly as dienogest 2 mg tablets.",
+  "storage": "Store blister strips in the carton at room temperature, away from moisture.",
+  "tradeNote": "A gynaecology specialty product prescribed for chronic courses, so continuity of supply matters for patients. Keep batch and expiry records and supply only against prescription.",
+  "faq": [
+    {
+      "q": "Does dienogest work as birth control?",
+      "a": "Do not rely on it for contraception. It may suppress ovulation in many users, but it is not approved as a contraceptive at this dose."
+    },
+    {
+      "q": "Why is my bleeding irregular on dienogest?",
+      "a": "Spotting and unpredictable bleeding are common, especially in the first months. Very heavy or persistent bleeding needs a check for anaemia and other causes."
+    },
+    {
+      "q": "Is it safe for bones?",
+      "a": "Oestrogen levels fall somewhat, and bone density can drop. Your doctor may advise calcium, vitamin D and periodic review."
+    },
+    {
+      "q": "Do periods return after stopping?",
+      "a": "The usual cycle generally returns after treatment ends, though the timing varies between women."
+    },
+    {
+      "q": "Who prescribes dienogest?",
+      "a": "Usually a gynaecologist, after assessment of pelvic pain and exclusion of other causes."
+    }
+  ],
+  "hi": {
+    "name": "डायनोजेस्ट",
+    "title": "डायनोजेस्ट के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "डायनोजेस्ट endometriosis में ली जाने वाली progestogen गोली है, जिसे बिना महीने के अंतराल के लिया जाता है। इसमें अनियमित रक्तस्राव आम है। यह अकेले गर्भनिरोधक नहीं मानी जाती।",
+    "uses": [
+      "endometriosis और उससे जुड़े पेल्विक दर्द का इलाज"
+    ],
+    "howItWorks": "यह oestrogen से पनपने वाले ऊतक की गतिविधि घटाती है।",
+    "sideEffects": [
+      "अनियमित रक्तस्राव",
+      "सिरदर्द",
+      "स्तन में भारीपन",
+      "गंभीर: हड्डी की मजबूती घटना"
+    ],
+    "precautions": [
+      "खून के थक्के, गंभीर liver रोग या hormone से जुड़े cancer में न लें",
+      "गर्भनिरोध के लिए non-hormonal तरीका अपनाएं",
+      "किशोरियों में हड्डी का ध्यान रखें",
+      "गर्भावस्था में न लें; शुरू करने से पहले गर्भ की जांच करें",
+      "स्तनपान के दौरान इसकी सलाह नहीं दी जाती; स्तनपान या इलाज में से क्या चुनें, डॉक्टर तय करें"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह गर्भनिरोधक है?",
+        "a": "इस पर भरोसा न करें।"
+      },
+      {
+        "q": "रक्तस्राव अनियमित क्यों?",
+        "a": "शुरुआती महीनों में आम है।"
+      },
+      {
+        "q": "हड्डियों पर असर?",
+        "a": "कुछ घट सकती है; डॉक्टर से बात करें।"
+      },
+      {
+        "q": "कौन लिखता है?",
+        "a": "आम तौर पर स्त्री रोग विशेषज्ञ।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "EMC: Dienogest 2 mg tablets SmPC",
+      "url": "https://www.medicines.org.uk/emc/product/101366/smpc"
+    },
+    {
+      "title": "Bayer: Visanne SmPC",
+      "url": "https://www.bayer.com/sites/default/files/visanne-smpc-apr-2020-me.pdf"
+    }
+  ]
+}

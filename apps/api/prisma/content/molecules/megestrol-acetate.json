@@ -1,0 +1,128 @@
+{
+  "slug": "megestrol-acetate",
+  "name": "Megestrol Acetate",
+  "therapeuticClass": "Progestin",
+  "category": "endocrinology-hormones",
+  "aliases": [
+    "Megestrol",
+    "मेजेस्ट्रॉल एसीटेट"
+  ],
+  "metaTitle": "Megestrol Acetate: Uses, Side Effects, Forms",
+  "metaDescription": "Megestrol acetate is a progestin used in advanced breast and endometrial cancer and, as a suspension, for AIDS-related weight loss. Key safety notes.",
+  "description": "Megestrol acetate is a synthetic progestin. Tablets are labelled for palliative treatment of advanced breast or endometrial cancer, and the oral suspension for appetite and weight loss in AIDS. It can harm an unborn baby and is used only under a specialist’s prescription.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Megestrol acts like progesterone at hormone receptors and lowers pituitary signals that drive oestrogen production, which can slow some hormone-sensitive tumours. How it increases appetite and weight is not fully understood. It also has glucocorticoid-like activity that matters on stopping.",
+  "uses": [
+    "Palliative treatment of advanced (recurrent or metastatic) breast cancer",
+    "Palliative treatment of advanced endometrial cancer",
+    "Appetite loss, wasting or unexplained weight loss in AIDS (oral suspension)"
+  ],
+  "sideEffects": {
+    "common": [
+      "Weight gain",
+      "Increased appetite",
+      "Swelling",
+      "Breakthrough vaginal bleeding",
+      "Nausea"
+    ],
+    "serious": [
+      "Blood clots in legs or lungs",
+      "Raised blood sugar or new diabetes",
+      "Adrenal suppression or insufficiency",
+      "Cushing-like features"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in pregnancy (suspension) and can cause fetal harm; use reliable contraception",
+    "Not a substitute for surgery, radiation or chemotherapy",
+    "Past blood clots need careful assessment",
+    "Monitor blood sugar in diabetes",
+    "Do not stop abruptly without medical advice",
+    "Breastfeeding is generally not advised"
+  ],
+  "forms": "Marketed in India as tablets (commonly 40 mg and 160 mg) and oral suspension.",
+  "storage": "Store as directed on the pack, usually below 25 to 30 degrees C, dry and away from light, out of the reach of children.",
+  "tradeNote": "Megestrol is a specialist oncology and supportive care product, prescribed mainly by oncologists. Demand is narrow, so plan stock on confirmed prescriptions and keep batch and expiry records.",
+  "faq": [
+    {
+      "q": "What is megestrol acetate used for?",
+      "a": "Tablets are used as palliative treatment in some advanced breast and endometrial cancers. The oral suspension is labelled for weight loss and poor appetite in people with AIDS."
+    },
+    {
+      "q": "Is megestrol used to increase appetite in cancer?",
+      "a": "Doctors may consider it, but that is not the labelled indication of the tablets. Risks such as clots must be weighed by the treating specialist."
+    },
+    {
+      "q": "Can megestrol cause blood clots?",
+      "a": "Yes, clots in the legs and lungs have been reported. Sudden leg swelling, chest pain or breathlessness needs emergency care."
+    },
+    {
+      "q": "Can women take it in pregnancy?",
+      "a": "No. It can harm the unborn baby. Women who can conceive need effective contraception during treatment."
+    },
+    {
+      "q": "Does stopping megestrol cause problems?",
+      "a": "After long use the body may not make enough cortisol. Stop only with a doctor’s plan and report weakness or dizziness."
+    }
+  ],
+  "hi": {
+    "name": "मेजेस्ट्रॉल एसीटेट",
+    "title": "मेजेस्ट्रॉल एसीटेट के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "मेजेस्ट्रॉल एक प्रोजेस्टिन हार्मोन दवा है, जो स्तन और बच्चेदानी के उन्नत कैंसर में राहत के लिए और AIDS से जुड़े वजन घटने में दी जाती है। केवल विशेषज्ञ के पर्चे पर।",
+    "uses": [
+      "उन्नत स्तन कैंसर में लक्षणों से राहत (palliative)",
+      "उन्नत एंडोमेट्रियल कैंसर में लक्षणों से राहत (palliative)",
+      "AIDS में भूख और वजन की कमी (सस्पेंशन)"
+    ],
+    "howItWorks": "यह प्रोजेस्टेरोन जैसा असर करके हार्मोन पर निर्भर कोशिकाओं की बढ़त धीमी कर सकती है।",
+    "sideEffects": [
+      "वजन और भूख बढ़ना",
+      "सूजन",
+      "खून के थक्के (गंभीर)",
+      "शुगर बढ़ना"
+    ],
+    "precautions": [
+      "गर्भावस्था में न लें",
+      "पहले थक्का बना हो तो बताएं",
+      "शुगर की जांच कराएं",
+      "अचानक बंद न करें",
+      "स्तनपान की आम तौर पर सलाह नहीं है"
+    ],
+    "faq": [
+      {
+        "q": "मेजेस्ट्रॉल किस काम आती है?",
+        "a": "कुछ उन्नत स्तन और एंडोमेट्रियल कैंसर में राहत के लिए और AIDS से जुड़े वजन घटने में।"
+      },
+      {
+        "q": "क्या यह भूख बढ़ाने की आम दवा है?",
+        "a": "नहीं, इसके गंभीर जोखिम हैं; डॉक्टर ही तय करें।"
+      },
+      {
+        "q": "सांस फूले या पैर सूजे तो?",
+        "a": "तुरंत अस्पताल जाएं, थक्का हो सकता है।"
+      },
+      {
+        "q": "क्या गर्भावस्था में सुरक्षित है?",
+        "a": "नहीं, इससे भ्रूण को नुकसान हो सकता है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Megestrol acetate prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2c755c6b-32e9-4029-8b70-855007f7375b"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs Rules, 1945, compiled up to July 2024 (Schedules G and H)",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/drug_rules/Drugs%20Rules%201945_2024%2009.pdf"
+    },
+    {
+      "title": "DailyMed: Megestrol acetate oral suspension prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=46622697-2c51-44d5-9f1f-e48f8526f132"
+    }
+  ]
+}

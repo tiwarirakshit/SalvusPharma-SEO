@@ -1,0 +1,117 @@
+{
+  "slug": "pancreatin",
+  "name": "Pancreatin",
+  "therapeuticClass": "Pancreatic enzyme replacement",
+  "category": "gastroenterology-antacids",
+  "aliases": [
+    "Pancrelipase",
+    "Pancreatic enzymes"
+  ],
+  "metaTitle": "Pancreatin: Uses, Side Effects, Enzymes",
+  "metaDescription": "Pancreatin and pancrelipase for exocrine pancreatic insufficiency: how enzyme replacement works, safety limits, side effects and forms.",
+  "description": "Pancreatin is a mixture of pancreatic enzymes (lipase, protease and amylase), usually from pigs, used to digest food when the pancreas cannot supply enough. The established use is exocrine pancreatic insufficiency, as in cystic fibrosis, chronic pancreatitis or after pancreatic surgery. Low-strength digestive mixtures sold for indigestion are a different matter.",
+  "schedule": "",
+  "mechanism": "The enzymes are taken with food and act in the small intestine: lipase splits fat, protease splits protein and amylase splits starch. Enteric coating protects them from stomach acid. They are not meant to be absorbed; they replace digestive work the pancreas is not doing.",
+  "uses": [
+    "Exocrine pancreatic insufficiency, for example from cystic fibrosis, chronic pancreatitis or pancreatic surgery"
+  ],
+  "sideEffects": {
+    "common": [
+      "Abdominal pain",
+      "Flatulence",
+      "Nausea",
+      "Constipation or diarrhoea"
+    ],
+    "serious": [
+      "Fibrosing colonopathy with high doses, mainly in cystic fibrosis",
+      "Allergic reaction",
+      "High uric acid with very high doses",
+      "Mouth irritation if the coating is broken in the mouth"
+    ]
+  },
+  "precautions": [
+    "Do not exceed the prescribed enzyme dose",
+    "Do not crush or chew coated granules",
+    "Tell the doctor about allergy to pork products",
+    "Care in gout or kidney disease",
+    "New severe or unusual abdominal symptoms need review",
+    "Capsule strengths are not interchangeable between brands without advice",
+    "In pregnancy or breastfeeding, continue or start only on a doctor's advice"
+  ],
+  "forms": "Specific enzyme preparations come as enteric-coated capsules labelled by lipase units; digestive enzyme blends and syrups are also sold in India.",
+  "storage": "Store as the pack states, tightly closed and dry; heat and moisture reduce enzyme activity.",
+  "tradeNote": "A gastroenterology line where enzyme units, not milligrams, define the product. Protect from heat and humidity, do not accept damaged desiccant packs, and check whether a blend is licensed as a drug or sold under another category.",
+  "faq": [
+    {
+      "q": "What is pancreatin used for?",
+      "a": "It replaces digestive enzymes when the pancreas makes too little, which otherwise causes oily stools and weight loss."
+    },
+    {
+      "q": "When should pancreatin be taken?",
+      "a": "With meals and snacks, as directed, so that the enzymes meet the food."
+    },
+    {
+      "q": "Is pancreatin the same as a digestive syrup?",
+      "a": "No. Replacement therapy uses measured lipase units for diagnosed insufficiency. General digestive blends are much weaker and not equivalent."
+    },
+    {
+      "q": "What is the risk of high doses?",
+      "a": "Very high doses, mostly in children with cystic fibrosis, have been linked to narrowing of the large bowel."
+    },
+    {
+      "q": "Is it of animal origin?",
+      "a": "Most pancreatin and pancrelipase comes from pig pancreas. Tell your doctor if this matters to you."
+    }
+  ],
+  "hi": {
+    "name": "पैंक्रिएटिन",
+    "title": "पैंक्रिएटिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "पैंक्रिएटिन पाचन enzymes (lipase, protease, amylase) का मिश्रण है, आम तौर पर सूअर से प्राप्त। जब pancreas पर्याप्त enzyme नहीं बनाता तब दिया जाता है।",
+    "uses": [
+      "pancreas की enzyme कमी (exocrine pancreatic insufficiency), जैसे cystic fibrosis, chronic pancreatitis या pancreas की सर्जरी के बाद"
+    ],
+    "howItWorks": "ये enzyme भोजन के साथ आंत में चर्बी, प्रोटीन और starch को पचाते हैं।",
+    "sideEffects": [
+      "पेट दर्द",
+      "गैस",
+      "कब्ज या दस्त",
+      "गंभीर: अधिक मात्रा में आंत सिकुड़ना",
+      "एलर्जी"
+    ],
+    "precautions": [
+      "बताई गई मात्रा से ज्यादा न लें",
+      "दाने न चबाएं",
+      "सूअर से बने उत्पाद से एलर्जी बताएं",
+      "गठिया या किडनी रोग बताएं",
+      "गर्भावस्था या स्तनपान में डॉक्टर की सलाह पर ही शुरू करें या जारी रखें"
+    ],
+    "faq": [
+      {
+        "q": "इसे कब लें?",
+        "a": "भोजन के साथ, डॉक्टर के निर्देश अनुसार।"
+      },
+      {
+        "q": "क्या यह पाचन syrup जैसा है?",
+        "a": "नहीं, इसमें मापी हुई enzyme units होती हैं।"
+      },
+      {
+        "q": "क्या यह शाकाहारी है?",
+        "a": "ज्यादातर सूअर के pancreas से बनता है।"
+      },
+      {
+        "q": "ज्यादा लेने का खतरा?",
+        "a": "आंत पर गंभीर असर हो सकता है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Creon (pancrelipase) delayed-release capsules prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=073201aa-556d-4a70-918e-84e9616fd88d"
+    },
+    {
+      "title": "EMC: pancreatin summary of product characteristics",
+      "url": "https://www.medicines.org.uk/emc/product/1168/smpc"
+    }
+  ]
+}

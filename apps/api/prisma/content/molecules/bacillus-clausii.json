@@ -1,0 +1,113 @@
+{
+  "slug": "bacillus-clausii",
+  "name": "Bacillus clausii",
+  "therapeuticClass": "Probiotic",
+  "category": "gastroenterology-antacids",
+  "aliases": [
+    "Bacillus clausii spores",
+    "Alkalihalobacillus clausii"
+  ],
+  "metaTitle": "Bacillus Clausii: Uses, Safety and Forms",
+  "metaDescription": "Bacillus clausii is an oral spore probiotic used with diarrhoea and antibiotic courses. Read about evidence, sepsis warnings and forms.",
+  "description": "Bacillus clausii is a spore-forming probiotic given by mouth, mainly to help restore gut bacteria during diarrhoea or antibiotic use. Evidence varies by condition, and it does not replace oral rehydration. Rare bloodstream infections have been reported in very ill or immunocompromised people and preterm infants.",
+  "schedule": "",
+  "mechanism": "The product contains dormant spores that pass through stomach acid and germinate in the intestine. They are thought to compete with unwanted organisms and support the gut's microbial balance. The strains in common antidiarrhoeal preparations are selected for resistance to several antibiotics.",
+  "uses": [
+    "Supportive care in acute diarrhoea, alongside rehydration",
+    "Restoring gut bacteria disturbed during or after antibiotic treatment"
+  ],
+  "sideEffects": {
+    "common": [
+      "Usually well tolerated",
+      "Gas or bloating in some people",
+      "Rash"
+    ],
+    "serious": [
+      "Bacteraemia, septicaemia or sepsis in immunocompromised or severely ill patients and preterm infants",
+      "Serious allergic reaction"
+    ]
+  },
+  "precautions": [
+    "Never inject: the suspension is for oral use only",
+    "Avoid in immunocompromised or severely ill patients unless the doctor decides otherwise",
+    "Special care in preterm infants",
+    "Diarrhoea with blood, high fever or dehydration needs medical assessment",
+    "It is not a substitute for oral rehydration solution or zinc where advised",
+    "In pregnancy or breastfeeding, data are limited; use only on a doctor's advice"
+  ],
+  "forms": "Commonly marketed in India as an oral suspension in small single-use vials with billions of spores, and as capsules or sachets.",
+  "storage": "Store as stated on the pack; many spore preparations are kept at room temperature and vials are used soon after opening.",
+  "tradeNote": "Bacillus clausii sells steadily in paediatric and gastrointestinal lists, often beside oral rehydration salts. Paediatricians and general physicians are the usual recommenders. Check the label's licence category (drug or food supplement), spore count and expiry before stocking.",
+  "faq": [
+    {
+      "q": "What is Bacillus clausii used for?",
+      "a": "It is used as a probiotic, mainly with diarrhoea or antibiotic-related gut upset. It supports care but does not replace fluids or a doctor's assessment."
+    },
+    {
+      "q": "Can the vial be given by injection?",
+      "a": "No. The vials look like injection vials but are only for drinking. Accidental intravenous use has been reported and is dangerous."
+    },
+    {
+      "q": "Is Bacillus clausii safe for children?",
+      "a": "It is widely given to children, but sick preterm babies and children with weak immunity need particular caution. Ask the paediatrician."
+    },
+    {
+      "q": "Should it be taken together with antibiotics?",
+      "a": "It is often prescribed during antibiotic courses. Ask the doctor or pharmacist about spacing the two."
+    },
+    {
+      "q": "Does it stop diarrhoea by itself?",
+      "a": "Not reliably. Rehydration is the main treatment, and persistent or bloody diarrhoea needs medical care."
+    }
+  ],
+  "hi": {
+    "name": "बैसिलस क्लॉसी",
+    "title": "बैसिलस क्लॉसी के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "बैसिलस क्लॉसी बीजाणु (spore) वाला प्रोबायोटिक है, जो दस्त या एंटीबायोटिक के दौरान आंतों के अच्छे बैक्टीरिया को सहारा देने के लिए पिया जाता है। यह ORS का विकल्प नहीं है।",
+    "uses": [
+      "तीव्र दस्त में ORS के साथ सहायक देखभाल",
+      "एंटीबायोटिक से बिगड़े आंत के संतुलन में"
+    ],
+    "howItWorks": "इसके बीजाणु पेट के एसिड से बचकर आंत में सक्रिय होते हैं और सूक्ष्मजीवों का संतुलन बनाने में मदद करते हैं।",
+    "sideEffects": [
+      "आम तौर पर कम साइड इफेक्ट",
+      "पेट फूलना",
+      "गंभीर (दुर्लभ): कमजोर प्रतिरक्षा वालों के खून में संक्रमण"
+    ],
+    "precautions": [
+      "इसे कभी इंजेक्शन से न दें",
+      "कमजोर प्रतिरक्षा वाले और समय से पहले जन्मे शिशु में सावधानी",
+      "खूनी दस्त या तेज बुखार में डॉक्टर को दिखाएं",
+      "ORS देना जारी रखें",
+      "गर्भावस्था या स्तनपान में जानकारी सीमित है; डॉक्टर की सलाह पर ही लें"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह बच्चों को दे सकते हैं?",
+        "a": "बाल रोग विशेषज्ञ की सलाह से।"
+      },
+      {
+        "q": "क्या vial को सुई से लगाते हैं?",
+        "a": "नहीं, यह केवल पीने के लिए है।"
+      },
+      {
+        "q": "क्या एंटीबायोटिक के साथ ले सकते हैं?",
+        "a": "अक्सर लिया जाता है, समय का अंतर डॉक्टर से पूछें।"
+      },
+      {
+        "q": "क्या इससे दस्त तुरंत रुकता है?",
+        "a": "जरूरी नहीं। पानी और ORS सबसे जरूरी है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "EMA CMDh: Bacillus clausii product information amendment (PSUSA/00000284/201911)",
+      "url": "https://www.ema.europa.eu/documents/psusa/bacillus-clausii-multi-antibioresistant-spores-cmdh-scientific-conclusions-grounds-variation/00000284/201911_de.pdf"
+    },
+    {
+      "title": "Sanofi India: Enterogermina oral suspension patient information leaflet",
+      "url": "https://www.sanofi.com/assets/countries/india/docs/consumer-healthcare/for-healthcare-professionals/products-information/3.2-Enterogermina-Oral-Suspension-PIL.pdf"
+    }
+  ]
+}

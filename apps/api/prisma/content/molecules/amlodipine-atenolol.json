@@ -1,0 +1,131 @@
+{
+  "slug": "amlodipine-atenolol",
+  "name": "Amlodipine + Atenolol",
+  "therapeuticClass": "Calcium channel blocker + beta-1 blocker",
+  "category": "cardiovascular-hypertension",
+  "aliases": [
+    "Atenolol and amlodipine"
+  ],
+  "metaTitle": "Amlodipine + Atenolol: Uses, Side Effects",
+  "metaDescription": "Amlodipine with atenolol lowers blood pressure through two actions. Read what each adds, stopping warnings, cautions and India approval.",
+  "components": [
+    "amlodipine",
+    "atenolol"
+  ],
+  "regulatoryNote": "CDSCO's approved fixed dose combination list records amlodipine 5 mg + atenolol 50 mg (May 1996) and several S-amlodipine strengths. We did not find the combination in the Section 26A prohibition lists checked in December 2026.",
+  "description": "Amlodipine + atenolol is a two-drug blood pressure tablet. Amlodipine widens arteries, and atenolol slows the heart and reduces its workload. A doctor uses it when one medicine does not control blood pressure enough, or where angina is also present. Do not stop it suddenly, especially with heart disease.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Amlodipine blocks calcium entry into artery muscle, so vessels relax and resistance falls. Atenolol blocks beta-1 receptors, which lowers heart rate, force of contraction and renin release. Atenolol tempers the faster pulse that a vasodilator may provoke, while amlodipine offsets the peripheral tightening that can accompany beta blockade.",
+  "uses": [
+    "Hypertension not controlled on one medicine",
+    "Hypertension with stable angina"
+  ],
+  "sideEffects": {
+    "common": [
+      "Ankle swelling",
+      "Tiredness",
+      "Dizziness",
+      "Cold hands and feet",
+      "Flushing and headache"
+    ],
+    "serious": [
+      "Very slow heart rate or heart block",
+      "Worsening heart failure",
+      "Severe low blood pressure",
+      "Bronchospasm in people with lung disease",
+      "Angina or heart attack after sudden withdrawal"
+    ]
+  },
+  "precautions": [
+    "Not with slow heart rate, higher degree heart block, cardiogenic shock or uncontrolled heart failure",
+    "Do not stop suddenly, as angina and rhythm problems can follow",
+    "Care with asthma or COPD",
+    "Atenolol can hide signs of low blood sugar",
+    "Dose review in kidney impairment",
+    "Tell the doctor about verapamil, diltiazem, digoxin or clonidine",
+    "Pregnancy: atenolol can harm the baby's growth, so safer options are preferred. Breastfeeding: only on a doctor's advice, and watch the baby for slow heartbeat or low sugar"
+  ],
+  "forms": "Commonly marketed in India as tablets with amlodipine 2.5 mg or 5 mg and atenolol 25 mg or 50 mg, including S-amlodipine versions.",
+  "storage": "Store as directed on the pack, usually at room temperature, away from moisture, heat and direct light, and out of the reach of children.",
+  "tradeNote": "A long-standing cardiovascular combination prescribed by physicians and cardiologists for chronic use. Refill regularity matters, as missed atenolol can be risky. Sell against a prescription.",
+  "faq": [
+    {
+      "q": "Why combine amlodipine with atenolol?",
+      "a": "They lower pressure in different ways, and atenolol can offset the faster heartbeat sometimes seen with amlodipine."
+    },
+    {
+      "q": "Can I stop this tablet when my blood pressure is normal?",
+      "a": "No. Normal readings show it is working. Stopping atenolol suddenly can be dangerous."
+    },
+    {
+      "q": "Why are my ankles swelling?",
+      "a": "Amlodipine commonly causes ankle swelling. Tell your doctor, who may adjust the dose or medicine."
+    },
+    {
+      "q": "Can people with asthma take it?",
+      "a": "Atenolol can narrow airways in some people. Tell the doctor about asthma or COPD before starting."
+    },
+    {
+      "q": "Is amlodipine with atenolol approved in India?",
+      "a": "CDSCO's approved list records amlodipine 5 mg with atenolol 50 mg from 1996 for hypertension."
+    }
+  ],
+  "hi": {
+    "name": "एम्लोडिपिन + एटेनोलोल",
+    "title": "एम्लोडिपिन + एटेनोलोल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह blood pressure की दो दवाओं वाली गोली है। एम्लोडिपिन नसें चौड़ी करती है और एटेनोलोल दिल की धड़कन धीमी करती है। अचानक बंद न करें।",
+    "uses": [
+      "एक दवा से काबू न होने वाला BP",
+      "BP के साथ stable angina"
+    ],
+    "howItWorks": "एक घटक नसों को ढीला करता है, दूसरा दिल पर भार घटाता है।",
+    "sideEffects": [
+      "टखनों में सूजन",
+      "थकान",
+      "ठंडे हाथ-पैर",
+      "गंभीर: धड़कन बहुत धीमी, सांस फूलना"
+    ],
+    "precautions": [
+      "अचानक बंद न करें",
+      "asthma, diabetes बताएं",
+      "धीमी धड़कन, heart block या बेकाबू heart failure में न लें",
+      "गर्भावस्था: atenolol बच्चे के विकास को नुकसान पहुंचा सकता है, इसलिए सुरक्षित विकल्प को प्राथमिकता दी जाती है। स्तनपान: केवल डॉक्टर की सलाह पर, और बच्चे में धीमी धड़कन या कम शुगर पर नजर रखें"
+    ],
+    "faq": [
+      {
+        "q": "BP ठीक हो जाए तो बंद करें?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "सूजन क्यों?",
+        "a": "एम्लोडिपिन से हो सकती है।"
+      },
+      {
+        "q": "sugar के मरीज़ क्या ध्यान रखें?",
+        "a": "कम शुगर के लक्षण छिप सकते हैं।"
+      },
+      {
+        "q": "भारत में स्वीकृत?",
+        "a": "हां, CDSCO सूची में 1996 से।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: List of approved fixed dose combinations up to December 2019",
+      "url": "https://www.cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/lApproved%20FD%20list%20till%2031st%20Dec2019.pdf"
+    },
+    {
+      "title": "DailyMed: Atenolol tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c7a8830a-5eda-4f0e-bf03-61ee8ed6558d"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Amlodipine",
+      "url": "https://medlineplus.gov/druginfo/meds/a692044.html"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

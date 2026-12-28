@@ -1,0 +1,123 @@
+{
+  "slug": "metoprolol-succinate",
+  "name": "Metoprolol Succinate",
+  "therapeuticClass": "Cardioselective beta-blocker",
+  "category": "cardiovascular-hypertension",
+  "aliases": [
+    "Metoprolol ER",
+    "Metoprolol XL",
+    "मेटोप्रोलोल सक्सिनेट"
+  ],
+  "metaTitle": "Metoprolol Succinate: Uses and Side Effects",
+  "metaDescription": "Metoprolol succinate is an extended-release beta-blocker for blood pressure, angina and heart failure. Read warnings, cautions and forms.",
+  "description": "Metoprolol succinate is the extended-release form of metoprolol, a beta-blocker that mainly acts on the heart. It is used for high blood pressure, angina and stable heart failure. It should not be stopped suddenly and needs a registered medical practitioner’s prescription.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Metoprolol blocks beta-1 receptors, so the heart beats slower and with less force and needs less oxygen. The succinate formulation releases the drug steadily over the day. At higher exposure its selectivity is reduced and it can affect the airways.",
+  "uses": [
+    "Hypertension",
+    "Angina pectoris",
+    "Stable symptomatic heart failure, to reduce death and hospital admission"
+  ],
+  "sideEffects": {
+    "common": [
+      "Tiredness",
+      "Dizziness",
+      "Slow heartbeat",
+      "Diarrhoea",
+      "Depressed mood or sleep disturbance"
+    ],
+    "serious": [
+      "Severe bradycardia or heart block",
+      "Worsening heart failure",
+      "Severe angina or heart attack after sudden stopping",
+      "Bronchospasm",
+      "Masked low blood sugar"
+    ]
+  },
+  "precautions": [
+    "Do not stop abruptly, especially with coronary disease",
+    "Contraindicated in severe bradycardia, advanced heart block, sick sinus syndrome without a pacemaker, cardiogenic shock and decompensated heart failure",
+    "Care in asthma, diabetes, liver and thyroid disease",
+    "CYP2D6 inhibitors such as fluoxetine raise levels",
+    "Care with verapamil, diltiazem, digoxin and clonidine",
+    "Tell the anaesthetist before surgery",
+    "Pregnancy: take only on your doctor's advice and do not stop on your own. Breastfeeding: small amounts pass into milk, so tell your doctor and watch the baby for slow heartbeat"
+  ],
+  "forms": "Marketed in India as prolonged-release tablets such as 25 mg, 50 mg and 100 mg, and in combinations with amlodipine, telmisartan or ramipril.",
+  "storage": "Store as directed on the pack, usually below 25 to 30 degrees C, dry and away from light, out of the reach of children.",
+  "tradeNote": "This is a core cardiac segment product for cardiologists and physicians with steady chronic demand. Keep succinate (extended release) and tartrate packs clearly separated, since they are not dosed the same. Supply against prescription.",
+  "faq": [
+    {
+      "q": "What is the difference between metoprolol succinate and tartrate?",
+      "a": "Succinate is the extended-release form taken for a steady effect, and tartrate is usually immediate release. Only succinate carries the heart failure indication in US labelling. Do not swap them yourself."
+    },
+    {
+      "q": "Can metoprolol succinate tablets be crushed?",
+      "a": "Do not crush or chew them, because that destroys the slow release. Some scored tablets may be split if the leaflet says so."
+    },
+    {
+      "q": "What happens if I stop metoprolol suddenly?",
+      "a": "Chest pain can worsen and heart attack or rhythm problems can follow. Doctors reduce it gradually."
+    },
+    {
+      "q": "Is metoprolol safe in asthma?",
+      "a": "It is relatively selective for the heart but can still narrow airways. Tell your doctor about asthma before starting."
+    },
+    {
+      "q": "Does metoprolol hide low sugar?",
+      "a": "Yes, it can mask a fast heartbeat from low sugar. People with diabetes should check glucose regularly."
+    }
+  ],
+  "hi": {
+    "name": "मेटोप्रोलोल सक्सिनेट",
+    "title": "मेटोप्रोलोल सक्सिनेट के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "मेटोप्रोलोल सक्सिनेट धीरे असर छोड़ने वाली beta-blocker दवा है, जो हाई BP, एंजाइना और स्थिर हार्ट फेल्योर में दी जाती है। डॉक्टर के बिना बंद न करें।",
+    "uses": [
+      "हाई ब्लड प्रेशर",
+      "एंजाइना",
+      "स्थिर हार्ट फेल्योर"
+    ],
+    "howItWorks": "यह दिल की धड़कन और ज़ोर घटाकर उसकी ऑक्सीजन जरूरत कम करती है।",
+    "sideEffects": [
+      "थकान, चक्कर",
+      "धीमी धड़कन",
+      "सांस फूलना (गंभीर)",
+      "शुगर गिरने के संकेत छिपना"
+    ],
+    "precautions": [
+      "अचानक बंद न करें",
+      "बहुत धीमी धड़कन या heart block में न लें",
+      "दमा या शुगर हो तो बताएं",
+      "गोली न कुचलें",
+      "गर्भावस्था: केवल डॉक्टर की सलाह पर लें और खुद बंद न करें। स्तनपान: थोड़ी मात्रा दूध में जाती है, इसलिए डॉक्टर को बताएं और बच्चे में धीमी धड़कन पर नजर रखें"
+    ],
+    "faq": [
+      {
+        "q": "succinate और tartrate में क्या फर्क है?",
+        "a": "succinate धीरे असर छोड़ती है; दोनों को खुद न बदलें।"
+      },
+      {
+        "q": "क्या अचानक बंद कर सकते हैं?",
+        "a": "नहीं, दिल पर गंभीर असर हो सकता है।"
+      },
+      {
+        "q": "दमा हो तो?",
+        "a": "डॉक्टर को पहले बताएं।"
+      },
+      {
+        "q": "धड़कन बहुत धीमी लगे तो?",
+        "a": "तुरंत डॉक्टर से मिलें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Metoprolol succinate prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=26d22b60-4414-40e3-9157-5e67340a0106"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

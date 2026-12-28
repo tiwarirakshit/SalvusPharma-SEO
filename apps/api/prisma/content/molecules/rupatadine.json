@@ -1,0 +1,118 @@
+{
+  "slug": "rupatadine",
+  "name": "Rupatadine",
+  "therapeuticClass": "Second generation antihistamine and PAF antagonist",
+  "category": "antihistamines-anti-allergics",
+  "aliases": [
+    "Rupatadine fumarate"
+  ],
+  "metaTitle": "Rupatadine: Uses, Side Effects, Forms",
+  "metaDescription": "Rupatadine is an antihistamine for allergic rhinitis and urticaria in adults and children. Side effects, grapefruit and drug cautions.",
+  "description": "Rupatadine is a second generation antihistamine that also blocks platelet activating factor. It is used to relieve the symptoms of allergic rhinitis and chronic urticaria. It is approved in Europe and marketed in India, but it is not an FDA approved medicine in the United States.",
+  "schedule": "",
+  "mechanism": "Rupatadine blocks peripheral H1 histamine receptors, which reduces sneezing, runny nose, itching and weals. It also opposes platelet activating factor, another allergy messenger. One of its breakdown products is desloratadine, which keeps the antihistamine effect going. It crosses poorly into the brain, though some people still feel sleepy.",
+  "uses": [
+    "Allergic rhinitis in adults and adolescents",
+    "Urticaria in adults and adolescents"
+  ],
+  "sideEffects": {
+    "common": [
+      "Sleepiness",
+      "Headache",
+      "Tiredness",
+      "Dry mouth",
+      "Dizziness"
+    ],
+    "serious": [
+      "Severe allergic reaction",
+      "Palpitations or fast heartbeat",
+      "Fainting",
+      "Raised liver enzymes"
+    ]
+  },
+  "precautions": [
+    "Do not take with grapefruit juice",
+    "Avoid strong CYP3A4 inhibitors such as ketoconazole and erythromycin",
+    "Caution with heart rhythm problems, low potassium or QT prolongation",
+    "Not advised in moderate or severe kidney or liver impairment where labelled",
+    "Check alertness before driving, especially with alcohol or sedatives",
+    "Pregnancy: preferably avoided. Breastfeeding: take only if your doctor decides the benefit outweighs the risk"
+  ],
+  "forms": "Commonly marketed in India as 10 mg tablets and 1 mg per ml oral solution, sometimes combined with montelukast.",
+  "storage": "Store as directed on the pack, usually below 30°C, protected from moisture and light, and out of the reach of children.",
+  "tradeNote": "Rupatadine sits in the anti-allergy range with seasonal peaks, prescribed by ENT specialists, dermatologists, physicians and paediatricians. Order the syrup with care, since expiry after opening is shorter than the tablet shelf life.",
+  "faq": [
+    {
+      "q": "What is rupatadine used for?",
+      "a": "It relieves allergic rhinitis and urticaria symptoms such as sneezing, itching and weals."
+    },
+    {
+      "q": "Does rupatadine cause sleep?",
+      "a": "It can. Many people stay alert, but check how you feel before driving or using machinery."
+    },
+    {
+      "q": "Why avoid grapefruit juice?",
+      "a": "Grapefruit raises rupatadine levels in the blood, which increases side effects."
+    },
+    {
+      "q": "How is it different from cetirizine?",
+      "a": "Both are antihistamines. Rupatadine also opposes platelet activating factor. That does not make it right for everyone."
+    },
+    {
+      "q": "Can young children use it?",
+      "a": "Only the oral solution is meant for ages 2 to 11 in the European label, and under medical advice."
+    }
+  ],
+  "hi": {
+    "name": "रूपाटाडीन",
+    "title": "रूपाटाडीन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "रूपाटाडीन एलर्जी की दवा है, जो allergic rhinitis और पित्ती (urticaria) के लक्षण घटाती है। यह यूरोप में मंज़ूर है, US FDA में नहीं।",
+    "uses": [
+      "allergic rhinitis",
+      "पित्ती"
+    ],
+    "howItWorks": "यह histamine और PAF दोनों के असर को रोकती है।",
+    "sideEffects": [
+      "नींद",
+      "सिरदर्द",
+      "थकान",
+      "मुंह सूखना",
+      "गंभीर: धड़कन तेज़ होना"
+    ],
+    "precautions": [
+      "grapefruit juice के साथ न लें",
+      "ketoconazole, erythromycin लेते हों तो बताएं",
+      "धड़कन की बीमारी हो तो बताएं",
+      "वाहन चलाने में सावधानी",
+      "गर्भावस्था: बेहतर है कि न लें। स्तनपान: तभी लें जब डॉक्टर लाभ को जोखिम से ज्यादा मानें"
+    ],
+    "faq": [
+      {
+        "q": "यह किस काम की है?",
+        "a": "एलर्जी के लक्षणों में।"
+      },
+      {
+        "q": "क्या नींद आती है?",
+        "a": "कुछ लोगों को।"
+      },
+      {
+        "q": "बच्चों को दे सकते हैं?",
+        "a": "डॉक्टर की सलाह पर syrup।"
+      },
+      {
+        "q": "cetirizine से फर्क?",
+        "a": "यह PAF पर भी असर करती है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "EMC: Rupatadine 10 mg tablets summary of product characteristics",
+      "url": "https://www.medicines.org.uk/emc/product/2501/smpc"
+    },
+    {
+      "title": "CDSCO: Fixed dose combination page (approval and prohibition lists)",
+      "url": "https://cdsco.gov.in/opencms/opencms/en/Drugs/FDC/"
+    }
+  ]
+}

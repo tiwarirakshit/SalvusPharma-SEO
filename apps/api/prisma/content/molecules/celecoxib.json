@@ -1,0 +1,126 @@
+{
+  "slug": "celecoxib",
+  "name": "Celecoxib",
+  "therapeuticClass": "Selective COX-2 inhibitor NSAID",
+  "category": "analgesics-nsaids",
+  "aliases": [],
+  "metaTitle": "Celecoxib: Uses, Side Effects, Warnings",
+  "metaDescription": "Celecoxib for arthritis and acute pain: approved uses, heart and stomach boxed warning, contraindications, common capsule strengths in India.",
+  "description": "Celecoxib is a non-steroidal anti-inflammatory drug that mainly blocks the COX-2 enzyme. It relieves pain and swelling in osteoarthritis, rheumatoid arthritis, juvenile arthritis and ankylosing spondylitis, and is used for short-term acute pain and period pain. It carries a boxed warning on heart and stomach risks.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "By inhibiting COX-2, celecoxib reduces prostaglandins that cause inflammation and pain. At usual doses it spares most COX-1, which protects the stomach lining, so ulcers are less frequent than with older NSAIDs but still occur, especially with aspirin.",
+  "uses": [
+    "Osteoarthritis",
+    "Rheumatoid arthritis",
+    "Juvenile rheumatoid arthritis from age 2",
+    "Ankylosing spondylitis",
+    "Acute pain",
+    "Primary dysmenorrhoea"
+  ],
+  "sideEffects": {
+    "common": [
+      "Stomach pain",
+      "Indigestion",
+      "Diarrhoea",
+      "Swelling of feet",
+      "Upper respiratory symptoms",
+      "Dizziness"
+    ],
+    "serious": [
+      "Heart attack or stroke",
+      "Stomach bleeding or perforation",
+      "Kidney injury",
+      "Liver injury",
+      "Severe skin reactions",
+      "High blood pressure or heart failure"
+    ]
+  },
+  "precautions": [
+    "Contraindicated around coronary artery bypass surgery",
+    "Contraindicated after asthma or allergy with aspirin or other NSAIDs",
+    "Avoid in sulfonamide allergy as per labelling",
+    "Care with blood thinners, ACE inhibitors, diuretics and lithium",
+    "Heart, kidney or ulcer disease needs a careful risk review",
+    "Pregnancy: avoid from about 20 weeks unless your doctor advises, and do not take it from about 30 weeks. Breastfeeding: little passes into milk, but use only on your doctor's advice"
+  ],
+  "forms": "Commonly marketed in India as 100 mg and 200 mg capsules or tablets.",
+  "storage": "Store below the temperature printed on the pack, dry and away from children.",
+  "tradeNote": "Celecoxib serves the orthopaedic and rheumatology segment where stomach tolerance matters. It is prescription only; stock moves through orthopaedicians, rheumatologists and physicians, and claims of being risk free must never be made.",
+  "faq": [
+    {
+      "q": "Is celecoxib safer for the stomach than diclofenac?",
+      "a": "It tends to cause fewer ulcers than non-selective NSAIDs, but bleeding can still occur, and heart risk remains. A doctor should weigh both."
+    },
+    {
+      "q": "Can heart patients take celecoxib?",
+      "a": "It raises the risk of heart attack and stroke, and is not used around bypass surgery. People with heart disease need specialist advice first."
+    },
+    {
+      "q": "Does celecoxib thin the blood like aspirin?",
+      "a": "No. It does not replace low-dose aspirin for heart protection, and combining them raises stomach bleeding risk."
+    },
+    {
+      "q": "Can it be taken for fever?",
+      "a": "It is labelled for pain and arthritis conditions, not as a routine fever medicine."
+    },
+    {
+      "q": "Is celecoxib sold without prescription in India?",
+      "a": "No. It is a Schedule H medicine."
+    }
+  ],
+  "hi": {
+    "name": "सेलेकॉक्सिब",
+    "title": "सेलेकॉक्सिब के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "सेलेकॉक्सिब COX-2 रोकने वाली दर्द और सूजन की NSAID दवा है, जो गठिया और तेज़ दर्द में दी जाती है। हृदय और पेट के जोखिम रहते हैं।",
+    "uses": [
+      "osteoarthritis",
+      "rheumatoid arthritis",
+      "2 साल से ऊपर बच्चों का juvenile arthritis",
+      "ankylosing spondylitis",
+      "अचानक होने वाला दर्द",
+      "माहवारी का दर्द"
+    ],
+    "howItWorks": "यह सूजन पैदा करने वाले prostaglandins बनना घटाती है।",
+    "sideEffects": [
+      "पेट दर्द",
+      "अपच",
+      "पैरों में सूजन",
+      "गंभीर: सीने में दर्द, काला मल, त्वचा पर छाले"
+    ],
+    "precautions": [
+      "bypass surgery के समय न लें",
+      "aspirin से asthma होता हो तो न लें",
+      "kidney, दिल या ulcer रोग बताएं",
+      "sulfonamide (sulfa) allergy हो तो न लें",
+      "गर्भावस्था: लगभग 20 हफ़्ते के बाद डॉक्टर की सलाह के बिना न लें, और लगभग 30 हफ़्ते के बाद बिल्कुल न लें। स्तनपान: दूध में बहुत कम जाती है, फिर भी केवल डॉक्टर की सलाह पर लें"
+    ],
+    "faq": [
+      {
+        "q": "क्या सेलेकॉक्सिब पेट के लिए सुरक्षित है?",
+        "a": "खतरा कम है पर खत्म नहीं।"
+      },
+      {
+        "q": "क्या दिल के मरीज़ ले सकते हैं?",
+        "a": "केवल डॉक्टर की साफ़ सलाह पर।"
+      },
+      {
+        "q": "क्या यह aspirin की जगह ले सकती है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "क्या बिना पर्ची मिलती है?",
+        "a": "नहीं, यह Schedule H दवा है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Celecoxib capsules prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fd569104-8243-48fa-8e93-5a08654ad6dd"
+    },
+    {
+      "title": "MedlinePlus: Celecoxib",
+      "url": "https://medlineplus.gov/druginfo/meds/a699022.html"
+    }
+  ]
+}

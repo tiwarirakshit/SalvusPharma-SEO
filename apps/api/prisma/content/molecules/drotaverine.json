@@ -1,0 +1,123 @@
+{
+  "slug": "drotaverine",
+  "name": "Drotaverine",
+  "therapeuticClass": "Smooth muscle antispasmodic",
+  "category": "gastroenterology-antacids",
+  "aliases": [
+    "Drotaverine hydrochloride"
+  ],
+  "metaTitle": "Drotaverine: Uses, Side Effects, Forms",
+  "metaDescription": "Drotaverine is an antispasmodic for cramps of the gut, bile duct and urinary tract. Not FDA approved. Uses, cautions and forms.",
+  "regulatoryNote": "Drotaverine is not approved by the US FDA or as a centrally authorised EU medicine; it is marketed under national approvals in several countries and in India. Some combinations with it are prohibited in India, such as drotaverine + omeprazole and drotaverine + clidinium + chlordiazepoxide.",
+  "description": "Drotaverine is an antispasmodic that relaxes smooth muscle. It is used for cramping pain from the gut, gallbladder and bile ducts, urinary tract and periods. It is not FDA approved but is widely used in India and parts of Europe and Asia. It should be taken only as advised by a registered medical practitioner.",
+  "schedule": "",
+  "mechanism": "Drotaverine inhibits phosphodiesterase type 4, raising cyclic AMP inside smooth muscle cells, which makes them relax. It is not anticholinergic, so it avoids many effects such as dry mouth that other antispasmodics cause.",
+  "uses": [
+    "Spasm of bile ducts or gallbladder, as with gallstones",
+    "Urinary tract colic such as with stones or cystitis",
+    "Gastrointestinal cramps",
+    "Painful periods as adjunct"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Constipation",
+      "Headache",
+      "Dizziness",
+      "Sleeplessness"
+    ],
+    "serious": [
+      "Low blood pressure, mainly after injection",
+      "Allergic reaction or collapse with injection, partly from sulfite excipients",
+      "Palpitations"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in severe liver, kidney or heart failure in national labels",
+    "Care with low blood pressure",
+    "Injections should be given by trained staff with the person lying down",
+    "Children need product-specific age limits",
+    "May reduce the effect of levodopa",
+    "Pregnancy: use with caution on medical advice, and the injection is not used during labour. Breastfeeding: not recommended",
+    "Pain with fever, jaundice or blood in urine needs urgent assessment"
+  ],
+  "forms": "Marketed in India as tablets of 40 mg and 80 mg, injection, and combinations with mefenamic acid or aceclofenac, among others.",
+  "storage": "Store tablets and ampoules protected from light at the labelled temperature.",
+  "tradeNote": "Sold in the gastrointestinal, surgical and gynaecology space with physicians and surgeons as prescribers. Keep injection stock protected from light and check every combination against the CDSCO lists.",
+  "faq": [
+    {
+      "q": "What kind of pain is drotaverine for?",
+      "a": "Cramping or colicky pain from smooth muscle, not headache or joint pain."
+    },
+    {
+      "q": "Is drotaverine FDA approved?",
+      "a": "No. It is marketed under national approvals in India and several other countries."
+    },
+    {
+      "q": "Does it cause dry mouth?",
+      "a": "Usually not, because it does not block acetylcholine like dicyclomine does."
+    },
+    {
+      "q": "Can it be used for kidney stone pain?",
+      "a": "Doctors use it as part of treatment. Stones may also need pain relief, imaging and procedures."
+    },
+    {
+      "q": "Is the injection safe at home?",
+      "a": "No. It can drop blood pressure and cause reactions, so it needs a health professional."
+    }
+  ],
+  "hi": {
+    "name": "ड्रोटावेरिन",
+    "title": "ड्रोटावेरिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "ड्रोटावेरिन मांसपेशी की ऐंठन घटाने वाली antispasmodic दवा है, जो पेट, पित्त नली, मूत्र मार्ग और माहवारी के मरोड़ में दी जाती है। यह FDA approved नहीं है। डॉक्टर की सलाह लें।",
+    "uses": [
+      "पित्त की थैली या नली का spasm",
+      "पथरी या cystitis का मूत्र मार्ग दर्द",
+      "पेट की ऐंठन",
+      "माहवारी का दर्द (सहायक)"
+    ],
+    "howItWorks": "यह smooth muscle को ढीला करती है।",
+    "sideEffects": [
+      "मितली",
+      "कब्ज",
+      "सिरदर्द",
+      "गंभीर: injection से BP गिरना या allergy"
+    ],
+    "precautions": [
+      "गंभीर liver, गुर्दा या हृदय रोग में न लें",
+      "injection प्रशिक्षित व्यक्ति लगाए",
+      "levodopa लेते हों तो बताएं",
+      "बुखार या पीलिया हो तो तुरंत दिखाएं",
+      "गर्भावस्था: डॉक्टर की सलाह से सावधानी के साथ; प्रसव के दौरान injection नहीं",
+      "स्तनपान के दौरान लेने की सलाह नहीं है"
+    ],
+    "faq": [
+      {
+        "q": "किस दर्द में काम आती है?",
+        "a": "मरोड़ वाले दर्द में।"
+      },
+      {
+        "q": "क्या FDA approved है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "क्या मुंह सूखता है?",
+        "a": "आम तौर पर नहीं।"
+      },
+      {
+        "q": "घर पर injection लगाएं?",
+        "a": "नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "ANMDM Romania: Drotaverine injection SmPC",
+      "url": "https://anm.ro/_/_RCP/RCP_6973_10.10.14.pdf"
+    },
+    {
+      "title": "CDSCO: Updated list of banned drugs and prohibited combinations",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/Updated%20Banned%20Drugs%20List.pdf"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "slug": "ipratropium",
+  "name": "Ipratropium",
+  "therapeuticClass": "Short-acting anticholinergic bronchodilator",
+  "category": "respiratory-cold-cough",
+  "aliases": [
+    "ipratropium bromide"
+  ],
+  "metaTitle": "Ipratropium: Uses, Side Effects, Inhalers",
+  "metaDescription": "Ipratropium bromide is an anticholinergic bronchodilator for COPD and, with a beta agonist, acute wheeze. Nasal spray use, side effects, cautions.",
+  "description": "Ipratropium bromide is an inhaled anticholinergic that opens narrowed airways. It is used mainly for bronchospasm in chronic obstructive pulmonary disease, and alongside a beta agonist in acute asthma attacks. A nasal spray form reduces a runny nose. It is not a stand-alone rescue medicine for sudden severe breathlessness.",
+  "schedule": "",
+  "mechanism": "Ipratropium blocks muscarinic receptors on airway smooth muscle and glands. This prevents vagal nerve signals from tightening the airways and, in the nose, reduces watery secretion. Very little is absorbed, so whole-body effects are limited. Its onset is slower than that of salbutamol.",
+  "uses": [
+    "Bronchospasm in COPD including chronic bronchitis and emphysema",
+    "Add-on to a beta agonist in acute asthma under medical care",
+    "Runny nose in allergic and non-allergic rhinitis (nasal spray)"
+  ],
+  "sideEffects": {
+    "common": [
+      "Dry mouth",
+      "Cough and throat irritation",
+      "Headache",
+      "Bitter taste",
+      "Nose dryness or minor nosebleed with spray"
+    ],
+    "serious": [
+      "Paradoxical bronchospasm",
+      "Acute angle-closure glaucoma if mist reaches the eyes",
+      "Urinary retention",
+      "Severe allergic reaction"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in hypersensitivity to ipratropium, atropine or derivatives",
+    "Keep mist away from eyes and use a mouthpiece where possible",
+    "Caution with glaucoma, enlarged prostate or bladder neck obstruction",
+    "Avoid doubling up with other anticholinergic inhalers without advice",
+    "Worsening breathlessness needs emergency care",
+    "Pregnancy: use inhaled ipratropium only if a doctor advises; do not stop a needed breathing medicine on your own",
+    "Breastfeeding: only on a doctor's advice"
+  ],
+  "forms": "Commonly marketed in India as metered dose inhalers, nebuliser solutions and, less often, nasal spray, alone or with a beta agonist.",
+  "storage": "Protect canisters from heat and puncture; discard opened nebuliser units as the leaflet directs.",
+  "tradeNote": "A respiratory line used by chest physicians, general physicians, paediatricians and hospitals. Nebuliser vials and inhalers need careful handling of heat and expiry. Sell against prescription and keep records.",
+  "faq": [
+    {
+      "q": "What is ipratropium used for?",
+      "a": "It relaxes airways in COPD and is added to a reliever in acute asthma. The nasal spray is for a watery runny nose."
+    },
+    {
+      "q": "Is ipratropium a steroid?",
+      "a": "No. It is an anticholinergic bronchodilator and does not treat airway inflammation."
+    },
+    {
+      "q": "How is it different from salbutamol?",
+      "a": "Salbutamol stimulates beta receptors and acts faster. Ipratropium blocks nerve signals and starts more slowly, so the two are often paired."
+    },
+    {
+      "q": "Why should the mist not touch the eyes?",
+      "a": "It can dilate the pupil, blur vision or trigger angle-closure glaucoma in susceptible people."
+    },
+    {
+      "q": "Can a child use it?",
+      "a": "Yes in some situations, under a doctor's prescription with age-appropriate device and strength."
+    }
+  ],
+  "hi": {
+    "name": "इप्राट्रोपियम",
+    "title": "इप्राट्रोपियम के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "इप्राट्रोपियम bromide सांस की नलियां खोलने वाली inhaled दवा है, मुख्य रूप से COPD में। तीव्र दमा के दौरे में इसे दूसरी bronchodilator के साथ अस्पताल में दिया जाता है।",
+    "uses": [
+      "COPD में सांस की नली सिकुड़ना",
+      "दमा के दौरे में सहायक",
+      "nasal spray से बहती नाक"
+    ],
+    "howItWorks": "यह नसों के उस संकेत को रोकती है जो सांस की नली को सिकोड़ता है।",
+    "sideEffects": [
+      "मुंह सूखना",
+      "खांसी",
+      "सिरदर्द",
+      "गंभीर: सांस और बिगड़ना, आंख में दबाव"
+    ],
+    "precautions": [
+      "atropine एलर्जी में न लें",
+      "दवा की फुहार आंख में न जाने दें",
+      "prostate या glaucoma बताएं",
+      "सांस ज्यादा फूले तो तुरंत अस्पताल जाएं",
+      "गर्भावस्था: inhaled ipratropium डॉक्टर की सलाह पर लें; ज़रूरी सांस की दवा खुद बंद न करें",
+      "स्तनपान: केवल डॉक्टर की सलाह पर"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह steroid है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "salbutamol से अलग कैसे?",
+        "a": "इसका असर थोड़ा धीरे शुरू होता है और तरीका अलग है।"
+      },
+      {
+        "q": "किस बीमारी में दी जाती है?",
+        "a": "COPD और कुछ मामलों में दमा।"
+      },
+      {
+        "q": "क्या आंख के लिए खतरा है?",
+        "a": "दवा की फुहार आंख में जाने से glaucoma का दौरा पड़ सकता है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Ipratropium bromide and albuterol inhalation solution",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0b0587df-b4bd-4fae-9d79-c71362c0314b"
+    },
+    {
+      "title": "MedlinePlus: Ipratropium oral inhalation",
+      "url": "https://medlineplus.gov/druginfo/meds/a695021.html"
+    }
+  ]
+}

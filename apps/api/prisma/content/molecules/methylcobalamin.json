@@ -1,0 +1,111 @@
+{
+  "slug": "methylcobalamin",
+  "description": "Methylcobalamin (mecobalamin) is an active form of vitamin B12 used for peripheral neuropathy, and in injection form for megaloblastic anaemia caused by vitamin B12 deficiency. Numbness and tingling have many causes, so a registered medical practitioner should find the cause and prescribe it where suitable.",
+  "schedule": "",
+  "mechanism": "Methylcobalamin is a coenzyme form of vitamin B12. It helps the enzyme methionine synthase turn homocysteine into methionine, a step needed for making DNA, proteins and nerve myelin. It supports the maintenance and repair of nerve cells and the formation of red blood cells. It does not correct other causes of neuropathy.",
+  "uses": [
+    "Peripheral neuropathy (nerve damage) as assessed by a doctor",
+    "Numbness, tingling or pain due to peripheral neuropathy",
+    "Megaloblastic anaemia caused by vitamin B12 deficiency (injection)",
+    "Supportive part of a doctor's plan that also treats the cause of neuropathy"
+  ],
+  "sideEffects": {
+    "common": [
+      "Loss of appetite",
+      "Nausea or vomiting",
+      "Diarrhoea",
+      "Rash"
+    ],
+    "serious": [
+      "Severe allergic reaction, particularly with injections",
+      "Persisting or worsening numbness or weakness that needs re-evaluation"
+    ]
+  },
+  "precautions": [
+    "Do not use if allergic to mecobalamin or any ingredient",
+    "A label advises against continuing for months if there is no clinical response",
+    "Prolonged large doses are not advised for people who handle mercury or mercury compounds",
+    "Testing for B12 deficiency and other causes such as diabetes should not be skipped",
+    "Long-term metformin or acid-reducing medicines can lower B12, so tell the doctor",
+    "Discuss use in pregnancy and breastfeeding with a doctor",
+    "Protect tablets and injections from light"
+  ],
+  "forms": "Commonly marketed in India as tablets and injections, alone or in combinations with other B vitamins, alpha lipoic acid, pregabalin or gabapentin.",
+  "storage": "Store as directed on the pack, protected from light and moisture, and out of the reach of children.",
+  "tradeNote": "Methylcobalamin is widely stocked in the neuropathy and vitamin supplement segments, often in combinations whose schedule may differ. Usual prescribers include physicians, neurologists, diabetologists and orthopaedicians. Supply as advised by a registered medical practitioner, keep batch and expiry records, and confirm the current schedule status with your State Drugs Control authority.",
+  "faq": [
+    {
+      "q": "What is methylcobalamin used for?",
+      "a": "Methylcobalamin is used for peripheral neuropathy, and the injection is also used for megaloblastic anaemia due to vitamin B12 deficiency. A doctor should first find out why you have symptoms."
+    },
+    {
+      "q": "Is methylcobalamin the same as vitamin B12?",
+      "a": "It is one of the active forms of vitamin B12. Other forms include cyanocobalamin and hydroxocobalamin. Your doctor chooses the form and route based on the cause and severity of the deficiency."
+    },
+    {
+      "q": "Can methylcobalamin cure numbness in hands and feet?",
+      "a": "Not necessarily. Numbness can come from diabetes, thyroid problems, nerve compression and other causes. The medicine may help some neuropathies, but the underlying cause needs its own treatment."
+    },
+    {
+      "q": "Can I take methylcobalamin every day without a prescription?",
+      "a": "Do not take it long term on your own. Symptoms may hide a condition that needs diagnosis, and a label advises stopping long use if there is no response. Ask your doctor."
+    },
+    {
+      "q": "Does metformin reduce vitamin B12?",
+      "a": "Long-term metformin can lower vitamin B12 levels in some people. If you take it and notice tingling or tiredness, ask your doctor about a B12 test."
+    }
+  ],
+  "hi": {
+    "name": "मिथाइलकोबालामिन",
+    "title": "मिथाइलकोबालामिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "मिथाइलकोबालामिन vitamin B12 का एक सक्रिय रूप है, जो नसों की कमजोरी (neuropathy) और B12 की कमी वाले एनीमिया में दिया जाता है। डॉक्टर की सलाह पर ही लें।",
+    "uses": [
+      "peripheral neuropathy (नसों का नुकसान)",
+      "neuropathy से सुन्नपन या झनझनाहट",
+      "B12 की कमी से megaloblastic anaemia (injection)",
+      "कारण के इलाज के साथ सहायक दवा"
+    ],
+    "howItWorks": "यह DNA, प्रोटीन और नसों की परत (myelin) बनने में मदद करता है।",
+    "sideEffects": [
+      "भूख कम लगना",
+      "मतली",
+      "दस्त",
+      "दाने",
+      "गंभीर: एलर्जी, खासकर injection से"
+    ],
+    "precautions": [
+      "एलर्जी हो तो न लें",
+      "फायदा न हो तो लंबे समय तक खुद से न लेते रहें",
+      "पारा (mercury) के साथ काम करने वाले सावधानी रखें",
+      "गर्भावस्था या स्तनपान में डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "मिथाइलकोबालामिन किस काम आता है?",
+        "a": "नसों की कमजोरी और B12 की कमी में। डॉक्टर की सलाह पर ही लें।"
+      },
+      {
+        "q": "क्या इससे हाथ-पैर का सुन्नपन ठीक हो जाता है?",
+        "a": "जरूरी नहीं। सुन्नपन के कई कारण होते हैं, जैसे डायबिटीज। पहले जांच कराएं।"
+      },
+      {
+        "q": "क्या metformin से B12 घटता है?",
+        "a": "लंबे समय तक लेने पर घट सकता है। डॉक्टर से जांच के बारे में पूछें।"
+      },
+      {
+        "q": "क्या इसे रोज खुद से ले सकते हैं?",
+        "a": "बिना डॉक्टर की सलाह के लंबे समय तक न लें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Eisai: Methycobal (mecobalamin) tablets package insert, English",
+      "url": "https://cdn.medpath.com/drug/instruction/20240511/24410a9e9f18cd3e775eb75d02429a5f.pdf"
+    },
+    {
+      "title": "PMDA: review report on mecobalamin (approved indications)",
+      "url": "https://www.pmda.go.jp/files/000277177.pdf"
+    }
+  ]
+}

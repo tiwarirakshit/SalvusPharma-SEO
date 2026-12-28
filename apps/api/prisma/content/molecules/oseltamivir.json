@@ -1,0 +1,121 @@
+{
+  "slug": "oseltamivir",
+  "name": "Oseltamivir",
+  "therapeuticClass": "Influenza neuraminidase inhibitor",
+  "category": "antivirals-antimalarials",
+  "aliases": [
+    "Oseltamivir phosphate"
+  ],
+  "metaTitle": "Oseltamivir: Uses, Side Effects, Schedule H1",
+  "metaDescription": "Oseltamivir for influenza A and B: how it works, when treatment should start, side effects, kidney cautions and its Schedule H1 status.",
+  "description": "Oseltamivir is an antiviral medicine for influenza A and B, including H1N1. It treats uncomplicated flu when started within about two days of symptoms and can prevent flu after exposure. It does not work against common cold viruses and does not replace the yearly flu vaccine. In India it is a Schedule H1 drug.",
+  "schedule": "Schedule H1 (prescription only, separate sales register)",
+  "mechanism": "Influenza virus uses the enzyme neuraminidase to cut itself free from an infected cell. Oseltamivir is converted in the liver to its active form, which blocks this enzyme, so new virus particles stay stuck and spread less. It is most useful early, while virus numbers are still rising.",
+  "uses": [
+    "Treatment of uncomplicated influenza A and B, started within 48 hours of symptoms",
+    "Prevention of influenza after exposure"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Vomiting",
+      "Headache",
+      "Pain"
+    ],
+    "serious": [
+      "Severe skin reactions including Stevens-Johnson syndrome",
+      "Anaphylaxis",
+      "Confusion or abnormal behaviour, especially in children with influenza"
+    ]
+  },
+  "precautions": [
+    "Contraindicated with serious allergy to oseltamivir",
+    "Kidney impairment needs dose review; not recommended in end-stage kidney disease without dialysis",
+    "Watch children for unusual behaviour",
+    "Live intranasal flu vaccine timing matters",
+    "Bacterial pneumonia needs separate treatment",
+    "Pregnancy: tell the doctor; it is used when flu treatment is needed, and data have not shown more birth defects",
+    "Breastfeeding: low levels pass into milk; the doctor decides based on the illness"
+  ],
+  "forms": "Commonly marketed in India as 30 mg, 45 mg and 75 mg capsules and powder for oral suspension.",
+  "storage": "Store capsules as on the pack; a mixed suspension has a short shelf life and usually needs refrigeration.",
+  "tradeNote": "A seasonal antiviral with demand spikes during flu outbreaks. It is in Schedule H1, so supply only on prescription and enter each sale in the separate H1 register with prescriber, patient, drug and quantity.",
+  "faq": [
+    {
+      "q": "What is oseltamivir used for?",
+      "a": "It treats and helps prevent influenza A and B. It is not for ordinary colds, dengue or COVID-19."
+    },
+    {
+      "q": "Why must it be started early?",
+      "a": "It stops new virus from spreading, so benefit is greatest when treatment begins within 48 hours. Doctors may still use it later in severely ill patients."
+    },
+    {
+      "q": "Is oseltamivir a Schedule H1 drug in India?",
+      "a": "Yes. G.S.R. 95(E) of 5 February 2024 added oseltamivir and zanamivir to Schedule H1."
+    },
+    {
+      "q": "Can oseltamivir replace the flu shot?",
+      "a": "No. Yearly vaccination is still the main protection against influenza."
+    },
+    {
+      "q": "Can it affect children's behaviour?",
+      "a": "Confusion and odd behaviour have been reported in children with flu. Watch closely and contact a doctor if this happens."
+    }
+  ],
+  "hi": {
+    "name": "ओसेल्टामिविर",
+    "title": "ओसेल्टामिविर के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "ओसेल्टामिविर influenza A और B (H1N1 सहित) की antiviral दवा है। लक्षण शुरू होने के 48 घंटे के भीतर सबसे असरदार है। भारत में यह Schedule H1 दवा है।",
+    "uses": [
+      "influenza A और B का इलाज, लक्षण के 48 घंटे के भीतर",
+      "संपर्क के बाद influenza से बचाव"
+    ],
+    "howItWorks": "यह वायरस के neuraminidase enzyme को रोकती है, जिससे वायरस आगे कम फैलता है।",
+    "sideEffects": [
+      "जी मिचलाना",
+      "उल्टी",
+      "सिरदर्द",
+      "गंभीर: त्वचा पर गंभीर reaction",
+      "बच्चों में भ्रम"
+    ],
+    "precautions": [
+      "किडनी रोग बताएं",
+      "बच्चों के व्यवहार पर नजर रखें",
+      "सामान्य सर्दी में न लें",
+      "गर्भावस्था: डॉक्टर को बताएं; flu के इलाज की ज़रूरत पर दी जाती है, आंकड़ों में जन्मदोष बढ़ते नहीं दिखे",
+      "स्तनपान: थोड़ी मात्रा दूध में जाती है; बीमारी देखकर डॉक्टर तय करें"
+    ],
+    "faq": [
+      {
+        "q": "कब शुरू करनी चाहिए?",
+        "a": "जितनी जल्दी हो सके, आम तौर पर 48 घंटे के भीतर।"
+      },
+      {
+        "q": "क्या बिना पर्ची मिलती है?",
+        "a": "नहीं, यह Schedule H1 दवा है।"
+      },
+      {
+        "q": "क्या यह vaccine की जगह ले सकती है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "क्या सर्दी-जुकाम में काम करती है?",
+        "a": "नहीं, केवल influenza में।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Oseltamivir phosphate capsules prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=40312c99-5374-41fa-a687-c70d97445e24"
+    },
+    {
+      "title": "Medical Dialogues: oseltamivir and zanamivir added to Schedule H1",
+      "url": "https://medicaldialogues.in/news/industry/pharma/by-doctors-prescription-only-oseltamivir-and-zanamivir-added-into-schedule-h1-drugs-124638"
+    },
+    {
+      "title": "CDSCO: draft G.S.R. 686(E) proposing oseltamivir and zanamivir in Schedule H1",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/Draft_Noti/DR_%20Draft_G.S.R.%20686%20(E)%20dt_25.09.2023_Inclusion%20of%20Oseltamivir%20and%20Zanamivir%20in%20Schedule%20H1.pdf"
+    }
+  ]
+}

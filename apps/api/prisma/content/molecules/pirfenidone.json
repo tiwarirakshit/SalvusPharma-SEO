@@ -1,0 +1,120 @@
+{
+  "slug": "pirfenidone",
+  "name": "Pirfenidone",
+  "therapeuticClass": "Antifibrotic",
+  "category": "respiratory-cold-cough",
+  "aliases": [
+    "Pirfenidone tablets"
+  ],
+  "metaTitle": "Pirfenidone: Uses in Lung Fibrosis, Safety",
+  "metaDescription": "Pirfenidone for idiopathic pulmonary fibrosis: how it slows scarring, liver monitoring, sun sensitivity, interactions and tablet forms.",
+  "description": "Pirfenidone is an antifibrotic medicine used for idiopathic pulmonary fibrosis (IPF), a condition in which lung tissue scars progressively. It slows the loss of lung function; it does not reverse existing scarring or cure the disease. Treatment needs liver blood tests, sun protection and specialist follow-up.",
+  "schedule": "",
+  "mechanism": "Pirfenidone dampens signals that drive fibroblasts to lay down collagen, including transforming growth factor beta, and has anti-inflammatory effects. The precise mechanism in IPF is not fully known. It is broken down mainly by the liver enzyme CYP1A2.",
+  "uses": [
+    "Idiopathic pulmonary fibrosis in adults"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Rash",
+      "Abdominal pain",
+      "Diarrhoea",
+      "Tiredness",
+      "Loss of appetite",
+      "Dizziness"
+    ],
+    "serious": [
+      "Drug-induced liver injury",
+      "Severe skin reactions including SJS and TEN",
+      "Severe photosensitivity",
+      "Marked weight loss",
+      "Angioedema"
+    ]
+  },
+  "precautions": [
+    "Check ALT, AST and bilirubin before and during treatment",
+    "Avoid sunlight and sunlamps; use sunscreen and covering clothes",
+    "Avoid strong CYP1A2 inhibitors such as fluvoxamine",
+    "Smoking lowers drug levels",
+    "Care in liver or kidney impairment",
+    "Take with food as advised to reduce nausea",
+    "Pregnancy and breastfeeding: human data are insufficient, so tell the doctor, who must weigh the need against the risk"
+  ],
+  "forms": "Commonly marketed in India as 200 mg, 400 mg and 600 mg tablets; check the label for other strengths.",
+  "storage": "Store as printed on the pack, protected from moisture and light, out of the reach of children.",
+  "tradeNote": "A specialist respiratory product with few but long-term patients, prescribed by pulmonologists. Plan continuity of supply against named prescriptions rather than holding large stock, and watch expiry on higher strengths.",
+  "faq": [
+    {
+      "q": "What is pirfenidone used for?",
+      "a": "Idiopathic pulmonary fibrosis, to slow the worsening of lung scarring."
+    },
+    {
+      "q": "Can pirfenidone cure lung fibrosis?",
+      "a": "No. It slows decline in many patients but does not remove scarring already present."
+    },
+    {
+      "q": "Why do I need liver tests?",
+      "a": "It can injure the liver, sometimes seriously. Tests are done before starting and regularly afterwards."
+    },
+    {
+      "q": "Why must I avoid the sun?",
+      "a": "The drug makes skin sensitive to ultraviolet light, causing burns and rash."
+    },
+    {
+      "q": "Does smoking affect pirfenidone?",
+      "a": "Yes. Smoking speeds its breakdown and lowers its effect, so stopping is advised."
+    }
+  ],
+  "hi": {
+    "name": "पर्फेनिडोन",
+    "title": "पर्फेनिडोन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "पर्फेनिडोन idiopathic pulmonary fibrosis (फेफड़ों में बढ़ते निशान) की दवा है। यह रोग की गति धीमी करती है, ठीक नहीं करती।",
+    "uses": [
+      "वयस्कों में idiopathic pulmonary fibrosis"
+    ],
+    "howItWorks": "यह निशान वाला ऊतक बनाने वाले संकेतों को कम करती है।",
+    "sideEffects": [
+      "मतली",
+      "दाने",
+      "भूख कम लगना",
+      "गंभीर: लिवर को नुकसान",
+      "धूप से जलन"
+    ],
+    "precautions": [
+      "लिवर जांच नियमित कराएं",
+      "धूप से बचें",
+      "धूम्रपान बंद करें",
+      "fluvoxamine जैसी दवा बताएं",
+      "गर्भावस्था और स्तनपान: जानकारी पर्याप्त नहीं है; डॉक्टर को बताएं, वही जरूरत और जोखिम तौलें"
+    ],
+    "faq": [
+      {
+        "q": "क्या इससे fibrosis ठीक होता है?",
+        "a": "नहीं, गति धीमी होती है।"
+      },
+      {
+        "q": "कौन सी जांच जरूरी है?",
+        "a": "लिवर की खून जांच।"
+      },
+      {
+        "q": "धूप में क्या करें?",
+        "a": "त्वचा ढकें और sunscreen लगाएं।"
+      },
+      {
+        "q": "धूम्रपान से असर?",
+        "a": "दवा का असर घट जाता है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Esbriet (pirfenidone) tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2e8c3537-36d7-4de5-9b5c-7a624b9a9e6e"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Pirfenidone",
+      "url": "https://medlineplus.gov/druginfo/meds/a615008.html"
+    }
+  ]
+}

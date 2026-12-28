@@ -1,0 +1,125 @@
+{
+  "slug": "trihexyphenidyl",
+  "name": "Trihexyphenidyl",
+  "therapeuticClass": "Anticholinergic antiparkinson agent",
+  "category": "neurology-neuropathic-pain",
+  "aliases": [
+    "Benzhexol",
+    "THP"
+  ],
+  "metaTitle": "Trihexyphenidyl: Uses and Side Effects",
+  "metaDescription": "Trihexyphenidyl (benzhexol) is used for parkinsonism and drug-induced movement side effects. Glaucoma contraindication, heat and memory cautions.",
+  "description": "Trihexyphenidyl, also called benzhexol, is an anticholinergic medicine used as add-on treatment for parkinsonism and to control tremor and stiffness caused by some psychiatric medicines. It can cause confusion, especially in older people, and has a potential for misuse. Prescription only.",
+  "schedule": "",
+  "mechanism": "In parkinsonism, falling dopamine leaves acetylcholine activity relatively unopposed in the brain circuits that control movement. Trihexyphenidyl blocks muscarinic acetylcholine receptors, which helps restore balance. It helps tremor and rigidity more than slowness of movement.",
+  "uses": [
+    "Adjunct treatment of all forms of parkinsonism",
+    "Adjuvant therapy with levodopa",
+    "Control of extrapyramidal disorders caused by antipsychotic medicines"
+  ],
+  "sideEffects": {
+    "common": [
+      "Dry mouth",
+      "Blurred vision",
+      "Constipation",
+      "Dizziness",
+      "Nervousness",
+      "Nausea"
+    ],
+    "serious": [
+      "Angle-closure glaucoma and blindness",
+      "Confusion and hallucinations",
+      "Urinary retention",
+      "Heatstroke from reduced sweating",
+      "Paralytic ileus",
+      "Neuroleptic-malignant-like syndrome on sudden withdrawal"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in narrow-angle glaucoma; check eye pressure with long use",
+    "Caution in older people and in prostate enlargement, bowel obstruction, heart disease and high blood pressure",
+    "Avoid overheating in summer",
+    "Do not stop abruptly",
+    "Can worsen tardive dyskinesia",
+    "Can be misused, and alcohol and other sedatives add to its effects",
+    "Use in pregnancy only if the doctor finds it clearly needed",
+    "It may reduce breast milk and it is not known whether it passes into milk, so use it while breastfeeding only if a doctor advises"
+  ],
+  "forms": "Commonly marketed in India as 2 mg and 5 mg tablets, often also packed with antipsychotics in psychiatric combinations.",
+  "storage": "Keep locked or supervised in households where misuse is a risk, at room temperature.",
+  "tradeNote": "Prescribed by psychiatrists and neurologists with long refills. Because of misuse potential, dispense only against a valid prescription and reconcile purchases with sales.",
+  "faq": [
+    {
+      "q": "What is trihexyphenidyl used for?",
+      "a": "For tremor and stiffness in parkinsonism and for movement side effects from certain psychiatric medicines."
+    },
+    {
+      "q": "Is benzhexol the same medicine?",
+      "a": "Yes. Benzhexol is another name for trihexyphenidyl."
+    },
+    {
+      "q": "Can it be stopped suddenly?",
+      "a": "No. Abrupt withdrawal can worsen symptoms or cause a serious reaction. The doctor tapers it."
+    },
+    {
+      "q": "Why is it risky in hot weather?",
+      "a": "It can reduce sweating, so the body may overheat. Stay cool and hydrated."
+    },
+    {
+      "q": "Does it affect memory?",
+      "a": "Anticholinergics can cause forgetfulness or confusion, particularly in older adults, so doctors review the need regularly."
+    }
+  ],
+  "hi": {
+    "name": "ट्राइहेक्सीफेनिडिल",
+    "title": "ट्राइहेक्सीफेनिडिल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "ट्राइहेक्सीफेनिडिल (benzhexol) पार्किंसन जैसे लक्षणों और कुछ मानसिक रोग की दवाओं से होने वाले कंपन-अकड़न में दी जाती है। बुजुर्गों में भ्रम हो सकता है और दुरुपयोग का खतरा है। पर्चे पर ही लें।",
+    "uses": [
+      "पार्किंसन",
+      "दवा से हुआ कंपन और अकड़न"
+    ],
+    "howItWorks": "यह दिमाग में acetylcholine का असर घटाती है।",
+    "sideEffects": [
+      "मुंह सूखना",
+      "धुंधला दिखना",
+      "कब्ज",
+      "गंभीर: भ्रम, पेशाब रुकना"
+    ],
+    "precautions": [
+      "narrow-angle glaucoma में न लें",
+      "गर्मी से बचें",
+      "अचानक बंद न करें",
+      "prostate की समस्या बताएं",
+      "गर्भावस्था में डॉक्टर साफ जरूरी माने तभी लें",
+      "यह मां का दूध घटा सकती है और दूध में जाती है या नहीं, पता नहीं; स्तनपान में डॉक्टर की सलाह पर ही लें"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह नींद की दवा है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "क्या इसकी आदत पड़ सकती है?",
+        "a": "दुरुपयोग हो सकता है, तय खुराक ही लें।"
+      },
+      {
+        "q": "आंख में दर्द हो तो?",
+        "a": "तुरंत डॉक्टर को दिखाएं।"
+      },
+      {
+        "q": "क्या बुजुर्ग ले सकते हैं?",
+        "a": "सावधानी और कम खुराक के साथ, डॉक्टर तय करें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Trihexyphenidyl hydrochloride prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=294cd88d-d9e8-4938-b4be-c3adc4a35de0"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Trihexyphenidyl",
+      "url": "https://medlineplus.gov/druginfo/meds/a682160.html"
+    }
+  ]
+}

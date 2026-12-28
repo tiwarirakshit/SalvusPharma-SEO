@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { api } from '@/lib/api';
+import { GuideSection } from '@/components/Guides';
 import { breadcrumbLd, buildMetadata, faqLd, JsonLd } from '@/lib/seo';
 import { Arrow, BentoGrid, EmptyState, FaqList, IconTile, PageHeader, Section, SectionHeader, SpotlightCard, StatRow, Steps, buttonClass, stagger, type IconName } from '@/components/ui';
 import { Reveal } from '@/components/motion';
@@ -36,7 +37,7 @@ const STEPS = [
 ];
 
 export default async function Franchise() {
-  const states = await api.states();
+  const [states, posts] = await Promise.all([api.states(), api.posts({ topic: 'pcd-franchise', lang: 'en', limit: 9 })]);
   const crumbs = [{ name: 'Home', path: '/' }, { name: 'PCD Pharma Franchise', path: '/pcd-pharma-franchise' }];
   const mapStates: MapState[] = states.flatMap((s) => {
     const c = CENTROIDS[s.slug]; if (!c) return [];
@@ -87,6 +88,7 @@ export default async function Franchise() {
       </Section>
 
       <Section eyebrow="Answers" title="Franchise *FAQ*"><div className="max-w-3xl"><FaqList faq={FAQ} /></div></Section>
+      <GuideSection tone="alt" items={posts?.items ?? []} title="Franchise *guides*" more={{ href: '/blog/topic/pcd-franchise', label: 'All franchise guides' }} />
     </>
   );
 }

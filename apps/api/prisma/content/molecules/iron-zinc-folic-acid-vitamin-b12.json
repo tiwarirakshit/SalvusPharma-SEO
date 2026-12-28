@@ -1,0 +1,124 @@
+{
+  "slug": "iron-zinc-folic-acid-vitamin-b12",
+  "name": "Iron + Zinc + Folic Acid + Vitamin B12",
+  "therapeuticClass": "Haematinic nutritional combination",
+  "category": "vitamins-minerals-nutraceuticals",
+  "aliases": [
+    "iron folic acid zinc B12",
+    "haematinic capsule"
+  ],
+  "metaTitle": "Iron, Zinc, Folic Acid and Vitamin B12: Uses",
+  "metaDescription": "What an iron, zinc, folic acid and vitamin B12 supplement is for, what each adds, when testing matters, interactions and overdose safety for children.",
+  "regulatoryNote": "As checked in December 2026, this vitamin and mineral combination was not found on the CDSCO prohibited lists. Products may be licensed as drugs or sold as food supplements under FSSAI, and the rules differ. Check the licence on the pack and the current lists.",
+  "description": "This combination supplies iron, zinc, folic acid and vitamin B12, nutrients used in making blood and in cell growth. Doctors use it where deficiency or higher need exists, such as some anaemias or pregnancy care. It does not treat every cause of tiredness, and blood tests should guide its use.",
+  "schedule": "",
+  "mechanism": "Iron builds haemoglobin, which carries oxygen. Folic acid and vitamin B12 are needed to make DNA in new red cells; lack of either causes large, immature cells. Zinc supports many enzymes and tissue growth. Zinc and iron can compete for absorption when taken together.",
+  "uses": [
+    "Iron deficiency anaemia with folate or vitamin B12 deficiency",
+    "Prevention of these deficiencies when need is higher, such as pregnancy, as advised by a doctor"
+  ],
+  "sideEffects": {
+    "common": [
+      "Dark stools",
+      "Constipation or diarrhoea",
+      "Nausea",
+      "Stomach pain",
+      "Metallic taste"
+    ],
+    "serious": [
+      "Iron poisoning from accidental overdose in children",
+      "Severe allergic reaction",
+      "Black tarry stool with pain that may signal bleeding",
+      "Masking of B12 deficiency by folic acid"
+    ]
+  },
+  "precautions": [
+    "Avoid in haemochromatosis, iron overload and repeated transfusion states",
+    "Iron reduces absorption of levothyroxine, tetracyclines, quinolones and levodopa, so separate timing",
+    "Zinc can also interfere with some antibiotics",
+    "Calcium, antacids and tea reduce iron absorption",
+    "Investigate the cause of anaemia in men and older adults",
+    "Keep out of children's reach",
+    "Pregnancy and breastfeeding: take only as your doctor advises, as iron and folic acid needs differ and supplements should not be doubled"
+  ],
+  "forms": "Commonly marketed in India as capsules, tablets and syrups with varying iron salts and nutrient amounts; compare labels before assuming equivalence.",
+  "storage": "Cap syrups firmly and keep capsules dry; iron products belong in a locked or high cupboard.",
+  "tradeNote": "A large nutraceutical and haematinic segment, recommended by gynaecologists, physicians and paediatricians. Check whether each brand holds a drug licence or an FSSAI licence, since that decides labelling and sale conditions, and rotate stock by expiry.",
+  "faq": [
+    {
+      "q": "When is this combination used?",
+      "a": "When a doctor finds or expects shortfalls of these nutrients, for example in some anaemias. A haemoglobin test alone may not show which nutrient is lacking."
+    },
+    {
+      "q": "Why does it turn stool black?",
+      "a": "Unabsorbed iron darkens stool. Black stool with pain, weakness or foul smell should still be checked for bleeding."
+    },
+    {
+      "q": "Can it be taken with tea or milk?",
+      "a": "Both can reduce iron absorption. It is better to keep a gap, as your doctor or pharmacist suggests."
+    },
+    {
+      "q": "Does it help hair fall or fatigue?",
+      "a": "Only if a deficiency is the cause. There is limited evidence of benefit in people who are not deficient."
+    },
+    {
+      "q": "Is it dangerous for children?",
+      "a": "Accidental swallowing of adult iron tablets can be fatal. Seek emergency help at once."
+    }
+  ],
+  "hi": {
+    "name": "आयरन + ज़िंक + फोलिक एसिड + विटामिन B12",
+    "title": "आयरन + ज़िंक + फोलिक एसिड + विटामिन B12 के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह खून बनाने से जुड़े पोषक तत्वों का मिश्रण है। कमी या बढ़ी जरूरत, जैसे कुछ anaemia या गर्भावस्था, में डॉक्टर इसे देते हैं। हर थकान का इलाज यह नहीं है।",
+    "uses": [
+      "iron की कमी वाला anaemia, साथ में folate या B12 की कमी",
+      "ज्यादा जरूरत में, जैसे गर्भावस्था, कमी से बचाव, डॉक्टर की सलाह पर"
+    ],
+    "howItWorks": "iron हीमोग्लोबिन बनाता है, folic acid और B12 नई रक्त कोशिकाएं बनाते हैं, ज़िंक enzymes में मदद करता है।",
+    "sideEffects": [
+      "काला मल",
+      "कब्ज",
+      "मतली",
+      "गंभीर: बच्चों में iron की विषाक्तता"
+    ],
+    "precautions": [
+      "iron overload में न लें",
+      "thyroid दवा और कुछ antibiotics से अंतर रखें",
+      "चाय के साथ न लें",
+      "बच्चों से दूर रखें",
+      "गर्भावस्था और स्तनपान: केवल डॉक्टर की सलाह के अनुसार लें, क्योंकि आयरन और फोलिक एसिड की जरूरत अलग होती है और सप्लीमेंट दोहरे नहीं लेने चाहिए"
+    ],
+    "faq": [
+      {
+        "q": "मल काला क्यों होता है?",
+        "a": "न सोखे गए iron के कारण।"
+      },
+      {
+        "q": "क्या बिना जांच ले सकते हैं?",
+        "a": "बेहतर है पहले खून की जांच कराएं।"
+      },
+      {
+        "q": "दूध के साथ लें?",
+        "a": "अंतर रखना अच्छा है।"
+      },
+      {
+        "q": "बच्चा गलती से खा ले तो?",
+        "a": "तुरंत अस्पताल जाएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "NIH Office of Dietary Supplements: Iron fact sheet",
+      "url": "https://ods.od.nih.gov/factsheets/IRON-HealthProfessional/"
+    },
+    {
+      "title": "MedlinePlus: Iron supplements",
+      "url": "https://medlineplus.gov/druginfo/meds/a682778.html"
+    },
+    {
+      "title": "CDSCO: Consolidated list of drugs prohibited under Section 26A",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/Updated%20Banned%20Drugs%20List.pdf"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "slug": "l-ornithine-l-aspartate-pancreatin",
+  "name": "L-Ornithine L-Aspartate + Pancreatin",
+  "therapeuticClass": "Ammonia lowering agent and digestive enzyme combination",
+  "category": "gastroenterology-antacids",
+  "aliases": [
+    "LOLA with pancreatin"
+  ],
+  "metaTitle": "L-Ornithine L-Aspartate + Pancreatin: Facts",
+  "metaDescription": "What this LOLA and pancreatin mix contains, when digestive enzymes are needed, why evidence for the pairing is limited and how to check status.",
+  "components": [
+    "l-ornithine-l-aspartate",
+    "pancreatin"
+  ],
+  "regulatoryNote": "As checked in December 2026, this exact pairing was not found on the CDSCO prohibited lists. India prohibits combinations of pancreatin or pancrelipase with any other enzyme (G.S.R. 814(E), 1999), and many liver-support mixtures containing LOLA with other ingredients are prohibited. We could not confirm approval for this pairing; ask for it and check CDSCO.",
+  "description": "This product combines L-ornithine L-aspartate, used to lower ammonia in liver disease, with pancreatin, a mix of pancreatic digestive enzymes. The two treat different problems. We found no major regulator labelling for the fixed pairing, so its approval and need should be checked before use.",
+  "schedule": "",
+  "mechanism": "L-ornithine L-aspartate supports removal of ammonia through the urea cycle and glutamine synthesis. Pancreatin supplies lipase, protease and amylase that break down fat, protein and starch in the intestine. Pancreatin helps only where the pancreas delivers too few enzymes, and needs to be taken with food.",
+  "uses": [
+    "No confirmed approved use for the fixed pair; considered only when raised ammonia from liver disease and proven pancreatic enzyme deficiency occur together, as a specialist judges"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Abdominal cramps",
+      "Bloating",
+      "Diarrhoea or constipation",
+      "Irritation of the mouth if chewed"
+    ],
+    "serious": [
+      "Allergic reaction, including to pork-derived proteins",
+      "Bowel narrowing with very high enzyme doses",
+      "Raised uric acid with large enzyme intake"
+    ]
+  },
+  "precautions": [
+    "Avoid in severe kidney impairment",
+    "Pork allergy or religious restriction matters since pancreatin is usually porcine",
+    "Enzyme capsules should not be chewed",
+    "Do not use for vague indigestion without diagnosis",
+    "Acute pancreatitis needs medical care first",
+    "Pregnancy and breastfeeding: take only if your doctor advises, as the combination has not been established as safe. Children need specialist advice"
+  ],
+  "forms": "Marketed forms vary and the composition should be read from the pack; strengths are not standardised.",
+  "storage": "Protect enzyme-containing packs from heat and humidity, which reduce activity.",
+  "tradeNote": "A niche gastroenterology item. Before buying, ask the supplier for the licence and approval for this exact composition, since enzyme and liver-support mixtures have attracted prohibitions. Do not promote it as a general liver or digestion tonic.",
+  "faq": [
+    {
+      "q": "What is LOLA with pancreatin meant for?",
+      "a": "It is intended for people with both a liver ammonia problem and poor pancreatic digestion, which is an uncommon overlap. A specialist should confirm both."
+    },
+    {
+      "q": "Is this combination approved?",
+      "a": "We could not confirm approval for this exact mix. Check with CDSCO or ask the manufacturer for its permission."
+    },
+    {
+      "q": "Can it be taken for gas and indigestion?",
+      "a": "That is not an appropriate reason by itself. Persistent indigestion needs diagnosis."
+    },
+    {
+      "q": "Is pancreatin vegetarian?",
+      "a": "Pancreatin is usually obtained from pig pancreas. Check the label if this matters to you."
+    },
+    {
+      "q": "Why not take the two separately?",
+      "a": "Separate medicines let the doctor adjust each one, and enzyme doses often need to match meal size."
+    }
+  ],
+  "hi": {
+    "name": "एल-ऑर्निथीन एल-एस्पार्टेट + पैनक्रिएटिन",
+    "title": "एल-ऑर्निथीन एल-एस्पार्टेट + पैनक्रिएटिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "इसमें liver रोग में ammonia घटाने वाली LOLA और पाचन enzyme pancreatin है। दोनों अलग समस्याओं के लिए हैं। इस तय मिश्रण की मंजूरी हम पुष्टि नहीं कर सके, इसलिए पहले जांचें।",
+    "uses": [
+      "इस तय मिश्रण का कोई पुष्ट मंजूर उपयोग नहीं; केवल जब liver रोग में बढ़ा ammonia और pancreatic enzyme की साबित कमी साथ हों, विशेषज्ञ के अनुसार"
+    ],
+    "howItWorks": "LOLA ammonia निकालने में और pancreatin भोजन पचाने में मदद करती है।",
+    "sideEffects": [
+      "मतली",
+      "पेट में ऐंठन",
+      "दस्त",
+      "गंभीर: एलर्जी"
+    ],
+    "precautions": [
+      "गंभीर गुर्दा रोग में न लें",
+      "सूअर से जुड़ी एलर्जी या परहेज देखें",
+      "capsule न चबाएं",
+      "साधारण गैस के लिए न लें",
+      "गर्भावस्था और स्तनपान: डॉक्टर की सलाह पर ही लें, क्योंकि इस मिश्रण की सुरक्षा स्थापित नहीं है। बच्चों के लिए विशेषज्ञ की सलाह जरूरी"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह मंजूर मिश्रण है?",
+        "a": "हम पुष्टि नहीं कर सके, CDSCO से जांचें।"
+      },
+      {
+        "q": "क्या pancreatin शाकाहारी है?",
+        "a": "आमतौर पर यह सूअर के pancreas से बनती है।"
+      },
+      {
+        "q": "गैस में ले सकते हैं?",
+        "a": "बिना निदान के नहीं।"
+      },
+      {
+        "q": "अलग-अलग लेना बेहतर क्यों?",
+        "a": "डॉक्टर हर दवा अलग घटा-बढ़ा सकते हैं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: Consolidated list of drugs prohibited under Section 26A",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/Updated%20Banned%20Drugs%20List.pdf"
+    },
+    {
+      "title": "Cochrane: L-ornithine L-aspartate for hepatic encephalopathy in cirrhosis (CD012410)",
+      "url": "https://www.cochrane.org/CD012410/"
+    },
+    {
+      "title": "DailyMed: Pancrelipase (Creon) prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=073201aa-556d-4a70-918e-84e9616fd88d"
+    }
+  ]
+}

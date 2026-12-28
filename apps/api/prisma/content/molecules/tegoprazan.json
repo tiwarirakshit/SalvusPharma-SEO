@@ -1,0 +1,118 @@
+{
+  "slug": "tegoprazan",
+  "name": "Tegoprazan",
+  "therapeuticClass": "Potassium-competitive acid blocker (P-CAB)",
+  "category": "gastroenterology-antacids",
+  "aliases": [],
+  "metaTitle": "Tegoprazan: Uses, Side Effects, Cautions",
+  "metaDescription": "Tegoprazan is a potassium-competitive acid blocker for GERD and gastric ulcer. Indian label uses, contraindications and interactions.",
+  "description": "Tegoprazan is a potassium-competitive acid blocker (P-CAB), a newer kind of acid-lowering medicine. Indian labelling covers erosive and non-erosive reflux disease and gastric ulcer. It was developed in Korea and is marketed in India, but it is not an FDA or EMA approved medicine.",
+  "schedule": "",
+  "mechanism": "Tegoprazan blocks the potassium binding site of the proton pump in stomach cells, reversibly. It does not need acid to activate it and works quickly, which differs from proton pump inhibitors that act only on active pumps after activation. Less acid lets the lining of the food pipe and stomach heal.",
+  "uses": [
+    "Erosive gastro-oesophageal reflux disease",
+    "Non-erosive reflux disease",
+    "Gastric ulcer"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Diarrhoea",
+      "Indigestion",
+      "Headache",
+      "Abdominal discomfort"
+    ],
+    "serious": [
+      "Severe allergy or urticaria",
+      "Low magnesium or calcium with long acid suppression",
+      "C. difficile diarrhoea",
+      "Bone fracture with long use",
+      "Kidney inflammation"
+    ]
+  },
+  "precautions": [
+    "Contraindicated with atazanavir, nelfinavir or rilpivirine",
+    "Indian labelling contraindicates it in pregnancy and breastfeeding",
+    "Alarm signs need investigation, as symptom relief can hide cancer",
+    "Not studied well in liver or kidney impairment or children",
+    "Can lower absorption of ketoconazole, itraconazole and iron",
+    "Long use needs review"
+  ],
+  "forms": "Commonly marketed in India as 25 mg and 50 mg tablets.",
+  "storage": "Store as directed on the pack, usually below 30°C, protected from moisture and light, and out of the reach of children.",
+  "tradeNote": "A newer acid-control line prescribed mainly by gastroenterologists and physicians. Volume is still building compared with proton pump inhibitors, so order cautiously, supply on prescription and check the approved strengths for any new brand.",
+  "faq": [
+    {
+      "q": "What is tegoprazan used for?",
+      "a": "Reflux disease, with or without erosions, and gastric ulcer, as prescribed."
+    },
+    {
+      "q": "How is it different from pantoprazole?",
+      "a": "Both reduce acid, but tegoprazan blocks the pump reversibly through potassium competition and does not need acid activation."
+    },
+    {
+      "q": "Is it safer for long term use?",
+      "a": "Long term safety data are more limited than for older acid reducers. Regular review is sensible."
+    },
+    {
+      "q": "Can pregnant women take it?",
+      "a": "The Indian label contraindicates it in pregnancy and breastfeeding."
+    },
+    {
+      "q": "Is it US approved?",
+      "a": "No. It is approved in Korea and some other markets including India."
+    }
+  ],
+  "hi": {
+    "name": "टेगोप्राज़ान",
+    "title": "टेगोप्राज़ान के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "टेगोप्राज़ान एसिड घटाने वाली नई P-CAB दवा है, जो reflux रोग और पेट के अल्सर में दी जाती है। यह US FDA से मंज़ूर नहीं है।",
+    "uses": [
+      "erosive GERD",
+      "non-erosive reflux",
+      "पेट का अल्सर"
+    ],
+    "howItWorks": "यह proton pump के potassium स्थान को रोककर एसिड घटाती है।",
+    "sideEffects": [
+      "जी मिचलाना",
+      "दस्त",
+      "अपच",
+      "सिरदर्द",
+      "गंभीर: तेज़ एलर्जी"
+    ],
+    "precautions": [
+      "atazanavir, nelfinavir, rilpivirine के साथ न लें",
+      "गर्भावस्था और स्तनपान में न लें",
+      "खतरे के लक्षणों पर जांच कराएं",
+      "लंबे इस्तेमाल की समीक्षा कराएं"
+    ],
+    "faq": [
+      {
+        "q": "किस काम की है?",
+        "a": "reflux और पेट के अल्सर में।"
+      },
+      {
+        "q": "PPI से फर्क?",
+        "a": "तरीका अलग है, असर जल्दी शुरू होता है।"
+      },
+      {
+        "q": "गर्भावस्था में?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "क्या FDA मंज़ूर है?",
+        "a": "नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Torrent Pharma: Tegoprazan 50 mg abridged prescribing information (India)",
+      "url": "https://www.torrentpharma.com/docs/Tegoprazan_50_ABPI_Clean_82b9c4b9c5.pdf"
+    },
+    {
+      "title": "Medical Dialogues: CDSCO panel nod to import and market tegoprazan",
+      "url": "https://medicaldialogues.in/news/industry/pharma/dr-reddys-laboratories-gets-cdsco-panel-nod-to-import-market-tegoprazan-for-gastrointestinal-diseases-138891"
+    }
+  ]
+}

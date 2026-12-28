@@ -1,0 +1,123 @@
+{
+  "slug": "rosuvastatin",
+  "name": "Rosuvastatin",
+  "therapeuticClass": "HMG-CoA reductase inhibitor (statin)",
+  "category": "cardiovascular-hypertension",
+  "aliases": [
+    "Rosuvastatin calcium"
+  ],
+  "metaTitle": "Rosuvastatin: Uses, Side Effects, Forms",
+  "metaDescription": "Rosuvastatin is a statin that lowers LDL cholesterol and cardiovascular risk. Uses, side effects, muscle warning signs and interactions.",
+  "description": "Rosuvastatin is a statin that lowers LDL cholesterol and triglycerides and raises HDL a little. It is used with diet for high cholesterol, inherited hypercholesterolaemia, and to reduce the risk of heart attack and stroke in people at increased risk. A doctor chooses the strength based on overall risk and kidney function.",
+  "schedule": "",
+  "mechanism": "Rosuvastatin blocks HMG-CoA reductase, the rate-limiting enzyme of cholesterol production in the liver. Liver cells respond by putting more LDL receptors on their surface, which pull LDL out of the blood. Over months this slows the build-up of plaque in arteries.",
+  "uses": [
+    "Primary hyperlipidaemia and mixed dyslipidaemia",
+    "Familial hypercholesterolaemia",
+    "Hypertriglyceridaemia",
+    "Primary dysbetalipoproteinaemia",
+    "Reducing risk of heart attack, stroke and revascularisation in people at increased risk"
+  ],
+  "sideEffects": {
+    "common": [
+      "Headache",
+      "Muscle aches",
+      "Abdominal pain",
+      "Nausea",
+      "Weakness"
+    ],
+    "serious": [
+      "Rhabdomyolysis and myopathy",
+      "Immune-mediated muscle disease",
+      "Liver injury",
+      "Raised blood sugar",
+      "Protein or blood in urine"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in acute liver failure or decompensated cirrhosis",
+    "Report unexplained muscle pain, weakness or dark urine",
+    "Ciclosporin, some HIV and hepatitis C medicines and fibrates raise muscle risk",
+    "Lower doses are needed in Asian patients and in severe kidney impairment",
+    "Antacids with aluminium and magnesium reduce absorption if taken together",
+    "Pregnancy: usually stopped; tell the doctor as soon as pregnancy is known",
+    "Breastfeeding: not recommended"
+  ],
+  "forms": "Commonly marketed in India as 5 mg, 10 mg, 20 mg and 40 mg tablets, and in combinations with aspirin, clopidogrel, fenofibrate or ezetimibe.",
+  "storage": "Store as directed on the pack, usually below 30°C, protected from moisture and light, and out of the reach of children.",
+  "tradeNote": "Rosuvastatin is one of the main lipid-lowering lines with daily, long-term use, prescribed by cardiologists, physicians and diabetologists. Supply on prescription and watch expiry across the several strengths and combinations.",
+  "faq": [
+    {
+      "q": "What does rosuvastatin do?",
+      "a": "It lowers LDL cholesterol made by the liver and reduces the risk of heart attack and stroke in suitable people."
+    },
+    {
+      "q": "Why do muscle pains matter with statins?",
+      "a": "Rarely a statin damages muscle. Unexplained pain, weakness, fever or dark urine should be reported quickly."
+    },
+    {
+      "q": "Can I stop once my cholesterol is normal?",
+      "a": "Usually not. The level is normal because of the medicine. Discuss any change with your doctor."
+    },
+    {
+      "q": "Does rosuvastatin raise blood sugar?",
+      "a": "Statins can raise blood sugar and HbA1c slightly. For most people at risk the heart benefit is larger, but monitoring helps."
+    },
+    {
+      "q": "Is it safe in kidney disease?",
+      "a": "It can be used with care. Severe impairment calls for lower doses, so your doctor needs your kidney results."
+    }
+  ],
+  "hi": {
+    "name": "रोसुवास्टेटिन",
+    "title": "रोसुवास्टेटिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "रोसुवास्टेटिन statin दवा है, जो LDL कोलेस्ट्रॉल घटाकर हार्ट अटैक और स्ट्रोक का खतरा कम करने के लिए दी जाती है।",
+    "uses": [
+      "बढ़ा हुआ कोलेस्ट्रॉल और triglyceride",
+      "आनुवंशिक हाई कोलेस्ट्रॉल",
+      "हृदय जोखिम घटाना"
+    ],
+    "howItWorks": "यह लिवर में कोलेस्ट्रॉल बनाने वाले एंज़ाइम को रोकती है।",
+    "sideEffects": [
+      "सिरदर्द",
+      "मांसपेशियों में दर्द",
+      "पेट दर्द",
+      "गंभीर: गहरे रंग का पेशाब और कमज़ोरी"
+    ],
+    "precautions": [
+      "गंभीर लिवर रोग में न लें",
+      "बिना कारण मांसपेशी दर्द बताएं",
+      "ciclosporin जैसी दवाएं लेते हों तो बताएं",
+      "गर्भावस्था: आम तौर पर बंद की जाती है; पता चलते ही डॉक्टर को बताएं",
+      "स्तनपान: सलाह नहीं दी जाती"
+    ],
+    "faq": [
+      {
+        "q": "यह क्या करती है?",
+        "a": "खराब कोलेस्ट्रॉल घटाती है।"
+      },
+      {
+        "q": "कोलेस्ट्रॉल ठीक होने पर बंद करें?",
+        "a": "डॉक्टर से पूछे बिना नहीं।"
+      },
+      {
+        "q": "मांसपेशी दर्द कब चिंता की बात है?",
+        "a": "जब दर्द बिना कारण हो या कमज़ोरी और गहरा पेशाब हो।"
+      },
+      {
+        "q": "क्या शुगर बढ़ती है?",
+        "a": "थोड़ी बढ़ सकती है, निगरानी रखें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Rosuvastatin calcium tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1c97c9da-687b-47c1-9b9e-61f9a37bb9c4"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Rosuvastatin",
+      "url": "https://medlineplus.gov/druginfo/meds/a603033.html"
+    }
+  ]
+}

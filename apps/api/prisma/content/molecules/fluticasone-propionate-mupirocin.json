@@ -1,0 +1,134 @@
+{
+  "slug": "fluticasone-propionate-mupirocin",
+  "name": "Fluticasone Propionate + Mupirocin",
+  "therapeuticClass": "Topical corticosteroid with antibacterial",
+  "category": "dermatology",
+  "aliases": [
+    "mupirocin with fluticasone cream"
+  ],
+  "metaTitle": "Fluticasone + Mupirocin Cream: Uses, Risks",
+  "metaDescription": "A steroid and antibacterial cream for infected inflamed skin, used briefly. Learn why long use on face or folds is risky.",
+  "components": [
+    "mupirocin"
+  ],
+  "regulatoryNote": "We did not find this pair in the CDSCO approved combination lists we checked, so its approval is unconfirmed. It was also not on the prohibited lists checked in December 2026. Several other steroid and anti-infective skin mixtures are prohibited, so ask for the product permission and verify the exact composition.",
+  "description": "Fluticasone propionate with mupirocin is a skin preparation that joins a corticosteroid and an antibacterial. Doctors use it for short periods on inflamed skin conditions that have a bacterial infection on top, such as infected eczema. It is not for fungal or viral rashes and needs a prescription. We could not confirm its CDSCO approval.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Fluticasone propionate calms redness, itching and swelling by suppressing local immune activity. Mupirocin stops bacteria, mainly staphylococci and streptococci, from making protein. The steroid does nothing against germs and can let some infections spread. This is why the infection and the inflammation are treated together.",
+  "uses": [
+    "Short-term treatment of steroid-responsive inflamed skin, such as eczema, with secondary bacterial infection"
+  ],
+  "sideEffects": {
+    "common": [
+      "Burning or stinging",
+      "Itching",
+      "Dryness",
+      "Redness at the application site"
+    ],
+    "serious": [
+      "Skin thinning and stretch marks",
+      "Steroid effects from large-area use, especially in children",
+      "Antibiotic resistance with repeated use",
+      "Masking or worsening of fungal infection",
+      "Allergic reaction"
+    ]
+  },
+  "precautions": [
+    "Do not use for ringworm, viral sores, acne or rosacea",
+    "Avoid face, groin and skin folds unless the doctor directs",
+    "Do not cover with tight dressings without advice",
+    "Use only for the short period prescribed",
+    "Not for use in eyes",
+    "Ask before use on infants or large areas",
+    "In pregnancy, use only if a doctor advises, on a small area for a short time",
+    "While breastfeeding, ask a doctor first and do not apply it on the breast or nipple"
+  ],
+  "forms": "Commonly marketed in India as cream and ointment containing fluticasone propionate 0.005% or 0.05% with mupirocin 2%.",
+  "storage": "Cap the tube tightly, store below the labelled temperature and do not freeze.",
+  "tradeNote": "A dermatology and paediatric skin product. It contains a steroid and an antibiotic, so sell only on prescription and discourage counter requests for itching or fairness.",
+  "faq": [
+    {
+      "q": "What is this cream used for?",
+      "a": "Short treatment of inflamed skin that has also become infected with bacteria. A plain rash without infection does not need the antibiotic."
+    },
+    {
+      "q": "Can I use it for ringworm?",
+      "a": "No. The steroid can make fungal infection spread and look different, which makes it harder to treat."
+    },
+    {
+      "q": "Is it safe on the face?",
+      "a": "Use on the face only if a dermatologist says so. Steroids can thin facial skin and cause acne-like eruptions."
+    },
+    {
+      "q": "How long should it be applied?",
+      "a": "Only as long as prescribed, usually briefly. If there is no improvement, go back for review."
+    },
+    {
+      "q": "Can the leftover tube be reused later?",
+      "a": "Do not reuse it for a new rash. The cause may differ and repeat use breeds resistance."
+    }
+  ],
+  "hi": {
+    "name": "फ्लुटिकासोन + म्यूपिरोसिन क्रीम",
+    "title": "फ्लुटिकासोन + म्यूपिरोसिन क्रीम के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह steroid और antibacterial वाली क्रीम है, जो संक्रमित सूजी त्वचा पर थोड़े दिन लगाई जाती है। दाद में न लगाएं। इसकी CDSCO मंजूरी की पुष्टि हम नहीं कर सके।",
+    "uses": [
+      "बैक्टीरिया संक्रमण वाली त्वचा की सूजन, जैसे eczema, का कम समय का इलाज"
+    ],
+    "howItWorks": "steroid सूजन घटाता है और म्यूपिरोसिन बैक्टीरिया रोकता है।",
+    "sideEffects": [
+      "जलन",
+      "खुजली",
+      "सूखापन",
+      "लंबे इस्तेमाल से त्वचा पतली होना"
+    ],
+    "precautions": [
+      "दाद या वायरल दाने पर न लगाएं",
+      "चेहरे पर डॉक्टर के कहने पर ही",
+      "बच्चों में सावधानी",
+      "आंख में न जाने दें",
+      "गर्भावस्था में डॉक्टर की सलाह पर ही, छोटे हिस्से पर कम समय के लिए लगाएं",
+      "स्तनपान में पहले डॉक्टर से पूछें और स्तन या निप्पल पर न लगाएं"
+    ],
+    "faq": [
+      {
+        "q": "क्या दाद में लगाएं?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "गोरेपन के लिए?",
+        "a": "बिल्कुल नहीं।"
+      },
+      {
+        "q": "कितने दिन?",
+        "a": "जितना डॉक्टर कहें।"
+      },
+      {
+        "q": "आराम न मिले तो?",
+        "a": "दोबारा दिखाएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Mupirocin ointment prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b8e115ce-c8ff-4d08-b865-71dc4d0e51a1"
+    },
+    {
+      "title": "CDSCO: Drugs prohibited under Section 26A, status as on 22.11.2021",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/Updated%20Banned%20Drugs%20List.pdf"
+    },
+    {
+      "title": "CDSCO: 156 fixed dose combinations prohibited, August 2024",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/List%20of%20Prohibited%20FDC%20drugs_%20156%20FDCs_%20dated%2002.08.2024.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to June 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalNewDrugs/dciApprovedfdc.pdf"
+    }
+  ]
+}

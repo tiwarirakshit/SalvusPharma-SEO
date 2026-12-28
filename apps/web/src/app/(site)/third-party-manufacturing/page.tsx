@@ -1,6 +1,12 @@
 import { breadcrumbLd, buildMetadata, faqLd, JsonLd } from '@/lib/seo';
 import { Arrow, BentoGrid, FaqList, IconTile, PageHeader, Section, SectionHeader, SpotlightCard, Steps, buttonClass, type IconName } from '@/components/ui';
+import Link from 'next/link';
 import { LeadForm } from '@/components/Inquiry';
+import { GuideSection } from '@/components/Guides';
+import { api } from '@/lib/api';
+import forms from '@/content/manufacturing-forms.json';
+
+export const revalidate = 300;
 
 export const metadata = buildMetadata({
   title: 'Third-Party Pharma Manufacturing in India | WHO-GMP Contract Manufacturer',
@@ -24,7 +30,8 @@ const OFFER: { icon: IconName; t: string; d: string }[] = [
   { icon: 'shield', t: 'Quality', d: 'In-house QC lab, stability studies, batch traceability.' },
   { icon: 'doc', t: 'Support', d: 'Artwork, packaging, regulatory documents and fast turnaround.' },
 ];
-export default function Tpm() {
+export default async function Tpm() {
+  const guides = (await api.posts({ topic: 'manufacturing', lang: 'en', limit: 9 }))?.items ?? [];
   const crumbs = [{ name: 'Home', path: '/' }, { name: 'Third-Party Manufacturing', path: '/third-party-manufacturing' }];
   return (
     <>
@@ -35,6 +42,7 @@ export default function Tpm() {
       <Section eyebrow="Capabilities" title="What we *offer*">
         <BentoGrid>{OFFER.map((o) => <SpotlightCard key={o.t} span="2x1" className="p-6"><IconTile name={o.icon} /><h3 className="mt-5 text-xl font-semibold tracking-[-0.02em] text-ink">{o.t}</h3><p className="mt-1.5 text-sm text-ink-2">{o.d}</p></SpotlightCard>)}</BentoGrid>
       </Section>
+      <Section eyebrow="By dosage form" title="Choose a *dosage form*"><ul className="flex flex-wrap gap-2.5">{(forms as { slug: string; name: string }[]).map((f) => <li key={f.slug}><Link href={`/third-party-manufacturing/${f.slug}`} className="chip">{f.name}</Link></li>)}</ul></Section>
       <Section id="process" tone="alt" eyebrow="Process" title="From brief to *batch*"><div className="max-w-3xl"><Steps steps={STEPS} /></div></Section>
       <Section id="quote">
         <div className="grid items-start gap-10 lg:grid-cols-[1fr_1.1fr] lg:gap-16">
@@ -43,6 +51,7 @@ export default function Tpm() {
         </div>
       </Section>
       <Section tone="alt" eyebrow="Answers" title="Manufacturing *FAQ*"><div className="max-w-3xl"><FaqList faq={FAQ} /></div></Section>
+      <GuideSection items={guides} title="Manufacturing *guides*" more={{ href: '/blog/topic/manufacturing', label: 'All manufacturing guides' }} />
     </>
   );
 }

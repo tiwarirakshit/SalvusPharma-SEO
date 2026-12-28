@@ -1,0 +1,127 @@
+{
+  "slug": "clarithromycin",
+  "name": "Clarithromycin",
+  "therapeuticClass": "Macrolide antibiotic",
+  "category": "antibacterials-antibiotics",
+  "aliases": [],
+  "metaTitle": "Clarithromycin: Uses, Side Effects, Interactions",
+  "metaDescription": "Clarithromycin macrolide: approved respiratory, skin, H. pylori and mycobacterial uses, dangerous drug interactions, QT and liver warnings.",
+  "description": "Clarithromycin is a macrolide antibiotic used for bacterial infections of the chest, sinuses, throat and skin, ear infections in children, and Mycobacterium avium complex disease. With other drugs it helps clear H. pylori. It has many serious drug interactions, so every other medicine must be declared before it is taken.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "It binds the 50S subunit of bacterial ribosomes and stops protein production. Its active metabolite adds to the effect. It also strongly inhibits the liver enzyme CYP3A4, the cause of most of its interactions.",
+  "uses": [
+    "Community-acquired pneumonia and flare of chronic bronchitis",
+    "Bacterial sinusitis",
+    "Streptococcal pharyngitis and tonsillitis",
+    "Uncomplicated skin infections",
+    "Acute otitis media in children",
+    "H. pylori eradication in combination therapy",
+    "Mycobacterium avium complex treatment and prevention"
+  ],
+  "sideEffects": {
+    "common": [
+      "Altered taste",
+      "Diarrhoea",
+      "Nausea",
+      "Abdominal pain",
+      "Headache"
+    ],
+    "serious": [
+      "QT prolongation and dangerous rhythm",
+      "Liver injury",
+      "Severe allergic or skin reactions",
+      "C. difficile colitis",
+      "Worsening of myasthenia gravis",
+      "Hearing disturbance"
+    ]
+  },
+  "precautions": [
+    "Contraindicated with cisapride, pimozide, ergot alkaloids, lovastatin, simvastatin, lomitapide and lurasidone",
+    "Contraindicated with colchicine in kidney or liver impairment",
+    "Do not repeat after past clarithromycin jaundice",
+    "Avoid in known QT prolongation or low potassium or magnesium",
+    "Labelling notes higher later death risk in people with coronary artery disease",
+    "Pregnancy: not recommended unless there is no suitable alternative",
+    "Breastfeeding: it passes into milk in small amounts; use only on a doctor's advice"
+  ],
+  "forms": "Commonly marketed in India as 250 mg and 500 mg tablets, extended-release tablets, dry syrup and in H. pylori kits.",
+  "storage": "Keep tablets at room temperature; do not refrigerate the reconstituted suspension.",
+  "tradeNote": "Used by chest physicians, ENT specialists, paediatricians and gastroenterologists. Flag interaction checks at dispensing, keep prescription records, and do not substitute an extended-release pack for an immediate-release one.",
+  "faq": [
+    {
+      "q": "What is clarithromycin used for?",
+      "a": "Respiratory, throat, sinus and skin infections, H. pylori in combination, and certain mycobacterial infections."
+    },
+    {
+      "q": "Which medicines must not be taken with it?",
+      "a": "Several, including simvastatin, lovastatin, ergot drugs, pimozide and in some patients colchicine. Show your full list to the doctor."
+    },
+    {
+      "q": "Why does food taste metallic?",
+      "a": "Taste disturbance is a common effect and usually settles after the course ends."
+    },
+    {
+      "q": "Is it the same as azithromycin?",
+      "a": "Both are macrolides, but they differ in dosing and interactions. Do not swap them yourself."
+    },
+    {
+      "q": "Can the syrup be kept in the fridge?",
+      "a": "The label advises against refrigeration for the suspension."
+    }
+  ],
+  "hi": {
+    "name": "क्लेरिथ्रोमाइसिन",
+    "title": "क्लेरिथ्रोमाइसिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "क्लेरिथ्रोमाइसिन macrolide antibiotic है, जो सांस, गले, त्वचा के संक्रमण और H. pylori के इलाज में दी जाती है। कई दवाओं से टकराती है।",
+    "uses": [
+      "निमोनिया और bronchitis",
+      "sinus और गले का संक्रमण",
+      "त्वचा संक्रमण",
+      "H. pylori, दूसरी दवाओं के साथ",
+      "बच्चों में कान का संक्रमण",
+      "Mycobacterium avium complex का इलाज और बचाव"
+    ],
+    "howItWorks": "यह bacteria का protein बनना रोकती है।",
+    "sideEffects": [
+      "स्वाद बदलना",
+      "दस्त",
+      "पेट दर्द",
+      "गंभीर: धड़कन अनियमित, पीलिया"
+    ],
+    "precautions": [
+      "simvastatin, ergot, pimozide के साथ न लें",
+      "दिल की धड़कन की बीमारी बताएं",
+      "colchicine लेते हों तो बताएं; kidney या liver रोग में दोनों साथ न लें",
+      "गर्भावस्था: कोई और उपयुक्त विकल्प न हो तभी, वरना न लें",
+      "स्तनपान: थोड़ी मात्रा दूध में जाती है; केवल डॉक्टर की सलाह पर"
+    ],
+    "faq": [
+      {
+        "q": "क्या हर दवा के साथ ले सकते हैं?",
+        "a": "नहीं, पूरी सूची डॉक्टर को दिखाएं।"
+      },
+      {
+        "q": "क्या azithromycin जैसी है?",
+        "a": "एक ही वर्ग, पर अलग दवा।"
+      },
+      {
+        "q": "syrup fridge में रखें?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "कड़वा स्वाद क्यों?",
+        "a": "यह आम असर है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Clarithromycin prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=22457862-0f88-4be8-b507-1c8f264269f2"
+    },
+    {
+      "title": "MedlinePlus: Clarithromycin",
+      "url": "https://medlineplus.gov/druginfo/meds/a692005.html"
+    }
+  ]
+}

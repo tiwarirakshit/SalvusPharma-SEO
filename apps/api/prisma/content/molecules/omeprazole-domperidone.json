@@ -1,0 +1,138 @@
+{
+  "slug": "omeprazole-domperidone",
+  "name": "Omeprazole + Domperidone",
+  "therapeuticClass": "PPI and prokinetic",
+  "category": "gastroenterology-antacids",
+  "aliases": [
+    "Domperidone and omeprazole capsules"
+  ],
+  "metaTitle": "Omeprazole + Domperidone: Uses and Cautions",
+  "metaDescription": "Omeprazole with domperidone: what each adds, when doctors use it, heart rhythm precautions, interactions and the Indian regulatory status.",
+  "components": [
+    "omeprazole",
+    "domperidone"
+  ],
+  "regulatoryNote": "The CDSCO approved FDC list includes omeprazole 20 mg with domperidone 10 mg or 30 mg SR for GERD not responding to omeprazole alone (2005). We did not find it in the prohibited lists checked in December 2026. Other combinations containing omeprazole or domperidone are prohibited, so verify the exact composition against the current CDSCO list.",
+  "description": "Omeprazole with domperidone combines an acid-suppressing PPI with a drug that eases nausea and vomiting and helps the stomach empty. Indian doctors prescribe it for reflux or acidity accompanied by nausea or vomiting. Because domperidone can disturb heart rhythm, it is not a combination for casual or long-term self-use.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Omeprazole blocks the acid pump of the stomach lining. Domperidone blocks dopamine receptors in the gut and in the vomiting trigger zone, which reduces nausea and speeds stomach emptying. It crosses into the brain poorly but can lengthen the QT interval of the heartbeat.",
+  "uses": [
+    "Gastro-oesophageal reflux disease not responding to omeprazole alone"
+  ],
+  "sideEffects": {
+    "common": [
+      "Headache",
+      "Dry mouth",
+      "Diarrhoea or constipation",
+      "Abdominal pain"
+    ],
+    "serious": [
+      "Irregular heartbeat, fainting or sudden cardiac death risk from domperidone",
+      "Raised prolactin with breast enlargement or discharge",
+      "Involuntary movements, rarely",
+      "Problems of long PPI use such as low magnesium"
+    ]
+  },
+  "precautions": [
+    "Avoid in QT prolongation, significant heart disease or heart failure",
+    "Avoid in moderate or severe liver impairment",
+    "Do not combine with ketoconazole, clarithromycin or other QT-prolonging CYP3A4 inhibitors",
+    "Omeprazole can weaken clopidogrel",
+    "Extra caution above 60 years of age",
+    "In pregnancy, take it only if the doctor finds it needed",
+    "Domperidone passes into breast milk and heart effects in the baby cannot be ruled out, so breastfeed on it only if a doctor advises"
+  ],
+  "forms": "Commonly marketed in India as capsules with omeprazole 20 mg and domperidone 10 mg immediate release or 30 mg sustained release. Confirm the approved strength.",
+  "storage": "Store at room temperature, dry and away from light, as the pack directs, and out of the reach of children.",
+  "tradeNote": "A gastrointestinal combination prescribed by physicians. Distributors should carry approved strengths only, supply against prescription and keep the required records. Do not offer it as a substitute for a plain PPI.",
+  "faq": [
+    {
+      "q": "When is omeprazole with domperidone prescribed?",
+      "a": "Usually when acid symptoms come with nausea, vomiting or a sense of the stomach not emptying. A plain PPI is often enough for heartburn alone."
+    },
+    {
+      "q": "What heart problem can domperidone cause?",
+      "a": "It can lengthen the QT interval and cause serious rhythm disturbances, mainly with higher doses, older age, heart disease or interacting medicines."
+    },
+    {
+      "q": "How long can it be taken?",
+      "a": "As short a time as possible. European regulators advise that domperidone treatment should not usually exceed one week."
+    },
+    {
+      "q": "Can men get breast symptoms from it?",
+      "a": "Rarely. Domperidone raises prolactin, which can cause breast swelling or discharge. Report it to your doctor."
+    },
+    {
+      "q": "Is it banned in India?",
+      "a": "We did not find this two-drug combination in the CDSCO prohibited lists checked. Several larger mixes containing domperidone are prohibited."
+    }
+  ],
+  "hi": {
+    "name": "ओमेप्राज़ोल + डोमपेरिडोन",
+    "title": "ओमेप्राज़ोल + डोमपेरिडोन के उपयोग और सावधानियां",
+    "description": "इसमें एसिड घटाने वाली ओमेप्राज़ोल और मतली-उल्टी कम करने वाली डोमपेरिडोन है। एसिडिटी के साथ मतली हो तो डॉक्टर देते हैं। दिल के मरीज सावधान रहें।",
+    "uses": [
+      "केवल ओमेप्राज़ोल से ठीक न होने वाला reflux (GERD)"
+    ],
+    "howItWorks": "ओमेप्राज़ोल एसिड घटाती है, डोमपेरिडोन पेट को जल्दी खाली करने में मदद करती है।",
+    "sideEffects": [
+      "सिरदर्द",
+      "मुंह सूखना",
+      "पेट दर्द",
+      "गंभीर: धड़कन अनियमित होना, बेहोशी",
+      "स्तन से स्राव"
+    ],
+    "precautions": [
+      "दिल की बीमारी या QT समस्या में न लें",
+      "लिवर रोग बताएं",
+      "कुछ antifungal और antibiotic के साथ न लें",
+      "लंबे समय तक खुद से न लें",
+      "गर्भावस्था में डॉक्टर जरूरी माने तभी लें",
+      "Domperidone मां के दूध में जाती है और बच्चे के दिल पर असर से इनकार नहीं किया जा सकता; डॉक्टर की सलाह पर ही स्तनपान कराते हुए लें"
+    ],
+    "faq": [
+      {
+        "q": "यह कब दी जाती है?",
+        "a": "जब एसिडिटी के साथ मतली या उल्टी हो।"
+      },
+      {
+        "q": "कितने दिन लें?",
+        "a": "जितने डॉक्टर कहें; आम तौर पर कम अवधि।"
+      },
+      {
+        "q": "क्या दिल पर असर हो सकता है?",
+        "a": "हां, धड़कन की गड़बड़ी का खतरा है।"
+      },
+      {
+        "q": "क्या clopidogrel के साथ ठीक है?",
+        "a": "डॉक्टर को जरूर बताएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Omeprazole delayed-release capsules prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0fb314cb-6291-422c-98ff-24d8449992f6"
+    },
+    {
+      "title": "EMA: domperidone referral, restrictions on use",
+      "url": "https://www.ema.europa.eu/en/documents/referral/domperidone-article-31-referral-restrictions-use-domperidone-containing-medicines_en.pdf"
+    },
+    {
+      "title": "CDSCO: consolidated list of drugs prohibited under Section 26A (status as on 22.11.2021)",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/Updated%20Banned%20Drugs%20List.pdf"
+    },
+    {
+      "title": "CDSCO: list of 156 prohibited FDCs dated 02.08.2024",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/List%20of%20Prohibited%20FDC%20drugs_%20156%20FDCs_%20dated%2002.08.2024.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to December 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/01.07.2021%20Approved%20FDC%20list%20till%2031st%20Dec%202019.pdf"
+    }
+  ]
+}

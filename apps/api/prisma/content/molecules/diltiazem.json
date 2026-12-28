@@ -1,0 +1,127 @@
+{
+  "slug": "diltiazem",
+  "name": "Diltiazem",
+  "therapeuticClass": "Calcium channel blocker (non-dihydropyridine)",
+  "category": "cardiovascular-hypertension",
+  "aliases": [
+    "Diltiazem hydrochloride"
+  ],
+  "metaTitle": "Diltiazem: Uses, Side Effects, Forms",
+  "metaDescription": "Diltiazem is a calcium channel blocker for angina, hypertension and heart rate control. Side effects, interactions and contraindications.",
+  "description": "Diltiazem is a calcium channel blocker that relaxes blood vessels and slows the heart. It is used for chronic stable angina and angina due to artery spasm, high blood pressure in its extended-release forms, and, as an injection, for certain fast heart rhythms. It is a prescription medicine to be used under medical supervision.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "It blocks calcium entry into heart muscle, the heart's conducting tissue and artery walls. Arteries widen, the heart rate and contraction force fall somewhat, and the heart needs less oxygen. Slowing conduction through the AV node helps control some rapid rhythms.",
+  "uses": [
+    "Chronic stable angina",
+    "Angina due to coronary artery spasm",
+    "Hypertension (extended-release forms)",
+    "Control of rapid rate in atrial fibrillation or flutter (injection)",
+    "Some supraventricular tachycardias (injection, hospital use)"
+  ],
+  "sideEffects": {
+    "common": [
+      "Ankle swelling",
+      "Headache",
+      "Dizziness",
+      "Flushing",
+      "Slow pulse",
+      "Constipation"
+    ],
+    "serious": [
+      "Heart block or very slow heart rate",
+      "Worsening heart failure",
+      "Very low blood pressure",
+      "Liver injury",
+      "Serious skin reactions"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in sick sinus syndrome or second or third degree heart block without a pacemaker",
+    "Contraindicated with low blood pressure and in acute heart attack with lung congestion",
+    "Care with beta blockers, digoxin and ivabradine",
+    "Raises levels of simvastatin, lovastatin, cyclosporine and others through CYP3A4",
+    "Caution in liver or kidney impairment",
+    "Pregnancy: only if a doctor decides it is needed. Breastfeeding: it passes into milk, so the doctor may advise another feeding method or medicine"
+  ],
+  "forms": "Marketed in India as tablets of 30 mg, 60 mg, extended or sustained-release forms of 90 mg and above, and injection; topical creams for anal fissure are a separate, specialist use.",
+  "storage": "Store tablets in a dry place at room temperature; follow the label for injection vials.",
+  "tradeNote": "A cardiology staple prescribed by physicians and cardiologists for long-term therapy. Plain and extended-release strips look similar, so dispatch exactly what was ordered and keep records.",
+  "faq": [
+    {
+      "q": "What is diltiazem used for?",
+      "a": "It treats angina, high blood pressure with long-acting forms, and some fast heart rhythms in hospital. Your doctor decides which form suits you."
+    },
+    {
+      "q": "Can I crush a sustained-release diltiazem tablet?",
+      "a": "No. Crushing releases the dose too quickly and can drop the pulse or blood pressure. Swallow it as the label directs."
+    },
+    {
+      "q": "Why do my ankles swell?",
+      "a": "Widening of small blood vessels lets fluid collect. Tell your doctor; do not add a water pill on your own."
+    },
+    {
+      "q": "Can I take diltiazem with a beta blocker?",
+      "a": "Only with specialist supervision, because together they can cause severe slowing of the heart or heart failure."
+    },
+    {
+      "q": "Is it the same as amlodipine?",
+      "a": "Both block calcium channels, but diltiazem acts more on the heart and rate, while amlodipine acts mainly on arteries."
+    }
+  ],
+  "hi": {
+    "name": "डिल्टियाज़ेम",
+    "title": "डिल्टियाज़ेम के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "डिल्टियाज़ेम calcium channel blocker है, जो angina, high BP (extended-release रूप) और कुछ तेज धड़कन में दी जाती है। डॉक्टर की निगरानी में ही लें।",
+    "uses": [
+      "stable angina",
+      "धमनी के spasm से angina",
+      "high blood pressure",
+      "atrial fibrillation में धड़कन नियंत्रण (injection)",
+      "कुछ supraventricular tachycardia (injection, अस्पताल में)"
+    ],
+    "howItWorks": "यह धमनियों को ढीला करती और दिल की गति धीमी करती है।",
+    "sideEffects": [
+      "टखनों में सूजन",
+      "सिरदर्द",
+      "चक्कर",
+      "कब्ज",
+      "गंभीर: heart block"
+    ],
+    "precautions": [
+      "heart block, sick sinus या बहुत कम BP में न लें",
+      "beta blocker के साथ सावधानी",
+      "statin लेते हों तो बताएं",
+      "tablet कुचलें नहीं",
+      "गर्भावस्था: डॉक्टर जरूरी समझें तभी लें",
+      "स्तनपान: दवा दूध में जाती है; डॉक्टर दूसरा आहार या दूसरी दवा सुझा सकते हैं"
+    ],
+    "faq": [
+      {
+        "q": "किस काम आती है?",
+        "a": "angina, BP और कुछ तेज धड़कन में।"
+      },
+      {
+        "q": "टखने क्यों सूजते हैं?",
+        "a": "दवा का असर हो सकता है, डॉक्टर को बताएं।"
+      },
+      {
+        "q": "क्या SR tablet तोड़ सकते हैं?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "क्या amlodipine जैसी है?",
+        "a": "एक वर्ग की है पर असर अलग है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Diltiazem hydrochloride extended-release capsules prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=62c5c567-283c-df39-e063-6394a90a6aa3"
+    },
+    {
+      "title": "DailyMed: Cardizem LA prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3e180dc7-c871-4efc-8755-cae882976c8d"
+    }
+  ]
+}

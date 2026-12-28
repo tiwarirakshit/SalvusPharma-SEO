@@ -1,0 +1,124 @@
+{
+  "slug": "doxycycline",
+  "description": "Doxycycline is a tetracycline antibiotic used for certain bacterial infections, some infections spread by ticks, lice and mites, acne and rosacea, and malaria prevention. It can cause food pipe irritation and sun sensitivity, and should not be taken in pregnancy or while breastfeeding. It is generally not given to young children. A prescription is needed.",
+  "schedule": "Schedule H (prescription only, covered under the 'Antibiotics' entry)",
+  "mechanism": "Doxycycline binds to the bacterial ribosome and stops bacteria from making proteins, so they cannot grow and spread. In acne and rosacea it also reduces inflammation. It does not act on viruses, and overuse encourages resistant bacteria. Culture results can help guide the choice.",
+  "uses": [
+    "Susceptible respiratory, urinary and skin infections",
+    "Rickettsial infections such as scrub typhus",
+    "Some sexually transmitted infections such as chlamydia",
+    "Acne and rosacea",
+    "Prevention of malaria",
+    "Other specific infections as current guidelines advise"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea, vomiting or diarrhoea",
+      "Loss of appetite",
+      "Vaginal itching or discharge",
+      "Dry mouth or swollen tongue",
+      "Sun sensitivity"
+    ],
+    "serious": [
+      "Raised pressure inside the skull with headache and blurred vision",
+      "Severe skin reactions or blistering",
+      "Severe watery or bloody diarrhoea, even months later",
+      "Severe allergic reaction",
+      "Pain on swallowing from food pipe injury"
+    ]
+  },
+  "precautions": [
+    "Pregnancy and breastfeeding: UK labelling says doxycycline is contraindicated in both, as it can affect the baby's teeth and bones; tell the doctor first",
+    "Generally not for children under 8 years because of tooth staining and bone effects, unless a doctor decides",
+    "Take with plenty of water and stay upright, as the label or doctor advises",
+    "Separate from antacids, calcium, magnesium and iron products",
+    "May reduce the effect of hormonal contraceptives; use additional protection",
+    "Protect skin from sunlight",
+    "Tell the doctor about liver or kidney disease, lupus, allergy to tetracyclines and other medicines"
+  ],
+  "forms": "Commonly seen as 100 mg capsules and tablets, often with lactobacillus or as dispersible forms.",
+  "storage": "Store in a cool, dry place away from direct light, in the original pack, as directed on the label and out of reach of children.",
+  "tradeNote": "Doxycycline is an anti-infective prescribed by physicians, dermatologists, gynaecologists and pulmonologists, with seasonal demand where rickettsial and vector-borne illness occurs. As a Schedule H drug, the pack carries the Rx warning and retail sale needs a registered medical practitioner's prescription; keep purchase and sale records with batch numbers as your drug licence requires.",
+  "faq": [
+    {
+      "q": "What is doxycycline used for?",
+      "a": "It is used for certain bacterial infections, scrub typhus and similar illnesses, acne, rosacea and malaria prevention. A doctor decides the right use."
+    },
+    {
+      "q": "Why should I not lie down after taking doxycycline?",
+      "a": "A capsule stuck in the food pipe can cause painful irritation or ulcers. Swallow it with plenty of water and remain upright for a while, as your pharmacist advises."
+    },
+    {
+      "q": "Can doxycycline be taken with milk or iron?",
+      "a": "Iron, calcium and antacids can reduce absorption. Keep a gap between them and ask your pharmacist how long."
+    },
+    {
+      "q": "Is doxycycline safe in pregnancy?",
+      "a": "No. UK labelling says doxycycline is contraindicated in pregnancy, because it can affect the baby's teeth and bone growth. It is also contraindicated while breastfeeding. Tell your doctor if you are pregnant, planning a pregnancy or breastfeeding."
+    },
+    {
+      "q": "Can I use doxycycline for pimples on my own?",
+      "a": "No. Acne treatment with antibiotics needs a doctor, because duration and combination matter and misuse causes resistance."
+    }
+  ],
+  "hi": {
+    "name": "डॉक्सीसाइक्लिन",
+    "title": "डॉक्सीसाइक्लिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "डॉक्सीसाइक्लिन टेट्रासाइक्लिन वर्ग की एंटीबायोटिक है, जो कुछ इन्फेक्शन, मुंहासे और मलेरिया से बचाव में दी जाती है। इससे गले की नली में जलन और धूप से एलर्जी हो सकती है। डॉक्टर की सलाह पर ही लें।",
+    "uses": [
+      "सांस, पेशाब और त्वचा के कुछ इन्फेक्शन",
+      "स्क्रब टाइफस जैसे रिकेट्सियल इन्फेक्शन",
+      "मुंहासे और रोजेशिया",
+      "मलेरिया से बचाव"
+    ],
+    "howItWorks": "यह बैक्टीरिया को प्रोटीन बनाने से रोकती है, जिससे वे बढ़ नहीं पाते।",
+    "sideEffects": [
+      "मितली, उल्टी, दस्त",
+      "धूप से त्वचा जलना",
+      "निगलने में दर्द",
+      "गंभीर: तेज सिर दर्द और धुंधला दिखना",
+      "गंभीर: त्वचा पर छाले, खून वाले दस्त"
+    ],
+    "precautions": [
+      "गर्भावस्था और स्तनपान: UK लेबल के अनुसार दोनों में doxycycline न लें, क्योंकि इससे बच्चे के दांत और हड्डियों पर असर हो सकता है; पहले डॉक्टर को बताएं",
+      "8 साल से छोटे बच्चों को आम तौर पर न दें (दांत पर दाग और हड्डी पर असर), जब तक डॉक्टर तय न करें",
+      "लेबल या डॉक्टर के अनुसार भरपूर पानी से लें और सीधे बैठे या खड़े रहें",
+      "antacid, calcium, magnesium और iron वाली चीजों से अंतर रखें",
+      "गर्भनिरोधक गोली का असर कम हो सकता है; अतिरिक्त सुरक्षा अपनाएं",
+      "त्वचा को धूप से बचाएं",
+      "लिवर या किडनी की बीमारी, lupus, tetracycline एलर्जी और दूसरी दवाओं के बारे में बताएं"
+    ],
+    "faq": [
+      {
+        "q": "डॉक्सीसाइक्लिन किस काम आती है?",
+        "a": "कुछ बैक्टीरियल इन्फेक्शन, स्क्रब टाइफस, मुंहासे और मलेरिया से बचाव में।"
+      },
+      {
+        "q": "दवा खाकर लेटना क्यों नहीं चाहिए?",
+        "a": "कैप्सूल गले की नली में अटककर जलन या घाव कर सकता है। भरपूर पानी पिएं।"
+      },
+      {
+        "q": "क्या प्रेगनेंसी में ले सकते हैं?",
+        "a": "आमतौर पर नहीं। डॉक्टर को प्रेगनेंसी के बारे में बताएं।"
+      },
+      {
+        "q": "क्या मुंहासों के लिए खुद ले सकते हैं?",
+        "a": "नहीं। डॉक्टर से पूछकर ही लें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "MedlinePlus Drug Information: Doxycycline",
+      "url": "https://medlineplus.gov/druginfo/meds/a682063.html"
+    },
+    {
+      "title": "NHS medicines guide: Doxycycline",
+      "url": "https://www.nhs.uk/medicines/doxycycline/"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act 1940 and Rules 1945 (Schedules H and H1, Rules 65 and 97)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

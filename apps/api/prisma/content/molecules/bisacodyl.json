@@ -1,0 +1,112 @@
+{
+  "slug": "bisacodyl",
+  "name": "Bisacodyl",
+  "therapeuticClass": "Stimulant laxative",
+  "category": "gastroenterology-antacids",
+  "aliases": [],
+  "metaTitle": "Bisacodyl: Uses, Side Effects, Forms",
+  "metaDescription": "Bisacodyl is a stimulant laxative for occasional constipation and bowel preparation. Read onset time, cautions, side effects and forms.",
+  "description": "Bisacodyl is a stimulant laxative used for short-term relief of occasional constipation and, by specialists, to clear the bowel before procedures. Tablets usually act in 6 to 12 hours; suppositories act much faster. It should not be used for long periods or with unexplained abdominal pain without medical advice.",
+  "schedule": "",
+  "mechanism": "Bisacodyl is activated in the bowel to a compound that stimulates the nerves and muscle of the colon and increases water and salt in the stool. Enteric coating delays release until it reaches the intestine.",
+  "uses": [
+    "Occasional constipation",
+    "Bowel preparation before examination or surgery, under medical direction"
+  ],
+  "sideEffects": {
+    "common": [
+      "Cramping abdominal pain",
+      "Nausea",
+      "Diarrhoea",
+      "Rectal irritation with suppositories"
+    ],
+    "serious": [
+      "Dehydration and low potassium with overuse",
+      "Rectal bleeding",
+      "Severe allergic reaction"
+    ]
+  },
+  "precautions": [
+    "Do not use with suspected intestinal obstruction or appendicitis",
+    "Do not crush or chew enteric-coated tablets",
+    "Do not take within an hour of milk or antacids",
+    "Sudden change in bowel habit lasting two weeks needs assessment",
+    "Stop if bleeding occurs or there is no bowel movement",
+    "Ask before giving to young children",
+    "Pregnancy: avoid, especially in the first three months, unless a doctor advises it",
+    "Breastfeeding: use only on medical advice, although the active drug has not been found in breast milk"
+  ],
+  "forms": "Commonly marketed in India as 5 mg enteric-coated tablets and 5 mg and 10 mg suppositories.",
+  "storage": "Store below the temperature on the pack; keep suppositories away from heat.",
+  "tradeNote": "Bisacodyl is a low-cost, steady gastrointestinal line bought by hospitals, surgeons and general practitioners. Check the label for the product's sale category, store suppositories cool and counsel against regular use.",
+  "faq": [
+    {
+      "q": "How long does a bisacodyl tablet take to work?",
+      "a": "Usually 6 to 12 hours, which is why it is often taken at night. Suppositories usually work within an hour."
+    },
+    {
+      "q": "Can I take bisacodyl every day?",
+      "a": "Not without medical advice. Regular use can upset salt and water balance and hide an underlying problem."
+    },
+    {
+      "q": "Why should tablets not be taken with milk?",
+      "a": "Milk and antacids can dissolve the coating early and cause stomach irritation."
+    },
+    {
+      "q": "Who should avoid bisacodyl?",
+      "a": "People with possible obstruction, severe abdominal pain, nausea or vomiting of unknown cause should see a doctor first."
+    }
+  ],
+  "hi": {
+    "name": "बिसाकोडिल",
+    "title": "बिसाकोडिल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "बिसाकोडिल कब्ज की stimulant laxative दवा है, जो थोड़े समय के लिए ली जाती है। गोली आम तौर पर 6 से 12 घंटे में असर करती है।",
+    "uses": [
+      "कभी-कभार होने वाला कब्ज",
+      "डॉक्टर के निर्देश पर जांच या ऑपरेशन से पहले पेट साफ करना"
+    ],
+    "howItWorks": "यह बड़ी आंत की गति और मल में पानी बढ़ाती है।",
+    "sideEffects": [
+      "पेट में मरोड़",
+      "मितली",
+      "दस्त",
+      "गंभीर: पानी और पोटैशियम की कमी"
+    ],
+    "precautions": [
+      "गोली चबाएं या तोड़ें नहीं",
+      "दूध या एंटासिड के साथ न लें",
+      "आंत की रुकावट या तेज पेट दर्द में न लें, डॉक्टर को दिखाएं",
+      "रोज आदत न बनाएं",
+      "गर्भावस्था: डॉक्टर न कहें तो न लें, खासकर पहले तीन महीनों में",
+      "स्तनपान: केवल डॉक्टर की सलाह पर लें, हालांकि सक्रिय दवा दूध में नहीं पाई गई"
+    ],
+    "faq": [
+      {
+        "q": "रात में क्यों ली जाती है?",
+        "a": "ताकि सुबह असर हो।"
+      },
+      {
+        "q": "क्या रोज ले सकते हैं?",
+        "a": "डॉक्टर की सलाह के बिना नहीं।"
+      },
+      {
+        "q": "क्या बच्चों को दें?",
+        "a": "डॉक्टर से पूछें।"
+      },
+      {
+        "q": "खून आए तो?",
+        "a": "दवा रोकें और डॉक्टर को दिखाएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Bisacodyl delayed-release tablets prescribing information or drug label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=71dea737-3fde-461f-958d-3a39ebdbf1ae"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Bisacodyl",
+      "url": "https://medlineplus.gov/druginfo/meds/a601027.html"
+    }
+  ]
+}

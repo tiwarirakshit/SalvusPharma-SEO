@@ -1,0 +1,136 @@
+{
+  "slug": "ceftriaxone-sulbactam",
+  "name": "Ceftriaxone + Sulbactam",
+  "therapeuticClass": "Cephalosporin with beta-lactamase inhibitor",
+  "category": "antibacterials-antibiotics",
+  "aliases": [],
+  "metaTitle": "Ceftriaxone + Sulbactam: Uses and Indian Status",
+  "metaDescription": "What sulbactam adds to ceftriaxone, when the injection is used, resistance concerns, safety warnings and the point to check about Indian approval.",
+  "components": [
+    "ceftriaxone"
+  ],
+  "regulatoryNote": "Not approved by FDA or EMA. CDSCO's list of approved fixed dose combinations records ceftriaxone with sulbactam injection from 2005, with further strengths and indications up to 2008. CDSCO committees have questioned some newer ceftriaxone and sulbactam variants, so confirm the exact strength. Ceftriaxone + vancomycin is a different, prohibited combination.",
+  "description": "Ceftriaxone + Sulbactam is an injectable antibiotic combination marketed in India for serious hospital infections where the bacteria may make beta-lactamase enzymes. Sulbactam is added to protect ceftriaxone from some of those enzymes. It is not an FDA or EMA approved combination, and a doctor should choose it on culture results.",
+  "schedule": "Schedule H1 (prescription only, separate register)",
+  "mechanism": "Ceftriaxone kills bacteria by blocking cell wall building. Sulbactam binds certain beta-lactamase enzymes so that less ceftriaxone is destroyed. Sulbactam also has its own activity against Acinetobacter. It does not reliably protect against every enzyme, including many carbapenemases.",
+  "uses": [
+    "Lower respiratory tract infections due to susceptible organisms",
+    "Complicated urinary tract infections",
+    "Intra-abdominal infections",
+    "Skin and soft tissue infections",
+    "Septicaemia in hospital settings"
+  ],
+  "sideEffects": {
+    "common": [
+      "Injection site pain",
+      "Diarrhoea",
+      "Nausea",
+      "Rash",
+      "Raised liver enzymes"
+    ],
+    "serious": [
+      "Anaphylaxis",
+      "C. difficile colitis",
+      "Biliary or urinary deposits",
+      "Haemolytic anaemia",
+      "Severe skin reactions"
+    ]
+  },
+  "precautions": [
+    "Not for people with cephalosporin or sulbactam allergy, with care after penicillin reactions",
+    "Never give with intravenous calcium to newborns",
+    "Avoid in jaundiced or premature newborns",
+    "Culture and sensitivity testing should guide continued use",
+    "Kidney impairment affects sulbactam removal and needs a doctor to adjust",
+    "Use in pregnancy only if the doctor finds it clearly needed",
+    "Ceftriaxone passes into breast milk in low amounts, so tell the doctor if breastfeeding"
+  ],
+  "forms": "Marketed in India as powder for injection, commonly ceftriaxone 1 g with sulbactam 500 mg, with other ratios also seen.",
+  "storage": "Store vials as stated on the label, away from light and moisture, and discard unused reconstituted solution after the printed period.",
+  "tradeNote": "This is an institutional product used mainly by hospital physicians, intensivists and surgeons. Treat it as Schedule H1 because it contains ceftriaxone, record every supply in the H1 register and ask the supplier to show the product approval.",
+  "faq": [
+    {
+      "q": "What does sulbactam add to ceftriaxone?",
+      "a": "It blocks some bacterial enzymes that break ceftriaxone down. It does not overcome all resistance, so laboratory sensitivity results still matter."
+    },
+    {
+      "q": "Is ceftriaxone with sulbactam approved in India?",
+      "a": "CDSCO's approved combination list records it from 2005. Expert committees have scrutinised newer variants, so check the approval of the exact strength before trading it."
+    },
+    {
+      "q": "Is it better than plain ceftriaxone?",
+      "a": "Not automatically. For infections already sensitive to ceftriaxone, the extra ingredient adds cost and exposure without proven benefit."
+    },
+    {
+      "q": "Can it be used for typhoid or a routine fever?",
+      "a": "Only a doctor can decide after assessing the cause. A broad hospital combination is not a routine fever treatment."
+    },
+    {
+      "q": "Which register entry is needed?",
+      "a": "Because ceftriaxone is in Schedule H1, sellers should enter prescriber, patient and quantity in the H1 register."
+    }
+  ],
+  "hi": {
+    "name": "सेफ्ट्रियाक्सोन + सल्बैक्टम",
+    "title": "सेफ्ट्रियाक्सोन + सल्बैक्टम के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह अस्पताल में गंभीर bacterial संक्रमण के लिए इस्तेमाल होने वाला antibiotic injection है। सल्बैक्टम कुछ enzymes से ceftriaxone को बचाता है।",
+    "uses": [
+      "फेफड़े के संक्रमण",
+      "पेशाब के जटिल संक्रमण",
+      "पेट के अंदर के संक्रमण",
+      "त्वचा के गंभीर संक्रमण",
+      "septicaemia"
+    ],
+    "howItWorks": "ceftriaxone bacteria की दीवार रोकता है और सल्बैक्टम उन enzymes को बांधता है जो antibiotic तोड़ते हैं।",
+    "sideEffects": [
+      "injection की जगह दर्द",
+      "दस्त",
+      "दाने",
+      "गंभीर: तेज allergy, खून वाला दस्त"
+    ],
+    "precautions": [
+      "penicillin या cephalosporin allergy बताएं",
+      "नवजात में calcium के साथ नहीं",
+      "culture report के आधार पर ही जारी रखें",
+      "kidney रोग बताएं",
+      "गर्भावस्था में डॉक्टर साफ तौर पर जरूरी माने तभी दें",
+      "Ceftriaxone कम मात्रा में मां के दूध में जाता है, इसलिए स्तनपान करा रही हों तो डॉक्टर को बताएं"
+    ],
+    "faq": [
+      {
+        "q": "सल्बैक्टम क्यों मिलाया जाता है?",
+        "a": "कुछ bacterial enzymes को रोकने के लिए।"
+      },
+      {
+        "q": "क्या यह हर resistance पर काम करता है?",
+        "a": "नहीं, इसलिए जांच report ज़रूरी है।"
+      },
+      {
+        "q": "इसका रिकॉर्ड कैसे रखें?",
+        "a": "H1 register में हर बिक्री दर्ज करें।"
+      },
+      {
+        "q": "क्या इसे घर पर खुद लगा सकते हैं?",
+        "a": "नहीं, यह प्रशिक्षित स्वास्थ्यकर्मी लगाते हैं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: antimicrobial expert committee recommendations",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadCommitteeFiles/Recommendations%20Antimicrobial%20Antiparasitic%2011.06.2026.pdf"
+    },
+    {
+      "title": "DailyMed: Ceftriaxone for injection (ingredient labelling)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=36c07ebf-b091-483e-b2c4-f0fc0c2b4186"
+    },
+    {
+      "title": "CDSCO: fixed dose combination page",
+      "url": "https://cdsco.gov.in/opencms/opencms/en/Drugs/FDC/"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to December 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/01.07.2021%20Approved%20FDC%20list%20till%2031st%20Dec%202019.pdf"
+    }
+  ]
+}

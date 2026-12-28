@@ -1,0 +1,118 @@
+{
+  "slug": "ivabradine",
+  "name": "Ivabradine",
+  "therapeuticClass": "Heart rate lowering agent (If channel blocker)",
+  "category": "cardiovascular-hypertension",
+  "aliases": [
+    "ivabradine hydrochloride"
+  ],
+  "metaTitle": "Ivabradine: Uses, Side Effects, Cautions",
+  "metaDescription": "Ivabradine slows the heart rate in chronic heart failure and, in Europe, stable angina. Who qualifies, visual effects, interactions and risks.",
+  "description": "Ivabradine lowers heart rate without reducing the force of the heartbeat. It is used in selected people with chronic heart failure in normal sinus rhythm, and in some regions for stable angina. It does not work in atrial fibrillation and should not be used when the resting pulse is already slow.",
+  "schedule": "",
+  "mechanism": "Ivabradine blocks the If current in the sinoatrial node, the heart's natural pacemaker. The pacemaker then fires more slowly, giving the heart more filling time and less oxygen demand. It has no direct effect on blood pressure or contraction.",
+  "uses": [
+    "Stable chronic heart failure with reduced ejection fraction in sinus rhythm with a raised resting heart rate, with maximum tolerated beta blocker or when one cannot be used",
+    "Symptomatic stable angina in sinus rhythm where the label includes it"
+  ],
+  "sideEffects": {
+    "common": [
+      "Slow heartbeat",
+      "Temporary bright spots or visual brightness",
+      "Raised blood pressure",
+      "Headache",
+      "Dizziness"
+    ],
+    "serious": [
+      "Atrial fibrillation",
+      "Severe bradycardia or heart block",
+      "Fainting",
+      "Harm to the unborn baby"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in acute decompensated heart failure, significant hypotension, sick sinus syndrome, high grade AV block without pacemaker, and severe liver impairment",
+    "Contraindicated with strong CYP3A4 inhibitors",
+    "Avoid verapamil and diltiazem",
+    "Not for use in pregnancy; effective contraception is advised because of fetal risk",
+    "Monitor rhythm and pulse",
+    "Grapefruit raises levels",
+    "Breastfeeding is not recommended"
+  ],
+  "forms": "Commonly marketed in India as 5 mg and 7.5 mg film-coated tablets, with some lower and extended-release strengths.",
+  "storage": "Store strips below the temperature stated on the carton, protected from moisture.",
+  "tradeNote": "A cardiology line with repeat refills, prescribed chiefly by cardiologists and physicians. Supply against prescription, and note that several strengths look similar, so check before dispensing.",
+  "faq": [
+    {
+      "q": "What is ivabradine used for?",
+      "a": "To slow the heart in certain heart failure patients in regular rhythm, and in some countries for stable angina."
+    },
+    {
+      "q": "Why do I see flashes of light?",
+      "a": "Ivabradine can act on a similar channel in the retina. Brief brightness is a known effect, often early in treatment. Take care when driving at night."
+    },
+    {
+      "q": "Is ivabradine a beta blocker?",
+      "a": "No. It acts on the pacemaker current only and is often added to a beta blocker."
+    },
+    {
+      "q": "Can it be used in atrial fibrillation?",
+      "a": "No. It depends on the sinus node, and it can itself raise the risk of atrial fibrillation."
+    },
+    {
+      "q": "What pulse is too low?",
+      "a": "Your doctor sets the limit. Dizziness, fainting or unusual tiredness with a slow pulse needs prompt advice."
+    }
+  ],
+  "hi": {
+    "name": "इवाब्रैडीन",
+    "title": "इवाब्रैडीन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "इवाब्रैडीन दिल की धड़कन धीमी करने वाली दवा है, जो चुनिंदा heart failure मरीजों और कुछ देशों में stable angina में दी जाती है। अनियमित धड़कन (AF) में यह काम नहीं करती।",
+    "uses": [
+      "कम ejection fraction वाला स्थिर chronic heart failure, sinus rhythm और तेज धड़कन में, beta blocker के साथ या जब वह न दी जा सके",
+      "stable angina, जहां label में हो"
+    ],
+    "howItWorks": "यह दिल के natural pacemaker की गति घटाती है।",
+    "sideEffects": [
+      "धड़कन बहुत धीमी",
+      "रोशनी की चमक दिखना",
+      "सिरदर्द",
+      "गंभीर: अनियमित धड़कन, बेहोशी"
+    ],
+    "precautions": [
+      "धीमी धड़कन, बहुत कम BP, अचानक बिगड़े heart failure या गंभीर liver रोग में न लें",
+      "गर्भावस्था में न लें; असरदार गर्भनिरोधक रखें",
+      "verapamil, diltiazem या तेज CYP3A4 रोकने वाली दवा (जैसे ketoconazole, clarithromycin) के साथ न लें",
+      "grapefruit से बचें",
+      "इस दवा के दौरान स्तनपान की सलाह नहीं है"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह beta blocker है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "रोशनी क्यों चमकती है?",
+        "a": "यह retina पर भी थोड़ा असर करती है।"
+      },
+      {
+        "q": "AF में ली जा सकती है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "धड़कन बहुत धीमी हो तो?",
+        "a": "तुरंत डॉक्टर से संपर्क करें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Ivabradine tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=236cc914-7eef-600c-e063-6394a90a4bd1"
+    },
+    {
+      "title": "MedlinePlus: Ivabradine",
+      "url": "https://medlineplus.gov/druginfo/meds/a615027.html"
+    }
+  ]
+}

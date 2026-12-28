@@ -1,0 +1,124 @@
+{
+  "slug": "bimatoprost",
+  "name": "Bimatoprost",
+  "therapeuticClass": "Prostaglandin analogue (ophthalmic)",
+  "category": "ophthalmology",
+  "aliases": [],
+  "metaTitle": "Bimatoprost Eye Drops: Uses and Side Effects",
+  "metaDescription": "Bimatoprost eye drops lower pressure in glaucoma and treat sparse lashes. Read about iris darkening, precautions and Indian strengths.",
+  "description": "Bimatoprost is a prostaglandin analogue (prostamide) eye drop that lowers eye pressure in open-angle glaucoma and ocular hypertension. A solution is also used on the upper lid margin to grow thin eyelashes. It can permanently darken the iris and change the lashes and eyelid skin.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Bimatoprost increases the outflow of fluid from inside the eye through both the trabecular meshwork and the uveoscleral route. Lower pressure reduces stress on the optic nerve and slows the risk of vision loss. The drop is usually used in the evening as prescribed.",
+  "uses": [
+    "Raised pressure in open-angle glaucoma",
+    "Ocular hypertension",
+    "Thin or sparse eyelashes (separate approved presentation)"
+  ],
+  "sideEffects": {
+    "common": [
+      "Redness of the eye",
+      "Itching",
+      "Longer, thicker or darker lashes",
+      "Darkening of eyelid skin",
+      "Dry eye or irritation"
+    ],
+    "serious": [
+      "Permanent brown darkening of the iris",
+      "Intraocular inflammation",
+      "Macular oedema",
+      "Bacterial keratitis from contaminated bottles",
+      "Allergic reaction"
+    ]
+  },
+  "precautions": [
+    "Do not use in allergy to bimatoprost",
+    "Care in uveitis or eye inflammation",
+    "Care where there is risk of macular oedema",
+    "Remove contact lenses before use",
+    "Never let the dropper touch the eye; wipe excess from skin to limit hair growth and darkening",
+    "Pregnancy and breastfeeding: safety of these eye drops is not established, so use only if a doctor decides they are needed",
+    "Using more often than prescribed can weaken the pressure-lowering effect"
+  ],
+  "forms": "Commonly marketed in India as 0.01% and 0.03% eye drops, and in combination with timolol.",
+  "storage": "Keep the bottle capped at the labelled temperature and discard after the period stated once opened.",
+  "tradeNote": "Bimatoprost is a chronic glaucoma line driven by ophthalmologists. Repeat prescriptions make steady supply important. Do not let cosmetic lash demand bypass prescription control, since it is listed in Schedule H.",
+  "faq": [
+    {
+      "q": "Why do bimatoprost drops change eye colour?",
+      "a": "They can increase brown pigment in the iris. The change may be permanent, and is more noticeable when one eye is treated."
+    },
+    {
+      "q": "Can I use bimatoprost just for longer eyelashes?",
+      "a": "Only on prescription with the presentation and method meant for lashes. It has eye-related risks."
+    },
+    {
+      "q": "What if I miss an evening drop?",
+      "a": "Ask your doctor or pharmacist. Do not use extra drops, as more frequent use can reduce the benefit."
+    },
+    {
+      "q": "Do glaucoma drops restore lost vision?",
+      "a": "No. They lower pressure to protect remaining vision. Lifelong follow-up is usually needed."
+    },
+    {
+      "q": "Can I use two eye drops together?",
+      "a": "Yes if prescribed, with a gap of a few minutes between them as your doctor advises."
+    }
+  ],
+  "hi": {
+    "name": "बाइमेटोप्रोस्ट",
+    "title": "बाइमेटोप्रोस्ट के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "बाइमेटोप्रोस्ट आंख का दबाव घटाने वाली ड्रॉप है, जो glaucoma में दी जाती है। यह आंख के रंगीन हिस्से (iris) को स्थायी रूप से गहरा कर सकती है और पलकों में बदलाव ला सकती है।",
+    "uses": [
+      "open-angle glaucoma",
+      "आंख का बढ़ा दबाव",
+      "कम घनी पलकें (अलग उत्पाद)"
+    ],
+    "howItWorks": "यह आंख से द्रव निकासी बढ़ाकर दबाव घटाती है।",
+    "sideEffects": [
+      "आंख लाल होना",
+      "खुजली",
+      "पलकें लंबी होना",
+      "पलक की त्वचा काली पड़ना",
+      "गंभीर: आंख में सूजन"
+    ],
+    "precautions": [
+      "लेंस निकालकर डालें",
+      "ड्रॉपर को न छुएं",
+      "uveitis हो तो बताएं",
+      "ज्यादा बार न डालें",
+      "गर्भावस्था और स्तनपान: इस eye drop की सुरक्षा साबित नहीं है, डॉक्टर जरूरी समझें तभी डालें"
+    ],
+    "faq": [
+      {
+        "q": "क्या आंख का रंग बदल सकता है?",
+        "a": "हां, भूरा रंग गहरा हो सकता है और यह स्थायी हो सकता है।"
+      },
+      {
+        "q": "क्या पुरानी नजर लौटेगी?",
+        "a": "नहीं, यह बची नजर बचाती है।"
+      },
+      {
+        "q": "क्या पलकें बढ़ाने को खुद ले सकते हैं?",
+        "a": "नहीं, डॉक्टर से पूछें।"
+      },
+      {
+        "q": "दबाव ठीक होने पर बंद करें?",
+        "a": "डॉक्टर से पूछे बिना नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Bimatoprost ophthalmic solution 0.03% prescribing information or drug label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f5c1c8c6-2a7f-482b-6ecf-9cabd3a6a5c1"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Bimatoprost Ophthalmic",
+      "url": "https://medlineplus.gov/druginfo/meds/a602030.html"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules H and H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

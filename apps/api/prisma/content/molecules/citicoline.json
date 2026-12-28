@@ -1,0 +1,119 @@
+{
+  "slug": "citicoline",
+  "name": "Citicoline",
+  "therapeuticClass": "Neuroprotective agent (CDP-choline)",
+  "category": "neurology-neuropathic-pain",
+  "aliases": [
+    "CDP-choline",
+    "cytidine diphosphate choline"
+  ],
+  "metaTitle": "Citicoline: Uses, Side Effects, Evidence",
+  "metaDescription": "Citicoline after stroke and head injury: labelled uses in some countries, mixed trial evidence, side effects and forms sold in India.",
+  "regulatoryNote": "Not FDA approved and not centrally approved by EMA; some countries license it nationally. Marketed in India. Confirm the approval category of the specific product.",
+  "description": "Citicoline, or CDP-choline, is a compound the body uses to make cell membrane phospholipids. It is prescribed in India and some European and Asian countries after stroke and head injury. It is not an FDA approved drug, and a large acute stroke trial (ICTUS) did not show benefit.",
+  "schedule": "",
+  "mechanism": "After intake it splits into cytidine and choline, which are rebuilt into phosphatidylcholine in nerve membranes and support acetylcholine production. The proposed effect is to help repair injured neurons.",
+  "uses": [
+    "Acute ischaemic stroke and its neurological after-effects, where labelled",
+    "Recent head injury and its after-effects, where labelled"
+  ],
+  "sideEffects": {
+    "common": [
+      "Headache",
+      "Nausea",
+      "Diarrhoea",
+      "Stomach discomfort",
+      "Sleeplessness"
+    ],
+    "serious": [
+      "Low blood pressure",
+      "Allergic reaction",
+      "Hallucination (rare)"
+    ]
+  },
+  "precautions": [
+    "Not a substitute for emergency stroke treatment",
+    "Avoid in known hypersensitivity",
+    "Increased parasympathetic tone is a listed contraindication in European labelling",
+    "May enhance the effect of levodopa",
+    "Give intravenously slowly, with care if bleeding in the brain is active",
+    "Data in pregnancy are insufficient: use only if clearly needed",
+    "While breastfeeding, take it only on a doctor's advice"
+  ],
+  "forms": "Sold in India as 500 mg and 1000 mg tablets, oral solution and injection, also combined with piracetam.",
+  "storage": "Store below the labelled temperature; do not freeze oral solutions or injections.",
+  "tradeNote": "Citicoline is a neurology and neurosurgery product with tablet, syrup and injection lines. Some packs are sold as nutraceuticals, so check licence type and avoid claims of guaranteed memory or recovery benefit.",
+  "faq": [
+    {
+      "q": "What is citicoline used for?",
+      "a": "It is prescribed as supportive treatment after stroke or head injury."
+    },
+    {
+      "q": "Does citicoline improve stroke recovery?",
+      "a": "Evidence is mixed. The large ICTUS trial in moderate to severe ischaemic stroke found no significant benefit."
+    },
+    {
+      "q": "Is citicoline a memory supplement?",
+      "a": "Some products are sold that way. Proof of benefit in healthy people is limited."
+    },
+    {
+      "q": "Can it be taken with levodopa?",
+      "a": "It may increase levodopa effects, so tell the neurologist."
+    },
+    {
+      "q": "Is it FDA approved?",
+      "a": "Not as a medicine. It is a licensed drug in some other countries."
+    }
+  ],
+  "hi": {
+    "name": "सिटीकोलीन",
+    "title": "सिटीकोलीन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "सिटीकोलीन stroke और सिर की चोट के बाद सहायक इलाज के रूप में दी जाती है। इसके फ़ायदे के प्रमाण मिले-जुले हैं। यह FDA से मंज़ूर दवा नहीं है।",
+    "uses": [
+      "ischaemic stroke और उसके असर, जहां label में हो",
+      "हाल की सिर की चोट और उसके असर, जहां label में हो"
+    ],
+    "howItWorks": "यह nerve कोशिकाओं की झिल्ली बनाने का कच्चा माल देती है।",
+    "sideEffects": [
+      "सिरदर्द",
+      "मतली",
+      "दस्त",
+      "गंभीर: BP गिरना, allergy"
+    ],
+    "precautions": [
+      "stroke के आपात इलाज का विकल्प नहीं",
+      "levodopa लेते हों तो बताएं",
+      "allergy हो तो न लें",
+      "गर्भावस्था में पर्याप्त जानकारी नहीं; साफ तौर पर जरूरी हो तभी लें",
+      "स्तनपान में सिर्फ डॉक्टर की सलाह पर लें"
+    ],
+    "faq": [
+      {
+        "q": "क्या इससे याददाश्त बढ़ती है?",
+        "a": "स्वस्थ लोगों में प्रमाण सीमित हैं।"
+      },
+      {
+        "q": "stroke में फ़ायदा?",
+        "a": "बड़े trial में साफ़ लाभ नहीं मिला।"
+      },
+      {
+        "q": "क्या खुद ले सकते हैं?",
+        "a": "डॉक्टर से पूछें।"
+      },
+      {
+        "q": "किन रूपों में मिलती है?",
+        "a": "गोली, syrup और injection।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "AEMPS CIMA: Somazina (citicoline) oral solution ficha tecnica",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/69416/FichaTecnica_69416.html"
+    },
+    {
+      "title": "Basque health service: citicoline drug information report",
+      "url": "https://www.euskadi.eus/contenidos/informacion/publicaciones_departamento/es_def/adjuntos/farmacia/CITICOLINA_Informe.pdf"
+    }
+  ]
+}

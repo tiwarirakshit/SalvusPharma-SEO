@@ -1,0 +1,125 @@
+{
+  "slug": "desonide",
+  "name": "Desonide",
+  "therapeuticClass": "Low-potency topical corticosteroid",
+  "category": "dermatology",
+  "aliases": [
+    "Desonide cream"
+  ],
+  "metaTitle": "Desonide Cream: Uses, Side Effects, Forms",
+  "metaDescription": "Desonide is a low-potency topical corticosteroid for inflamed, itchy skin. See its uses, side effects, precautions, forms and storage.",
+  "description": "Desonide is a low-potency corticosteroid applied to the skin. It calms the redness, swelling and itching of steroid-responsive conditions such as eczema and dermatitis. It is often chosen for delicate areas, but it is still a steroid and should be used only as prescribed by a registered medical practitioner.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Desonide binds to steroid receptors in skin cells and reduces the release of inflammatory chemicals. It also narrows small blood vessels in the skin. This lowers redness and itch, but it does not remove the cause of the rash and does not treat infection.",
+  "uses": [
+    "Atopic dermatitis (eczema)",
+    "Contact dermatitis",
+    "Seborrhoeic dermatitis",
+    "Other corticosteroid-responsive dermatoses"
+  ],
+  "sideEffects": {
+    "common": [
+      "Burning or stinging where applied",
+      "Dryness or itching",
+      "Folliculitis or acne-like spots",
+      "Lighter skin patches"
+    ],
+    "serious": [
+      "Skin thinning and stretch marks with long use",
+      "Suppression of the adrenal axis, especially in children",
+      "Raised eye pressure or cataract with use near the eyes",
+      "Allergic contact dermatitis",
+      "Spread of untreated skin infection"
+    ]
+  },
+  "precautions": [
+    "Not for use on fungal, bacterial or viral infection without treatment of the infection",
+    "Do not cover with airtight dressings or tight nappies unless told to",
+    "Children absorb more through the skin than adults",
+    "Keep away from the eyes and do not use for acne or rosacea",
+    "Review with a doctor if there is no improvement in about two weeks",
+    "Tell the doctor if pregnant or breastfeeding"
+  ],
+  "forms": "Seen in India mainly as 0.05% cream, lotion or ointment, sometimes in combination creams whose Indian approval should be checked individually.",
+  "storage": "Store the tube tightly closed at room temperature, away from heat, and do not freeze.",
+  "tradeNote": "Desonide sits in the dermatology segment and is prescribed mostly by dermatologists and paediatricians. Topical steroid sales are tightly watched in India, so supply only against a prescription and keep purchase and sale records.",
+  "faq": [
+    {
+      "q": "Is desonide a strong steroid?",
+      "a": "No. It is classed as low potency. It can still cause skin thinning or hormone effects if used for long periods, on large areas or under dressings."
+    },
+    {
+      "q": "Can desonide be used on the face?",
+      "a": "A doctor may prescribe it briefly for the face. It should be kept away from the eyes and not used as a daily cosmetic or fairness cream."
+    },
+    {
+      "q": "Does desonide treat ringworm?",
+      "a": "No. A steroid can hide ringworm and let it spread. A fungal rash needs an antifungal and a doctor's assessment."
+    },
+    {
+      "q": "Is desonide safe for children?",
+      "a": "Children are more prone to absorbing the medicine. A doctor should set the area and duration, and the nappy area should not be occluded without advice."
+    },
+    {
+      "q": "What happens if I stop after long use?",
+      "a": "The rash can flare. Ask your doctor how to taper or switch rather than restarting on your own."
+    }
+  ],
+  "hi": {
+    "name": "डेसोनाइड",
+    "title": "डेसोनाइड के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "डेसोनाइड त्वचा पर लगाने वाला हल्की ताकत का steroid है, जो eczema और dermatitis की लाली व खुजली घटाता है। डॉक्टर की सलाह पर ही लगाएं।",
+    "uses": [
+      "Atopic dermatitis (eczema)",
+      "Contact dermatitis",
+      "Seborrhoeic dermatitis",
+      "steroid से ठीक होने वाली अन्य त्वचा की सूजन"
+    ],
+    "howItWorks": "यह त्वचा में सूजन पैदा करने वाले रसायनों को घटाता है।",
+    "sideEffects": [
+      "लगाने की जगह पर जलन",
+      "सूखापन",
+      "लंबे इस्तेमाल से त्वचा पतली होना",
+      "गंभीर: आंख के पास लगाने से आंख का दबाव बढ़ना"
+    ],
+    "precautions": [
+      "fungal या अन्य infection पर अकेले न लगाएं",
+      "पट्टी या कसी nappy से न ढकें",
+      "बच्चों में सावधानी रखें",
+      "आंखों से दूर रखें",
+      "गर्भावस्था या स्तनपान हो तो डॉक्टर को बताएं"
+    ],
+    "faq": [
+      {
+        "q": "क्या डेसोनाइड तेज steroid है?",
+        "a": "नहीं, यह हल्की ताकत का है, पर लंबे इस्तेमाल से नुकसान हो सकता है।"
+      },
+      {
+        "q": "क्या इसे चेहरे पर लगा सकते हैं?",
+        "a": "डॉक्टर के कहने पर थोड़े समय के लिए। इसे गोरेपन की cream न समझें।"
+      },
+      {
+        "q": "क्या इससे दाद ठीक होता है?",
+        "a": "नहीं, steroid से दाद फैल सकता है।"
+      },
+      {
+        "q": "बच्चों में इस्तेमाल सुरक्षित है?",
+        "a": "केवल डॉक्टर की बताई अवधि और जगह पर।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Desonide cream 0.05% prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c3420815-e9d8-4c19-b601-b918b0aa1f84"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations page",
+      "url": "https://cdsco.gov.in/opencms/opencms/en/Drugs/FDC/"
+    },
+    {
+      "title": "CDSCO: Drugs Rules, 1945, compiled up to July 2024 (Schedules G and H)",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/drug_rules/Drugs%20Rules%201945_2024%2009.pdf"
+    }
+  ]
+}

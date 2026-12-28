@@ -1,0 +1,122 @@
+{
+  "slug": "calcium-citrate-malate-vitamin-d3-magnesium-boron-zinc-copper",
+  "name": "Calcium Citrate Malate + Vitamin D3 + Magnesium + Boron + Zinc + Copper",
+  "therapeuticClass": "Bone health supplement",
+  "category": "vitamins-minerals-nutraceuticals",
+  "aliases": [
+    "CCM with vitamin D3"
+  ],
+  "metaTitle": "Calcium Citrate Malate with D3 and Minerals",
+  "metaDescription": "Calcium citrate malate with vitamin D3, magnesium, boron, zinc and copper: purpose, evidence limits, interactions and label checks.",
+  "components": [
+    "cholecalciferol",
+    "copper"
+  ],
+  "regulatoryNote": "The CDSCO FDC list to December 2019 includes calcium citrate malate with colecalciferol and folic acid (250 mg, 100 IU, 50 mcg); we did not confirm approval for this full mineral mix. Check the current CDSCO list or the FSSAI licence on the product.",
+  "description": "This is a bone supplement tablet with calcium citrate malate, vitamin D3 and the minerals magnesium, boron, zinc and copper. It helps fill dietary gaps in calcium and vitamin D. It does not treat fractures or arthritis by itself, and the value of the added trace minerals is less certain.",
+  "schedule": "",
+  "mechanism": "Calcium citrate malate is a calcium salt that dissolves well and can be taken with or without food. Vitamin D3 helps the gut absorb calcium. Magnesium, zinc and copper are cofactors in bone matrix and enzyme work; boron's role is less defined.",
+  "uses": [
+    "Dietary supplementation of calcium and vitamin D when intake is inadequate",
+    "Supplement alongside prescribed osteoporosis medicine, on medical advice"
+  ],
+  "sideEffects": {
+    "common": [
+      "Constipation",
+      "Gas or bloating",
+      "Nausea"
+    ],
+    "serious": [
+      "High calcium with excess intake",
+      "Kidney stones in susceptible people",
+      "Allergic reaction"
+    ]
+  },
+  "precautions": [
+    "Avoid in high calcium states or severe kidney disease unless advised",
+    "Ask about kidney stones",
+    "Space from quinolones, tetracyclines, levothyroxine and iron",
+    "Count calcium and vitamin D from all products",
+    "Long-term extra zinc can affect copper",
+    "Ask the doctor before use in pregnancy or breastfeeding"
+  ],
+  "forms": "Commonly marketed in India as film-coated tablets taken once or twice daily; elemental calcium per tablet differs between brands.",
+  "storage": "Store dry at room temperature in a closed pack.",
+  "tradeNote": "Calcium supplements are year-round volume lines for orthopaedicians, gynaecologists and physicians. Compare elemental calcium rather than salt weight, confirm drug or FSSAI licence and keep the stock rotating by expiry.",
+  "faq": [
+    {
+      "q": "What is special about calcium citrate malate?",
+      "a": "It is a calcium salt. Compare the elemental calcium on the label, as that is the amount that counts."
+    },
+    {
+      "q": "Should I take it with food?",
+      "a": "It can usually be taken either way; follow the label and your doctor."
+    },
+    {
+      "q": "Do I need magnesium and boron with calcium?",
+      "a": "Magnesium is needed for healthy bone. The added benefit of these minerals in well-fed people is uncertain."
+    },
+    {
+      "q": "Can calcium cause kidney stones?",
+      "a": "Excess supplemental calcium can raise the risk in some people. Tell your doctor about past stones."
+    },
+    {
+      "q": "Is this a medicine for osteoporosis?",
+      "a": "No. It supports nutrition. Osteoporosis may need specific medicines after assessment."
+    }
+  ],
+  "hi": {
+    "name": "कैल्शियम साइट्रेट मैलेट, विटामिन D3 और खनिज",
+    "title": "कैल्शियम साइट्रेट मैलेट-D3 टैबलेट के उपयोग और सावधानियां",
+    "description": "कैल्शियम, vitamin D3, मैग्नीशियम, बोरॉन, जिंक और कॉपर वाला हड्डी का पूरक। यह खान-पान की कमी पूरी करता है, फ्रैक्चर या गठिया का इलाज नहीं।",
+    "uses": [
+      "खान-पान में कमी होने पर कैल्शियम और vitamin D की पूर्ति",
+      "डॉक्टर की सलाह पर osteoporosis की दवा के साथ पूरक"
+    ],
+    "howItWorks": "vitamin D3 आंत से कैल्शियम सोखने में मदद करता है।",
+    "sideEffects": [
+      "कब्ज",
+      "गैस",
+      "मितली",
+      "गंभीर: पथरी, ज्यादा कैल्शियम"
+    ],
+    "precautions": [
+      "किडनी रोग या पथरी बताएं",
+      "कुछ एंटीबायोटिक और thyroid गोली से अंतर रखें",
+      "कई कैल्शियम उत्पाद साथ न लें",
+      "गर्भावस्था या स्तनपान में लेने से पहले डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "क्या खाली पेट ले सकते हैं?",
+        "a": "आम तौर पर हां, लेबल देखें।"
+      },
+      {
+        "q": "क्या इससे कब्ज होता है?",
+        "a": "कुछ लोगों में होता है।"
+      },
+      {
+        "q": "क्या यह osteoporosis ठीक करती है?",
+        "a": "अकेले नहीं।"
+      },
+      {
+        "q": "कितना कैल्शियम है?",
+        "a": "लेबल पर elemental calcium देखें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "MedlinePlus: Calcium and bones",
+      "url": "https://medlineplus.gov/ency/article/002062.htm"
+    },
+    {
+      "title": "MedlinePlus: Magnesium in diet",
+      "url": "https://medlineplus.gov/ency/article/002423.htm"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to December 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/01.07.2021%20Approved%20FDC%20list%20till%2031st%20Dec%202019.pdf"
+    }
+  ]
+}

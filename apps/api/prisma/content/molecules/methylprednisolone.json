@@ -1,0 +1,126 @@
+{
+  "slug": "methylprednisolone",
+  "name": "Methylprednisolone",
+  "therapeuticClass": "Corticosteroid",
+  "category": "immunology-rheumatology",
+  "aliases": [
+    "Methyl prednisolone",
+    "मिथाइलप्रेडनिसोलोन"
+  ],
+  "metaTitle": "Methylprednisolone: Uses, Side Effects, Forms",
+  "metaDescription": "Methylprednisolone is a corticosteroid for allergic, rheumatic, lung and other inflammatory diseases. Read warnings, tapering and forms.",
+  "description": "Methylprednisolone is a corticosteroid that reduces inflammation and immune activity. It is used in many conditions, including rheumatic flares, severe allergies, asthma and skin, blood and nervous system diseases. It should be taken only under a registered medical practitioner’s prescription and not stopped suddenly after long use.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Methylprednisolone binds glucocorticoid receptors inside cells and changes which genes are switched on. This lowers inflammatory messengers and the activity of immune cells. It also affects sugar, salt, bone and the body’s own steroid production, which explains many side effects.",
+  "uses": [
+    "Rheumatic disorders as short-term add-on treatment",
+    "Severe allergic states, including asthma",
+    "Skin diseases such as pemphigus and severe dermatitis",
+    "Endocrine disorders including adrenal insufficiency, with other steroids preferred",
+    "Certain blood, eye, lung, kidney and nervous system disorders",
+    "Acute flares of multiple sclerosis"
+  ],
+  "sideEffects": {
+    "common": [
+      "Increased appetite",
+      "Weight gain",
+      "Acidity",
+      "Sleep and mood changes",
+      "Fluid retention"
+    ],
+    "serious": [
+      "Serious infections",
+      "High blood sugar",
+      "Adrenal suppression",
+      "Bone thinning and avascular necrosis",
+      "Glaucoma and cataract",
+      "Stomach bleeding"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in systemic fungal infections",
+    "Avoid live vaccines on immunosuppressive doses",
+    "Taper under medical advice after longer courses",
+    "Care in diabetes, hypertension, ulcer, osteoporosis, tuberculosis and infection",
+    "Interacts with rifampicin, ketoconazole, NSAIDs and anticoagulants",
+    "Tell doctors and dentists you are on steroids",
+    "In pregnancy or breastfeeding, use only if a doctor finds the benefit outweighs the risk to the baby"
+  ],
+  "forms": "Marketed in India as tablets (such as 4 mg, 8 mg and 16 mg), injections of the succinate and acetate salts and topical aceponate preparations under a separate name.",
+  "storage": "Store as directed on the pack, usually below 25 to 30 degrees C, dry and away from light, out of the reach of children.",
+  "tradeNote": "Methylprednisolone is prescribed by rheumatologists, pulmonologists, dermatologists, neurologists and physicians. Steroids are misused when sold without prescription, so supply only against one and keep records. Protect injections as labelled.",
+  "faq": [
+    {
+      "q": "What is methylprednisolone used for?",
+      "a": "It controls inflammation in conditions such as arthritis flares, severe allergy, asthma attacks and some autoimmune diseases."
+    },
+    {
+      "q": "Why should methylprednisolone not be stopped suddenly?",
+      "a": "After more than a short course the adrenal glands may not produce enough cortisol. Doctors reduce the amount gradually."
+    },
+    {
+      "q": "Does it raise blood sugar?",
+      "a": "Yes, it can raise sugar and can unmask diabetes. People with diabetes need closer monitoring during treatment."
+    },
+    {
+      "q": "Can it be used for body pain or fever on my own?",
+      "a": "No. Steroids can hide infection and cause serious harm. Use only when a doctor has diagnosed the condition."
+    },
+    {
+      "q": "Is methylprednisolone the same as prednisolone?",
+      "a": "Both are corticosteroids, but their strength per milligram differs. Do not swap them without a doctor’s calculation."
+    }
+  ],
+  "hi": {
+    "name": "मिथाइलप्रेडनिसोलोन",
+    "title": "मिथाइलप्रेडनिसोलोन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "मिथाइलप्रेडनिसोलोन सूजन और प्रतिरक्षा प्रतिक्रिया घटाने वाला स्टेरॉयड है। गठिया, गंभीर एलर्जी, दमा आदि में डॉक्टर के पर्चे पर दिया जाता है।",
+    "uses": [
+      "गठिया का तेज़ दौर",
+      "गंभीर एलर्जी और दमा",
+      "कुछ त्वचा और ऑटोइम्यून रोग"
+    ],
+    "howItWorks": "यह सूजन पैदा करने वाले संकेतों को दबाता है।",
+    "sideEffects": [
+      "भूख और वजन बढ़ना",
+      "एसिडिटी, नींद में बाधा",
+      "शुगर बढ़ना",
+      "संक्रमण और हड्डी कमजोर होना"
+    ],
+    "precautions": [
+      "लंबा कोर्स अचानक बंद न करें",
+      "फंगल संक्रमण, शुगर या TB हो तो बताएं",
+      "जीवित वैक्सीन से पहले पूछें",
+      "अपने आप न लें",
+      "गर्भावस्था या स्तनपान में तभी लें जब डॉक्टर लाभ को शिशु के जोखिम से ज्यादा मानें"
+    ],
+    "faq": [
+      {
+        "q": "स्टेरॉयड अचानक बंद क्यों नहीं करते?",
+        "a": "शरीर का अपना कॉर्टिसोल दब सकता है, इसलिए धीरे घटाया जाता है।"
+      },
+      {
+        "q": "क्या इससे शुगर बढ़ती है?",
+        "a": "हां, निगरानी रखें।"
+      },
+      {
+        "q": "क्या बिना पर्चे के ले सकते हैं?",
+        "a": "नहीं, इससे गंभीर नुकसान हो सकता है।"
+      },
+      {
+        "q": "कब डॉक्टर को तुरंत बताएं?",
+        "a": "बुखार, काला मल या धुंधला दिखने पर।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Methylprednisolone prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3885151c-963e-4d22-b5b4-58968503ad8c"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

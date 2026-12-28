@@ -1,0 +1,1255 @@
+[
+  {
+    "slug": "tablets",
+    "name": "Tablets",
+    "dosageFormSlugs": [
+      "tablet"
+    ],
+    "metaTitle": "Third-Party Tablet Manufacturing in India",
+    "metaDescription": "How third-party tablet manufacturing works: tablet types, blister and Alu-Alu packs, quality tests, MOQ factors and what to send for a quote.",
+    "answer": "In third-party tablet manufacturing, you give a licensed manufacturer the composition, strength and pack. It checks product permission, then blends or granulates, compresses, coats if needed, packs and tests each batch. You approve artwork and receive released stock with a certificate of analysis. Antibiotic, vitamin and hormone tablets need Schedule C(1) licensing.",
+    "variants": [
+      {
+        "name": "Uncoated",
+        "note": "Simplest process. Suits stable ingredients without taste or moisture problems."
+      },
+      {
+        "name": "Film coated",
+        "note": "Masks taste, protects from moisture or light and aids identification."
+      },
+      {
+        "name": "Enteric coated",
+        "note": "Resists stomach acid and releases later. Needs a two-stage disintegration or dissolution check."
+      },
+      {
+        "name": "Modified or sustained release",
+        "note": "Releases over a set period. Needs a release profile and closer development work."
+      },
+      {
+        "name": "Dispersible or mouth dissolving",
+        "note": "Must break up fast. Moisture control and taste masking matter."
+      },
+      {
+        "name": "Chewable or effervescent",
+        "note": "Effervescent tablets need very low humidity and high barrier packs."
+      },
+      {
+        "name": "Bilayer",
+        "note": "Separates two ingredients that should not mix. Needs a press that can layer."
+      }
+    ],
+    "packaging": [
+      {
+        "name": "PVC or PVDC blister",
+        "note": "Pocket in plastic film with foil lid. PVDC improves the moisture barrier."
+      },
+      {
+        "name": "Alu-Alu",
+        "note": "High barrier to moisture and light for sensitive tablets."
+      },
+      {
+        "name": "Aluminium strip",
+        "note": "Foil on both sides without a formed pocket. Common for large or effervescent units."
+      },
+      {
+        "name": "Bottle or container",
+        "note": "Often with desiccant, for long courses or bulk dispensing."
+      },
+      {
+        "name": "Retail pack size",
+        "note": "Under Rule 105, packs above 10 tablets are in multiples of 5 or 7, with listed exceptions."
+      }
+    ],
+    "qualityChecks": [
+      {
+        "test": "Assay",
+        "why": "Confirms each active ingredient is within limits of the label claim."
+      },
+      {
+        "test": "Dissolution",
+        "why": "Shows the drug releases from the tablet as the specification requires."
+      },
+      {
+        "test": "Disintegration",
+        "why": "Shows the tablet breaks up within the set time where this test applies."
+      },
+      {
+        "test": "Uniformity of weight or content",
+        "why": "Checks that each tablet carries a consistent dose, especially at low strength."
+      },
+      {
+        "test": "Hardness and friability",
+        "why": "Shows the tablet will survive coating, packing and transport without crumbling."
+      },
+      {
+        "test": "Related substances",
+        "why": "Measures impurities and breakdown products against limits."
+      },
+      {
+        "test": "Strip or blister leak test",
+        "why": "Schedule M asks for periodic vacuum testing to confirm each pocket is sealed."
+      }
+    ],
+    "moqDrivers": [
+      "Blend or granulation batch size on the press line",
+      "Minimum print quantity for foil and cartons",
+      "Special shape, logo embossing or coating colour needing tooling or material",
+      "Beta-lactam or other segregated products needing a separate area",
+      "Number of actives and the testing each batch needs"
+    ],
+    "briefChecklist": [
+      "Composition and strength of each active ingredient",
+      "Tablet type and coating requirement",
+      "Pack type and number of tablets per strip and box",
+      "Brand name and trademark search or filing details",
+      "Expected first order and repeat frequency",
+      "Target market and storage climate",
+      "Reference for colour, shape or flavour if any",
+      "Your wholesale drug licence and GST details"
+    ],
+    "faq": [
+      {
+        "q": "Which licence covers tablet manufacturing?",
+        "a": "The manufacturer needs a licence and product permission for the formulation. Ordinary drugs fall under Form 25 licensing. Tablets containing antibiotics, vitamins or hormones fall under Schedule C(1) and Form 28 licensing. Ask to see the right one."
+      },
+      {
+        "q": "Can penicillin tablets be made on a general tablet line?",
+        "a": "No. The revised Schedule M requires dedicated, self-contained facilities for highly sensitising materials such as penicillins. Ask whether the plant has such a block before you list any penicillin product."
+      },
+      {
+        "q": "Can I choose the tablet colour and shape?",
+        "a": "Usually you can request them. Colours must be permitted ones, and a special shape or logo needs punches, which adds cost and time. Ask who owns the punches and whether the same tooling can be used for repeat batches."
+      },
+      {
+        "q": "Alu-Alu or blister for tablets?",
+        "a": "It depends on how sensitive the formulation is to moisture and light. Ask which pack the stability study used, and do not move to a weaker barrier without new support."
+      }
+    ],
+    "relatedPosts": [
+      "blister-vs-alu-alu-packaging",
+      "third-party-manufacturing-moq",
+      "third-party-manufacturing-process-documents",
+      "pharma-artwork-approval-checklist"
+    ],
+    "sources": [
+      {
+        "title": "Gazette of India: G.S.R. 922(E), revised Schedule M, 28 December 2023",
+        "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadGazette_NotificationsFiles/2023.12.28_DR_Final%20G.S.R.%20922(E).pdf"
+      },
+      {
+        "title": "CDSCO: Drugs Rules, 1945 (compiled text)",
+        "url": "https://cdsco.gov.in/opencms/opencms/en/Acts-and-rules/Drugs-Rules/"
+      },
+      {
+        "title": "WHO: The International Pharmacopoeia",
+        "url": "https://digicollections.net/phint/"
+      }
+    ]
+  },
+  {
+    "slug": "capsules",
+    "name": "Capsules",
+    "dosageFormSlugs": [
+      "capsule"
+    ],
+    "metaTitle": "Third-Party Hard Capsule Manufacturing in India",
+    "metaDescription": "Third-party hard capsule manufacturing explained: powder and pellet fills, shell choice, packs, quality tests, MOQ factors and quotation brief.",
+    "answer": "Third-party capsule manufacturing means a licensed plant fills your formulation into hard shells under your brand. It sources shells and ingredients, blends powder or coats pellets, fills, checks fill weight, packs and tests each batch. Fix the active ingredients, shell size and colour, pack type and product permission before asking for a quotation.",
+    "variants": [
+      {
+        "name": "Powder fill",
+        "note": "Blended powder filled into hard shells. Flow and dose uniformity drive the process."
+      },
+      {
+        "name": "Pellet fill",
+        "note": "Coated pellets for delayed or sustained release, common for acid-labile drugs."
+      },
+      {
+        "name": "Tablet or mini-tablet in capsule",
+        "note": "Keeps incompatible ingredients apart. Needs a machine that can dose tablets."
+      },
+      {
+        "name": "Gelatin shell",
+        "note": "The usual hard shell. Sensitive to very dry or very damp storage."
+      },
+      {
+        "name": "Plant-based shell",
+        "note": "Usually HPMC. Used where a non-animal shell is wanted. Confirm compatibility and stability."
+      }
+    ],
+    "packaging": [
+      {
+        "name": "PVC or PVDC blister",
+        "note": "Common and economical for stable powder capsules."
+      },
+      {
+        "name": "Alu-Alu",
+        "note": "For moisture-sensitive fills or pellets."
+      },
+      {
+        "name": "Aluminium strip",
+        "note": "Foil protection without forming pockets."
+      },
+      {
+        "name": "Bottle with desiccant",
+        "note": "For bulk or long-course presentation where stability supports it."
+      }
+    ],
+    "qualityChecks": [
+      {
+        "test": "Assay",
+        "why": "Confirms the quantity of each active ingredient against the label claim."
+      },
+      {
+        "test": "Uniformity of weight or content",
+        "why": "Fill variation changes the dose, so filling is checked closely."
+      },
+      {
+        "test": "Disintegration or dissolution",
+        "why": "Shows the shell opens and the drug releases as specified."
+      },
+      {
+        "test": "Acid resistance or release profile",
+        "why": "Needed for enteric or sustained release pellets."
+      },
+      {
+        "test": "Water content or loss on drying",
+        "why": "Moisture can make shells brittle or soft and degrade the fill."
+      },
+      {
+        "test": "Microbial limits",
+        "why": "Gelatin and some ingredients can support microbial load."
+      },
+      {
+        "test": "Strip or blister leak test",
+        "why": "Confirms pack seals protect the capsules."
+      }
+    ],
+    "moqDrivers": [
+      "Filling machine batch size",
+      "Printed shell minimum and custom shell colours",
+      "Pellets bought from a supplier in fixed lots",
+      "Foil and carton print minimums",
+      "Segregated facility needs for beta-lactam or other special products"
+    ],
+    "briefChecklist": [
+      "Active ingredients, strengths and release type",
+      "Powder or pellet preference",
+      "Shell type, colour and printing",
+      "Pack type and units per pack",
+      "Brand name and artwork ideas",
+      "Expected order quantity",
+      "Any vegetarian or other shell requirement from your market"
+    ],
+    "faq": [
+      {
+        "q": "Are hard capsules made under the same rules as tablets?",
+        "a": "Yes, broadly. The revised Schedule M covers oral solid dosage forms, tablets and capsules, together. It also says empty capsule shells are to be treated as a drug component and stored away from heat and moisture."
+      },
+      {
+        "q": "What is a pellet capsule?",
+        "a": "It is a hard capsule filled with small coated beads instead of loose powder. The coating can delay or spread out release. Pellets need their own specification, so ask who makes them and how each lot is tested."
+      },
+      {
+        "q": "Can I ask for a plant-based shell?",
+        "a": "You can ask. The manufacturer must check that the formulation is compatible and stable in that shell, and that the licence and permission cover it. Do not print any vegetarian claim without supplier evidence."
+      },
+      {
+        "q": "Which pack suits capsules?",
+        "a": "Stable powder capsules often use plastic film blisters. Moisture-sensitive fills need PVDC, Alu-Alu or a bottle with desiccant. Stability data should decide."
+      }
+    ],
+    "relatedPosts": [
+      "blister-vs-alu-alu-packaging",
+      "how-to-read-certificate-of-analysis",
+      "third-party-manufacturing-moq",
+      "third-party-manufacturing-process-documents"
+    ],
+    "sources": [
+      {
+        "title": "Gazette of India: G.S.R. 922(E), revised Schedule M, 28 December 2023",
+        "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadGazette_NotificationsFiles/2023.12.28_DR_Final%20G.S.R.%20922(E).pdf"
+      },
+      {
+        "title": "CDSCO: Drugs Rules, 1945 (compiled text)",
+        "url": "https://cdsco.gov.in/opencms/opencms/en/Acts-and-rules/Drugs-Rules/"
+      },
+      {
+        "title": "WHO: The International Pharmacopoeia",
+        "url": "https://digicollections.net/phint/"
+      }
+    ]
+  },
+  {
+    "slug": "softgel-capsules",
+    "name": "Softgel Capsules",
+    "dosageFormSlugs": [
+      "softgel-capsule"
+    ],
+    "metaTitle": "Third-Party Softgel Capsule Manufacturing",
+    "metaDescription": "How contract softgel manufacturing works in India: oil fills, shell choices, stickiness and leakage tests, packaging, MOQ factors and quote brief.",
+    "answer": "In third-party softgel manufacturing, the active ingredient is dissolved or suspended in an oily or similar liquid fill. A rotary die machine forms the shell and seals the dose in one step. The capsules are then dried, inspected, packed and tested. Fewer plants have this equipment, so confirm licence, shell options and capacity early.",
+    "variants": [
+      {
+        "name": "Oil solution fill",
+        "note": "Suits fat-soluble ingredients such as some vitamins."
+      },
+      {
+        "name": "Suspension fill",
+        "note": "For ingredients that do not dissolve. Needs homogeneity control through filling."
+      },
+      {
+        "name": "Self-emulsifying fill",
+        "note": "Used to help poorly water-soluble drugs disperse. Needs development data."
+      },
+      {
+        "name": "Gelatin shell",
+        "note": "Standard choice. Plasticiser level affects softness and stability."
+      },
+      {
+        "name": "Non-animal shell",
+        "note": "Starch or carrageenan based options where a vegetarian shell is required, subject to the plant's capability."
+      },
+      {
+        "name": "Shaped and coloured softgels",
+        "note": "Oval, oblong or round, often opaque to shield light-sensitive fills."
+      }
+    ],
+    "packaging": [
+      {
+        "name": "Alu-Alu",
+        "note": "Protects from moisture, light and oxygen and limits sticking."
+      },
+      {
+        "name": "PVDC-coated blister",
+        "note": "Economical middle barrier where stability supports it."
+      },
+      {
+        "name": "Bottle with tight closure",
+        "note": "For supplement style counts. Check clumping in heat."
+      },
+      {
+        "name": "Aluminium strip",
+        "note": "Individual foil seals for sensitive fills."
+      }
+    ],
+    "qualityChecks": [
+      {
+        "test": "Assay",
+        "why": "Confirms active content in the fill per capsule."
+      },
+      {
+        "test": "Uniformity of fill weight or content",
+        "why": "Checks dose consistency, more difficult with suspensions."
+      },
+      {
+        "test": "Disintegration",
+        "why": "Shows the shell ruptures in time. Shell cross-linking with age can slow it."
+      },
+      {
+        "test": "Leakage and physical inspection",
+        "why": "Finds weak seams, leakers, twins and deformed units."
+      },
+      {
+        "test": "Peroxide value",
+        "why": "Tracks oxidation of oil fills, which affects stability."
+      },
+      {
+        "test": "Microbial limits",
+        "why": "Gelatin shell and water left after drying need control."
+      },
+      {
+        "test": "Water content of shell or fill",
+        "why": "Too much causes sticking and too little causes brittleness."
+      }
+    ],
+    "moqDrivers": [
+      "Minimum gel and fill batch needed to run the encapsulation machine",
+      "Die roll shape and size, new dies add cost",
+      "Losses of gel ribbon and fill during setup",
+      "Drying room capacity and time",
+      "Printed pack material minimums"
+    ],
+    "briefChecklist": [
+      "Active ingredients, strengths and fill type preferred",
+      "Shape, size and colour",
+      "Gelatin or vegetarian shell requirement",
+      "Pack type and units",
+      "Drug, or food supplement, category of the product",
+      "Expected order quantity",
+      "Storage climate of your market"
+    ],
+    "faq": [
+      {
+        "q": "Why are softgels dearer than tablets?",
+        "a": "They need encapsulation and drying equipment that fewer plants own, and setup loses some gel and fill. Special dies, barrier packs and tests for leakage and oxidation also add cost. Ask for the breakup in writing."
+      },
+      {
+        "q": "Do softgels stick together in hot weather?",
+        "a": "They can, if the shell formula, drying or pack is weak. Ask for stability data in hot and humid conditions and choose a barrier pack. State your storage climate in the brief."
+      },
+      {
+        "q": "Is a softgel nutraceutical a drug?",
+        "a": "It depends on composition, claims and the licence under which it is made. Food supplements fall under FSSAI rules, medicines under the Drugs Rules. Decide the category before artwork, since labels differ."
+      },
+      {
+        "q": "Can vitamin softgels be made on a Form 25 licence?",
+        "a": "Vitamin preparations taken by mouth fall in Schedule C(1), which is licensed under Form 28. If the product is a medicine containing vitamins, ask to see that licence and the product permission."
+      }
+    ],
+    "relatedPosts": [
+      "blister-vs-alu-alu-packaging",
+      "how-to-read-certificate-of-analysis",
+      "third-party-manufacturing-moq",
+      "pharma-artwork-approval-checklist"
+    ],
+    "sources": [
+      {
+        "title": "Gazette of India: G.S.R. 922(E), revised Schedule M, 28 December 2023",
+        "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadGazette_NotificationsFiles/2023.12.28_DR_Final%20G.S.R.%20922(E).pdf"
+      },
+      {
+        "title": "CDSCO: Drugs Rules, 1945 (compiled text)",
+        "url": "https://cdsco.gov.in/opencms/opencms/en/Acts-and-rules/Drugs-Rules/"
+      },
+      {
+        "title": "WHO: The International Pharmacopoeia",
+        "url": "https://digicollections.net/phint/"
+      }
+    ]
+  },
+  {
+    "slug": "syrups-suspensions",
+    "name": "Syrups and Suspensions",
+    "dosageFormSlugs": [
+      "syrup",
+      "suspension"
+    ],
+    "metaTitle": "Third-Party Syrup and Suspension Manufacturing",
+    "metaDescription": "Contract syrup and suspension manufacturing: bottle choices, DEG and EG solvent checks, preservative tests, pack sizes, MOQ factors and brief.",
+    "answer": "A licensed manufacturer makes your syrup or suspension by dissolving or dispersing ingredients in a sweetened or sugar-free vehicle, filling bottles and testing each batch. Water quality, microbial control and solvent purity matter most. Ask how glycerin, propylene glycol and sorbitol are tested for diethylene glycol and ethylene glycol before you order.",
+    "variants": [
+      {
+        "name": "Clear syrup",
+        "note": "Ingredients stay dissolved. Clarity, pH and taste are key."
+      },
+      {
+        "name": "Suspension",
+        "note": "Insoluble ingredient held in liquid. Must redisperse on shaking and give a uniform dose."
+      },
+      {
+        "name": "Sugar-free liquid",
+        "note": "Uses sweeteners and often sorbitol, so solvent and excipient testing is critical."
+      },
+      {
+        "name": "Emulsion",
+        "note": "Oil and water held together by emulsifiers. Needs separation checks."
+      },
+      {
+        "name": "Oral drops",
+        "note": "Higher concentration in small bottles with a dropper for paediatric use."
+      },
+      {
+        "name": "Elixir",
+        "note": "Contains alcohol. Labels must state alcohol content at 3 per cent or more."
+      }
+    ],
+    "packaging": [
+      {
+        "name": "Amber PET bottle",
+        "note": "Light weight and shatter resistant, subject to compatibility."
+      },
+      {
+        "name": "Glass bottle",
+        "note": "Inert and a good barrier, but heavier and breakable."
+      },
+      {
+        "name": "Measuring cup or dropper",
+        "note": "Supports accurate dosing. Check that markings match the labelled unit."
+      },
+      {
+        "name": "ROPP cap and sealed closure",
+        "note": "Tamper evidence and leak protection."
+      },
+      {
+        "name": "Standard retail sizes",
+        "note": "Rule 105 lists 30 ml paediatric, 60, 100, 200 and 450 ml for oral liquids, with exceptions such as cough and antacid liquids."
+      }
+    ],
+    "qualityChecks": [
+      {
+        "test": "Assay",
+        "why": "Confirms active content per dose volume."
+      },
+      {
+        "test": "pH",
+        "why": "Affects stability, preservative action and taste."
+      },
+      {
+        "test": "Weight per ml and fill volume",
+        "why": "Confirms composition consistency and that each bottle holds the stated volume."
+      },
+      {
+        "test": "Diethylene glycol and ethylene glycol",
+        "why": "Screens solvents and product for toxic contaminants."
+      },
+      {
+        "test": "Microbial limits",
+        "why": "Water-based liquids can grow organisms. Schedule M sets purified water controls."
+      },
+      {
+        "test": "Preservative content",
+        "why": "Shows the product is protected over its shelf life."
+      },
+      {
+        "test": "Redispersibility and sedimentation",
+        "why": "For suspensions, shows a uniform dose after shaking."
+      }
+    ],
+    "moqDrivers": [
+      "Manufacturing tank working volume",
+      "Bottle, cap and label minimum quantities",
+      "Flavour and colour purchase lots",
+      "Line cleaning losses between flavours or actives",
+      "Batch testing and solvent clearance requirements"
+    ],
+    "briefChecklist": [
+      "Active ingredients and strength per 5 ml or per ml",
+      "Syrup, suspension or drops",
+      "Sugar-free requirement and flavour preference",
+      "Bottle size, material and dosing device",
+      "Brand name and label design inputs",
+      "Expected quantity and order cycle",
+      "Target age group as per the approved indication"
+    ],
+    "faq": [
+      {
+        "q": "Why is solvent testing important for syrups?",
+        "a": "Glycerin, propylene glycol and sorbitol can carry diethylene glycol or ethylene glycol if poorly sourced. These have caused deaths. Ask for supplier certificates, the manufacturer's own results and current ONDLS clearance for listed solvents."
+      },
+      {
+        "q": "Can a cough syrup use any combination?",
+        "a": "No. Fixed dose combinations need approval, and some have been banned. Check your composition against the current banned list and ask the manufacturer to show product permission before artwork."
+      },
+      {
+        "q": "Which bottle should I choose?",
+        "a": "PET is light and common. Glass is more inert. The choice should follow compatibility and stability data. Do not switch bottle material without that support."
+      },
+      {
+        "q": "Are oral liquids held to special GMP rules?",
+        "a": "Yes. The revised Schedule M has a separate part for syrups, elixirs, emulsions and suspensions, covering premises, closed transfer, purified water, filling uniformity and bulk holding time."
+      }
+    ],
+    "relatedPosts": [
+      "how-to-read-certificate-of-analysis",
+      "third-party-manufacturing-moq",
+      "third-party-manufacturing-process-documents",
+      "pharma-artwork-approval-checklist"
+    ],
+    "sources": [
+      {
+        "title": "Gazette of India: G.S.R. 922(E), revised Schedule M, 28 December 2023",
+        "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadGazette_NotificationsFiles/2023.12.28_DR_Final%20G.S.R.%20922(E).pdf"
+      },
+      {
+        "title": "CDSCO: Drugs Rules, 1945 (compiled text)",
+        "url": "https://cdsco.gov.in/opencms/opencms/en/Acts-and-rules/Drugs-Rules/"
+      },
+      {
+        "title": "Medical Dialogues, November 2026: batch-wise solvent clearance through ONDLS",
+        "url": "https://medicaldialogues.in/news/industry/industry-perspective/pharma-industry-seeks-cdsco-clarity-on-batch-wise-solvent-clearance-flags-risk-of-medicine-supply-disruptions-182944"
+      }
+    ]
+  },
+  {
+    "slug": "dry-syrups",
+    "name": "Dry Syrups",
+    "dosageFormSlugs": [
+      "dry-syrup"
+    ],
+    "metaTitle": "Third-Party Dry Syrup Manufacturing in India",
+    "metaDescription": "Contract dry syrup manufacturing: powder for oral suspension, reconstitution checks, beta-lactam facilities, bottle packs, MOQ factors and brief.",
+    "answer": "Dry syrup is a powder or granule blend filled into bottles and mixed with water just before use. The contract manufacturer blends under controlled humidity, fills an accurate powder weight, seals and tests each batch, including after reconstitution. Many are antibiotics, so check that the plant has the right licence and segregated facility for that class.",
+    "variants": [
+      {
+        "name": "Penicillin class powder",
+        "note": "Such as amoxicillin based products. Needs dedicated and self-contained facilities."
+      },
+      {
+        "name": "Cephalosporin powder",
+        "note": "Such as cefixime based products. Ask how the plant segregates this class."
+      },
+      {
+        "name": "Macrolide powder",
+        "note": "Such as azithromycin. Taste masking is often the main task."
+      },
+      {
+        "name": "Non-antibiotic dry suspension",
+        "note": "Used where the drug is unstable in water."
+      },
+      {
+        "name": "With reconstitution water",
+        "note": "Supplied with a sterile or purified water vial or bottle where the product design needs it."
+      }
+    ],
+    "packaging": [
+      {
+        "name": "HDPE or PET bottle",
+        "note": "With a clear fill mark for adding water."
+      },
+      {
+        "name": "Glass bottle",
+        "note": "Traditional choice with a good moisture barrier."
+      },
+      {
+        "name": "Aluminium seal and cap",
+        "note": "Keeps moisture out before use."
+      },
+      {
+        "name": "Water ampoule or bottle and measuring cup",
+        "note": "Helps correct mixing and measuring."
+      }
+    ],
+    "qualityChecks": [
+      {
+        "test": "Assay as powder and after reconstitution",
+        "why": "Confirms strength before and after water is added."
+      },
+      {
+        "test": "Water content",
+        "why": "Excess moisture degrades antibiotics in the dry state."
+      },
+      {
+        "test": "Fill weight uniformity",
+        "why": "Each bottle must hold the right powder quantity."
+      },
+      {
+        "test": "pH after reconstitution",
+        "why": "Affects stability during the in-use period."
+      },
+      {
+        "test": "Reconstitution time and redispersibility",
+        "why": "The powder must mix into a uniform suspension."
+      },
+      {
+        "test": "In-use stability",
+        "why": "Supports the number of days written on the label after mixing."
+      },
+      {
+        "test": "Microbial limits",
+        "why": "Checks the microbiological quality of powder and suspension."
+      }
+    ],
+    "moqDrivers": [
+      "Blending batch and filling line capacity",
+      "Segregated beta-lactam block and its cleaning cycle",
+      "Bottle, label and carton print minimums",
+      "Active ingredient pack size, which can be costly",
+      "Water vial and accessory purchase lots"
+    ],
+    "briefChecklist": [
+      "Active ingredient and strength per 5 ml after mixing",
+      "Bottle volume after reconstitution",
+      "With or without water and measuring cup",
+      "Flavour and sugar preference",
+      "Brand name and artwork inputs",
+      "Expected quantity",
+      "Storage climate and required shelf life"
+    ],
+    "faq": [
+      {
+        "q": "Why is dry syrup used instead of liquid syrup?",
+        "a": "Some drugs, especially several antibiotics, break down quickly in water. Keeping them dry until dispensing gives a workable shelf life. The label then states how long the mixed suspension may be kept."
+      },
+      {
+        "q": "Can any plant make amoxicillin dry syrup?",
+        "a": "No. The revised Schedule M requires dedicated, self-contained facilities for penicillins, and antibiotic preparations fall in Schedule C(1) for licensing. Ask to see both the block and the licence."
+      },
+      {
+        "q": "Who decides the in-use period on the label?",
+        "a": "It must be supported by stability testing of the reconstituted product. Ask the manufacturer for that data and use the same storage wording on bottle and carton."
+      },
+      {
+        "q": "Does the label need a water quantity mark?",
+        "a": "Give clear mixing instructions and a fill mark that matches the final volume. Test a printed bottle yourself to see that the mark is visible and the instructions are easy to follow."
+      }
+    ],
+    "relatedPosts": [
+      "how-to-read-certificate-of-analysis",
+      "third-party-manufacturing-moq",
+      "pharma-artwork-approval-checklist",
+      "third-party-manufacturing-process-documents"
+    ],
+    "sources": [
+      {
+        "title": "Gazette of India: G.S.R. 922(E), revised Schedule M, 28 December 2023",
+        "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadGazette_NotificationsFiles/2023.12.28_DR_Final%20G.S.R.%20922(E).pdf"
+      },
+      {
+        "title": "CDSCO: Drugs Rules, 1945 (compiled text)",
+        "url": "https://cdsco.gov.in/opencms/opencms/en/Acts-and-rules/Drugs-Rules/"
+      },
+      {
+        "title": "WHO: The International Pharmacopoeia",
+        "url": "https://digicollections.net/phint/"
+      }
+    ]
+  },
+  {
+    "slug": "injectables",
+    "name": "Injectables",
+    "dosageFormSlugs": [
+      "injection"
+    ],
+    "metaTitle": "Third-Party Injectable Manufacturing in India",
+    "metaDescription": "Third-party injectable manufacturing: ampoules, vials and dry powder, sterility and endotoxin tests, Form 28 licensing, MOQ factors and brief.",
+    "answer": "Third-party injectables are made in sterile areas by a manufacturer licensed for Schedule C or C(1) products, generally under Form 28. The product is sterilised in its final container or filled aseptically, then inspected and tested for sterility and endotoxins. Verify the licence, the approved section and GMP evidence before ordering any injectable.",
+    "variants": [
+      {
+        "name": "Liquid ampoule",
+        "note": "Single-dose glass ampoule, often terminally sterilised where the drug allows."
+      },
+      {
+        "name": "Liquid vial",
+        "note": "Stoppered vial for single or multiple doses as approved."
+      },
+      {
+        "name": "Dry powder for injection",
+        "note": "Aseptically filled powder, common for many antibiotics."
+      },
+      {
+        "name": "Lyophilised product",
+        "note": "Freeze-dried for unstable molecules. Needs a lyophiliser and longer cycles."
+      },
+      {
+        "name": "Large volume parenteral",
+        "note": "Infusion bottles or bags, under a separate licensing route."
+      },
+      {
+        "name": "Pre-filled syringe",
+        "note": "Specialised filling line. Fewer plants offer it."
+      }
+    ],
+    "packaging": [
+      {
+        "name": "Glass ampoule",
+        "note": "Sealed by fusion, with print or label on the body."
+      },
+      {
+        "name": "Glass vial with rubber stopper and seal",
+        "note": "Needs stopper compatibility data."
+      },
+      {
+        "name": "Tray or carton with insert",
+        "note": "Protects from breakage and light."
+      },
+      {
+        "name": "Diluent ampoule",
+        "note": "Supplied where the powder needs a solvent."
+      }
+    ],
+    "qualityChecks": [
+      {
+        "test": "Sterility test",
+        "why": "Pharmacopoeial test on samples from the batch, read with process records."
+      },
+      {
+        "test": "Bacterial endotoxin test",
+        "why": "Schedule M requires endotoxin monitoring for injectables."
+      },
+      {
+        "test": "Particulate matter and visual inspection",
+        "why": "Removes units with particles, cracks or bad seals."
+      },
+      {
+        "test": "Assay",
+        "why": "Confirms strength in each container."
+      },
+      {
+        "test": "pH",
+        "why": "Affects stability and tolerability."
+      },
+      {
+        "test": "Extractable volume or fill weight",
+        "why": "Ensures the labelled dose can be withdrawn."
+      },
+      {
+        "test": "Container closure integrity",
+        "why": "A leaking seal can break sterility."
+      }
+    ],
+    "moqDrivers": [
+      "Sterile line minimum fill and setup losses",
+      "Units used for sterility and other testing",
+      "Lyophiliser chamber load",
+      "Vial, stopper and printed label purchase lots",
+      "Dedicated facility needs for special classes"
+    ],
+    "briefChecklist": [
+      "Active ingredient, strength and volume",
+      "Liquid, dry powder or lyophilised form",
+      "Container type and size",
+      "Whether diluent is needed",
+      "Cold chain requirement",
+      "Expected quantity and order cycle",
+      "Brand name and label inputs",
+      "Your licences covering Schedule C and C(1) sale"
+    ],
+    "faq": [
+      {
+        "q": "Which licence is needed to make injectables?",
+        "a": "Parenteral preparations fall in Schedule C, and parenteral antibiotics are listed there. Such drugs are licensed under Form 28 in the general route, with a separate route for large volume parenterals, sera, vaccines and r-DNA products."
+      },
+      {
+        "q": "Do I need a special licence to sell injectables?",
+        "a": "Wholesale sale of Schedule C and C(1) drugs is licensed in Form 21B, alongside Form 20B for other drugs. Check your licence covers the class, and that you can meet the storage conditions."
+      },
+      {
+        "q": "What is the difference between terminal sterilisation and aseptic filling?",
+        "a": "Terminal sterilisation treats the sealed final container and is preferred where the drug can bear it. Aseptic filling assembles sterile parts in clean conditions and relies on media fill validation."
+      },
+      {
+        "q": "Is a sterility test result enough?",
+        "a": "No. Schedule M treats it as the last in a series of controls. Ask about media fills, environmental monitoring and sterilisation validation during your audit."
+      }
+    ],
+    "relatedPosts": [
+      "how-to-read-certificate-of-analysis",
+      "loan-licence-vs-third-party-manufacturing",
+      "third-party-manufacturing-moq",
+      "third-party-manufacturing-process-documents"
+    ],
+    "sources": [
+      {
+        "title": "Gazette of India: G.S.R. 922(E), revised Schedule M, 28 December 2023",
+        "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadGazette_NotificationsFiles/2023.12.28_DR_Final%20G.S.R.%20922(E).pdf"
+      },
+      {
+        "title": "CDSCO: Drugs Rules, 1945 (compiled text)",
+        "url": "https://cdsco.gov.in/opencms/opencms/en/Acts-and-rules/Drugs-Rules/"
+      },
+      {
+        "title": "WHO: The International Pharmacopoeia",
+        "url": "https://digicollections.net/phint/"
+      }
+    ]
+  },
+  {
+    "slug": "creams-ointments-gels",
+    "name": "Creams, Ointments and Gels",
+    "dosageFormSlugs": [
+      "cream-ointment",
+      "gel",
+      "lotion"
+    ],
+    "metaTitle": "Third-Party Cream, Ointment and Gel Manufacturing",
+    "metaDescription": "Contract manufacturing of creams, ointments, gels and lotions: base choice, tubes and bottles, quality tests, MOQ factors and quotation brief.",
+    "answer": "A licensed manufacturer makes topical products by preparing a base, adding the active ingredient under mixing and temperature control, then filling tubes, jars or bottles. Each batch is tested for content, uniformity and microbial quality. Your choices of base, strength, pack size and claims decide the formulation, permission and quotation.",
+    "variants": [
+      {
+        "name": "Cream",
+        "note": "Oil and water emulsion that spreads easily and washes off."
+      },
+      {
+        "name": "Ointment",
+        "note": "Greasy base that occludes. Often used for dry lesions."
+      },
+      {
+        "name": "Gel",
+        "note": "Clear or translucent water or alcohol based vehicle with a cooling feel."
+      },
+      {
+        "name": "Lotion",
+        "note": "Thin liquid for larger or hairy areas."
+      },
+      {
+        "name": "Paste",
+        "note": "High solid content for a protective layer."
+      },
+      {
+        "name": "Dusting powder",
+        "note": "Sieved powder for external use, covered by the same Schedule M part."
+      }
+    ],
+    "packaging": [
+      {
+        "name": "Collapsible aluminium tube",
+        "note": "Good barrier and limits air return."
+      },
+      {
+        "name": "Laminated tube",
+        "note": "Keeps shape and prints well, check compatibility."
+      },
+      {
+        "name": "Jar",
+        "note": "For larger quantities, with more contamination risk in use."
+      },
+      {
+        "name": "Bottle or pump",
+        "note": "For lotions and gels."
+      }
+    ],
+    "qualityChecks": [
+      {
+        "test": "Assay",
+        "why": "Confirms active strength in percentage terms."
+      },
+      {
+        "test": "Content uniformity",
+        "why": "Checks the drug is evenly spread from start to end of filling."
+      },
+      {
+        "test": "pH",
+        "why": "Affects skin tolerance and stability."
+      },
+      {
+        "test": "Viscosity and consistency",
+        "why": "Keeps spreadability and fill behaviour consistent."
+      },
+      {
+        "test": "Microbial limits",
+        "why": "Water-containing bases can support growth."
+      },
+      {
+        "test": "Net content and tube leak test",
+        "why": "Confirms stated quantity and a sound seal."
+      },
+      {
+        "test": "Particle size or phase separation",
+        "why": "Catches grittiness and emulsion breakdown."
+      }
+    ],
+    "moqDrivers": [
+      "Vessel working capacity",
+      "Printed tube minimum from the tube maker",
+      "Hold-up losses in vessel and filling lines",
+      "Special base or fragrance purchase lots",
+      "Cleaning needs for steroid or other potent actives"
+    ],
+    "briefChecklist": [
+      "Active ingredients and percentage strength",
+      "Base type and feel wanted",
+      "Pack type and net quantity",
+      "Drug or cosmetic category of the product",
+      "Brand name and artwork inputs",
+      "Expected quantity",
+      "Any claims you plan, for regulatory check"
+    ],
+    "faq": [
+      {
+        "q": "Are topical steroids handled differently?",
+        "a": "Many potent topical products are prescription medicines and carry schedule warnings. Schedule M also asks that hormones and some other active products be segregated. Confirm the schedule of your composition before artwork."
+      },
+      {
+        "q": "Is my cream a drug or a cosmetic?",
+        "a": "It depends on ingredients and claims. A product meant to treat a disease is normally a drug. Cosmetics have their own rules and licence. Settle the category first, because labelling and permissions differ."
+      },
+      {
+        "q": "What must an external preparation label say?",
+        "a": "Ointments, lotions, antiseptic creams and other external liquid medicines must be labelled for external use only under Rule 97. Other particulars under Rule 96 also apply, such as batch, licence number and dates."
+      },
+      {
+        "q": "Which tube is better?",
+        "a": "Aluminium gives a strong barrier and does not suck back air. Laminate looks neater and keeps shape. Pick after compatibility and stability checks for your formulation."
+      }
+    ],
+    "relatedPosts": [
+      "how-to-read-certificate-of-analysis",
+      "pharma-artwork-approval-checklist",
+      "third-party-manufacturing-moq",
+      "third-party-manufacturing-process-documents"
+    ],
+    "sources": [
+      {
+        "title": "Gazette of India: G.S.R. 922(E), revised Schedule M, 28 December 2023",
+        "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadGazette_NotificationsFiles/2023.12.28_DR_Final%20G.S.R.%20922(E).pdf"
+      },
+      {
+        "title": "CDSCO: Drugs Rules, 1945 (compiled text)",
+        "url": "https://cdsco.gov.in/opencms/opencms/en/Acts-and-rules/Drugs-Rules/"
+      },
+      {
+        "title": "WHO: The International Pharmacopoeia",
+        "url": "https://digicollections.net/phint/"
+      }
+    ]
+  },
+  {
+    "slug": "eye-ear-drops",
+    "name": "Eye and Ear Drops",
+    "dosageFormSlugs": [
+      "eye-drops",
+      "ear-drops"
+    ],
+    "metaTitle": "Third-Party Eye and Ear Drop Manufacturing",
+    "metaDescription": "Contract eye and ear drop manufacturing: sterile rules, licence check, bottle sizes, sterility and preservative tests, MOQ factors and brief.",
+    "answer": "Eye drops must be sterile and are made in clean areas under licensing for Schedule C ophthalmic preparations. The manufacturer prepares the solution or suspension, sterilises or fills it aseptically into droppers, inspects and tests each batch. Ear drops may follow a different route depending on sterility and ingredients, so confirm the licence and permission.",
+    "variants": [
+      {
+        "name": "Eye drop solution",
+        "note": "Clear sterile solution. Particles must be absent."
+      },
+      {
+        "name": "Eye drop suspension",
+        "note": "Sterile with controlled particle size. Must redisperse evenly."
+      },
+      {
+        "name": "Lubricant eye drops",
+        "note": "Polymer based. Viscosity and isotonicity drive comfort."
+      },
+      {
+        "name": "Preservative-free unit dose",
+        "note": "Single use containers, needing a suitable forming and filling line."
+      },
+      {
+        "name": "Ear drops",
+        "note": "Solution or suspension, often with a different vehicle such as glycerin."
+      },
+      {
+        "name": "Eye ointment",
+        "note": "Sterile ointment in small tubes, a separate line from drops."
+      }
+    ],
+    "packaging": [
+      {
+        "name": "Plastic dropper bottle",
+        "note": "LDPE squeeze bottle with nozzle and tamper ring."
+      },
+      {
+        "name": "Glass bottle with dropper",
+        "note": "Used where plastic is not compatible."
+      },
+      {
+        "name": "Unit-dose ampoule",
+        "note": "For preservative-free presentation."
+      },
+      {
+        "name": "Standard sizes",
+        "note": "Rule 105 lists 3, 5 and 10 ml for eye, ear and nasal drops, and 3, 5 and 10 g for eye ointment, with exceptions."
+      }
+    ],
+    "qualityChecks": [
+      {
+        "test": "Sterility",
+        "why": "Essential for ophthalmic preparations."
+      },
+      {
+        "test": "Particulate and clarity check",
+        "why": "Particles can injure the eye."
+      },
+      {
+        "test": "pH and osmolality",
+        "why": "Affect comfort and stability."
+      },
+      {
+        "test": "Assay",
+        "why": "Confirms active strength."
+      },
+      {
+        "test": "Preservative content and efficacy",
+        "why": "Protects multi-dose bottles during use."
+      },
+      {
+        "test": "Particle size",
+        "why": "Required for suspensions to limit irritation."
+      },
+      {
+        "test": "Leak and drop delivery check",
+        "why": "Confirms closure integrity and usable dosing."
+      }
+    ],
+    "moqDrivers": [
+      "Sterile batch minimum and line losses",
+      "Samples consumed by sterility testing",
+      "Sterilised bottle, nozzle and cap purchase lots",
+      "Printed label and carton minimums",
+      "Separate lines for antibiotics or steroids where needed"
+    ],
+    "briefChecklist": [
+      "Active ingredients and percentage strength",
+      "Eye, ear or both, as approved",
+      "Solution, suspension or ointment",
+      "Preservative preference",
+      "Bottle size and type",
+      "Expected quantity",
+      "Brand name and artwork inputs",
+      "Storage condition required"
+    ],
+    "faq": [
+      {
+        "q": "Which licence covers eye drops?",
+        "a": "Ophthalmic preparations are listed in Schedule C, so manufacture is licensed under the Form 28 route. Ask the manufacturer for that licence and the product permission for your exact composition."
+      },
+      {
+        "q": "Can the same bottle be used as eye and ear drop?",
+        "a": "Only if the product is approved and labelled that way and meets eye standards. Do not add a second use on your artwork without permission for it."
+      },
+      {
+        "q": "Why can't eye drop bottles be heat sterilised always?",
+        "a": "Many plastic droppers cannot withstand heat. Schedule M allows another method, such as filtration with aseptic filling, where heat is not possible, with validation including media fills."
+      },
+      {
+        "q": "How is in-use life decided?",
+        "a": "It depends on preservative performance and stability data. Print storage and discard advice that the data supports, and avoid copying it from another brand's pack."
+      }
+    ],
+    "relatedPosts": [
+      "how-to-read-certificate-of-analysis",
+      "pharma-artwork-approval-checklist",
+      "loan-licence-vs-third-party-manufacturing",
+      "third-party-manufacturing-moq"
+    ],
+    "sources": [
+      {
+        "title": "Gazette of India: G.S.R. 922(E), revised Schedule M, 28 December 2023",
+        "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadGazette_NotificationsFiles/2023.12.28_DR_Final%20G.S.R.%20922(E).pdf"
+      },
+      {
+        "title": "CDSCO: Drugs Rules, 1945 (compiled text)",
+        "url": "https://cdsco.gov.in/opencms/opencms/en/Acts-and-rules/Drugs-Rules/"
+      },
+      {
+        "title": "WHO: The International Pharmacopoeia",
+        "url": "https://digicollections.net/phint/"
+      }
+    ]
+  },
+  {
+    "slug": "sachets-powders",
+    "name": "Sachets and Powders",
+    "dosageFormSlugs": [
+      "sachet-powder"
+    ],
+    "metaTitle": "Third-Party Sachet and Powder Manufacturing",
+    "metaDescription": "Contract sachet and powder manufacturing: blends and granules, moisture barrier films, fill weight tests, MOQ factors and what to send for a quote.",
+    "answer": "A contract manufacturer blends or granulates your ingredients, fills an accurate quantity into sachets, jars or tins, seals them and tests each batch. Moisture control, blend uniformity and seal strength matter most. Decide early whether the product is a drug, such as an oral rehydration formula, or a food supplement, because licences and labels differ.",
+    "variants": [
+      {
+        "name": "Oral powder",
+        "note": "Simple blend filled by weight. Segregation during filling must be controlled."
+      },
+      {
+        "name": "Granules",
+        "note": "Flow better and resist segregation. Common for larger doses."
+      },
+      {
+        "name": "Effervescent powder or granules",
+        "note": "Needs low humidity processing and a high barrier sachet."
+      },
+      {
+        "name": "Oral rehydration salts",
+        "note": "Composition follows the approved formula. Moisture protection is vital."
+      },
+      {
+        "name": "Probiotic powder",
+        "note": "Live organisms need special handling and may need cool storage."
+      },
+      {
+        "name": "Protein or nutrition powder",
+        "note": "Often a food product under FSSAI, not a medicine."
+      }
+    ],
+    "packaging": [
+      {
+        "name": "Laminated foil sachet",
+        "note": "Aluminium layer gives moisture and light barrier."
+      },
+      {
+        "name": "Paper-poly-foil pouch",
+        "note": "Printable and protective, check seal strength."
+      },
+      {
+        "name": "Jar with scoop",
+        "note": "For multi-serving powders, with desiccant if needed."
+      },
+      {
+        "name": "Stick pack",
+        "note": "Narrow single-dose format needing a matching machine."
+      }
+    ],
+    "qualityChecks": [
+      {
+        "test": "Assay",
+        "why": "Confirms each active ingredient per sachet."
+      },
+      {
+        "test": "Uniformity of content or weight",
+        "why": "Finds segregation and filling variation."
+      },
+      {
+        "test": "Water content",
+        "why": "Moisture causes caking and degradation."
+      },
+      {
+        "test": "Particle size or flow",
+        "why": "Affects uniform filling and reconstitution."
+      },
+      {
+        "test": "Dissolution or solubility in water",
+        "why": "Shows the powder mixes as expected."
+      },
+      {
+        "test": "Seal integrity",
+        "why": "A weak seal lets in moisture."
+      },
+      {
+        "test": "Microbial limits",
+        "why": "Important for sweetened and natural ingredient blends."
+      }
+    ],
+    "moqDrivers": [
+      "Blender working volume",
+      "Printed laminate reel minimum",
+      "Film loss while setting seals and print registration",
+      "Flavour and special ingredient lots",
+      "Segregated handling for hormones, antibiotics or probiotics"
+    ],
+    "briefChecklist": [
+      "Ingredients and quantity per sachet",
+      "Drug or food supplement category",
+      "Sachet size and number per box",
+      "Flavour and sweetener preference",
+      "Brand name and artwork inputs",
+      "Expected quantity",
+      "Storage climate of the market"
+    ],
+    "faq": [
+      {
+        "q": "Do I need a drug licence manufacturer for a sachet?",
+        "a": "If the product is a medicine, yes, with permission for that formulation. If it is a food or nutraceutical, the maker needs the appropriate FSSAI licence. Decide the category before choosing the plant."
+      },
+      {
+        "q": "Why do sachets cake or harden?",
+        "a": "Moisture entering through a weak film or seal, or high water in the blend, is the usual cause. Ask for water content limits, seal checks and stability data in humid conditions."
+      },
+      {
+        "q": "How many sachet sizes can I order?",
+        "a": "Each size means a different fill setting and printed reel, and each has its own minimum. Start with one size and add more after you see demand."
+      },
+      {
+        "q": "Can the sachet be vitamin fortified medicine?",
+        "a": "A medicine containing vitamins that is taken by mouth falls in Schedule C(1) for drug licensing. Ask the manufacturer to confirm the licence form and product permission."
+      }
+    ],
+    "relatedPosts": [
+      "third-party-manufacturing-moq",
+      "how-to-read-certificate-of-analysis",
+      "pharma-artwork-approval-checklist",
+      "third-party-manufacturing-process-documents"
+    ],
+    "sources": [
+      {
+        "title": "Gazette of India: G.S.R. 922(E), revised Schedule M, 28 December 2023",
+        "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadGazette_NotificationsFiles/2023.12.28_DR_Final%20G.S.R.%20922(E).pdf"
+      },
+      {
+        "title": "CDSCO: Drugs Rules, 1945 (compiled text)",
+        "url": "https://cdsco.gov.in/opencms/opencms/en/Acts-and-rules/Drugs-Rules/"
+      },
+      {
+        "title": "WHO: The International Pharmacopoeia",
+        "url": "https://digicollections.net/phint/"
+      }
+    ]
+  }
+]

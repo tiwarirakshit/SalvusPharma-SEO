@@ -1,0 +1,120 @@
+{
+  "slug": "cinnarizine",
+  "name": "Cinnarizine",
+  "therapeuticClass": "Antihistamine with calcium channel blocking action",
+  "category": "neurology-neuropathic-pain",
+  "aliases": [],
+  "metaTitle": "Cinnarizine: Uses, Side Effects, Cautions",
+  "metaDescription": "Cinnarizine for motion sickness and vertigo: how it works, drowsiness and Parkinson-like effects, cautions and tablet strengths in India.",
+  "description": "Cinnarizine is an antihistamine with calcium-blocking action used to prevent motion sickness and to control vertigo, dizziness, nausea and ringing in the ears from inner ear (labyrinth) disorders. It commonly causes drowsiness. Long use in older people can bring on Parkinson-like symptoms. It is not approved in the United States.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "It blocks histamine H1 receptors and reduces calcium entry into the sensory cells of the balance organ, which calms excess signals from the inner ear to the brain's vomiting centre.",
+  "uses": [
+    "Motion sickness",
+    "Vertigo, dizziness, tinnitus, nausea and vomiting from inner ear (labyrinthine) disorders, including Meniere disease"
+  ],
+  "sideEffects": {
+    "common": [
+      "Drowsiness",
+      "Dry mouth",
+      "Stomach upset",
+      "Weight gain",
+      "Sweating"
+    ],
+    "serious": [
+      "Tremor, stiffness or slow movement",
+      "Depression",
+      "Jaundice",
+      "Lupus-like or lichen-type skin reactions"
+    ]
+  },
+  "precautions": [
+    "In Parkinson disease use only if benefit outweighs worsening risk",
+    "Avoid in porphyria",
+    "Alcohol, sedatives and tricyclics add to sleepiness",
+    "Do not drive if drowsy",
+    "Elderly patients on long courses need review",
+    "Skin prick allergy tests may be masked",
+    "Ask the doctor before use in pregnancy or breastfeeding"
+  ],
+  "forms": "Commonly available as 25 mg and 75 mg tablets, and in combinations with dimenhydrinate or domperidone.",
+  "storage": "Store dry at room temperature and keep away from children.",
+  "tradeNote": "Cinnarizine is prescribed by ENT specialists, neurologists and general physicians for vertigo. Label drowsiness caution at counter supply and keep the different strengths apart.",
+  "faq": [
+    {
+      "q": "Is cinnarizine for vertigo or motion sickness?",
+      "a": "Both. It prevents travel sickness and eases vertigo arising from the inner ear."
+    },
+    {
+      "q": "Why does it make me sleepy?",
+      "a": "It is an antihistamine that acts on the brain. Avoid driving and alcohol until you know its effect."
+    },
+    {
+      "q": "Can cinnarizine cause hand tremors?",
+      "a": "Yes, particularly in older people on long courses. Report tremor, stiffness or slowness."
+    },
+    {
+      "q": "When should it be taken for travel?",
+      "a": "Product labels advise taking it some hours before the journey. Follow your pack or prescription."
+    },
+    {
+      "q": "Is all dizziness treated with cinnarizine?",
+      "a": "No. Dizziness can come from the heart, blood pressure, sugar or the brain, which need diagnosis."
+    }
+  ],
+  "hi": {
+    "name": "सिनारिज़िन",
+    "title": "सिनारिज़िन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "सिनारिज़िन motion sickness और कान के भीतर की गड़बड़ी से होने वाले चक्कर में दी जाने वाली दवा है। इससे नींद आ सकती है।",
+    "uses": [
+      "सफ़र में उल्टी (motion sickness)",
+      "कान के भीतर की गड़बड़ी (Meniere रोग सहित) से vertigo, चक्कर, कान बजना और उल्टी"
+    ],
+    "howItWorks": "यह संतुलन वाले अंग से आने वाले अतिरिक्त संकेत शांत करती है।",
+    "sideEffects": [
+      "नींद",
+      "मुंह सूखना",
+      "वज़न बढ़ना",
+      "गंभीर: कंपन, अकड़न, पीलिया"
+    ],
+    "precautions": [
+      "Parkinson रोग बताएं",
+      "porphyria में न लें",
+      "शराब से बचें",
+      "नींद हो तो गाड़ी न चलाएं",
+      "गर्भावस्था या स्तनपान में लेने से पहले डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "क्या इससे नींद आती है?",
+        "a": "हां, अक्सर।"
+      },
+      {
+        "q": "कब लें?",
+        "a": "सफ़र से पहले, pack के अनुसार।"
+      },
+      {
+        "q": "क्या कंपन हो सकता है?",
+        "a": "बुजुर्गों में लंबे इस्तेमाल से।"
+      },
+      {
+        "q": "हर चक्कर में लें?",
+        "a": "नहीं, कारण की जांच ज़रूरी है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "emc: Stugeron (cinnarizine) SmPC",
+      "url": "https://www.medicines.org.uk/emc/product/371/smpc"
+    },
+    {
+      "title": "NHS: Cinnarizine",
+      "url": "https://www.nhs.uk/medicines/cinnarizine/"
+    },
+    {
+      "title": "CDSCO: Drugs Rules, 1945, compiled up to July 2024 (Schedules G and H)",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/drug_rules/Drugs%20Rules%201945_2024%2009.pdf"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "slug": "oxaceprol",
+  "name": "Oxaceprol",
+  "therapeuticClass": "Connective tissue agent for joint pain",
+  "category": "orthopedics",
+  "aliases": [
+    "N-acetyl hydroxyproline"
+  ],
+  "metaTitle": "Oxaceprol: Uses, Side Effects, Osteoarthritis",
+  "metaDescription": "Oxaceprol for osteoarthritis joint symptoms: how it is thought to work, what trials show, side effects and limits of the evidence.",
+  "description": "Oxaceprol is an oral medicine used for symptoms of osteoarthritis. It is a derivative of the amino acid hydroxyproline and is not a typical NSAID painkiller. It is approved in India and some countries, but we found no US FDA approval. Published trials are mostly modest in size, so expectations should be realistic.",
+  "schedule": "",
+  "mechanism": "Oxaceprol is thought to reduce the movement of white blood cells into the inflamed joint lining and to support connective tissue turnover. It does not block prostaglandin production the way NSAIDs do, which is why stomach injury is not its main concern.",
+  "uses": [
+    "Symptom relief in osteoarthritis of the knee or hip"
+  ],
+  "sideEffects": {
+    "common": [
+      "Stomach discomfort or nausea",
+      "Diarrhoea",
+      "Headache",
+      "Dizziness",
+      "Skin rash"
+    ],
+    "serious": [
+      "Severe allergic reaction with swelling or breathing trouble",
+      "Persistent or widespread rash"
+    ]
+  },
+  "precautions": [
+    "Do not use if allergic to oxaceprol",
+    "Data in children are limited",
+    "Tell the doctor about kidney or liver disease",
+    "Do not stop other arthritis medicines without advice",
+    "A hot, swollen joint or fever needs examination",
+    "Pregnancy and breastfeeding: data are limited, so do not take it unless your doctor advises"
+  ],
+  "forms": "Marketed in India as oral tablets or capsules; check the label for the strength and confirm the approval of each product.",
+  "storage": "Keep in the original pack below the temperature printed on it, dry and out of the reach of children.",
+  "tradeNote": "An orthopaedic segment product prescribed mainly by orthopaedic surgeons and physicians, often for long courses. Do not make joint-repair or cure claims in promotion, and check each combination for approval.",
+  "faq": [
+    {
+      "q": "What is oxaceprol used for?",
+      "a": "It is used to ease pain and stiffness of osteoarthritis. A doctor should confirm the diagnosis first."
+    },
+    {
+      "q": "Is oxaceprol a painkiller like diclofenac?",
+      "a": "Not in the same way. Some trials found similar symptom relief with fewer stomach complaints, but the studies were limited."
+    },
+    {
+      "q": "Does oxaceprol rebuild cartilage?",
+      "a": "That has not been established in good quality clinical evidence. Treat it as a symptom medicine."
+    },
+    {
+      "q": "How soon does it work?",
+      "a": "Relief may build gradually rather than within hours. Your doctor will review whether it is helping."
+    },
+    {
+      "q": "Is oxaceprol FDA approved?",
+      "a": "We found no US approval. It is available in India and some other markets."
+    }
+  ],
+  "hi": {
+    "name": "ऑक्सासेप्रोल",
+    "title": "ऑक्सासेप्रोल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "ऑक्सासेप्रोल osteoarthritis के जोड़ दर्द में दी जाने वाली दवा है। यह सामान्य NSAID painkiller नहीं है। इसके प्रमाण सीमित हैं।",
+    "uses": [
+      "घुटने या कूल्हे के osteoarthritis में लक्षणों से राहत"
+    ],
+    "howItWorks": "माना जाता है कि यह जोड़ में सूजन वाली कोशिकाओं का जमाव घटाती है।",
+    "sideEffects": [
+      "पेट में असहजता",
+      "दस्त",
+      "सिरदर्द",
+      "त्वचा पर दाने",
+      "गंभीर: एलर्जी वाली सूजन"
+    ],
+    "precautions": [
+      "किडनी या लिवर रोग बताएं",
+      "बुखार के साथ सूजा जोड़ हो तो जांच कराएं",
+      "गर्भावस्था और स्तनपान: आंकड़े सीमित हैं, इसलिए डॉक्टर की सलाह के बिना न लें"
+    ],
+    "faq": [
+      {
+        "q": "यह किस काम आती है?",
+        "a": "osteoarthritis के दर्द और जकड़न में।"
+      },
+      {
+        "q": "क्या इससे cartilage दोबारा बनता है?",
+        "a": "इसका पक्का प्रमाण नहीं है।"
+      },
+      {
+        "q": "क्या तुरंत आराम देती है?",
+        "a": "असर धीरे-धीरे हो सकता है।"
+      },
+      {
+        "q": "क्या यह NSAID है?",
+        "a": "नहीं, सामान्य NSAID से अलग है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "PubMed: oxaceprol compared with diclofenac in osteoarthritis of the knee and hip",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10088941/"
+    },
+    {
+      "title": "PubMed: oxaceprol tolerability and efficacy in osteoarthritis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10791619/"
+    }
+  ]
+}

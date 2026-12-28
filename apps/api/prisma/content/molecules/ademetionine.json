@@ -1,0 +1,121 @@
+{
+  "slug": "ademetionine",
+  "name": "Ademetionine",
+  "therapeuticClass": "Methyl donor used in liver disease",
+  "category": "gastroenterology-antacids",
+  "aliases": [
+    "S-adenosyl-L-methionine",
+    "SAMe"
+  ],
+  "metaTitle": "Ademetionine: Uses, Side Effects, Cautions",
+  "metaDescription": "Ademetionine (SAMe) is used abroad and in India for cholestasis in chronic liver disease and pregnancy. Read cautions, side effects and forms.",
+  "description": "Ademetionine, also called S-adenosyl-L-methionine or SAMe, is a compound the body makes naturally and that is given as a medicine for liver disease with poor bile flow. Some national labels approve it for intrahepatic cholestasis. It is not FDA approved as a drug; in the United States SAMe is sold as a supplement.",
+  "schedule": "",
+  "mechanism": "Ademetionine donates methyl groups in many reactions and is a source of the antioxidant glutathione. In the liver it helps keep cell membranes fluid and supports the transporters that move bile out of cells. In chronic liver disease the body may make less of it, which is the reason for replacing it.",
+  "uses": [
+    "Intrahepatic cholestasis in pre-cirrhotic and cirrhotic states",
+    "Intrahepatic cholestasis of pregnancy, under specialist care"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Abdominal pain",
+      "Diarrhoea",
+      "Headache",
+      "Anxiety or sleep trouble"
+    ],
+    "serious": [
+      "Switch to mania or hypomania in bipolar disorder",
+      "Serotonin syndrome with antidepressants, reported rarely",
+      "Allergic reaction",
+      "Worsening anxiety"
+    ]
+  },
+  "precautions": [
+    "Not for allergy to it or genetic defects of the methionine cycle such as homocystinuria",
+    "Not recommended in bipolar disorder",
+    "Caution with SSRIs, tricyclic antidepressants and tryptophan supplements",
+    "Monitor blood ammonia in cirrhosis with a tendency to raised ammonia",
+    "Correct vitamin B12 and folate deficiency",
+    "It can disturb some homocysteine laboratory tests",
+    "Pregnancy: only under specialist care; in the first three months only if clearly necessary",
+    "Breastfeeding: only if a doctor judges the benefit worth the possible risk to the baby"
+  ],
+  "forms": "Commonly marketed in India as 200 mg and 400 mg enteric coated tablets and injection.",
+  "storage": "Store as directed on the pack, usually at room temperature, away from moisture, heat and direct light, and out of the reach of children.",
+  "tradeNote": "A hepatology segment product prescribed by gastroenterologists, hepatologists and physicians. Tablets are sensitive to moisture and heat, so keep them in the original strip until use. Confirm the approval category of the specific product, since some are sold as supplements.",
+  "faq": [
+    {
+      "q": "What is ademetionine used for?",
+      "a": "It is used for cholestasis, meaning reduced bile flow, in chronic liver disease and sometimes in pregnancy, on a specialist's advice."
+    },
+    {
+      "q": "Is ademetionine the same as SAMe?",
+      "a": "Yes. SAMe is the short name for S-adenosyl-L-methionine. Product quality and approval category can differ between medicines and supplements."
+    },
+    {
+      "q": "Does ademetionine cure liver disease?",
+      "a": "No. It is supportive treatment. The cause, such as alcohol, hepatitis or fatty liver, still needs its own management."
+    },
+    {
+      "q": "Can it be taken with antidepressants?",
+      "a": "Only with a doctor's advice. There is a possible risk of serotonin syndrome and mood switching."
+    },
+    {
+      "q": "Should the tablet be swallowed whole?",
+      "a": "Enteric coated tablets should not be crushed or chewed. Follow the pack leaflet and remove it from the strip just before taking it."
+    }
+  ],
+  "hi": {
+    "name": "एडेमेटियोनीन",
+    "title": "एडेमेटियोनीन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "एडेमेटियोनीन (SAMe) शरीर में बनने वाला तत्व है, जिसे लिवर रोग में पित्त के रुकाव के लिए दवा के रूप में दिया जाता है। डॉक्टर की सलाह पर लें।",
+    "uses": [
+      "cirrhosis या उससे पहले की अवस्था में लिवर के भीतर पित्त का रुकाव",
+      "गर्भावस्था का cholestasis, specialist की देखरेख में"
+    ],
+    "howItWorks": "यह लिवर की कोशिका झिल्ली और पित्त निकालने वाली प्रक्रिया को सहारा देती है।",
+    "sideEffects": [
+      "जी मिचलाना",
+      "पेट दर्द",
+      "दस्त",
+      "गंभीर: mania, एलर्जी"
+    ],
+    "precautions": [
+      "bipolar disorder में न लें",
+      "antidepressant लेते हों तो बताएं",
+      "homocystinuria में न लें",
+      "गोली कुचलें नहीं",
+      "गर्भावस्था: केवल विशेषज्ञ की देखरेख में; पहले तीन महीनों में बहुत ज़रूरी होने पर ही",
+      "स्तनपान: डॉक्टर फायदा बच्चे के संभावित जोखिम से ज़्यादा समझें तभी"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह लिवर रोग ठीक करती है?",
+        "a": "नहीं, यह सहायक इलाज है।"
+      },
+      {
+        "q": "SAMe क्या है?",
+        "a": "इसी का छोटा नाम।"
+      },
+      {
+        "q": "antidepressant के साथ?",
+        "a": "केवल डॉक्टर की सलाह से।"
+      },
+      {
+        "q": "गर्भावस्था में?",
+        "a": "केवल specialist की देखरेख में।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Heptral (ademetionine) product information, Malaysia NPRA",
+      "url": "https://quest3plus.bpfk.gov.my/front-end/attachment/511/pharma/211347/V_64790_20220404_100849_D3.pdf"
+    },
+    {
+      "title": "Transmetil (ademetionine) SmPC monograph",
+      "url": "https://www.rxreasoner.com/monographs/transmetil/usage"
+    }
+  ]
+}

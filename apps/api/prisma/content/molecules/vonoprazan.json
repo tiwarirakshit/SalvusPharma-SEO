@@ -1,0 +1,123 @@
+{
+  "slug": "vonoprazan",
+  "name": "Vonoprazan",
+  "therapeuticClass": "Potassium-competitive acid blocker (PCAB)",
+  "category": "gastroenterology-antacids",
+  "aliases": [
+    "Vonoprazan fumarate"
+  ],
+  "metaTitle": "Vonoprazan: Uses, Side Effects, Forms",
+  "metaDescription": "Vonoprazan is a potassium-competitive acid blocker for erosive oesophagitis, ulcers and H. pylori regimens. Interactions, long-term risks and forms.",
+  "description": "Vonoprazan is an acid-suppressing medicine of the potassium-competitive acid blocker class. It is used for erosive oesophagitis, reflux heartburn, ulcers and, with antibiotics, H. pylori infection, depending on the country's label. It was developed in Japan and approved in India in 2024. Prescription medicine.",
+  "schedule": "",
+  "mechanism": "Vonoprazan blocks the stomach proton pump by competing with potassium ions. Unlike proton pump inhibitors, it does not need acid to activate it and works on both resting and active pumps. Acid falls quickly from the first doses and stays low.",
+  "uses": [
+    "Healing and maintenance of erosive oesophagitis",
+    "Heartburn of non-erosive reflux disease (US label)",
+    "Gastric and duodenal ulcer (Japanese and Indian approvals)",
+    "H. pylori eradication with amoxicillin, with or without clarithromycin"
+  ],
+  "sideEffects": {
+    "common": [
+      "Gastritis",
+      "Diarrhoea",
+      "Abdominal bloating",
+      "Abdominal pain",
+      "Nausea"
+    ],
+    "serious": [
+      "Kidney inflammation",
+      "C. difficile diarrhoea",
+      "Bone fractures",
+      "Severe skin reactions",
+      "Low vitamin B12 and magnesium",
+      "Allergic shock"
+    ]
+  },
+  "precautions": [
+    "Contraindicated with rilpivirine-containing products and in allergy to vonoprazan",
+    "Relief does not rule out stomach cancer",
+    "Lowers absorption of drugs that need acid, such as some antifungals and antivirals",
+    "Interacts with strong CYP3A4 inducers",
+    "Dose limits in kidney and liver impairment",
+    "Follow antibiotic cautions in H. pylori regimens",
+    "Pregnancy: take only on your doctor's advice. Breastfeeding: small amounts pass into milk and effects on the baby are unknown, so decide with your doctor"
+  ],
+  "forms": "Commonly marketed in India as 10 mg and 20 mg tablets.",
+  "storage": "Store at room temperature in the original pack.",
+  "tradeNote": "A newer acid-control option beside PPIs, prescribed by gastroenterologists and physicians. Verify that the brand carries Indian approval and keep prescription sale records.",
+  "faq": [
+    {
+      "q": "How is vonoprazan different from pantoprazole?",
+      "a": "Both cut stomach acid through the proton pump, but vonoprazan does not need acid activation and acts faster. That does not mean everyone should switch."
+    },
+    {
+      "q": "Is vonoprazan approved in India?",
+      "a": "Yes. CDSCO committee records give an approval date of 8 May 2024 for 10 mg and 20 mg tablets."
+    },
+    {
+      "q": "Can it be taken before or after food?",
+      "a": "Its action depends little on meals, but follow your prescription."
+    },
+    {
+      "q": "Is long-term use safe?",
+      "a": "Long-term experience is shorter than with PPIs. Doctors review the need regularly."
+    },
+    {
+      "q": "Why is it used with antibiotics?",
+      "a": "A higher stomach pH helps antibiotics work against H. pylori."
+    }
+  ],
+  "hi": {
+    "name": "वोनोप्राज़ान",
+    "title": "वोनोप्राज़ान के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "वोनोप्राज़ान पेट का एसिड घटाने वाली नई श्रेणी (PCAB) की दवा है, जो reflux से हुए भोजन नली के घाव, अल्सर और H. pylori के इलाज में दी जाती है। भारत में 2024 में मंजूर हुई। पर्चे पर लें।",
+    "uses": [
+      "erosive oesophagitis का इलाज और रखरखाव",
+      "non-erosive reflux की सीने में जलन (US label)",
+      "पेट और duodenum का अल्सर",
+      "antibiotics के साथ H. pylori"
+    ],
+    "howItWorks": "यह proton pump को potassium से प्रतिस्पर्धा करके रोकती है।",
+    "sideEffects": [
+      "दस्त",
+      "पेट फूलना",
+      "पेट दर्द",
+      "गंभीर: लगातार दस्त, त्वचा पर फफोले"
+    ],
+    "precautions": [
+      "rilpivirine के साथ न लें",
+      "वजन घटना या निगलने में दिक्कत हो तो जांच",
+      "अन्य दवाएं बताएं",
+      "गर्भावस्था: केवल डॉक्टर की सलाह पर लें। स्तनपान: थोड़ी मात्रा दूध में जाती है और बच्चे पर असर ज्ञात नहीं, इसलिए डॉक्टर के साथ निर्णय लें"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह PPI है?",
+        "a": "नहीं, यह PCAB श्रेणी की है।"
+      },
+      {
+        "q": "कितनी जल्दी असर करती है?",
+        "a": "पहली खुराकों से एसिड घटता है।"
+      },
+      {
+        "q": "क्या खुद लंबे समय तक लें?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "क्या antacid भी चाहिए?",
+        "a": "डॉक्टर से पूछें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Voquezna (vonoprazan) prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0cc52ac5-77ec-4d66-a770-762a1a960914"
+    },
+    {
+      "title": "CDSCO: SEC Gastroenterology and Hepatology recommendations, 16.10.2024",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadCommitteeFiles/Recommendations%20Gastroenterology%20%20Hepatology%2016.10.2024.pdf"
+    }
+  ]
+}

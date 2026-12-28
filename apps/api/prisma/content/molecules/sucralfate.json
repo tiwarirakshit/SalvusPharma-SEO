@@ -1,0 +1,121 @@
+{
+  "slug": "sucralfate",
+  "name": "Sucralfate",
+  "therapeuticClass": "Mucosal protectant",
+  "category": "gastroenterology-antacids",
+  "aliases": [],
+  "metaTitle": "Sucralfate: Uses, Side Effects, Forms",
+  "metaDescription": "Sucralfate coats ulcers and protects the stomach lining. Duodenal ulcer use, constipation, spacing from other medicines and kidney caution.",
+  "description": "Sucralfate is a medicine that forms a protective coating over ulcers. It is used to treat active duodenal ulcer and as maintenance after healing. It does not reduce stomach acid much. Because it binds other medicines, timing matters, and people with kidney failure need care with its aluminium content.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "In the acid of the stomach, sucralfate turns into a sticky paste that attaches to the raw ulcer base. It shields the spot from acid, pepsin and bile while it heals. Very little is absorbed, so most of its action is local.",
+  "uses": [
+    "Active duodenal ulcer, short term treatment",
+    "Maintenance after duodenal ulcer healing"
+  ],
+  "sideEffects": {
+    "common": [
+      "Constipation",
+      "Dry mouth",
+      "Nausea",
+      "Indigestion"
+    ],
+    "serious": [
+      "Aluminium toxicity in kidney failure",
+      "Bezoar in tube-fed or gastric-emptying problems",
+      "Severe allergy",
+      "High blood sugar with suspension in diabetes"
+    ]
+  },
+  "precautions": [
+    "Caution in chronic kidney disease and dialysis",
+    "Reduces absorption of quinolones, tetracyclines, digoxin, levothyroxine, phenytoin and warfarin, so space doses as advised",
+    "Watch for blockage in people with swallowing difficulty",
+    "Antacids should not be taken close to it",
+    "Monitor glucose if diabetic",
+    "Black stools or vomiting blood need urgent care",
+    "Pregnancy: use only if a doctor finds it clearly needed",
+    "Breastfeeding: use with caution on a doctor's advice; it is not known whether it passes into milk"
+  ],
+  "forms": "Commonly marketed in India as 1 g tablets and oral suspension of 1 g per 10 ml, plus combinations with oxetacaine.",
+  "storage": "Store as directed on the pack, usually below 30°C, protected from moisture and light, and out of the reach of children.",
+  "tradeNote": "A steady gastrointestinal line with suspensions dominating, prescribed by physicians, gastroenterologists and surgeons. Check the Section 26A lists before stocking combinations: several sucralfate mixtures with domperidone or pantoprazole and others were prohibited in 2024.",
+  "faq": [
+    {
+      "q": "What is sucralfate used for?",
+      "a": "Mainly duodenal ulcer, by coating the sore so it can heal."
+    },
+    {
+      "q": "Why take it on an empty stomach?",
+      "a": "It coats the ulcer better without food in the way. Follow your prescription."
+    },
+    {
+      "q": "Can I take it with other medicines?",
+      "a": "Keep a gap, often two hours, because it can block absorption. Ask your pharmacist."
+    },
+    {
+      "q": "Does it cause constipation?",
+      "a": "Yes, that is the most common side effect."
+    },
+    {
+      "q": "Is it safe in kidney disease?",
+      "a": "Use with caution, since aluminium can build up in severe kidney failure."
+    }
+  ],
+  "hi": {
+    "name": "सुक्रालफेट",
+    "title": "सुक्रालफेट के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "सुक्रालफेट अल्सर पर सुरक्षात्मक परत बनाने वाली दवा है, मुख्यतः duodenal ulcer में दी जाती है।",
+    "uses": [
+      "duodenal ulcer",
+      "अल्सर भरने के बाद रखरखाव"
+    ],
+    "howItWorks": "यह घाव पर चिपककर एसिड से बचाती है।",
+    "sideEffects": [
+      "कब्ज",
+      "मुंह सूखना",
+      "जी मिचलाना",
+      "गंभीर: किडनी रोगियों में aluminium जमा होना"
+    ],
+    "precautions": [
+      "किडनी रोग में सावधानी",
+      "दूसरी दवाओं में अंतर रखें",
+      "शुगर के मरीज़ suspension पर नज़र रखें",
+      "काला मल हो तो डॉक्टर के पास जाएं",
+      "गर्भावस्था: डॉक्टर को साफ़ ज़रूरत लगे तभी",
+      "स्तनपान: डॉक्टर की सलाह पर सावधानी से; दूध में जाती है या नहीं, पता नहीं"
+    ],
+    "faq": [
+      {
+        "q": "किस काम की है?",
+        "a": "अल्सर पर परत बनाने के लिए।"
+      },
+      {
+        "q": "खाली पेट क्यों?",
+        "a": "परत अच्छी बनती है।"
+      },
+      {
+        "q": "दूसरी दवाएं?",
+        "a": "अंतर रखकर लें।"
+      },
+      {
+        "q": "कब्ज होती है?",
+        "a": "हां, आम है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Sucralfate suspension prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c76c7bcb-d481-43ff-809b-da8e0e88f096"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Sucralfate",
+      "url": "https://medlineplus.gov/druginfo/meds/a681049.html"
+    },
+    {
+      "title": "CDSCO: 156 fixed dose combinations prohibited on 2 August 2024",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/List%20of%20Prohibited%20FDC%20drugs_%20156%20FDCs_%20dated%2002.08.2024.pdf"
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "slug": "minoxidil-finasteride",
+  "name": "Minoxidil + Finasteride",
+  "therapeuticClass": "Topical hair loss combination",
+  "category": "dermatology",
+  "aliases": [
+    "Finasteride and minoxidil topical solution",
+    "मिनोक्सिडिल फिनास्टेराइड"
+  ],
+  "metaTitle": "Minoxidil + Finasteride: Uses, Safety",
+  "metaDescription": "Topical minoxidil with finasteride for male pattern hair loss: what each does, approval status, pregnancy warning and side effects.",
+  "regulatoryNote": "The CDSCO list of FDCs approved by DCG(I) includes Minoxidil IP 5% with Finasteride IP 0.1% (lipid based solution) for androgenic alopecia, dated 7 February 2014. No prohibition of the two-drug pair was found in the lists checked in December 2026. Minoxidil combinations with aminexil, or with azelaic acid and saw palmetto, are prohibited (2 August 2024).",
+  "description": "Minoxidil plus finasteride is a solution applied to the scalp for male pattern hair loss (androgenetic alopecia). CDSCO lists a minoxidil 5% and finasteride 0.1% combination as approved in India. It is not for women who are or may become pregnant and should be used only as a dermatologist advises.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Minoxidil prolongs the growth phase of hair follicles and improves their size, though its exact action is not fully known. Finasteride blocks type II 5-alpha-reductase, lowering dihydrotestosterone, the hormone that shrinks follicles. Each works on a different part of the problem.",
+  "uses": [
+    "Male androgenetic alopecia (pattern hair loss), as per the Indian approval"
+  ],
+  "sideEffects": {
+    "common": [
+      "Scalp itching or dryness",
+      "Flaking",
+      "Irritation or contact dermatitis",
+      "Temporary increase in shedding at the start",
+      "Unwanted facial hair"
+    ],
+    "serious": [
+      "Chest pain, fast heartbeat or swelling from absorbed minoxidil",
+      "Sexual side effects or mood changes reported with finasteride",
+      "Breast tenderness or lumps",
+      "Allergic reaction"
+    ]
+  },
+  "precautions": [
+    "Not for children",
+    "Care in heart disease or low blood pressure",
+    "Do not apply to broken or inflamed skin",
+    "Wash hands after use and let it dry before bed",
+    "Report low mood or sexual problems",
+    "Stopping usually leads to loss of the regained hair",
+    "Pregnancy: women who are or may become pregnant must not use or handle it; finasteride can harm a male fetus",
+    "Breastfeeding: do not use it while breastfeeding"
+  ],
+  "forms": "Marketed in India as topical solution or spray, commonly minoxidil 5% with finasteride 0.1%.",
+  "storage": "Store as directed on the pack, usually below 25 to 30 degrees C, dry and away from light, out of the reach of children.",
+  "tradeNote": "This is a dermatology and trichology product prescribed by dermatologists. Demand is repeat in nature. Solutions often contain alcohol, so keep them capped and away from flame, and supply against prescription.",
+  "faq": [
+    {
+      "q": "What is minoxidil with finasteride solution used for?",
+      "a": "It is used on the scalp for male pattern hair loss. Other causes of hair fall need a different approach, so get a diagnosis first."
+    },
+    {
+      "q": "Can women use minoxidil finasteride?",
+      "a": "Women who are pregnant or could become pregnant must not use it, because finasteride can affect the genital development of a male baby."
+    },
+    {
+      "q": "How long before results show?",
+      "a": "Hair grows slowly, so dermatologists usually review after several months. Results differ and regrowth is not assured."
+    },
+    {
+      "q": "Why is shedding more in the first weeks?",
+      "a": "Minoxidil can push resting hairs out as new growth starts. See your doctor if shedding is heavy or persists."
+    },
+    {
+      "q": "Is topical finasteride free of sexual side effects?",
+      "a": "Absorption is lower than with tablets but not zero. Report any change in libido, erection or mood."
+    }
+  ],
+  "hi": {
+    "name": "मिनोक्सिडिल + फिनास्टेराइड",
+    "title": "मिनोक्सिडिल + फिनास्टेराइड के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह पुरुषों के pattern hair loss के लिए सिर पर लगाने वाला घोल है। गर्भवती या गर्भधारण कर सकने वाली महिलाएं इसका उपयोग न करें। त्वचा विशेषज्ञ की सलाह लें।",
+    "uses": [
+      "पुरुषों में आनुवंशिक बाल झड़ना"
+    ],
+    "howItWorks": "मिनोक्सिडिल बालों की बढ़त का समय बढ़ाता है और फिनास्टेराइड DHT हार्मोन घटाता है।",
+    "sideEffects": [
+      "खुजली, रूखापन",
+      "शुरू में बाल ज्यादा झड़ना",
+      "धड़कन तेज होना (गंभीर)",
+      "यौन या मूड से जुड़ी दिक्कत"
+    ],
+    "precautions": [
+      "बच्चों पर न लगाएं",
+      "दिल की बीमारी हो तो पूछें",
+      "घाव वाली त्वचा पर न लगाएं",
+      "गर्भावस्था: गर्भवती या गर्भ की संभावना वाली महिलाएं न लगाएं, न छुएं; पुरुष भ्रूण को नुकसान हो सकता है",
+      "स्तनपान: इस दौरान इस्तेमाल न करें"
+    ],
+    "faq": [
+      {
+        "q": "क्या महिलाएं लगा सकती हैं?",
+        "a": "गर्भावस्था की संभावना हो तो नहीं।"
+      },
+      {
+        "q": "असर कब दिखता है?",
+        "a": "कई महीनों में; हर व्यक्ति में अलग।"
+      },
+      {
+        "q": "बंद करने पर क्या होगा?",
+        "a": "दोबारा बाल झड़ सकते हैं।"
+      },
+      {
+        "q": "क्या साइड इफेक्ट हो सकते हैं?",
+        "a": "सिर में जलन, और कुछ लोगों में यौन या मूड बदलाव।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to June 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalNewDrugs/dciApprovedfdc.pdf"
+    },
+    {
+      "title": "DailyMed: Finasteride prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=33295dce-1e81-4187-bce1-d9b332ea062e"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Minoxidil Topical",
+      "url": "https://medlineplus.gov/druginfo/meds/a689003.html"
+    }
+  ]
+}

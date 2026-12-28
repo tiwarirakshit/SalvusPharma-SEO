@@ -1,0 +1,129 @@
+{
+  "slug": "ceftazidime",
+  "name": "Ceftazidime",
+  "therapeuticClass": "Third-generation cephalosporin",
+  "category": "antibacterials-antibiotics",
+  "aliases": [],
+  "metaTitle": "Ceftazidime Injection: Uses and Side Effects",
+  "metaDescription": "Ceftazidime injection treats serious infections including Pseudomonas. Read kidney dosing cautions, side effects and vial sizes.",
+  "description": "Ceftazidime is an injectable third-generation cephalosporin with good activity against Pseudomonas aeruginosa. It treats serious lung, skin, urinary, bone, abdominal, gynaecological and central nervous system infections and sepsis. Doses are reduced in kidney impairment. In India it is a Schedule H1 hospital medicine.",
+  "schedule": "Schedule H1 (prescription only, separate sale register)",
+  "mechanism": "Ceftazidime binds penicillin-binding proteins and stops bacteria from completing their cell walls. It is notably active against many Gram-negative bacteria including Pseudomonas, but weaker than some cephalosporins against staphylococci and not active against MRSA.",
+  "uses": [
+    "Lower respiratory tract infections including pneumonia",
+    "Skin and soft tissue infections",
+    "Complicated and uncomplicated urinary tract infections",
+    "Bacterial septicaemia",
+    "Bone and joint infections",
+    "Intra-abdominal and gynaecological infections",
+    "Central nervous system infections including meningitis"
+  ],
+  "sideEffects": {
+    "common": [
+      "Injection site phlebitis",
+      "Rash and itching",
+      "Diarrhoea",
+      "Raised liver enzymes"
+    ],
+    "serious": [
+      "Anaphylaxis",
+      "Seizures or encephalopathy, especially with kidney impairment",
+      "C. difficile colitis",
+      "Haemolytic anaemia or low counts"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in hypersensitivity to ceftazidime or cephalosporins",
+    "Care with penicillin allergy",
+    "Dose must be reduced in kidney impairment to avoid neurotoxicity",
+    "Aminoglycosides or strong diuretics add kidney risk",
+    "Prothrombin time may fall in poorly nourished patients",
+    "Resistance can emerge during treatment; follow cultures",
+    "Pregnancy: use only if clearly needed, on medical advice. Breastfeeding: small amounts pass into milk, so tell your doctor"
+  ],
+  "forms": "Commonly marketed in India as 250 mg, 500 mg, 1 g and 2 g vials for injection.",
+  "storage": "Store dry vials away from light; use solutions within the labelled time and temperature.",
+  "tradeNote": "A hospital injectable bought on the basis of antibiotic policy. Intensivists, pulmonologists and surgeons prescribe it. Record Schedule H1 sales and check the diluent volume and storage advice per brand.",
+  "faq": [
+    {
+      "q": "Why is ceftazidime used for Pseudomonas?",
+      "a": "It has stronger activity against it than many other cephalosporins, though resistance exists, so test results matter."
+    },
+    {
+      "q": "Does ceftazidime work for MRSA?",
+      "a": "No. MRSA needs other antibiotics."
+    },
+    {
+      "q": "Why adjust it in kidney disease?",
+      "a": "It is cleared by the kidneys. High levels can cause confusion and seizures."
+    },
+    {
+      "q": "Is it a tablet?",
+      "a": "No. It is given only by injection."
+    },
+    {
+      "q": "What should nurses watch for?",
+      "a": "Allergic signs, diarrhoea, injection site pain and changes in alertness."
+    }
+  ],
+  "hi": {
+    "name": "सेफ्टाज़िडाइम",
+    "title": "सेफ्टाज़िडाइम के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "सेफ्टाज़िडाइम इंजेक्शन वाली cephalosporin है, जो Pseudomonas सहित गंभीर संक्रमणों में अस्पताल में दी जाती है। किडनी रोग में मात्रा घटानी पड़ती है।",
+    "uses": [
+      "निमोनिया",
+      "त्वचा संक्रमण",
+      "पेशाब संक्रमण",
+      "sepsis",
+      "हड्डी और जोड़ के संक्रमण",
+      "पेट और स्त्री रोग संबंधी संक्रमण",
+      "meningitis"
+    ],
+    "howItWorks": "यह बैक्टीरिया की कोशिका-दीवार पूरी नहीं होने देती।",
+    "sideEffects": [
+      "इंजेक्शन की जगह सूजन",
+      "दाने",
+      "दस्त",
+      "गंभीर: दौरे, एलर्जी शॉक"
+    ],
+    "precautions": [
+      "cephalosporin एलर्जी में न दें; penicillin एलर्जी बताएं",
+      "किडनी जांच कराएं",
+      "aminoglycoside के साथ सावधानी",
+      "अस्पताल में निगरानी",
+      "गर्भावस्था: बहुत जरूरी होने पर ही, डॉक्टर की सलाह से। स्तनपान: थोड़ी मात्रा दूध में जाती है, इसलिए डॉक्टर को बताएं"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह गोली में आती है?",
+        "a": "नहीं, इंजेक्शन है।"
+      },
+      {
+        "q": "क्या MRSA पर असर है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "भ्रम या दौरा हो तो?",
+        "a": "तुरंत मेडिकल टीम को बताएं।"
+      },
+      {
+        "q": "क्या पर्ची जरूरी है?",
+        "a": "हां, Schedule H1।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Ceftazidime for injection prescribing information or drug label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=22d6534c-4488-48a1-8d78-e2fb908259de"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Ceftazidime Injection",
+      "url": "https://medlineplus.gov/druginfo/meds/a686007.html"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules H and H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

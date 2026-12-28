@@ -1,0 +1,129 @@
+{
+  "slug": "methotrexate",
+  "name": "Methotrexate",
+  "therapeuticClass": "Antimetabolite and immunosuppressant",
+  "category": "immunology-rheumatology",
+  "aliases": [
+    "MTX",
+    "मेथोट्रेक्सेट"
+  ],
+  "metaTitle": "Methotrexate: Uses, Warnings and Weekly Use",
+  "metaDescription": "Methotrexate treats rheumatoid arthritis, psoriasis and some cancers. Read the weekly-dosing warning, side effects, precautions and forms.",
+  "description": "Methotrexate is a medicine that slows fast-dividing cells and dampens immune activity. It treats rheumatoid arthritis, severe psoriasis and certain cancers. For arthritis and psoriasis it is taken once a week, never daily, and daily use by mistake has caused deaths. It needs specialist prescription and blood tests.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Methotrexate blocks dihydrofolate reductase, an enzyme needed to recycle folate for making DNA. In cancer this stops tumour cells dividing. In low weekly use for immune disease it also raises adenosine and lowers inflammation. Folic acid is often prescribed to reduce side effects.",
+  "uses": [
+    "Rheumatoid arthritis in adults",
+    "Polyarticular juvenile idiopathic arthritis",
+    "Severe psoriasis",
+    "Acute lymphoblastic leukaemia as part of combination therapy",
+    "Certain lymphomas, including mycosis fungoides"
+  ],
+  "sideEffects": {
+    "common": [
+      "Mouth ulcers",
+      "Nausea",
+      "Tiredness",
+      "Hair thinning",
+      "Raised liver enzymes"
+    ],
+    "serious": [
+      "Bone marrow suppression and serious infection",
+      "Liver damage",
+      "Lung inflammation",
+      "Kidney injury",
+      "Severe skin reactions",
+      "Harm to the unborn baby"
+    ]
+  },
+  "precautions": [
+    "Once weekly only for non-cancer conditions; check the day and the strength",
+    "Contraindicated in pregnancy for non-cancer use; contraception is essential",
+    "Not during breastfeeding",
+    "Regular blood count, liver and kidney tests",
+    "NSAIDs, trimethoprim, penicillins and proton pump inhibitors can raise toxicity",
+    "Avoid or strictly limit alcohol; for arthritis and psoriasis, generally not used with significant liver disease, active serious infection or low blood counts",
+    "Report fever, sore throat, cough or breathlessness at once"
+  ],
+  "forms": "Marketed in India as tablets in several strengths (such as 2.5 mg, 5 mg, 7.5 mg and 10 mg or above) and injections.",
+  "storage": "Store as directed on the pack, usually below 25 to 30 degrees C, dry and away from light, out of the reach of children.",
+  "tradeNote": "Methotrexate is used by rheumatologists, dermatologists and oncologists. Dispensing errors are dangerous, so keep strengths clearly separated, mark the weekly instruction and supply only on a specialist prescription with records.",
+  "faq": [
+    {
+      "q": "Why is methotrexate taken once a week?",
+      "a": "For arthritis and psoriasis the weekly schedule treats the disease while giving the body time to recover. Daily intake by mistake can cause fatal toxicity."
+    },
+    {
+      "q": "What is methotrexate used for?",
+      "a": "It is used in rheumatoid and juvenile arthritis, severe psoriasis and some cancers such as acute lymphoblastic leukaemia."
+    },
+    {
+      "q": "Why is folic acid given with methotrexate?",
+      "a": "Folic acid lowers side effects such as mouth ulcers and nausea. Take it only on the days your doctor has written."
+    },
+    {
+      "q": "Can I get pregnant on methotrexate?",
+      "a": "It can cause miscarriage and birth defects. Both women and men should discuss contraception and timing with the doctor before planning a baby."
+    },
+    {
+      "q": "Which symptoms need urgent care?",
+      "a": "Fever, severe mouth ulcers, unusual bleeding, dry cough, breathlessness, yellow eyes or an accidental extra dose need immediate medical attention."
+    }
+  ],
+  "hi": {
+    "name": "मेथोट्रेक्सेट",
+    "title": "मेथोट्रेक्सेट के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "मेथोट्रेक्सेट गठिया (rheumatoid), गंभीर सोरायसिस और कुछ कैंसर की दवा है। गठिया और सोरायसिस में इसे हफ्ते में केवल एक बार लिया जाता है, रोज़ नहीं।",
+    "uses": [
+      "रूमेटॉइड आर्थराइटिस",
+      "बच्चों का पॉलीआर्टिकुलर इडियोपैथिक आर्थराइटिस",
+      "गंभीर सोरायसिस",
+      "कुछ कैंसर (जैसे ALL और कुछ लिम्फोमा)"
+    ],
+    "howItWorks": "यह फोलेट के उपयोग को रोककर तेज़ी से बंटने वाली कोशिकाओं और सूजन को घटाती है।",
+    "sideEffects": [
+      "मुंह के छाले",
+      "मितली, थकान",
+      "खून की कमी और संक्रमण (गंभीर)",
+      "लिवर और फेफड़े पर असर"
+    ],
+    "precautions": [
+      "हफ्ते में एक बार ही लें",
+      "गर्भावस्था और स्तनपान में न लें; पुरुष और महिला दोनों गर्भनिरोध पर डॉक्टर से बात करें",
+      "नियमित खून की जांच कराएं",
+      "दर्द दवा या एंटीबायोटिक लेने से पहले पूछें"
+    ],
+    "faq": [
+      {
+        "q": "क्या इसे रोज़ ले सकते हैं?",
+        "a": "नहीं। गठिया या सोरायसिस में रोज़ लेना जानलेवा हो सकता है।"
+      },
+      {
+        "q": "फोलिक एसिड क्यों देते हैं?",
+        "a": "साइड इफेक्ट घटाने के लिए।"
+      },
+      {
+        "q": "गलती से अतिरिक्त खुराक ले लें तो?",
+        "a": "तुरंत अस्पताल जाएं, लक्षणों का इंतज़ार न करें।"
+      },
+      {
+        "q": "कौन सी जांच जरूरी हैं?",
+        "a": "खून, लिवर और गुर्दे की जांच।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Methotrexate prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2609da8f-80dc-448e-8eba-35d11488ce7f"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs Rules, 1945, compiled up to July 2024 (Schedules G and H)",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/drug_rules/Drugs%20Rules%201945_2024%2009.pdf"
+    }
+  ]
+}

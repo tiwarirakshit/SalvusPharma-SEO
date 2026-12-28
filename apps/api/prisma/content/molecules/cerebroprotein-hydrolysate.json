@@ -1,0 +1,119 @@
+{
+  "slug": "cerebroprotein-hydrolysate",
+  "name": "Cerebroprotein Hydrolysate",
+  "therapeuticClass": "Brain-derived peptide injection",
+  "category": "neurology-neuropathic-pain",
+  "aliases": [
+    "brain protein hydrolysate"
+  ],
+  "metaTitle": "Cerebroprotein Hydrolysate: Uses and Evidence",
+  "metaDescription": "Cerebroprotein hydrolysate injection: what it is, claimed uses in stroke and head injury, weak evidence, side effects and cautions.",
+  "regulatoryNote": "Not approved by FDA or EMA. Marketed in India; we could not open a primary CDSCO approval record for it, so confirm the approval and permitted indications of the exact product on CDSCO lists and the pack insert.",
+  "description": "Cerebroprotein hydrolysate is an injectable mixture of peptides and amino acids prepared from animal, usually porcine, brain tissue. It is marketed in India for stroke, head injury and dementia. It is not approved by the US FDA or the European Medicines Agency, and evidence that it improves outcomes is weak. We could not confirm its CDSCO approval record.",
+  "schedule": "",
+  "mechanism": "The peptides are proposed to support nerve cells in a way similar to natural growth factors and to limit injury after reduced blood supply. These effects come mainly from laboratory work, and it is not clear how much reaches or changes the injured human brain.",
+  "uses": [
+    "Marketed as an add-on after ischaemic stroke",
+    "Marketed for recovery after traumatic brain injury",
+    "Marketed for dementia including Alzheimer type"
+  ],
+  "sideEffects": {
+    "common": [
+      "Dizziness",
+      "Headache",
+      "Sweating",
+      "Nausea",
+      "Injection site reaction",
+      "Feeling of warmth with fast infusion"
+    ],
+    "serious": [
+      "Allergic reaction including anaphylaxis",
+      "Seizures",
+      "Agitation or confusion"
+    ]
+  },
+  "precautions": [
+    "Not for people with epilepsy, especially poorly controlled seizures",
+    "Not for severe kidney impairment",
+    "Avoid with known allergy to the product or pig proteins",
+    "Must not replace emergency stroke treatment such as clot removal or thrombolysis",
+    "Pregnancy and breastfeeding: data are very limited, so use only if a doctor advises",
+    "Care with antidepressants and MAO inhibitors, as reported for related products"
+  ],
+  "forms": "Seen in India mainly as injection ampoules or vials in several strengths, with some oral preparations of differing composition.",
+  "storage": "Store as the label directs, protected from light and freezing; use opened ampoules at once.",
+  "tradeNote": "A specialised neurology product ordered mainly by neurologists, neurosurgeons and intensivists. Compositions differ between brands, so record batch numbers, check the approval on the label and never promise recovery.",
+  "faq": [
+    {
+      "q": "Does cerebroprotein hydrolysate cure stroke?",
+      "a": "No. A Cochrane review of the related product Cerebrolysin found it probably does not reduce deaths after acute ischaemic stroke."
+    },
+    {
+      "q": "Is it approved in the US or Europe as a whole?",
+      "a": "It has no US FDA or EMA approval. Some individual countries permit related products."
+    },
+    {
+      "q": "Where does the ingredient come from?",
+      "a": "It is made by breaking down animal brain protein, commonly from pigs, into small peptides and amino acids."
+    },
+    {
+      "q": "Can it be given at home?",
+      "a": "It is an injection that needs a prescriber, sterile technique and watch for allergy and seizures."
+    },
+    {
+      "q": "What should a family do if someone has stroke signs?",
+      "a": "Go to a stroke-ready hospital immediately. Time-critical treatment matters far more than any add-on tonic."
+    }
+  ],
+  "hi": {
+    "name": "सेरेब्रोप्रोटीन हाइड्रोलाइसेट",
+    "title": "सेरेब्रोप्रोटीन हाइड्रोलाइसेट के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह जानवर के brain protein से बना peptide injection है, जो भारत में stroke और सिर की चोट में बेचा जाता है। इसके फ़ायदे के प्रमाण कमज़ोर हैं। यह FDA या EMA से मंज़ूर नहीं है और इसकी CDSCO मंज़ूरी के record की पुष्टि नहीं हो सकी।",
+    "uses": [
+      "ischaemic stroke के साथ सहायक इलाज के रूप में बिकता है",
+      "सिर की चोट के बाद recovery के लिए बिकता है",
+      "dementia (Alzheimer सहित) के लिए बिकता है"
+    ],
+    "howItWorks": "माना जाता है कि इसके peptides nerve cells को सहारा देते हैं।",
+    "sideEffects": [
+      "चक्कर",
+      "सिरदर्द",
+      "पसीना",
+      "गंभीर: तेज allergy, दौरा"
+    ],
+    "precautions": [
+      "मिर्गी में न लें",
+      "गंभीर kidney रोग में न लें",
+      "stroke के आपात इलाज का विकल्प नहीं",
+      "गर्भावस्था और स्तनपान: जानकारी बहुत कम है, डॉक्टर की सलाह पर ही लें"
+    ],
+    "faq": [
+      {
+        "q": "क्या इससे stroke ठीक हो जाता है?",
+        "a": "ऐसा साबित नहीं है।"
+      },
+      {
+        "q": "stroke के लक्षण पर क्या करें?",
+        "a": "तुरंत अस्पताल जाएं।"
+      },
+      {
+        "q": "क्या यह FDA से मंज़ूर है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "क्या मिर्गी वाले ले सकते हैं?",
+        "a": "आम तौर पर नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Cochrane: Cerebrolysin for acute ischaemic stroke (CD007026)",
+      "url": "https://www.cochrane.org/ms/CD007026/STROKE_cerebrolysin-untuk-angin-ahmar-iskemia-akut"
+    },
+    {
+      "title": "CDSCO: fixed dose combination page",
+      "url": "https://cdsco.gov.in/opencms/opencms/en/Drugs/FDC/"
+    }
+  ]
+}

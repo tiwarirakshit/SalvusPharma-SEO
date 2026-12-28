@@ -1,0 +1,134 @@
+{
+  "slug": "amlodipine-metoprolol",
+  "name": "Amlodipine + Metoprolol",
+  "therapeuticClass": "Calcium channel blocker + beta-1 blocker",
+  "category": "cardiovascular-hypertension",
+  "aliases": [
+    "Metoprolol and amlodipine"
+  ],
+  "metaTitle": "Amlodipine + Metoprolol: Uses and Safety",
+  "metaDescription": "Amlodipine with metoprolol is a blood pressure combination. Read what each adds, succinate versus tartrate, warnings, forms and approval.",
+  "components": [
+    "amlodipine",
+    "metoprolol-succinate"
+  ],
+  "regulatoryNote": "CDSCO's approved fixed dose combination list records amlodipine with metoprolol succinate or tartrate in several strengths for hypertension (2006 onwards). We did not find the two-drug pair in the Section 26A prohibition lists checked in December 2026. Triple or other mixtures may differ.",
+  "description": "Amlodipine + metoprolol combines an artery-relaxing calcium channel blocker with a heart-selective beta blocker. It is used for hypertension that needs two medicines, and doctors may choose it when angina or a fast pulse is also present. Products contain either metoprolol succinate, usually extended release, or tartrate.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Amlodipine relaxes the smooth muscle of arteries by blocking calcium entry, which lowers resistance to blood flow. Metoprolol blocks beta-1 receptors on the heart, slowing the pulse and reducing oxygen demand. Extended release succinate gives steadier levels over the day. The two effects add to each other in lowering pressure.",
+  "uses": [
+    "Hypertension not controlled on one medicine",
+    "Hypertension with stable angina"
+  ],
+  "sideEffects": {
+    "common": [
+      "Ankle swelling",
+      "Tiredness",
+      "Dizziness",
+      "Headache",
+      "Slow pulse",
+      "Nausea"
+    ],
+    "serious": [
+      "Marked slowing of heart or heart block",
+      "Worsening heart failure",
+      "Fainting from low pressure",
+      "Bronchospasm",
+      "Rebound angina or heart attack on abrupt stopping"
+    ]
+  },
+  "precautions": [
+    "Not in cardiogenic shock, significant heart block, sick sinus syndrome without a pacemaker or decompensated heart failure",
+    "Never stop suddenly",
+    "Care with asthma, diabetes, thyroid disease and liver impairment",
+    "Fluoxetine, paroxetine and other CYP2D6 inhibitors raise metoprolol levels",
+    "Do not add verapamil, diltiazem or clonidine without advice",
+    "In pregnancy, take it only if the doctor decides it is needed; do not start or stop it on your own",
+    "Both medicines pass into breast milk, so breastfeed only under medical advice and have the baby watched"
+  ],
+  "forms": "Commonly marketed in India as tablets with amlodipine 2.5 mg or 5 mg and metoprolol 25 mg or 50 mg, often with extended release succinate.",
+  "storage": "Store as directed on the pack, usually at room temperature, away from moisture, heat and direct light, and out of the reach of children.",
+  "tradeNote": "A chronic care cardiac combination prescribed by cardiologists and physicians. Check whether a product carries succinate or tartrate, and do not treat them as interchangeable without the prescriber. Sell against a prescription.",
+  "faq": [
+    {
+      "q": "What is the difference between metoprolol succinate and tartrate?",
+      "a": "Both deliver metoprolol. Succinate is usually made for slow release through the day. Your doctor should decide any switch."
+    },
+    {
+      "q": "Can the tablet be broken?",
+      "a": "Follow the pack leaflet. Extended release tablets should not be crushed or chewed."
+    },
+    {
+      "q": "Why do I feel tired after starting it?",
+      "a": "A slower heart rate and lower pressure can cause tiredness, often easing with time. Report fainting or breathlessness."
+    },
+    {
+      "q": "Is it safe to miss doses?",
+      "a": "Irregular use lets pressure rise and, with metoprolol, can strain the heart. Ask the doctor what to do after a missed dose."
+    },
+    {
+      "q": "Is this combination approved in India?",
+      "a": "CDSCO's approved list records amlodipine with metoprolol succinate or tartrate for hypertension from 2006 onwards."
+    }
+  ],
+  "hi": {
+    "name": "एम्लोडिपिन + मेटोप्रोलोल",
+    "title": "एम्लोडिपिन + मेटोप्रोलोल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह blood pressure की संयुक्त गोली है, जिसमें नसें ढीली करने वाली और दिल की धड़कन घटाने वाली दवा होती है। पर्ची पर ही लें।",
+    "uses": [
+      "एक दवा से काबू न होने वाला BP",
+      "BP के साथ stable angina"
+    ],
+    "howItWorks": "एम्लोडिपिन धमनियों को ढीला करती है और मेटोप्रोलोल दिल पर भार घटाती है।",
+    "sideEffects": [
+      "टखनों में सूजन",
+      "थकान",
+      "धीमी धड़कन",
+      "गंभीर: बेहोशी, सांस में तकलीफ"
+    ],
+    "precautions": [
+      "अचानक बंद न करें",
+      "asthma, diabetes, लिवर रोग बताएं",
+      "heart block, cardiogenic shock या बेकाबू heart failure में न लें",
+      "extended release गोली न कुचलें",
+      "गर्भावस्था में डॉक्टर जरूरी माने तभी लें; खुद शुरू या बंद न करें",
+      "दोनों दवाएं मां के दूध में जाती हैं, इसलिए स्तनपान डॉक्टर की सलाह से करें और बच्चे पर नज़र रखें"
+    ],
+    "faq": [
+      {
+        "q": "succinate और tartrate में फर्क?",
+        "a": "release का तरीका अलग होता है।"
+      },
+      {
+        "q": "थकान क्यों?",
+        "a": "धड़कन धीमी होने से हो सकती है।"
+      },
+      {
+        "q": "खुराक भूल जाएं तो?",
+        "a": "डॉक्टर से पहले ही पूछ रखें, दोगुनी न लें।"
+      },
+      {
+        "q": "क्या स्वीकृत है?",
+        "a": "हां, CDSCO सूची में दर्ज है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: List of approved fixed dose combinations up to December 2019",
+      "url": "https://www.cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/lApproved%20FD%20list%20till%2031st%20Dec2019.pdf"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Metoprolol",
+      "url": "https://medlineplus.gov/druginfo/meds/a682864.html"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Amlodipine",
+      "url": "https://medlineplus.gov/druginfo/meds/a692044.html"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

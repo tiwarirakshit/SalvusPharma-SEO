@@ -1,0 +1,134 @@
+{
+  "slug": "amitriptyline-methylcobalamin",
+  "name": "Amitriptyline + Methylcobalamin",
+  "therapeuticClass": "Tricyclic antidepressant + vitamin B12",
+  "category": "neurology-neuropathic-pain",
+  "aliases": [
+    "Mecobalamin and amitriptyline"
+  ],
+  "metaTitle": "Amitriptyline + Methylcobalamin: Uses, Safety",
+  "metaDescription": "Amitriptyline with methylcobalamin is used in India for nerve pain. Read what each adds, the evidence limits, warnings and CDSCO position.",
+  "components": [
+    "amitriptyline",
+    "methylcobalamin"
+  ],
+  "regulatoryNote": "CDSCO's 22 May 2019 notice lists amitriptyline 10 mg or 25 mg + mecobalamin 1500 mcg (sustained release) film coated bilayer tablets with a condition of active post-marketing surveillance. We did not find it in the prohibition lists checked in December 2026.",
+  "description": "Amitriptyline + methylcobalamin is a combination used in India for nerve pain, such as painful diabetic neuropathy. Amitriptyline eases the pain signal, while methylcobalamin is a form of vitamin B12 needed for healthy nerves. The vitamin helps mostly where B12 is low. This prescription combination is not FDA approved.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Amitriptyline raises noradrenaline and serotonin in pain pathways and reduces the transmission of pain signals. Methylcobalamin is an active coenzyme form of vitamin B12 that takes part in making myelin, the covering around nerves, and in cell repair. Benefit from added B12 is clearest in people who are deficient.",
+  "uses": [
+    "Neuropathic pain, such as painful diabetic neuropathy"
+  ],
+  "sideEffects": {
+    "common": [
+      "Drowsiness",
+      "Dry mouth",
+      "Constipation",
+      "Dizziness",
+      "Nausea"
+    ],
+    "serious": [
+      "Suicidal thoughts, mainly in young people",
+      "Heart rhythm disturbance",
+      "Urinary retention",
+      "Glaucoma attack",
+      "Serotonin syndrome",
+      "Allergic reaction"
+    ]
+  },
+  "precautions": [
+    "Not with MAO inhibitors or soon after stopping them",
+    "Not after a recent heart attack or with heart block",
+    "Care with epilepsy, glaucoma, prostate enlargement and suicidal thoughts",
+    "Avoid alcohol and do not drive if sleepy",
+    "Do not stop suddenly",
+    "Nerve pain needs a diagnosis, including checks for diabetes and B12 level",
+    "Use in pregnancy only if a doctor finds the benefit outweighs the risk",
+    "Amitriptyline passes into breast milk, so breastfeeding needs a doctor's decision"
+  ],
+  "forms": "Commonly marketed in India as film coated or bilayer tablets with amitriptyline 10 mg or 25 mg and methylcobalamin 1500 mcg.",
+  "storage": "Store as directed on the pack, usually at room temperature, away from moisture, heat and direct light, and out of the reach of children.",
+  "tradeNote": "A neuropathy segment combination prescribed by physicians, diabetologists, neurologists and orthopaedic surgeons. Methylcobalamin is light sensitive, so keep strips in their cartons. Dispense on prescription only.",
+  "faq": [
+    {
+      "q": "What is this combination used for?",
+      "a": "It is used for nerve pain, often burning, tingling or shooting pain in feet with diabetes, when a doctor prescribes it."
+    },
+    {
+      "q": "Does methylcobalamin itself stop the pain?",
+      "a": "It mainly corrects vitamin B12 needs. Pain relief in this tablet comes largely from amitriptyline."
+    },
+    {
+      "q": "Is it a sleeping pill?",
+      "a": "No. It can cause sleepiness, but it is not meant as a sleep medicine. Do not take extra tablets for sleep."
+    },
+    {
+      "q": "Is it banned in India?",
+      "a": "We did not find it in the prohibition lists checked. CDSCO's 2019 notice lists the 10 or 25 mg and 1500 mcg tablet with a surveillance condition."
+    },
+    {
+      "q": "Can metformin users need this?",
+      "a": "Long metformin use can lower B12. A blood test helps decide. A doctor should assess the cause of nerve symptoms."
+    }
+  ],
+  "hi": {
+    "name": "एमिट्रिप्टिलीन + मिथाइलकोबालामिन",
+    "title": "एमिट्रिप्टिलीन + मिथाइलकोबालामिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह नसों के दर्द में दी जाने वाली combination दवा है। एमिट्रिप्टिलीन दर्द घटाती है और मिथाइलकोबालामिन vitamin B12 का रूप है। पर्ची पर ही लें।",
+    "uses": [
+      "नसों का दर्द, जैसे diabetes से होने वाली neuropathy"
+    ],
+    "howItWorks": "एक घटक दर्द के संकेत दबाता है, दूसरा नसों के लिए जरूरी B12 देता है।",
+    "sideEffects": [
+      "नींद आना",
+      "मुंह सूखना",
+      "कब्ज",
+      "गंभीर: धड़कन में गड़बड़ी, आत्महत्या के विचार"
+    ],
+    "precautions": [
+      "हाल के heart attack या heart block में न लें, glaucoma बताएं",
+      "शराब न लें",
+      "अचानक बंद न करें",
+      "पेशाब रुकने की तकलीफ बताएं",
+      "MAO inhibitor के साथ न लें",
+      "गर्भावस्था में तभी लें जब डॉक्टर लाभ को जोखिम से ज्यादा मानें",
+      "amitriptyline मां के दूध में जाता है, इसलिए स्तनपान में डॉक्टर तय करें"
+    ],
+    "faq": [
+      {
+        "q": "यह किस दर्द में है?",
+        "a": "जलन, झनझनाहट वाले नसों के दर्द में।"
+      },
+      {
+        "q": "क्या यह नींद की गोली है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "B12 से क्या फायदा?",
+        "a": "कमी होने पर मदद करता है।"
+      },
+      {
+        "q": "क्या भारत में प्रतिबंधित है?",
+        "a": "जांची गई सूचियों में नहीं मिला।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO public notice, 22 May 2019: FDCs in category d of the Kokate Committee report",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadPublic_NoticesFiles/22.05.2019_Public%20Notice.pdf"
+    },
+    {
+      "title": "DailyMed: Amitriptyline tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dcdeb999-412e-475f-a21d-2e0ac42d136e"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    },
+    {
+      "title": "CDSCO: List of drugs prohibited under Section 26A",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadAlertsFiles/banneddrugs.pdf"
+    }
+  ]
+}

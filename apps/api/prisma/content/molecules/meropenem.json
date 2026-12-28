@@ -1,0 +1,122 @@
+{
+  "slug": "meropenem",
+  "name": "Meropenem",
+  "therapeuticClass": "Carbapenem antibacterial",
+  "category": "antibacterials-antibiotics",
+  "aliases": [
+    "Meropenem injection",
+    "मेरोपेनेम"
+  ],
+  "metaTitle": "Meropenem Injection: Uses, Side Effects, H1",
+  "metaDescription": "Meropenem is a carbapenem antibiotic injection for serious infections. Read approved uses, safety warnings, the valproate interaction and supply rules.",
+  "description": "Meropenem is a carbapenem antibiotic given by injection for serious bacterial infections, including complicated abdominal and skin infections and bacterial meningitis in children. It is a reserve-type antibiotic used in hospitals on a registered medical practitioner’s prescription, and it has no effect on viral illness.",
+  "schedule": "Schedule H1 (prescription only, separate sale register)",
+  "mechanism": "Meropenem binds penicillin-binding proteins and stops bacteria from building their cell wall, so the bacteria die. It is stable against many beta-lactamase enzymes, which gives it a broad spectrum, but some bacteria produce carbapenemases that destroy it. Testing guides its use.",
+  "uses": [
+    "Complicated skin and skin structure infections",
+    "Complicated intra-abdominal infections",
+    "Bacterial meningitis in children aged 3 months and above"
+  ],
+  "sideEffects": {
+    "common": [
+      "Headache",
+      "Nausea or vomiting",
+      "Diarrhoea or constipation",
+      "Injection site pain or inflammation",
+      "Rash"
+    ],
+    "serious": [
+      "Severe allergic reaction",
+      "Seizures, especially with kidney impairment or brain disease",
+      "C. difficile diarrhoea",
+      "Severe skin reactions",
+      "Low blood counts"
+    ]
+  },
+  "precautions": [
+    "Contraindicated after anaphylaxis to beta-lactam antibiotics",
+    "Sharply lowers valproate levels, risking seizures; the pair is generally avoided",
+    "Kidney function guides the regimen",
+    "Probenecid raises its levels",
+    "Use only for proven or strongly suspected bacterial infection to limit resistance",
+    "Given by trained staff only",
+    "Pregnancy and breastfeeding: use only if clearly needed; it passes into milk, so tell the treating doctor"
+  ],
+  "forms": "Marketed in India as powder for injection vials, commonly 500 mg and 1 g, and in combinations with beta-lactamase inhibitors that need separate approval checks.",
+  "storage": "Store as directed on the pack, usually below 25 to 30 degrees C, dry and away from light, out of the reach of children.",
+  "tradeNote": "Meropenem is a hospital injectable prescribed by intensivists, physicians and surgeons. It is in Schedule H1, so record each supply in the H1 register with prescriber, patient, drug and quantity, and retain it for three years. Store vials as labelled.",
+  "faq": [
+    {
+      "q": "What is meropenem used for?",
+      "a": "It treats serious bacterial infections, usually in hospital, such as complicated abdominal infections and some forms of meningitis. It does not work against viruses."
+    },
+    {
+      "q": "Is meropenem a Schedule H1 drug?",
+      "a": "Yes. It appears in Schedule H1, so the retailer must keep a separate register of supplies with prescriber and patient details."
+    },
+    {
+      "q": "Can meropenem be taken with valproate?",
+      "a": "Meropenem can drop valproate blood levels quickly and trigger seizures. Tell the doctor about valproate before treatment."
+    },
+    {
+      "q": "Is meropenem a penicillin?",
+      "a": "No, it is a carbapenem, but it is also a beta-lactam. People with severe penicillin allergy need careful assessment first."
+    },
+    {
+      "q": "Why should meropenem not be used casually?",
+      "a": "Overuse drives carbapenem resistance, which leaves few treatment options. Hospitals restrict it and review the need once culture results arrive."
+    }
+  ],
+  "hi": {
+    "name": "मेरोपेनेम",
+    "title": "मेरोपेनेम के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "मेरोपेनेम गंभीर बैक्टीरियल संक्रमण में अस्पताल में लगने वाला कार्बापेनेम एंटीबायोटिक इंजेक्शन है। यह वायरल बीमारी पर असर नहीं करता।",
+    "uses": [
+      "पेट के जटिल संक्रमण",
+      "त्वचा के गंभीर संक्रमण",
+      "बच्चों में बैक्टीरियल मेनिन्जाइटिस"
+    ],
+    "howItWorks": "यह बैक्टीरिया की कोशिका दीवार बनने से रोकता है।",
+    "sideEffects": [
+      "दस्त, उल्टी",
+      "इंजेक्शन की जगह दर्द",
+      "दौरे (गंभीर)",
+      "तेज एलर्जी"
+    ],
+    "precautions": [
+      "बीटा-लैक्टम से गंभीर एलर्जी हो तो न लें",
+      "valproate लेते हों तो जरूर बताएं",
+      "गुर्दे की बीमारी बताएं",
+      "डॉक्टर के बिना उपयोग न करें",
+      "गर्भावस्था और स्तनपान: जरूरत होने पर ही दें; दवा दूध में जाती है, इसलिए इलाज करने वाले डॉक्टर को बताएं"
+    ],
+    "faq": [
+      {
+        "q": "मेरोपेनेम कब दिया जाता है?",
+        "a": "गंभीर बैक्टीरियल संक्रमण में, प्रायः अस्पताल में।"
+      },
+      {
+        "q": "क्या यह Schedule H1 दवा है?",
+        "a": "हां, इसकी बिक्री का अलग रजिस्टर रखना होता है।"
+      },
+      {
+        "q": "क्या सर्दी-जुकाम में काम करता है?",
+        "a": "नहीं, वायरस पर असर नहीं होता।"
+      },
+      {
+        "q": "valproate के साथ क्या खतरा है?",
+        "a": "valproate का स्तर घटकर दौरे पड़ सकते हैं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Meropenem prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=12714f80-d6e5-4453-b66c-62f57c16ddfc"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

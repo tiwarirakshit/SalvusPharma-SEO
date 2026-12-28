@@ -1,0 +1,123 @@
+{
+  "slug": "nintedanib",
+  "name": "Nintedanib",
+  "therapeuticClass": "Tyrosine kinase inhibitor (antifibrotic)",
+  "category": "respiratory-cold-cough",
+  "aliases": [
+    "Nintedanib capsules",
+    "निन्टेडानिब"
+  ],
+  "metaTitle": "Nintedanib: Uses in Lung Fibrosis, Safety",
+  "metaDescription": "Nintedanib slows lung function decline in idiopathic pulmonary fibrosis and other progressive fibrosing lung diseases. Key warnings.",
+  "description": "Nintedanib is an antifibrotic medicine for adults with idiopathic pulmonary fibrosis and other chronic fibrosing interstitial lung diseases that are progressing. It slows loss of lung function and does not reverse scarring. It needs specialist prescription with liver tests.",
+  "schedule": "",
+  "mechanism": "Nintedanib blocks several tyrosine kinases, including receptors for PDGF, FGF and VEGF, which drive fibroblast growth and movement. Reducing these signals slows the build-up of scar tissue in the lungs.",
+  "uses": [
+    "Idiopathic pulmonary fibrosis",
+    "Chronic fibrosing interstitial lung disease with a progressive phenotype",
+    "Interstitial lung disease associated with systemic sclerosis (approved labelling)"
+  ],
+  "sideEffects": {
+    "common": [
+      "Diarrhoea",
+      "Nausea",
+      "Abdominal pain",
+      "Vomiting",
+      "Reduced appetite and weight loss"
+    ],
+    "serious": [
+      "Liver injury",
+      "Gastrointestinal perforation",
+      "Bleeding",
+      "Arterial clots including heart attack",
+      "Protein in urine and kidney problems"
+    ]
+  },
+  "precautions": [
+    "Liver tests before and during treatment",
+    "Not for moderate or severe liver impairment",
+    "Care with blood thinners or recent abdominal surgery",
+    "Treat diarrhoea early and keep hydrated",
+    "P-gp and CYP3A4 inhibitors or inducers change levels",
+    "Smoking lowers exposure",
+    "Pregnancy: do not take; it can harm the unborn baby, and effective contraception is needed during treatment and for 3 months after",
+    "Breastfeeding: not recommended during treatment"
+  ],
+  "forms": "Marketed in India as soft gelatin capsules, commonly 100 mg and 150 mg.",
+  "storage": "Store as directed on the pack, usually below 25 to 30 degrees C, dry and away from light, out of the reach of children.",
+  "tradeNote": "Nintedanib is a specialist respiratory product prescribed by pulmonologists and rheumatologists. It is high value with small patient numbers, so order against prescriptions and follow the storage temperature strictly.",
+  "faq": [
+    {
+      "q": "What is nintedanib used for?",
+      "a": "Slowing progression of idiopathic pulmonary fibrosis and some other fibrosing lung diseases in adults."
+    },
+    {
+      "q": "Does nintedanib cure lung fibrosis?",
+      "a": "No. It slows decline in lung function but does not remove existing scar tissue."
+    },
+    {
+      "q": "Why are liver tests needed?",
+      "a": "It can raise liver enzymes and occasionally cause serious injury, mostly early in treatment."
+    },
+    {
+      "q": "What should I do about diarrhoea?",
+      "a": "It is very common. Tell the doctor early; fluids, anti-diarrhoeal treatment or a changed plan may be needed."
+    },
+    {
+      "q": "How is it different from pirfenidone?",
+      "a": "Both are antifibrotic drugs with different actions and side effects. The specialist picks based on your health and tolerance."
+    }
+  ],
+  "hi": {
+    "name": "निन्टेडानिब",
+    "title": "निन्टेडानिब के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "निन्टेडानिब फेफड़ों की फाइब्रोसिस (IPF आदि) की बढ़त धीमी करने वाली दवा है। यह निशान मिटाती नहीं। विशेषज्ञ के पर्चे और लिवर जांच के साथ लें।",
+    "uses": [
+      "IPF",
+      "बढ़ती फाइब्रोसिंग फेफड़े की बीमारी",
+      "systemic sclerosis से जुड़ी ILD"
+    ],
+    "howItWorks": "यह scar ऊतक बनाने वाले संकेत रोकती है।",
+    "sideEffects": [
+      "दस्त, मितली",
+      "पेट दर्द, वजन घटना",
+      "लिवर पर असर (गंभीर)",
+      "रक्तस्राव"
+    ],
+    "precautions": [
+      "लिवर की जांच कराते रहें",
+      "खून पतला करने की दवा हो तो बताएं",
+      "धूम्रपान न करें",
+      "गर्भावस्था: न लें; बच्चे को नुकसान हो सकता है, इलाज के दौरान और 3 महीने बाद तक प्रभावी गर्भनिरोधक अपनाएं",
+      "स्तनपान: इलाज के दौरान न कराएं"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह फाइब्रोसिस ठीक करती है?",
+        "a": "नहीं, रफ्तार धीमी करती है।"
+      },
+      {
+        "q": "दस्त हो तो?",
+        "a": "जल्दी डॉक्टर को बताएं।"
+      },
+      {
+        "q": "कौन सी जांच जरूरी?",
+        "a": "लिवर फंक्शन टेस्ट।"
+      },
+      {
+        "q": "क्या गर्भावस्था में लें?",
+        "a": "नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Nintedanib prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4ecf7f05-4a95-b98c-e063-6394a90ab896"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Nintedanib",
+      "url": "https://medlineplus.gov/druginfo/meds/a615009.html"
+    }
+  ]
+}

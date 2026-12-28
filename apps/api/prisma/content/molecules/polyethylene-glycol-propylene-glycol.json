@@ -1,0 +1,118 @@
+{
+  "slug": "polyethylene-glycol-propylene-glycol",
+  "name": "Polyethylene Glycol + Propylene Glycol",
+  "therapeuticClass": "Lubricant eye drops",
+  "category": "ophthalmology",
+  "aliases": [
+    "PEG 400 and propylene glycol",
+    "Artificial tears"
+  ],
+  "metaTitle": "PEG + Propylene Glycol Eye Drops: Uses",
+  "metaDescription": "Polyethylene glycol and propylene glycol lubricant eye drops for dry eye: how they work, how to use them safely and when to see a doctor.",
+  "description": "Polyethylene glycol with propylene glycol is a lubricant eye drop, often called artificial tears. It relieves burning and irritation from dry eyes, wind or sun. It coats the eye surface and slows drying, but does not treat the underlying cause of dry eye or any infection.",
+  "schedule": "",
+  "mechanism": "Both are water-holding polymers or glycols that form a protective film over the cornea and conjunctiva. Some products add hydroxypropyl guar, which thickens the film on contact with tears. The effect is physical lubrication rather than a drug action on tissues.",
+  "uses": [
+    "Temporary relief of burning and irritation from dry eye or from exposure to wind or sun"
+  ],
+  "sideEffects": {
+    "common": [
+      "Brief blurred vision",
+      "Mild stinging",
+      "Sticky feeling or lash crusting"
+    ],
+    "serious": [
+      "Allergic reaction with swelling or itching",
+      "Eye infection from a contaminated bottle"
+    ]
+  },
+  "precautions": [
+    "Stop and see a doctor for eye pain or change in vision",
+    "Seek advice if redness lasts or worsens beyond 72 hours",
+    "Do not use if allergic to any ingredient",
+    "Do not let the tip touch the eye",
+    "Check whether the product is suitable with contact lenses",
+    "Leave a gap between different eye drops",
+    "Ask the doctor before use in pregnancy or breastfeeding"
+  ],
+  "forms": "Marketed as sterile drops, commonly PEG 400 0.4% with propylene glycol 0.3%, in multi-dose bottles and single-use vials.",
+  "storage": "Close the cap after each use, do not use if the solution changes colour, and observe the in-use period.",
+  "tradeNote": "An ophthalmic lubricant with repeat purchase, recommended by eye specialists and physicians. Confirm whether the product is licensed as a drug or otherwise, and rotate stock since sterile drops have a fixed expiry.",
+  "faq": [
+    {
+      "q": "What are these eye drops for?",
+      "a": "For temporary relief of dryness, burning and mild irritation of the eyes."
+    },
+    {
+      "q": "Can I use them often?",
+      "a": "Lubricants are often used several times a day, as the label says. Needing them constantly is a reason for an eye check."
+    },
+    {
+      "q": "Can I use them with contact lenses?",
+      "a": "Only if the product label says so. Otherwise remove the lenses first."
+    },
+    {
+      "q": "Will they cure dry eye?",
+      "a": "No. They ease symptoms. Causes such as eyelid disease, medicines or autoimmune illness need their own treatment."
+    },
+    {
+      "q": "Is preservative-free better?",
+      "a": "Single-use preservative-free vials may suit frequent users. Ask your eye doctor."
+    }
+  ],
+  "hi": {
+    "name": "पॉलीएथिलीन ग्लाइकॉल + प्रोपिलीन ग्लाइकॉल",
+    "title": "लुब्रिकेंट आई ड्रॉप (PEG + PG) के उपयोग और सावधानियां",
+    "description": "यह आंखों को नमी देने वाली आई ड्रॉप (artificial tears) है। सूखी आंख की जलन और असहजता में राहत देती है, पर कारण का इलाज नहीं करती।",
+    "uses": [
+      "सूखी आंख, हवा या धूप से होने वाली जलन में अस्थायी राहत"
+    ],
+    "howItWorks": "यह आंख की सतह पर सुरक्षात्मक परत बनाती है।",
+    "sideEffects": [
+      "थोड़ी देर धुंधलापन",
+      "हल्की चुभन",
+      "चिपचिपापन",
+      "गंभीर: एलर्जी"
+    ],
+    "precautions": [
+      "दर्द या नजर बदले तो डॉक्टर को दिखाएं",
+      "नोक न छुएं",
+      "लेंस के साथ label देखें",
+      "दो ड्रॉप के बीच अंतर रखें",
+      "गर्भावस्था या स्तनपान में लेने से पहले डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "यह किस काम आती है?",
+        "a": "सूखी आंख में राहत के लिए।"
+      },
+      {
+        "q": "क्या दिन में कई बार डाल सकते हैं?",
+        "a": "label के अनुसार।"
+      },
+      {
+        "q": "क्या इससे बीमारी ठीक होती है?",
+        "a": "नहीं, लक्षण घटते हैं।"
+      },
+      {
+        "q": "बोतल कब तक चलाएं?",
+        "a": "pack पर लिखी in-use अवधि तक।"
+      }
+    ]
+  },
+  "regulatoryNote": "CDSCO's approved FDC list records polyethylene glycol 0.4% with propylene glycol 0.3% eye drops for dry eye (13 September 2011).",
+  "sources": [
+    {
+      "title": "MedlinePlus: dry eye",
+      "url": "https://medlineplus.gov/ency/article/000426.htm"
+    },
+    {
+      "title": "DailyMed: Systane Ultra (PEG 400 0.4% and propylene glycol 0.3%) label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0537c23a-15f7-be64-1231-a6c93468e9a8"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to December 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/01.07.2021%20Approved%20FDC%20list%20till%2031st%20Dec%202019.pdf"
+    }
+  ]
+}

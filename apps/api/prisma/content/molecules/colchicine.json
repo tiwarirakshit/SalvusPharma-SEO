@@ -1,0 +1,128 @@
+{
+  "slug": "colchicine",
+  "name": "Colchicine",
+  "therapeuticClass": "Anti-gout, anti-inflammatory alkaloid",
+  "category": "immunology-rheumatology",
+  "aliases": [],
+  "metaTitle": "Colchicine: Uses, Side Effects, Warnings",
+  "metaDescription": "Colchicine for gout flares and familial Mediterranean fever: narrow safety margin, dangerous interactions, side effects and strengths.",
+  "regulatoryNote": "Single-ingredient colchicine is permitted. Ibuprofen + colchicine and ibuprofen + paracetamol + colchicine are prohibited under Section 26A.",
+  "description": "Colchicine is a plant-derived medicine that damps the inflammation caused by crystals. It is used to prevent and treat gout flares and to treat familial Mediterranean fever, and one low-dose US product is approved to cut heart attack and stroke risk. Its safety margin is narrow, and overdose can be fatal.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "It binds tubulin in white blood cells, which stops them moving into joints and releasing inflammatory signals. It does not lower uric acid or relieve other kinds of pain.",
+  "uses": [
+    "Prevention of gout flares",
+    "Treatment of acute gout flares",
+    "Familial Mediterranean fever"
+  ],
+  "sideEffects": {
+    "common": [
+      "Diarrhoea",
+      "Nausea",
+      "Vomiting",
+      "Abdominal cramps"
+    ],
+    "serious": [
+      "Fatal toxicity from overdose or interactions",
+      "Bone marrow suppression",
+      "Muscle damage (rhabdomyolysis)",
+      "Nerve damage",
+      "Organ failure in poisoning"
+    ]
+  },
+  "precautions": [
+    "Strong CYP3A4 or P-glycoprotein inhibitors such as clarithromycin can be fatal with it",
+    "Contraindicated with such drugs in kidney or liver impairment",
+    "Severe kidney or liver disease and blood disorders need avoidance or specialist care",
+    "Stop and report diarrhoea, muscle pain or numbness; keep well away from children",
+    "Never take extra tablets to speed relief",
+    "Statins and fibrates can add to muscle damage",
+    "Ask the doctor before use in pregnancy or breastfeeding"
+  ],
+  "forms": "Commonly marketed in India as 0.5 mg tablets.",
+  "storage": "Store dry at room temperature, locked away from children.",
+  "tradeNote": "A small-volume rheumatology line used by rheumatologists, orthopaedicians and physicians. Because overdose is dangerous, dispense exact prescribed quantities and counsel on interacting antibiotics.",
+  "faq": [
+    {
+      "q": "What is colchicine used for?",
+      "a": "Gout flares and familial Mediterranean fever. A separate low-dose product is approved in the US for cardiovascular risk reduction."
+    },
+    {
+      "q": "Does colchicine reduce uric acid?",
+      "a": "No. It controls inflammation. Urate-lowering medicines such as allopurinol do that job."
+    },
+    {
+      "q": "Why is diarrhoea a warning sign?",
+      "a": "It is often the first sign of too much colchicine. Contact your doctor promptly."
+    },
+    {
+      "q": "Which antibiotic is dangerous with it?",
+      "a": "Clarithromycin and some others raise colchicine to toxic levels. Always tell the doctor you take colchicine."
+    },
+    {
+      "q": "Is ibuprofen with colchicine sold together?",
+      "a": "That fixed combination is prohibited in India."
+    }
+  ],
+  "hi": {
+    "name": "कोलचिसिन",
+    "title": "कोलचिसिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "कोलचिसिन gout के दौरे रोकने और इलाज तथा familial Mediterranean fever में दी जाती है। ज़्यादा मात्रा जानलेवा हो सकती है।",
+    "uses": [
+      "gout के flare से बचाव",
+      "gout के अचानक flare का इलाज",
+      "familial Mediterranean fever"
+    ],
+    "howItWorks": "यह सफ़ेद रक्त कोशिकाओं को जोड़ में पहुंचकर सूजन करने से रोकती है।",
+    "sideEffects": [
+      "दस्त",
+      "मतली",
+      "पेट मरोड़",
+      "गंभीर: मांसपेशी दर्द, सुन्नपन"
+    ],
+    "precautions": [
+      "clarithromycin जैसी दवाओं के साथ जानलेवा हो सकती है",
+      "kidney या liver रोग बताएं; इनमें clarithromycin जैसी दवा साथ बिल्कुल न लें",
+      "अतिरिक्त गोली न लें",
+      "बच्चों से दूर रखें",
+      "statin या fibrate के साथ मांसपेशी को नुकसान का खतरा बढ़ता है",
+      "गर्भावस्था या स्तनपान में लेने से पहले डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह uric acid घटाती है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "दस्त होने पर?",
+        "a": "डॉक्टर से तुरंत बात करें।"
+      },
+      {
+        "q": "किस antibiotic से सावधानी?",
+        "a": "clarithromycin।"
+      },
+      {
+        "q": "क्या खुद मात्रा बढ़ा सकते हैं?",
+        "a": "बिल्कुल नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Colchicine capsules prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4cdda5d9-e13b-4ed6-8787-8342314dfe89"
+    },
+    {
+      "title": "DailyMed: Lodoco (colchicine 0.5 mg) prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ff06d68f-d65f-d097-e053-6294a90a7e5f"
+    },
+    {
+      "title": "MedlinePlus: Colchicine",
+      "url": "https://medlineplus.gov/druginfo/meds/a682711.html"
+    },
+    {
+      "title": "CDSCO: updated list of banned drugs",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadConsumer/Updated%20Banned%20Drugs%20List%20(1).pdf"
+    }
+  ]
+}

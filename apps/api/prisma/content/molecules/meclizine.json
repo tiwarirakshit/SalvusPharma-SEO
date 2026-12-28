@@ -1,0 +1,118 @@
+{
+  "slug": "meclizine",
+  "name": "Meclizine",
+  "therapeuticClass": "First-generation antihistamine (anti-vertigo)",
+  "category": "neurology-neuropathic-pain",
+  "aliases": [
+    "Meclozine",
+    "Meclizine hydrochloride",
+    "मेक्लिज़ीन"
+  ],
+  "metaTitle": "Meclizine: Uses for Vertigo, Side Effects",
+  "metaDescription": "Meclizine (meclozine) is an antihistamine used for vertigo and motion sickness. Read side effects, drowsiness cautions, forms and supply notes.",
+  "description": "Meclizine, also spelled meclozine, is a sedating antihistamine used for vertigo linked to inner-ear balance problems and, in many countries, for motion sickness. It often causes drowsiness, so driving needs care. Take it only as directed by a registered medical practitioner.",
+  "schedule": "Schedule G (label carries a medical supervision caution)",
+  "mechanism": "Meclizine blocks histamine H1 receptors and has anticholinergic action. This dampens signals from the balance organ in the inner ear to the vomiting and balance centres of the brain, which reduces spinning sensation and nausea. It treats the symptom, not the cause of vertigo.",
+  "uses": [
+    "Vertigo from diseases of the vestibular (balance) system",
+    "Nausea and vomiting of motion sickness"
+  ],
+  "sideEffects": {
+    "common": [
+      "Drowsiness",
+      "Dry mouth",
+      "Headache",
+      "Fatigue"
+    ],
+    "serious": [
+      "Severe allergic reaction",
+      "Marked confusion, especially in the elderly",
+      "Urinary retention"
+    ]
+  },
+  "precautions": [
+    "Avoid driving or machinery while drowsy",
+    "Alcohol and sedatives add to sleepiness",
+    "Use with care in glaucoma, prostate enlargement and asthma",
+    "CYP2D6 inhibitors may raise levels",
+    "Older people are more sensitive to confusion and falls",
+    "Sudden vertigo with weakness or slurred speech is an emergency",
+    "Pregnancy and breastfeeding: take only if a doctor advises; there are no data on breast milk"
+  ],
+  "forms": "Commonly marketed in India as tablets, often in combination with vitamins such as pyridoxine or with other anti-vertigo ingredients.",
+  "storage": "Store as directed on the pack, usually below 25 to 30 degrees C, dry and away from light, out of the reach of children.",
+  "tradeNote": "Meclizine falls in the anti-vertigo and anti-emetic segment, with ENT specialists, physicians and neurologists as typical prescribers. As a Schedule G substance its label carries a caution about taking it only under medical supervision. Check that caution and the expiry on stock.",
+  "faq": [
+    {
+      "q": "What is meclizine used for?",
+      "a": "It reduces vertigo from inner-ear balance disorders and helps prevent or treat motion sickness. The cause of repeated dizziness should be checked by a doctor."
+    },
+    {
+      "q": "Is meclizine and meclozine the same?",
+      "a": "Yes. They are two spellings of the same medicine; meclizine is the United States name and meclozine is common in British and Indian listings."
+    },
+    {
+      "q": "Does meclizine make you sleepy?",
+      "a": "Often yes. Do not drive or operate machines until you know how it affects you, and avoid alcohol."
+    },
+    {
+      "q": "Can older people take meclizine?",
+      "a": "Only with medical advice, because confusion, falls, constipation and urine retention are more likely."
+    },
+    {
+      "q": "Does meclizine cure vertigo?",
+      "a": "No. It suppresses symptoms for a while. Conditions such as positional vertigo may need other treatment like repositioning exercises."
+    }
+  ],
+  "hi": {
+    "name": "मेक्लिज़ीन",
+    "title": "मेक्लिज़ीन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "मेक्लिज़ीन (meclozine) चक्कर और यात्रा में होने वाली मितली घटाने वाली एंटीहिस्टामिन दवा है। इससे नींद आ सकती है; डॉक्टर की सलाह पर लें।",
+    "uses": [
+      "कान के संतुलन तंत्र से जुड़े चक्कर",
+      "सफर की मितली और उल्टी"
+    ],
+    "howItWorks": "यह भीतरी कान से दिमाग तक जाने वाले संकेतों को धीमा करती है।",
+    "sideEffects": [
+      "नींद आना",
+      "मुंह सूखना",
+      "थकान",
+      "बुजुर्गों में भ्रम"
+    ],
+    "precautions": [
+      "दवा के साथ शराब न पिएं",
+      "नींद आए तो गाड़ी न चलाएं",
+      "ग्लूकोमा या प्रोस्टेट हो तो बताएं",
+      "कमजोरी या बोलने में दिक्कत हो तो तुरंत अस्पताल जाएं",
+      "गर्भावस्था और स्तनपान: डॉक्टर की सलाह पर ही लें; दूध में जाने की जानकारी नहीं है"
+    ],
+    "faq": [
+      {
+        "q": "मेक्लिज़ीन किसलिए दी जाती है?",
+        "a": "चक्कर और यात्रा की मितली के लिए।"
+      },
+      {
+        "q": "क्या इससे नींद आती है?",
+        "a": "हां, अक्सर; इसलिए सावधानी रखें।"
+      },
+      {
+        "q": "क्या यह चक्कर की जड़ का इलाज है?",
+        "a": "नहीं, केवल लक्षण घटाती है। कारण की जांच जरूरी है।"
+      },
+      {
+        "q": "क्या बुजुर्ग ले सकते हैं?",
+        "a": "डॉक्टर की निगरानी में ही, गिरने का खतरा बढ़ सकता है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Meclizine prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=429290e6-c5b8-4393-a04f-a0219a4b6c06"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

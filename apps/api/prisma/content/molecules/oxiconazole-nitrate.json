@@ -1,0 +1,117 @@
+{
+  "slug": "oxiconazole-nitrate",
+  "name": "Oxiconazole Nitrate",
+  "therapeuticClass": "Imidazole antifungal (topical)",
+  "category": "antifungals",
+  "aliases": [
+    "Oxiconazole"
+  ],
+  "metaTitle": "Oxiconazole Cream and Lotion: Uses, Safety",
+  "metaDescription": "Oxiconazole nitrate for ringworm, athlete's foot and jock itch: how it works, side effects, external-use cautions and dosage forms.",
+  "description": "Oxiconazole nitrate is an antifungal applied to the skin for ringworm infections such as athlete's foot, jock itch and body ringworm. It belongs to the azole group and is for external use only, never for the eyes, mouth or vagina. Stopping as soon as itching settles is a common reason for the infection returning.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Fungi need ergosterol to build a sound cell membrane. Oxiconazole blocks its synthesis, so the membrane becomes leaky and growth stops. The drug stays in the outer layers of skin where dermatophytes live, with very little absorbed into the body.",
+  "uses": [
+    "Athlete's foot (tinea pedis)",
+    "Jock itch (tinea cruris)",
+    "Ringworm of the body (tinea corporis)",
+    "Pityriasis versicolor (cream, where the label allows)"
+  ],
+  "sideEffects": {
+    "common": [
+      "Itching",
+      "Burning or stinging",
+      "Redness",
+      "Scaling or irritation"
+    ],
+    "serious": [
+      "Allergic contact dermatitis with marked swelling or blisters"
+    ]
+  },
+  "precautions": [
+    "Do not use if allergic to oxiconazole or other ingredients",
+    "External use only; keep out of eyes",
+    "Stop and see a doctor if irritation is severe",
+    "Pregnancy: use only if clearly needed. Breastfeeding: the drug passes into milk, so ask first and keep it off the breast area",
+    "Do not mix with steroid creams without advice",
+    "Complete the course your doctor gives"
+  ],
+  "forms": "Marketed as 1% cream and 1% lotion.",
+  "storage": "Store at room temperature; keep the tube or bottle closed and shake lotion before use if the label says so.",
+  "tradeNote": "A dermatology antifungal, with more demand in hot and humid months. Prescribers are dermatologists and general physicians. Check heat exposure in transit and supply against prescription.",
+  "faq": [
+    {
+      "q": "Which infections does oxiconazole treat?",
+      "a": "Superficial ringworm infections of the feet, groin and body. It does not treat nail or scalp infections reliably."
+    },
+    {
+      "q": "Is cream or lotion better?",
+      "a": "Lotion suits hairy or moist folds and large areas; cream suits dry patches. Your doctor chooses."
+    },
+    {
+      "q": "Can I use it on the face?",
+      "a": "Only if a doctor advises, and keep it away from the eyes and mouth."
+    },
+    {
+      "q": "Why did my ringworm come back?",
+      "a": "Often from stopping early, damp clothing, shared towels or steroid creams. See a doctor if it returns."
+    },
+    {
+      "q": "Is oxiconazole a steroid?",
+      "a": "No. It is an antifungal. Creams that mix a strong steroid can worsen ringworm."
+    }
+  ],
+  "hi": {
+    "name": "ऑक्सीकोनाज़ोल नाइट्रेट",
+    "title": "ऑक्सीकोनाज़ोल क्रीम के उपयोग और सावधानियां",
+    "description": "ऑक्सीकोनाज़ोल त्वचा पर लगाने की antifungal दवा है, जो दाद, athlete's foot और जांघ की खुजली में दी जाती है। केवल बाहरी उपयोग के लिए है।",
+    "uses": [
+      "पैर का फंगल संक्रमण (tinea pedis)",
+      "जांघ का दाद (tinea cruris)",
+      "शरीर का दाद (tinea corporis)",
+      "pityriasis versicolor (क्रीम, जहां label में हो)"
+    ],
+    "howItWorks": "यह fungus की कोशिका झिल्ली बनाने की प्रक्रिया रोकती है।",
+    "sideEffects": [
+      "खुजली",
+      "जलन",
+      "लाली",
+      "गंभीर: छाले या सूजन"
+    ],
+    "precautions": [
+      "आंख और मुंह से दूर रखें",
+      "स्तनपान: दवा दूध में जाती है, पूछकर लगाएं और स्तन के हिस्से पर न लगाएं",
+      "steroid क्रीम के साथ खुद से न मिलाएं",
+      "पूरा कोर्स करें",
+      "गर्भावस्था: साफ तौर पर जरूरत हो तभी लगाएं"
+    ],
+    "faq": [
+      {
+        "q": "यह किस बीमारी में लगती है?",
+        "a": "दाद जैसे त्वचा के फंगल संक्रमण में।"
+      },
+      {
+        "q": "क्या यह steroid है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "आराम मिलते ही बंद करें?",
+        "a": "नहीं, डॉक्टर की बताई अवधि पूरी करें।"
+      },
+      {
+        "q": "क्या नाखून के फंगस में काम करेगी?",
+        "a": "आम तौर पर नहीं, डॉक्टर को दिखाएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Oxistat (oxiconazole nitrate) lotion prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=64ef2286-0f56-4a8a-b07b-4a597f078ae0"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

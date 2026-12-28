@@ -1,0 +1,136 @@
+{
+  "slug": "pregabalin-methylcobalamin",
+  "name": "Pregabalin + Methylcobalamin",
+  "therapeuticClass": "Antineuropathic with vitamin B12",
+  "category": "neurology-neuropathic-pain",
+  "aliases": [
+    "Mecobalamin and pregabalin"
+  ],
+  "metaTitle": "Pregabalin + Methylcobalamin: Uses, H1",
+  "metaDescription": "Pregabalin with methylcobalamin for nerve pain: what each adds, Schedule H1 status, dependence and breathing warnings and side effects.",
+  "components": [
+    "methylcobalamin"
+  ],
+  "regulatoryNote": "The CDSCO approved FDC list includes pregabalin + methylcobalamin for peripheral neuropathy in adults (from 2007). We did not find it in the prohibited lists checked in December 2026. Pregabalin is in Schedule H1 (G.S.R. 377(E), 13 May 2026), which applies to preparations containing it. Confirm the approval of the exact strength and release form.",
+  "description": "Pregabalin with methylcobalamin combines a nerve pain medicine with a form of vitamin B12. Doctors in India prescribe it for neuropathic pain, such as diabetic nerve pain, especially where low B12 is a concern. Pregabalin moved to Schedule H1 in 2026 because of misuse, so this combination needs tighter prescription and sales records.",
+  "schedule": "Schedule H1 (prescription only, separate sales register)",
+  "mechanism": "Pregabalin binds the alpha-2-delta part of calcium channels and lowers release of pain-signalling chemicals. Methylcobalamin supplies vitamin B12, needed for nerve sheath maintenance. It helps where B12 is deficient; its added pain benefit in people with normal levels is not well established.",
+  "uses": [
+    "Peripheral neuropathic pain in adults, such as diabetic neuropathy"
+  ],
+  "sideEffects": {
+    "common": [
+      "Dizziness",
+      "Sleepiness",
+      "Dry mouth",
+      "Swelling of feet",
+      "Weight gain",
+      "Blurred vision"
+    ],
+    "serious": [
+      "Breathing depression, especially with opioids or lung disease",
+      "Angioedema",
+      "Suicidal thoughts",
+      "Dependence and misuse",
+      "Severe skin reaction"
+    ]
+  },
+  "precautions": [
+    "Do not stop suddenly; taper with the doctor",
+    "Avoid alcohol, opioids and sedatives unless prescribed",
+    "Kidney disease needs dose review",
+    "History of substance misuse needs caution",
+    "Care in heart failure",
+    "Pregnancy and breastfeeding need specialist advice",
+    "Do not drive until effects are known"
+  ],
+  "forms": "Commonly marketed in India as capsules of pregabalin 75 mg with methylcobalamin 750 mcg or 1500 mcg, including sustained-release forms.",
+  "storage": "Keep in the pack, below the label temperature, away from moisture and out of the reach of children.",
+  "tradeNote": "Because pregabalin is now in Schedule H1, record each sale in the H1 register with prescriber, patient, drug and quantity, keep the record for the required period, check the H1 warning on the label and never supply without prescription.",
+  "faq": [
+    {
+      "q": "Is pregabalin a Schedule H1 drug?",
+      "a": "Yes. G.S.R. 377(E) of 13 May 2026 moved pregabalin to Schedule H1, taking effect 180 days after its gazette publication in May 2026."
+    },
+    {
+      "q": "Why add methylcobalamin?",
+      "a": "It corrects or covers low vitamin B12, which can itself damage nerves and is seen with long metformin use. It is not a painkiller."
+    },
+    {
+      "q": "Can it be stopped when pain goes?",
+      "a": "Stop only as the doctor advises. Sudden stopping can cause sleeplessness, anxiety, nausea or seizures."
+    },
+    {
+      "q": "Why do I feel dizzy and sleepy?",
+      "a": "These are common pregabalin effects, stronger at the start and with alcohol or sedatives. Avoid driving until settled."
+    },
+    {
+      "q": "Can pregabalin be habit forming?",
+      "a": "It can be misused and cause dependence, which is why India tightened its sale."
+    }
+  ],
+  "hi": {
+    "name": "प्रीगैबालिन + मिथाइलकोबालामिन",
+    "title": "प्रीगैबालिन + मिथाइलकोबालामिन के उपयोग और सावधानियां",
+    "description": "यह नसों के दर्द की दवा प्रीगैबालिन और vitamin B12 (methylcobalamin) का संयोजन है। प्रीगैबालिन अब Schedule H1 में है, इसलिए बिक्री पर सख्त नियम हैं।",
+    "uses": [
+      "वयस्कों में नसों का दर्द, जैसे डायबिटिक neuropathy"
+    ],
+    "howItWorks": "प्रीगैबालिन दर्द के संकेत घटाती है; B12 नसों की देखभाल के लिए जरूरी है।",
+    "sideEffects": [
+      "चक्कर",
+      "नींद",
+      "पैरों में सूजन",
+      "वजन बढ़ना",
+      "गंभीर: सांस धीमी होना",
+      "निर्भरता"
+    ],
+    "precautions": [
+      "शराब, opioid और नींद की दवा से बचें",
+      "किडनी रोग बताएं",
+      "अचानक बंद न करें",
+      "गर्भावस्था में पूछें",
+      "स्तनपान में लेने से पहले डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह Schedule H1 दवा है?",
+        "a": "हां, प्रीगैबालिन 2026 से H1 में है।"
+      },
+      {
+        "q": "B12 क्यों जोड़ा जाता है?",
+        "a": "कमी होने पर नसों की मदद के लिए।"
+      },
+      {
+        "q": "क्या इसकी लत लग सकती है?",
+        "a": "दुरुपयोग और निर्भरता संभव है।"
+      },
+      {
+        "q": "क्या खुद बंद करें?",
+        "a": "नहीं, डॉक्टर से पूछें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Pregabalin capsules prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8ac0689e-47a3-44d7-bf98-a919c302726d"
+    },
+    {
+      "title": "All India Radio News: Pregabalin included under Schedule H1",
+      "url": "https://newsonair.gov.in/union-health-ministry-notifies-inclusion-of-drug-pregabalin-under-schedule-h1-of-drugs-rules/"
+    },
+    {
+      "title": "The Statesman: Pregabalin brought under Schedule H1",
+      "url": "https://www.thestatesman.com/india/union-health-ministry-brings-pregabalin-drug-under-schedule-h1-to-prevent-misuse-1503596924.html"
+    },
+    {
+      "title": "CDSCO: list of 156 prohibited FDCs dated 02.08.2024",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/List%20of%20Prohibited%20FDC%20drugs_%20156%20FDCs_%20dated%2002.08.2024.pdf"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to December 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/01.07.2021%20Approved%20FDC%20list%20till%2031st%20Dec%202019.pdf"
+    }
+  ]
+}

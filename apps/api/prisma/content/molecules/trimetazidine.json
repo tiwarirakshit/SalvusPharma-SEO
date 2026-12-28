@@ -1,0 +1,124 @@
+{
+  "slug": "trimetazidine",
+  "name": "Trimetazidine",
+  "therapeuticClass": "Metabolic anti-anginal",
+  "category": "cardiovascular-hypertension",
+  "aliases": [
+    "Trimetazidine dihydrochloride"
+  ],
+  "metaTitle": "Trimetazidine: Uses, Restrictions, Risks",
+  "metaDescription": "Trimetazidine is an add-on for stable angina only. The EU removed vertigo and tinnitus uses and bars it in Parkinsonism. Side effects and cautions.",
+  "regulatoryNote": "Marketed in India under prescription. The EU restricted it in 2012 to add-on treatment of stable angina and it has no US FDA approval. Check the current CDSCO list for the status of combinations and labelled indications.",
+  "description": "Trimetazidine is a medicine used as an add-on for stable angina in adults whose symptoms are not controlled, or who cannot tolerate, first-choice treatment. European regulators removed its earlier use for vertigo and tinnitus and warned about Parkinson-like movement problems. It is not FDA approved. Prescription only.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Heart muscle short of oxygen does better if it burns glucose rather than fatty acids, because glucose yields more energy per unit of oxygen. Trimetazidine partly inhibits fatty acid oxidation and shifts metabolism that way. It does not lower heart rate or blood pressure.",
+  "uses": [
+    "Add-on treatment of stable angina in adults not controlled by, or intolerant of, first-line anti-anginal medicines"
+  ],
+  "sideEffects": {
+    "common": [
+      "Dizziness",
+      "Headache",
+      "Stomach pain",
+      "Diarrhoea",
+      "Nausea",
+      "Rash"
+    ],
+    "serious": [
+      "Parkinsonism, tremor or stiffness",
+      "Gait disturbance and falls",
+      "Low blood platelets",
+      "Severe skin reaction",
+      "Liver inflammation"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in Parkinson disease, parkinsonian symptoms, tremor, restless legs and related movement disorders",
+    "Contraindicated in severe kidney impairment",
+    "Reduce dose in moderate kidney impairment and review in the elderly",
+    "Stop permanently if movement symptoms appear",
+    "See a neurologist if symptoms persist beyond four months",
+    "Not for treating an acute angina attack",
+    "Pregnancy: better avoided as a precaution. Breastfeeding: do not take it while breastfeeding"
+  ],
+  "forms": "Commonly marketed in India as 20 mg tablets and 35 mg or 60 mg modified-release tablets.",
+  "storage": "Store blisters at room temperature; do not crush modified-release tablets.",
+  "tradeNote": "A cardiology repeat line. Confirm the release form on orders, avoid promoting it for giddiness, and keep records for prescription sales.",
+  "faq": [
+    {
+      "q": "What is trimetazidine used for?",
+      "a": "As an additional medicine for stable angina when usual treatment is not enough or not tolerated."
+    },
+    {
+      "q": "Is trimetazidine used for vertigo?",
+      "a": "The EU withdrew that use in 2012 because the benefit did not justify the risk. Ask your doctor if you were given it for giddiness."
+    },
+    {
+      "q": "Will it stop an angina attack?",
+      "a": "No. It is not a rescue medicine. Chest pain at rest or lasting pain needs emergency care."
+    },
+    {
+      "q": "Can it cause tremors?",
+      "a": "Yes. Parkinson-like symptoms can occur and usually improve after stopping. Report them early."
+    },
+    {
+      "q": "Can kidney patients take it?",
+      "a": "Not with severe impairment. With moderate impairment the doctor lowers the dose."
+    }
+  ],
+  "hi": {
+    "name": "ट्राइमेटाज़िडीन",
+    "title": "ट्राइमेटाज़िडीन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "ट्राइमेटाज़िडीन stable angina में अतिरिक्त दवा के रूप में दी जाती है। यूरोप में चक्कर और कान बजने के लिए इसका उपयोग हटा दिया गया और पार्किंसन जैसे लक्षणों की चेतावनी है। पर्चे पर ही लें।",
+    "uses": [
+      "stable angina में add-on इलाज, जब पहली पसंद की दवाएं काफी न हों या सहन न हों"
+    ],
+    "howItWorks": "यह दिल की मांसपेशी को कम ऑक्सीजन में बेहतर ऊर्जा बनाने में मदद करती है।",
+    "sideEffects": [
+      "चक्कर",
+      "सिरदर्द",
+      "पेट दर्द",
+      "गंभीर: हाथ कांपना, चलने में लड़खड़ाहट"
+    ],
+    "precautions": [
+      "पार्किंसन, कंपन, restless legs या ऐसी हरकत संबंधी बीमारी में न लें",
+      "गंभीर किडनी रोग में न लें",
+      "कंपन या अकड़न शुरू हो तो दवा रोककर डॉक्टर से मिलें",
+      "angina के दौरे के लिए नहीं",
+      "गर्भावस्था में सावधानी के तौर पर न लेना बेहतर है",
+      "स्तनपान के दौरान न लें"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह चक्कर की दवा है?",
+        "a": "नहीं, वह उपयोग हटाया जा चुका है।"
+      },
+      {
+        "q": "सीने में तेज दर्द हो तो?",
+        "a": "तुरंत अस्पताल जाएं।"
+      },
+      {
+        "q": "क्या बुजुर्ग ले सकते हैं?",
+        "a": "किडनी जांच और निगरानी के साथ।"
+      },
+      {
+        "q": "कंपन कब तक रहता है?",
+        "a": "आम तौर पर दवा बंद होने पर सुधरता है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "EMA: trimetazidine referral",
+      "url": "https://www.ema.europa.eu/en/medicines/human/referrals/trimetazidine"
+    },
+    {
+      "title": "EMA: recommends restricting use of trimetazidine-containing medicines",
+      "url": "https://www.ema.europa.eu/en/news/european-medicines-agency-recommends-restricting-use-trimetazidine-containing-medicines"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (schedules)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

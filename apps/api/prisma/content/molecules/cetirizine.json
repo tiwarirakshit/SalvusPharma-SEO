@@ -1,0 +1,113 @@
+{
+  "slug": "cetirizine",
+  "description": "Cetirizine is an antihistamine used to relieve allergy symptoms such as sneezing, runny nose, itchy eyes, hay fever and hives. It usually causes less drowsiness than older antihistamines, but some people still feel sleepy. It eases symptoms and does not cure the allergy.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Cetirizine blocks H1 histamine receptors, so histamine released during an allergic reaction cannot produce as much itching, sneezing, watering or swelling. It enters the brain less than older antihistamines, which is why drowsiness is usually milder, though not absent. It works best against histamine-driven symptoms.",
+  "uses": [
+    "Hay fever (seasonal allergic rhinitis)",
+    "Year-round allergic rhinitis, such as from dust mites or animals",
+    "Hives (urticaria)",
+    "Itchy allergic skin conditions",
+    "Itchy, watery eyes due to allergy"
+  ],
+  "sideEffects": {
+    "common": [
+      "Sleepiness or tiredness",
+      "Headache or dizziness",
+      "Dry mouth",
+      "Nausea, indigestion or tummy pain",
+      "Diarrhoea"
+    ],
+    "serious": [
+      "Severe allergic reaction with swollen throat or tongue",
+      "Seizures",
+      "Hallucinations",
+      "Loss of consciousness"
+    ]
+  },
+  "precautions": [
+    "Tell the doctor about serious kidney disease; the dose may need changing or it may be unsuitable",
+    "Caution in epilepsy or anyone at risk of seizures",
+    "Do not drive or use machines if you feel drowsy",
+    "Alcohol and sedating medicines can add to sleepiness",
+    "Not for people allergic to cetirizine or hydroxyzine",
+    "Ask a doctor before use in young children, pregnancy or breastfeeding"
+  ],
+  "forms": "Commonly seen as 5 mg and 10 mg tablets, 5 mg/5 ml syrup and combinations with montelukast or cold-remedy ingredients.",
+  "storage": "Store in a cool, dry place away from direct light, in the original pack, as directed on the label and out of reach of children.",
+  "tradeNote": "Cetirizine is an anti-allergic product prescribed by general physicians, paediatricians, ENT specialists, chest physicians and dermatologists. It appears in Schedule H in the Drugs Rules compilation, so check the pack warning and keep batch-wise purchase and sale records.",
+  "faq": [
+    {
+      "q": "What is cetirizine used for?",
+      "a": "It relieves allergy symptoms such as sneezing, runny nose, itchy eyes, hay fever and hives. It treats symptoms, not the underlying allergy."
+    },
+    {
+      "q": "Does cetirizine make you sleepy?",
+      "a": "It causes less drowsiness than older antihistamines, but some people do feel sleepy. Avoid driving until you know how it affects you."
+    },
+    {
+      "q": "Is cetirizine good for cold?",
+      "a": "It can help when symptoms are from allergy. A common cold is a viral infection and cetirizine does not treat it. Ask a doctor before using cold combinations."
+    },
+    {
+      "q": "What is the difference between cetirizine and levocetirizine?",
+      "a": "Levocetirizine is the active half of the cetirizine molecule. Both are antihistamines with similar uses. A doctor can decide which is suitable."
+    },
+    {
+      "q": "Can cetirizine be taken every day?",
+      "a": "Some people with long-lasting allergy take it regularly under medical advice. If symptoms continue or you need it often, see a doctor to find the cause."
+    }
+  ],
+  "hi": {
+    "name": "सेटिरिज़ीन",
+    "title": "सेटिरिज़ीन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "सेटिरिज़ीन एलर्जी की दवा (एंटीहिस्टामिन) है, जो छींक, बहती नाक, आंखों में खुजली और पित्ती में राहत देती है। इससे कुछ लोगों को नींद आ सकती है। इसे डॉक्टर की सलाह पर ही लें।",
+    "uses": [
+      "एलर्जी से छींक और बहती नाक",
+      "हे फीवर",
+      "पित्ती (urticaria)",
+      "एलर्जी वाली खुजली"
+    ],
+    "howItWorks": "यह हिस्टामिन के असर को रोकती है, जिससे एलर्जी के लक्षण कम होते हैं।",
+    "sideEffects": [
+      "नींद या थकान",
+      "सिर दर्द, चक्कर, मुंह सूखना",
+      "पेट दर्द, दस्त",
+      "गंभीर: गले या जीभ में सूजन, दौरे, बेहोशी"
+    ],
+    "precautions": [
+      "किडनी की बीमारी या मिर्गी हो तो डॉक्टर को बताएं",
+      "नींद आए तो गाड़ी न चलाएं",
+      "शराब के साथ न लें",
+      "छोटे बच्चों, गर्भावस्था और स्तनपान में डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "सेटिरिज़ीन किस काम आती है?",
+        "a": "एलर्जी से होने वाली छींक, नाक बहना, खुजली और पित्ती में राहत के लिए।"
+      },
+      {
+        "q": "क्या इससे नींद आती है?",
+        "a": "पुरानी एलर्जी दवाओं से कम, फिर भी कुछ लोगों को आती है।"
+      },
+      {
+        "q": "क्या यह सर्दी-जुकाम की दवा है?",
+        "a": "एलर्जी वाले लक्षणों में मदद करती है, वायरस वाली सर्दी का इलाज नहीं करती।"
+      },
+      {
+        "q": "क्या रोज ले सकते हैं?",
+        "a": "लंबे समय तक लेनी पड़े तो डॉक्टर की सलाह से लें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "NHS medicines guide: Cetirizine",
+      "url": "https://www.nhs.uk/medicines/cetirizine/"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act 1940 and Rules 1945 (Schedules H and H1, Rules 65 and 97)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

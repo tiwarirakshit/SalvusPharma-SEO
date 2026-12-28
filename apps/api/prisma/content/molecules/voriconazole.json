@@ -1,0 +1,126 @@
+{
+  "slug": "voriconazole",
+  "name": "Voriconazole",
+  "therapeuticClass": "Triazole antifungal",
+  "category": "antifungals",
+  "aliases": [
+    "Voriconazole tablets and injection"
+  ],
+  "metaTitle": "Voriconazole: Uses, Side Effects, Warnings",
+  "metaDescription": "Voriconazole treats invasive aspergillosis, candida and rare mould infections. Vision, liver, heart rhythm and skin risks and many drug interactions.",
+  "description": "Voriconazole is a triazole antifungal for serious infections such as invasive aspergillosis, candidaemia, oesophageal candidiasis and some rare moulds. It interacts with many medicines and can affect vision, liver, heart rhythm and skin, so it needs specialist supervision and monitoring. Prescription only.",
+  "schedule": "",
+  "mechanism": "Voriconazole blocks a fungal cytochrome enzyme (14-alpha-sterol demethylase) needed to make ergosterol. The cell membrane becomes faulty and toxic sterols build up. It is active against Aspergillus and many Candida species and reaches the brain and eye.",
+  "uses": [
+    "Invasive aspergillosis",
+    "Candidaemia in non-neutropenic patients and deep tissue Candida infections",
+    "Oesophageal candidiasis",
+    "Serious Scedosporium and Fusarium infections when other therapy fails or is not tolerated"
+  ],
+  "sideEffects": {
+    "common": [
+      "Visual disturbances",
+      "Fever",
+      "Nausea and vomiting",
+      "Rash",
+      "Headache",
+      "Raised liver enzymes"
+    ],
+    "serious": [
+      "Liver toxicity",
+      "QT prolongation and dangerous rhythm",
+      "Severe skin reactions and photosensitivity with skin cancer",
+      "Visual disturbance from optic nerve problems",
+      "Kidney injury",
+      "Bone pain (periostitis) with long use"
+    ]
+  },
+  "precautions": [
+    "Contraindicated with rifampicin, carbamazepine, long-acting barbiturates, St John's wort, sirolimus, pimozide, quinidine and ivabradine, among others",
+    "Avoid strong sunlight",
+    "Monitor liver function and, with long courses, skin and bones",
+    "Do not drive at night if vision changes",
+    "Tablets should be taken away from meals as the label directs",
+    "The intravenous vehicle accumulates in moderate or severe kidney impairment",
+    "Can harm the unborn baby; do not use in pregnancy unless the specialist decides the benefit outweighs the risk, and tell the doctor if you could become pregnant",
+    "It is not known whether it passes into breast milk, so the doctor should decide about breastfeeding"
+  ],
+  "forms": "Commonly marketed in India as 50 mg and 200 mg tablets, 200 mg injection vials and suspension; eye drops are also made.",
+  "storage": "Follow the pack; reconstituted suspension and injection have short use-by times.",
+  "tradeNote": "A high-value, low-volume hospital and transplant-unit antifungal. Short expiry turnover is a risk, so order against demand and keep prescription and batch records.",
+  "faq": [
+    {
+      "q": "What is voriconazole used for?",
+      "a": "Serious fungal infections, especially aspergillosis, decided by a specialist."
+    },
+    {
+      "q": "Why is my vision strange after a dose?",
+      "a": "Blurring, colour change or light sensitivity are common and usually brief. Report them and avoid night driving."
+    },
+    {
+      "q": "Why should I avoid the sun?",
+      "a": "It makes skin very light-sensitive, and long use has been linked to skin cancer."
+    },
+    {
+      "q": "Which medicines clash with it?",
+      "a": "Many, including several TB, epilepsy and transplant drugs. Show your full list to the doctor."
+    },
+    {
+      "q": "Why are blood levels sometimes checked?",
+      "a": "People process it very differently, so levels help balance effect and toxicity."
+    }
+  ],
+  "hi": {
+    "name": "वोरिकोनाज़ोल",
+    "title": "वोरिकोनाज़ोल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "वोरिकोनाज़ोल गंभीर फंगल संक्रमण, जैसे invasive aspergillosis और candida, की दवा है। यह कई दवाओं से टकराती है और आंख, लिवर, दिल की धड़कन और त्वचा पर असर कर सकती है। विशेषज्ञ की निगरानी जरूरी।",
+    "uses": [
+      "invasive aspergillosis",
+      "candidaemia और गहरे ऊतकों का candida संक्रमण",
+      "भोजन नली का candida संक्रमण",
+      "Scedosporium और Fusarium के गंभीर संक्रमण, जब दूसरा इलाज काम न करे"
+    ],
+    "howItWorks": "यह फफूंद की झिल्ली बनने से रोकती है।",
+    "sideEffects": [
+      "धुंधला या रंग अलग दिखना",
+      "बुखार",
+      "मितली",
+      "गंभीर: पीलिया, त्वचा पर फफोले"
+    ],
+    "precautions": [
+      "rifampicin, carbamazepine, St John's wort, sirolimus जैसी कई दवाओं के साथ न लें, सभी दवाएं बताएं",
+      "धूप से बचें",
+      "लिवर जांच कराएं",
+      "गर्भस्थ शिशु को नुकसान हो सकता है; विशेषज्ञ फायदा जोखिम से ज्यादा न माने तो गर्भावस्था में न लें, गर्भ ठहर सकता हो तो बताएं",
+      "यह पता नहीं कि दवा मां के दूध में जाती है या नहीं, इसलिए स्तनपान पर डॉक्टर निर्णय लें"
+    ],
+    "faq": [
+      {
+        "q": "क्या रात में गाड़ी चलाएं?",
+        "a": "नज़र बदली हो तो नहीं।"
+      },
+      {
+        "q": "भोजन के साथ लें?",
+        "a": "लेबल के अनुसार भोजन से अलग समय पर।"
+      },
+      {
+        "q": "क्या साधारण दाद में दी जाती है?",
+        "a": "आम तौर पर यह गंभीर संक्रमण के लिए है।"
+      },
+      {
+        "q": "TB की दवा चल रही हो तो?",
+        "a": "डॉक्टर को जरूर बताएं; rifampicin के साथ नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Voriconazole tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4cbac6ad-0faa-4181-a830-27a9f1536b7a"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Voriconazole",
+      "url": "https://medlineplus.gov/druginfo/meds/a605022.html"
+    }
+  ]
+}

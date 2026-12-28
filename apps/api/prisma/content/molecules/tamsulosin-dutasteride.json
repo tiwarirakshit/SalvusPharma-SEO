@@ -1,0 +1,132 @@
+{
+  "slug": "tamsulosin-dutasteride",
+  "name": "Tamsulosin + Dutasteride",
+  "therapeuticClass": "Alpha blocker + 5-alpha reductase inhibitor",
+  "category": "urology-nephrology",
+  "aliases": [
+    "Dutasteride + Tamsulosin"
+  ],
+  "metaTitle": "Tamsulosin + Dutasteride: Uses and Risks",
+  "metaDescription": "Tamsulosin with dutasteride for symptomatic BPH with an enlarged prostate: what each adds, side effects and handling precautions.",
+  "components": [
+    "tamsulosin",
+    "dutasteride"
+  ],
+  "regulatoryNote": "The DCG(I) approved FDC list includes tamsulosin 0.4 mg (modified release) with dutasteride 0.5 mg tablets for BPH (6 February 2006). We did not find this combination in the Section 26A prohibition lists checked in December 2026. Tamsulosin with diclofenac is prohibited. Confirm approval of the exact strength on the CDSCO lists.",
+  "description": "Tamsulosin with dutasteride is a capsule for men with symptomatic benign prostatic hyperplasia and an enlarged prostate. It lowers the risk of sudden urine retention and prostate surgery more than tamsulosin alone over long use. Women who are or may become pregnant must not handle leaking capsules.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Tamsulosin relaxes prostate and bladder neck muscle and helps flow within days to weeks. Dutasteride blocks the enzymes that make dihydrotestosterone, so the gland shrinks over several months. Together they treat both muscle tone and size. The effects on symptoms therefore arrive at different speeds.",
+  "uses": [
+    "Symptomatic BPH in men with an enlarged prostate",
+    "Lowering the risk of acute urinary retention and BPH related surgery"
+  ],
+  "sideEffects": {
+    "common": [
+      "Erectile dysfunction",
+      "Reduced libido",
+      "Ejaculation disorders",
+      "Breast tenderness or enlargement",
+      "Dizziness"
+    ],
+    "serious": [
+      "Fainting or low blood pressure",
+      "Floppy iris syndrome",
+      "Angioedema or severe skin reaction",
+      "Increased high-grade prostate cancer risk seen with dutasteride"
+    ]
+  },
+  "precautions": [
+    "Contraindicated with known allergy to dutasteride, tamsulosin or other 5-alpha reductase inhibitors",
+    "Halves PSA, so interpret results accordingly",
+    "No blood donation during and for 6 months after",
+    "Avoid other alpha blockers and strong CYP3A4 inhibitors",
+    "Report breast lumps",
+    "Not for children",
+    "Not for women: contraindicated in pregnancy and not to be used while breastfeeding; pregnant women must not handle a leaking capsule"
+  ],
+  "forms": "Commonly marketed in India as capsules with dutasteride 0.5 mg and tamsulosin 0.4 mg.",
+  "storage": "Store as directed on the pack, usually below 30°C, protected from moisture and light, and out of the reach of children.",
+  "tradeNote": "A steady long-term urology line, often prescribed as a repeat. Keep capsules in original packs, train staff not to touch leaking ones, and record sales against prescriptions.",
+  "faq": [
+    {
+      "q": "Who is this combination for?",
+      "a": "Men with bothersome symptoms and an enlarged prostate, especially where progression risk is higher."
+    },
+    {
+      "q": "Why not use tamsulosin alone?",
+      "a": "Tamsulosin relieves symptoms but does not shrink the gland, so dutasteride adds protection against progression."
+    },
+    {
+      "q": "How soon will I notice a change?",
+      "a": "Flow may ease early from tamsulosin, while the full benefit of dutasteride takes months."
+    },
+    {
+      "q": "Does it affect fertility or sex life?",
+      "a": "It can reduce libido, erections and semen. Talk to your doctor if this matters."
+    },
+    {
+      "q": "Can my wife touch the capsule?",
+      "a": "A pregnant or potentially pregnant woman should not handle a leaking capsule."
+    }
+  ],
+  "hi": {
+    "name": "टैम्सुलोसिन + ड्यूटास्टेराइड",
+    "title": "टैम्सुलोसिन + ड्यूटास्टेराइड के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह बढ़े प्रोस्टेट के लक्षणों के लिए दो दवाओं का कैप्सूल है, जो पेशाब रुकने और ऑपरेशन का खतरा भी घटा सकता है।",
+    "uses": [
+      "बढ़े प्रोस्टेट के लक्षण",
+      "अचानक पेशाब रुकने और ऑपरेशन का खतरा घटाना"
+    ],
+    "howItWorks": "एक मांसपेशी ढीली करती है, दूसरी प्रोस्टेट घटाती है।",
+    "sideEffects": [
+      "कामेच्छा घटना",
+      "erection की दिक्कत",
+      "चक्कर",
+      "स्तन बढ़ना",
+      "गंभीर: एलर्जी"
+    ],
+    "precautions": [
+      "PSA जांच से पहले बताएं",
+      "इलाज के दौरान और 6 महीने बाद तक रक्तदान न करें",
+      "आंख के ऑपरेशन से पहले बताएं",
+      "बच्चों के लिए नहीं",
+      "महिलाओं के लिए नहीं: गर्भावस्था में वर्जित और स्तनपान के दौरान भी नहीं; गर्भवती महिलाएं टूटा कैप्सूल न छुएं"
+    ],
+    "faq": [
+      {
+        "q": "किसके लिए है?",
+        "a": "बढ़े प्रोस्टेट वाले पुरुषों के लिए।"
+      },
+      {
+        "q": "अकेली टैम्सुलोसिन क्यों नहीं?",
+        "a": "वह आकार नहीं घटाती।"
+      },
+      {
+        "q": "असर कब?",
+        "a": "पूरा लाभ महीनों में।"
+      },
+      {
+        "q": "कैप्सूल खोल सकते हैं?",
+        "a": "नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Jalyn (dutasteride and tamsulosin) capsules prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aab9a2d4-5328-40f3-986f-e7753a928bc0"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Tamsulosin",
+      "url": "https://medlineplus.gov/druginfo/meds/a698012.html"
+    },
+    {
+      "title": "CDSCO: Fixed dose combination page (approval and prohibition lists)",
+      "url": "https://cdsco.gov.in/opencms/opencms/en/Drugs/FDC/"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to June 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalNewDrugs/dciApprovedfdc.pdf"
+    }
+  ]
+}

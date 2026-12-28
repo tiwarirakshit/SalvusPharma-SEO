@@ -1,0 +1,118 @@
+{
+  "slug": "ezetimibe",
+  "name": "Ezetimibe",
+  "therapeuticClass": "Cholesterol absorption inhibitor",
+  "category": "cardiovascular-hypertension",
+  "aliases": [],
+  "metaTitle": "Ezetimibe: Uses, Side Effects, Forms",
+  "metaDescription": "Ezetimibe lowers LDL cholesterol by blocking its absorption in the gut, usually with a statin. See uses, side effects and precautions.",
+  "description": "Ezetimibe is a cholesterol-lowering medicine that reduces how much cholesterol the intestine absorbs. It is used with a statin, or alone when more LDL-lowering cannot be had otherwise, along with diet. Doctors prescribe it for ज्यादा LDL cholesterol, statin के साथ या अकेले and certain inherited lipid disorders.",
+  "schedule": "",
+  "mechanism": "Ezetimibe blocks the NPC1L1 transporter on the lining of the small intestine. Less cholesterol reaches the liver, so liver cells draw more LDL out of the blood. It acts at a different site from statins, which is why the two add to each other.",
+  "uses": [
+    "Primary hyperlipidaemia including heterozygous familial hypercholesterolaemia, with a statin or alone",
+    "Homozygous familial hypercholesterolaemia with other lipid lowering treatment",
+    "Homozygous sitosterolaemia",
+    "Mixed hyperlipidaemia together with fenofibrate"
+  ],
+  "sideEffects": {
+    "common": [
+      "Upper respiratory infection",
+      "Diarrhoea",
+      "Joint pain",
+      "Sinusitis",
+      "Pain in limbs"
+    ],
+    "serious": [
+      "Muscle breakdown, mostly with a statin or fibrate",
+      "Raised liver enzymes",
+      "Gallstones, particularly with fenofibrate",
+      "Severe allergic reaction or angioedema"
+    ]
+  },
+  "precautions": [
+    "Do not take if allergic to ezetimibe",
+    "Report unexplained muscle pain or weakness",
+    "Liver tests are needed with a statin, and that combination is contraindicated in active liver disease",
+    "Cyclosporine and fibrates change the picture and need monitoring",
+    "Bile acid sequestrants reduce its absorption, so timing matters",
+    "In pregnancy or breastfeeding, use only if a doctor finds the benefit justifies the risk; with a statin, avoid both"
+  ],
+  "forms": "Commonly marketed in India as 10 mg tablets and in combinations with atorvastatin, rosuvastatin or simvastatin.",
+  "storage": "Keep tablets dry in the original pack at room temperature.",
+  "tradeNote": "Ezetimibe is a chronic therapy add-on prescribed by cardiologists, physicians and endocrinologists, mostly in statin combinations. Refill demand is steady; sell on prescription and record batches.",
+  "faq": [
+    {
+      "q": "Why is ezetimibe added to a statin?",
+      "a": "A statin cuts cholesterol made by the liver and ezetimibe cuts absorption from the gut. Together they lower LDL further than the statin alone."
+    },
+    {
+      "q": "Can ezetimibe replace a statin?",
+      "a": "Usually not as first choice. It is used alone mainly when a statin is not tolerated or not enough options exist. Your doctor decides."
+    },
+    {
+      "q": "Does it cause muscle pain?",
+      "a": "Muscle problems are uncommon with ezetimibe alone and more of a concern with statins or fibrates. Report new muscle pain."
+    },
+    {
+      "q": "Do I need to keep dieting?",
+      "a": "Yes. The medicine is an add-on to diet, activity and control of blood pressure, sugar and smoking."
+    },
+    {
+      "q": "How is its effect checked?",
+      "a": "A lipid profile is repeated after a few weeks, and liver tests may be done if it is combined with a statin."
+    }
+  ],
+  "hi": {
+    "name": "एज़ेटिमाइब",
+    "title": "एज़ेटिमाइब के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "एज़ेटिमाइब आंत से cholesterol का अवशोषण घटाने वाली दवा है, जो अक्सर statin के साथ LDL कम करने के लिए दी जाती है।",
+    "uses": [
+      "ज्यादा LDL cholesterol, statin के साथ या अकेले",
+      "पारिवारिक hypercholesterolaemia",
+      "sitosterolaemia",
+      "fenofibrate के साथ मिश्रित lipid रोग"
+    ],
+    "howItWorks": "यह आंत के NPC1L1 transporter को रोकती है।",
+    "sideEffects": [
+      "सर्दी जैसा संक्रमण",
+      "दस्त",
+      "जोड़ दर्द",
+      "गंभीर: मांसपेशी में तेज दर्द"
+    ],
+    "precautions": [
+      "मांसपेशी दर्द बताएं",
+      "statin के साथ liver जांच कराएं; सक्रिय liver रोग में यह जोड़ी न लें",
+      "गर्भावस्था और स्तनपान में लाभ जोखिम से ज्यादा हो तभी डॉक्टर की सलाह से लें; statin के साथ न लें",
+      "cyclosporine लेते हों तो बताएं"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह statin की जगह लेती है?",
+        "a": "आम तौर पर नहीं, साथ में दी जाती है।"
+      },
+      {
+        "q": "क्या परहेज जरूरी है?",
+        "a": "हां।"
+      },
+      {
+        "q": "कब असर पता चलता है?",
+        "a": "कुछ हफ्तों बाद lipid जांच से।"
+      },
+      {
+        "q": "क्या खुद बंद कर दें?",
+        "a": "नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Ezetimibe tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b6e77d9b-a553-63e0-e053-2a95a90a18fe"
+    },
+    {
+      "title": "CDSCO: Drugs prohibited under Section 26A, status as on 22.11.2021",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/Updated%20Banned%20Drugs%20List.pdf"
+    }
+  ]
+}

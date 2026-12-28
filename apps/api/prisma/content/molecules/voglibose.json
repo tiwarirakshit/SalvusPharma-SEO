@@ -1,0 +1,115 @@
+{
+  "slug": "voglibose",
+  "description": "Voglibose is an alpha-glucosidase inhibitor that slows the digestion of carbohydrates and so limits the rise in blood sugar after meals. It is used for type 2 diabetes when diet, exercise or other medicines are not enough. It is taken just before meals as prescribed by a registered medical practitioner.",
+  "schedule": "",
+  "mechanism": "Voglibose blocks alpha-glucosidase enzymes on the lining of the small intestine that split disaccharides into simple sugars. Sugar is therefore absorbed more slowly and the post-meal glucose peak is lower. Undigested carbohydrate reaches the large bowel, where it is fermented, which explains gas and bloating.",
+  "uses": [
+    "High post-meal blood sugar in type 2 diabetes when diet and exercise are not enough",
+    "Add-on to other oral antidiabetic medicines",
+    "Add-on to insulin"
+  ],
+  "sideEffects": {
+    "common": [
+      "Gas and increased flatulence",
+      "Abdominal bloating",
+      "Diarrhoea or loose stools",
+      "Abdominal pain",
+      "Constipation"
+    ],
+    "serious": [
+      "Low blood sugar, mainly with other antidiabetic medicines",
+      "Intestinal obstruction",
+      "Severe liver injury or jaundice",
+      "Raised ammonia with altered consciousness in severe cirrhosis"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in severe ketosis, diabetic coma or pre-coma, severe infection, around surgery, serious injury, and allergy to voglibose",
+    "Treat low blood sugar with glucose, not table sugar, because sucrose absorption is delayed",
+    "Caution after abdominal surgery or with past intestinal obstruction, chronic bowel disease, large hernia or colon narrowing or ulcer",
+    "Severe liver or kidney disease needs close monitoring",
+    "Care is needed while driving because of hypoglycaemia risk; beta blockers, steroids, thyroid hormone and other medicines may change sugar lowering",
+    "Pregnancy: use only if the doctor judges the benefit exceeds the risk",
+    "Breastfeeding: use only on a doctor's advice, who will decide whether to continue breastfeeding"
+  ],
+  "forms": "Commonly marketed in India as 0.2 mg and 0.3 mg tablets and mouth-dissolving tablets, and in combinations with metformin or with metformin and glimepiride.",
+  "storage": "Store as directed on the pack, usually at room temperature, away from moisture, heat and direct light, and out of the reach of children.",
+  "tradeNote": "Voglibose is used in the antidiabetic segment, mostly for post-meal sugar control and in combinations. Usual prescribers include physicians, diabetologists and endocrinologists. Supply as advised by a registered medical practitioner, keep batch and expiry records, and confirm the current schedule status with your State Drugs Control authority.",
+  "faq": [
+    {
+      "q": "What is voglibose used for?",
+      "a": "Voglibose lowers the rise in blood sugar after meals in type 2 diabetes, usually when diet and exercise or other medicines are not enough. It does not replace diet control."
+    },
+    {
+      "q": "Why is voglibose taken just before meals?",
+      "a": "It works on food in the intestine by slowing sugar digestion, so it needs to be present when you eat. Follow your doctor's timing instructions."
+    },
+    {
+      "q": "What should I do if blood sugar falls while taking voglibose?",
+      "a": "Take glucose, not ordinary table sugar, because voglibose slows sucrose digestion. Seek medical help if symptoms are severe or do not improve."
+    },
+    {
+      "q": "Why does voglibose cause gas?",
+      "a": "Carbohydrates that are not digested early are fermented by bacteria in the large intestine, producing gas. Report persistent pain, vomiting or swelling, which could mean obstruction."
+    },
+    {
+      "q": "What is the difference between voglibose and metformin?",
+      "a": "Voglibose slows carbohydrate absorption after meals. Metformin mainly reduces glucose made by the liver and improves insulin action. Doctors may use them together."
+    }
+  ],
+  "hi": {
+    "name": "वोग्लिबोज़",
+    "title": "वोग्लिबोज़ के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "वोग्लिबोज़ खाने के बाद ब्लड शुगर तेजी से बढ़ने से रोकने की दवा है, जो type 2 डायबिटीज में दी जाती है। डॉक्टर की सलाह पर ही लें।",
+    "uses": [
+      "खाने के बाद बढ़ी शुगर, जब diet और व्यायाम काफी न हो",
+      "दूसरी sugar की दवाओं के साथ",
+      "insulin के साथ"
+    ],
+    "howItWorks": "यह आंत के alpha-glucosidase एंजाइम को रोकती है, जिससे चीनी धीरे पचती और सोखी जाती है।",
+    "sideEffects": [
+      "गैस",
+      "पेट फूलना",
+      "दस्त",
+      "गंभीर: शुगर कम होना",
+      "आंत में रुकावट या पीलिया"
+    ],
+    "precautions": [
+      "गंभीर ketosis, diabetic coma या pre-coma, गंभीर इन्फेक्शन, ऑपरेशन के आसपास, गंभीर चोट या voglibose से एलर्जी में न लें",
+      "शुगर कम हो तो चीनी नहीं, glucose लें, क्योंकि sucrose देर से पचता है",
+      "पेट के ऑपरेशन के बाद, या आंत की रुकावट, पुरानी आंत की बीमारी, बड़े hernia, colon सिकुड़ने या अल्सर में सावधानी",
+      "गंभीर लिवर या किडनी रोग में करीबी निगरानी जरूरी है",
+      "शुगर कम होने के खतरे से गाड़ी चलाते समय सावधानी; beta blocker, स्टेरॉयड, thyroid हार्मोन और दूसरी दवाएं शुगर घटाने का असर बदल सकती हैं",
+      "गर्भावस्था: डॉक्टर फायदा खतरे से ज्यादा मानें तभी लें",
+      "स्तनपान: डॉक्टर की सलाह पर ही लें; स्तनपान जारी रखना है या नहीं, वे तय करेंगे"
+    ],
+    "faq": [
+      {
+        "q": "वोग्लिबोज़ किस काम आती है?",
+        "a": "खाने के बाद की शुगर कंट्रोल करने में। डॉक्टर की सलाह पर ही लें।"
+      },
+      {
+        "q": "इसे खाने से ठीक पहले क्यों लेते हैं?",
+        "a": "यह खाने के साथ आंत में काम करती है।"
+      },
+      {
+        "q": "शुगर कम हो जाए तो क्या करें?",
+        "a": "glucose लें, साधारण चीनी का असर देर से होता है। तबीयत ज्यादा खराब हो तो अस्पताल जाएं।"
+      },
+      {
+        "q": "इससे गैस क्यों बनती है?",
+        "a": "बिना पचा carbohydrate बड़ी आंत में गैस बनाता है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "PMDA: Voglibose OD tablets package insert (Japanese)",
+      "url": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/400813_3969004F3163_1_01"
+    },
+    {
+      "title": "KEGG DRUG: Voglibose",
+      "url": "https://www.kegg.jp/entry/D01665"
+    }
+  ]
+}

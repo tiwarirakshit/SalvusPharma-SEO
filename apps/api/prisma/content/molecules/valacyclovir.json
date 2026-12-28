@@ -1,0 +1,127 @@
+{
+  "slug": "valacyclovir",
+  "name": "Valacyclovir",
+  "therapeuticClass": "Antiviral (nucleoside analogue prodrug)",
+  "category": "antivirals-antimalarials",
+  "aliases": [
+    "Valaciclovir"
+  ],
+  "metaTitle": "Valacyclovir: Uses, Side Effects, Forms",
+  "metaDescription": "Valacyclovir treats cold sores, genital herpes, shingles and chickenpox. Kidney dosing, nervous system effects and how it relates to acyclovir.",
+  "description": "Valacyclovir (valaciclovir) is an antiviral that turns into acyclovir in the body. It treats cold sores, genital herpes, shingles and childhood chickenpox, and can reduce herpes recurrences and transmission. It does not remove the virus from the body. A doctor's prescription is needed.",
+  "schedule": "",
+  "mechanism": "Valacyclovir is a valine ester of acyclovir, which the gut absorbs much better than acyclovir itself. After conversion, a viral enzyme (thymidine kinase) activates it mainly inside infected cells, where it blocks viral DNA polymerase and ends the DNA chain.",
+  "uses": [
+    "Cold sores (herpes labialis)",
+    "First and recurrent episodes of genital herpes",
+    "Suppression of recurrent genital herpes, including in HIV infection",
+    "Reducing transmission of genital herpes",
+    "Shingles (herpes zoster) in adults",
+    "Chickenpox in children (age limits on label)"
+  ],
+  "sideEffects": {
+    "common": [
+      "Headache",
+      "Nausea",
+      "Abdominal pain",
+      "Dizziness"
+    ],
+    "serious": [
+      "Acute kidney injury",
+      "Confusion, hallucinations or seizures",
+      "Thrombotic thrombocytopenic purpura in immunocompromised people",
+      "Severe skin reactions (DRESS)",
+      "Anaphylaxis"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in serious allergy to valacyclovir or acyclovir",
+    "Dose must be reduced in kidney impairment",
+    "Older adults are at higher risk of nervous system effects",
+    "Drink enough fluid",
+    "Caution with other kidney-toxic drugs",
+    "Start early at the first signs, and continue safe sex precautions",
+    "Pregnancy and breastfeeding: tell your doctor, who will decide whether to use it; its active form, aciclovir, passes into breast milk"
+  ],
+  "forms": "Commonly marketed in India as 500 mg and 1000 mg tablets.",
+  "storage": "Store at room temperature away from damp.",
+  "tradeNote": "Prescribed by dermatologists, physicians and venereologists, with steady suppressive refills and shingles episodes in older patients. Keep records of prescription sales.",
+  "faq": [
+    {
+      "q": "How is valacyclovir different from acyclovir?",
+      "a": "It is converted to acyclovir but absorbed better, so it can be taken fewer times a day."
+    },
+    {
+      "q": "Does it cure herpes?",
+      "a": "No. The virus stays dormant in nerves. Treatment shortens attacks or lowers how often they return."
+    },
+    {
+      "q": "When should I start it for shingles?",
+      "a": "As early as possible after the rash or pain begins, so see a doctor without delay."
+    },
+    {
+      "q": "Can I still pass on genital herpes?",
+      "a": "Yes, though daily suppression lowers the risk. Use condoms and avoid sex during outbreaks."
+    },
+    {
+      "q": "Is it safe with kidney disease?",
+      "a": "Only with dose adjustment. Tell your doctor about kidney problems."
+    }
+  ],
+  "hi": {
+    "name": "वैलासाइक्लोविर",
+    "title": "वैलासाइक्लोविर के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "वैलासाइक्लोविर एक antiviral दवा है, जो शरीर में acyclovir बनती है। यह cold sore, genital herpes, shingles (जनेऊ रोग) और बच्चों की chickenpox में दी जाती है। यह वायरस को शरीर से खत्म नहीं करती।",
+    "uses": [
+      "cold sore",
+      "genital herpes का पहला और दोबारा दौरा",
+      "बार-बार होने वाले genital herpes की रोकथाम",
+      "साथी में संक्रमण फैलने का खतरा घटाना",
+      "वयस्कों में shingles",
+      "बच्चों में chickenpox (label की उम्र सीमा के अनुसार)"
+    ],
+    "howItWorks": "यह वायरस को अपना DNA बनाने से रोकती है।",
+    "sideEffects": [
+      "सिरदर्द",
+      "मितली",
+      "पेट दर्द",
+      "गंभीर: भ्रम, पेशाब घटना"
+    ],
+    "precautions": [
+      "किडनी रोग बताएं, खुराक घटानी पड़ती है",
+      "पर्याप्त पानी पिएं",
+      "लक्षण शुरू होते ही डॉक्टर से मिलें",
+      "बुजुर्ग सावधान रहें",
+      "acyclovir या valacyclovir से गंभीर एलर्जी हो तो न लें",
+      "गर्भावस्था और स्तनपान: डॉक्टर को बताएं, वे तय करेंगे कि लेनी है या नहीं; इसका सक्रिय रूप aciclovir स्तन के दूध में जाता है"
+    ],
+    "faq": [
+      {
+        "q": "क्या इससे हर्पीज़ हमेशा के लिए ठीक होता है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "shingles में कब शुरू करें?",
+        "a": "जितनी जल्दी हो सके, पर्चे पर।"
+      },
+      {
+        "q": "क्या साथी को संक्रमण हो सकता है?",
+        "a": "हां, खतरा घटता है पर खत्म नहीं होता।"
+      },
+      {
+        "q": "क्या किडनी पर असर होता है?",
+        "a": "हो सकता है, खासकर पानी कम होने पर।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Valacyclovir tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8d367c6f-0855-487a-b867-4b493382ef79"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Valacyclovir",
+      "url": "https://medlineplus.gov/druginfo/meds/a695010.html"
+    }
+  ]
+}

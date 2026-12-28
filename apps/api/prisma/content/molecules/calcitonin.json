@@ -1,0 +1,120 @@
+{
+  "slug": "calcitonin",
+  "name": "Calcitonin",
+  "therapeuticClass": "Antiresorptive hormone",
+  "category": "endocrinology-hormones",
+  "aliases": [
+    "Salmon calcitonin",
+    "Calcitonin salmon"
+  ],
+  "metaTitle": "Calcitonin Salmon: Uses, Side Effects, Forms",
+  "metaDescription": "Calcitonin salmon treats Paget's disease, high calcium and some osteoporosis. See warnings, cold storage and available forms.",
+  "description": "Calcitonin salmon is a hormone preparation that lowers blood calcium and slows bone breakdown. It is used for Paget's disease of bone, high blood calcium and, when other treatments are unsuitable, postmenopausal osteoporosis. A possible link with cancer means long-term need is reviewed regularly.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Calcitonin binds receptors on osteoclasts, the cells that break down bone, and reduces their activity. It also increases calcium excretion by the kidneys. The salmon form is more potent and longer acting than human calcitonin.",
+  "uses": [
+    "Symptomatic Paget's disease of bone when alternatives are unsuitable",
+    "Hypercalcaemia",
+    "Postmenopausal osteoporosis when alternatives are unsuitable"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea with or without vomiting",
+      "Flushing of face or hands",
+      "Injection site reaction",
+      "Nasal irritation with spray"
+    ],
+    "serious": [
+      "Anaphylaxis",
+      "Low blood calcium",
+      "Possible malignancy risk with long use",
+      "Antibody formation reducing effect"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in allergy to calcitonin salmon; skin testing may be advised",
+    "Correct low calcium and vitamin D before treating",
+    "Review the need for continued treatment periodically",
+    "Lithium levels can fall",
+    "Fracture reduction has not been demonstrated in osteoporosis",
+    "Nasal examination may be needed with spray",
+    "Pregnancy and breastfeeding: use only if your doctor advises; human data are lacking and it may reduce milk supply (seen in animals)"
+  ],
+  "forms": "Commonly marketed in India as injection and nasal spray; check strengths on the label.",
+  "storage": "Refrigerate as labelled and do not freeze; follow in-use storage for the spray.",
+  "tradeNote": "Calcitonin is a low-volume cold-chain product for orthopaedics and endocrinology. It needs documented refrigerated storage and transport. It is in Schedule H, so sell only on prescription.",
+  "faq": [
+    {
+      "q": "What is salmon calcitonin used for?",
+      "a": "It is used for Paget's disease, high blood calcium and selected cases of postmenopausal osteoporosis."
+    },
+    {
+      "q": "Why is it not the first choice for osteoporosis?",
+      "a": "Fracture reduction has not been shown for the injection in this label, and a possible cancer signal exists, so other drugs are usually preferred."
+    },
+    {
+      "q": "Does it need refrigeration?",
+      "a": "Yes. Keep it in the cold chain and follow the pack for any period outside the fridge."
+    },
+    {
+      "q": "Can it cause allergy?",
+      "a": "Yes, including anaphylaxis. Doctors may test people suspected to be allergic before starting."
+    }
+  ],
+  "hi": {
+    "name": "कैल्सिटोनिन",
+    "title": "कैल्सिटोनिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "कैल्सिटोनिन (salmon) खून का कैल्शियम और हड्डी का टूटना घटाने वाला हार्मोन है। Paget रोग, ज्यादा कैल्शियम और कुछ osteoporosis मामलों में दिया जाता है।",
+    "uses": [
+      "Paget रोग, जब दूसरे इलाज उपयुक्त न हों",
+      "खून में ज्यादा कैल्शियम",
+      "postmenopausal osteoporosis, जब दूसरे इलाज उपयुक्त न हों"
+    ],
+    "howItWorks": "यह हड्डी तोड़ने वाली कोशिकाओं को धीमा करता है।",
+    "sideEffects": [
+      "मितली",
+      "चेहरा लाल होना",
+      "इंजेक्शन की जगह दर्द",
+      "गंभीर: एलर्जी शॉक, कैल्शियम बहुत कम होना"
+    ],
+    "precautions": [
+      "एलर्जी हो तो न लें",
+      "कैल्शियम और vitamin D की कमी पहले ठीक करें",
+      "लंबे उपयोग की समीक्षा कराएं",
+      "ठंडी जगह रखें",
+      "गर्भावस्था और स्तनपान: केवल डॉक्टर की सलाह पर लें; इंसानों पर आंकड़े नहीं हैं और जानवरों में इससे दूध बनना घटा है"
+    ],
+    "faq": [
+      {
+        "q": "क्या फ्रिज में रखें?",
+        "a": "हां, लेबल के अनुसार, पर जमाएं नहीं।"
+      },
+      {
+        "q": "क्या लंबे समय तक ले सकते हैं?",
+        "a": "डॉक्टर समय-समय पर जरूरत देखते हैं।"
+      },
+      {
+        "q": "नाक का spray कैसे लें?",
+        "a": "डॉक्टर या pharmacist से तरीका सीखें।"
+      },
+      {
+        "q": "lithium लेते हों तो?",
+        "a": "डॉक्टर को बताएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Calcitonin salmon injection prescribing information or drug label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6a331e80-ef24-4c1e-b970-0a70944c3d3c"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Calcitonin Salmon Injection",
+      "url": "https://medlineplus.gov/druginfo/meds/a682788.html"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules H and H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

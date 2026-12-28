@@ -1,0 +1,121 @@
+{
+  "slug": "itraconazole",
+  "description": "Itraconazole is a triazole antifungal medicine used to treat serious fungal infections such as aspergillosis, histoplasmosis and blastomycosis, and fungal infection of the nails. It can cause or worsen heart failure and interacts dangerously with many medicines, so it is taken only as prescribed by a registered medical practitioner.",
+  "schedule": "",
+  "mechanism": "Itraconazole blocks a fungal enzyme needed to make ergosterol, an essential part of the fungal cell membrane. Without enough ergosterol the membrane does not work properly and fungal growth slows. It also strongly inhibits the human liver enzyme CYP3A4, which is why it raises the level of many other medicines.",
+  "uses": [
+    "Aspergillosis, in people who cannot take or do not respond to amphotericin B",
+    "Histoplasmosis",
+    "Blastomycosis",
+    "Onychomycosis (fungal nail infection) of toenails or fingernails",
+    "Other fungal infections as decided by a doctor"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea or vomiting",
+      "Diarrhoea or constipation",
+      "Stomach pain",
+      "Headache",
+      "Unpleasant taste",
+      "Hair loss"
+    ],
+    "serious": [
+      "Heart failure: breathlessness, swelling, sudden weight gain",
+      "Liver damage, sometimes severe",
+      "Irregular heartbeat from drug interactions",
+      "Nerve damage with tingling or numbness",
+      "Hearing loss",
+      "Serious allergic or blistering skin reactions"
+    ]
+  },
+  "precautions": [
+    "Boxed warning: not to be used for nail infection in people who have or had heart failure or ventricular dysfunction",
+    "Boxed warning: many medicines must not be taken with it, including certain heart rhythm drugs, oral midazolam, triazolam, lovastatin, simvastatin, ergot drugs and pimozide",
+    "Tell the doctor about liver disease and every medicine taken, including recently stopped ones; jaundice needs urgent review. Antacids and acid reducers can lower capsule absorption",
+    "May cause dizziness or blurred or double vision, so care is needed while driving",
+    "Pregnancy: must not be used, except for life-threatening infections where a doctor decides; never for nail infection",
+    "Women who could become pregnant need effective contraception during treatment and until the next period after it ends",
+    "Breastfeeding: it passes into milk; UK labelling says it must not be taken while breastfeeding"
+  ],
+  "forms": "Commonly marketed in India as 100 mg and 200 mg capsules, with other strengths and oral solution also available; capsule and solution are not interchangeable.",
+  "storage": "Store as directed on the pack, usually at room temperature, away from moisture, heat and direct light, and out of the reach of children.",
+  "tradeNote": "Itraconazole belongs to the antifungal segment, with significant demand from skin practice. Usual prescribers include dermatologists, physicians, chest specialists and infectious disease specialists. Supply as advised by a registered medical practitioner, keep batch and expiry records, and confirm the current schedule status with your State Drugs Control authority.",
+  "faq": [
+    {
+      "q": "What is itraconazole used for?",
+      "a": "Itraconazole treats fungal infections such as aspergillosis, histoplasmosis, blastomycosis and fungal nail infection. Doctors may also prescribe it for other fungal infections after examining you. It does not work against bacteria or viruses."
+    },
+    {
+      "q": "Why can itraconazole not be taken with some medicines?",
+      "a": "It slows the liver enzyme CYP3A4, so many other drugs can build up to dangerous levels and disturb the heart rhythm or muscles. Show your doctor a full list of your medicines before starting."
+    },
+    {
+      "q": "Is itraconazole safe for heart patients?",
+      "a": "It can cause or worsen heart failure. It must not be used for nail infection in people with heart failure. Report breathlessness, swelling of feet or unusual tiredness at once."
+    },
+    {
+      "q": "Can itraconazole damage the liver?",
+      "a": "Yes, serious liver damage has been reported, even without previous liver disease. See a doctor urgently for yellow eyes, dark urine, pale stools, loss of appetite or unusual tiredness."
+    },
+    {
+      "q": "Should I stop itraconazole when the rash or itching goes away?",
+      "a": "Do not stop or continue on your own. Fungal infections often need treatment beyond the point where symptoms improve, and the duration depends on the infection. Follow your doctor's instructions."
+    }
+  ],
+  "hi": {
+    "name": "इट्राकोनाज़ोल",
+    "title": "इट्राकोनाज़ोल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "इट्राकोनाज़ोल फंगल इन्फेक्शन की antifungal दवा है। इससे हार्ट फेल्योर और दूसरी दवाओं के साथ खतरनाक असर हो सकता है, इसलिए इसे केवल डॉक्टर की सलाह पर लें।",
+    "uses": [
+      "aspergillosis जैसे गंभीर फंगल इन्फेक्शन",
+      "histoplasmosis",
+      "blastomycosis",
+      "नाखून का फंगल इन्फेक्शन"
+    ],
+    "howItWorks": "यह फंगस की कोशिका झिल्ली के लिए जरूरी ergosterol बनने से रोकती है, जिससे फंगस की बढ़त रुकती है।",
+    "sideEffects": [
+      "मतली या उल्टी",
+      "दस्त या कब्ज",
+      "सिरदर्द",
+      "गंभीर: सांस फूलना, पैरों में सूजन",
+      "गंभीर: पीलिया, गहरे रंग का पेशाब"
+    ],
+    "precautions": [
+      "बॉक्स्ड चेतावनी: जिन्हें हार्ट फेल्योर या ventricular dysfunction है या रहा है, वे नाखून के इन्फेक्शन के लिए न लें",
+      "बॉक्स्ड चेतावनी: कई दवाएं इसके साथ बिल्कुल नहीं ली जातीं, जैसे धड़कन की कुछ दवाएं, मुंह से ली जाने वाली midazolam, triazolam, lovastatin, simvastatin, ergot दवाएं और pimozide",
+      "लिवर की बीमारी और हाल में बंद की गई दवाओं समेत सारी दवाएं बताएं; पीलिया हो तो तुरंत दिखाएं। antacid और एसिड घटाने वाली दवाएं capsule का अवशोषण घटा सकती हैं",
+      "चक्कर या धुंधला अथवा दोहरा दिखना हो सकता है, गाड़ी चलाते समय सावधानी रखें",
+      "गर्भावस्था: न लें, सिवाय जानलेवा इन्फेक्शन के जहां डॉक्टर फैसला करें; नाखून के इन्फेक्शन के लिए कभी नहीं",
+      "गर्भ ठहर सकने वाली महिलाएं इलाज के दौरान और उसके बाद अगला पीरियड आने तक असरदार गर्भनिरोधक अपनाएं",
+      "स्तनपान: दवा दूध में जाती है; UK लेबल के अनुसार स्तनपान के दौरान न लें"
+    ],
+    "faq": [
+      {
+        "q": "इट्राकोनाज़ोल किस काम आती है?",
+        "a": "यह फंगल इन्फेक्शन में काम आती है। किस इन्फेक्शन में और कितने समय लेनी है, यह डॉक्टर तय करते हैं।"
+      },
+      {
+        "q": "क्या इसे दूसरी दवाओं के साथ ले सकते हैं?",
+        "a": "बिना पूछे नहीं। कई दवाओं के साथ यह दिल की धड़कन बिगाड़ सकती है।"
+      },
+      {
+        "q": "क्या इससे लिवर खराब हो सकता है?",
+        "a": "हां, ऐसा हो सकता है। आंखें पीली हों या पेशाब गहरा आए तो तुरंत डॉक्टर से मिलें।"
+      },
+      {
+        "q": "खुजली ठीक होने पर दवा बंद कर दें?",
+        "a": "खुद से बंद न करें। डॉक्टर के बताए अनुसार ही लें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Itraconazole capsules prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=23126370-8d6a-4027-bd8f-860e2776ba3a"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Itraconazole",
+      "url": "https://medlineplus.gov/druginfo/meds/a692049.html"
+    }
+  ]
+}

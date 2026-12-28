@@ -1,0 +1,119 @@
+{
+  "slug": "diclofenac-diethylamine",
+  "name": "Diclofenac Diethylamine",
+  "therapeuticClass": "Topical NSAID",
+  "category": "analgesics-nsaids",
+  "aliases": [
+    "Diclofenac diethylammonium",
+    "Diclofenac gel"
+  ],
+  "metaTitle": "Diclofenac Diethylamine Gel: Uses, Safety",
+  "metaDescription": "Diclofenac diethylamine is the topical gel form of diclofenac for local pain and inflammation. Uses, side effects, cautions and storage.",
+  "description": "Diclofenac diethylamine is the salt of diclofenac used in skin gels. It relieves local pain and inflammation from sprains, strains, soft tissue rheumatism and mild arthritis. Much less of it reaches the blood than with tablets, although NSAID cautions still apply. Use as directed on the label or by a registered medical practitioner.",
+  "schedule": "",
+  "mechanism": "The gel carries diclofenac through the skin into the tissue underneath, where it blocks cyclo-oxygenase enzymes and reduces prostaglandins that cause pain and swelling. The diethylamine salt is chosen because it penetrates skin well from a gel base.",
+  "uses": [
+    "Sprains and strains",
+    "Soft tissue rheumatism such as tendon and bursa pain",
+    "Mild arthritic pain of superficial joints"
+  ],
+  "sideEffects": {
+    "common": [
+      "Redness, itching or rash at the site",
+      "Dry or scaly skin",
+      "Burning sensation"
+    ],
+    "serious": [
+      "Severe allergic or asthma reaction in NSAID-sensitive people",
+      "Blistering skin reaction",
+      "Photosensitivity",
+      "Stomach or kidney effects when very large areas are treated for long"
+    ]
+  },
+  "precautions": [
+    "Do not apply to broken skin, eyes, mouth or mucous membranes",
+    "Do not use with airtight dressings",
+    "Avoid in the third trimester of pregnancy; ask the doctor before use earlier in pregnancy or while breastfeeding",
+    "Avoid if aspirin or another NSAID has caused asthma or urticaria",
+    "Wash hands after use unless the hands are being treated",
+    "Protect treated skin from strong sun",
+    "Do not add oral NSAIDs without advice"
+  ],
+  "forms": "Sold in India as gel, commonly 1.16% w/w and 2.32% w/w diclofenac diethylamine, and as sprays or combination gels with linseed oil, menthol and methyl salicylate.",
+  "storage": "Keep the tube closed below the labelled temperature and away from flame.",
+  "tradeNote": "A high-turnover item in the pain segment, prescribed by general practitioners and orthopaedicians and also recommended at pharmacy counters where rules allow. Check the schedule status on the pack and verify every added ingredient in combination gels.",
+  "faq": [
+    {
+      "q": "Is diclofenac gel safer than diclofenac tablets?",
+      "a": "Less drug enters the blood with a gel used on a small area, so whole-body risks are lower. They are not zero."
+    },
+    {
+      "q": "How is 1.16% different from 2.32%?",
+      "a": "The higher strength holds twice the diclofenac salt and is usually applied less often. Follow the frequency printed for that strength."
+    },
+    {
+      "q": "Can I use it with a heating pad?",
+      "a": "Avoid heat pads and tight bandages over the gel, as they can increase absorption and irritate skin."
+    },
+    {
+      "q": "Can children use it?",
+      "a": "Several labels restrict it to 14 years and above. Ask a doctor before using it on a younger child."
+    },
+    {
+      "q": "How long can I keep using it?",
+      "a": "Short courses are intended for over-the-counter use. If pain persists beyond the period on the label, see a doctor."
+    }
+  ],
+  "hi": {
+    "name": "डाइक्लोफेनैक डाइएथिलेमीन",
+    "title": "डाइक्लोफेनैक डाइएथिलेमीन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "डाइक्लोफेनैक डाइएथिलेमीन gel के रूप में लगाई जाने वाली दर्द और सूजन की दवा है। मोच, खिंचाव और हल्के जोड़ दर्द में काम आती है।",
+    "uses": [
+      "मोच और खिंचाव",
+      "tendon या bursa का दर्द",
+      "त्वचा के पास वाले जोड़ों का हल्का गठिया दर्द"
+    ],
+    "howItWorks": "यह त्वचा के नीचे सूजन वाले रसायन बनना घटाती है।",
+    "sideEffects": [
+      "लाली या खुजली",
+      "त्वचा सूखना",
+      "गंभीर: तेज allergy या सांस फूलना",
+      "धूप से त्वचा पर प्रतिक्रिया"
+    ],
+    "precautions": [
+      "कटी त्वचा और आंखों पर न लगाएं",
+      "कसी पट्टी न बांधें",
+      "गर्भावस्था के आखिरी तीन महीनों में न लगाएं",
+      "NSAID allergy हो तो न लगाएं",
+      "स्तनपान में लेने से पहले डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "क्या gel tablet से सुरक्षित है?",
+        "a": "खून में कम पहुंचती है, पर जोखिम पूरी तरह शून्य नहीं।"
+      },
+      {
+        "q": "कितनी बार लगाएं?",
+        "a": "pack या डॉक्टर के निर्देश के अनुसार।"
+      },
+      {
+        "q": "क्या बच्चों को लगा सकते हैं?",
+        "a": "14 साल से कम में डॉक्टर से पूछें।"
+      },
+      {
+        "q": "क्या लगाकर सेंक सकते हैं?",
+        "a": "नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "EMC: Voltarol Emulgel 1.16% gel SmPC",
+      "url": "https://www.medicines.org.uk/emc/product/366/smpc"
+    },
+    {
+      "title": "EMC: Voltarol 2.32% gel SmPC",
+      "url": "https://www.medicines.org.uk/emc/product/8775/smpc"
+    }
+  ]
+}

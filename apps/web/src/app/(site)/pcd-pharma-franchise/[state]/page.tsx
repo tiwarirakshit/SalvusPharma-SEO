@@ -6,6 +6,8 @@ import { breadcrumbLd, buildMetadata, faqLd, JsonLd } from '@/lib/seo';
 import { Arrow, FaqList, LocationMap, PageHeader, SectionHeader, stagger } from '@/components/ui';
 import { CountUp } from '@/components/motion';
 import { LeadForm } from '@/components/Inquiry';
+import { graph } from '@/lib/graph';
+import { LocationHub, redirectAlias } from '@/components/LocationHub';
 
 export const revalidate = 300;
 type P = { params: Promise<{ state: string }> };
@@ -17,8 +19,10 @@ export async function generateMetadata({ params }: P) {
 }
 
 export default async function StatePage({ params }: P) {
-  const s = await api.state((await params).state);
-  if (!s) notFound();
+  const slug = (await params).state;
+  const s = await api.state(slug);
+  if (!s) { await redirectAlias(slug); notFound(); }
+  const hub = await graph.location(s.slug);
   const path = `/pcd-pharma-franchise/${s.slug}`;
   const crumbs = [{ name: 'Home', path: '/' }, { name: 'PCD Pharma Franchise', path: '/pcd-pharma-franchise' }, { name: s.name, path }];
   const faq = [
@@ -49,6 +53,7 @@ export default async function StatePage({ params }: P) {
         </div>
         <aside className="min-w-0" aria-label="Enquiry"><div className="rail card p-6 shadow-[var(--shadow-md)]"><p className="eyebrow">Enquire</p><h2 className="mt-3 mb-5 text-2xl font-semibold tracking-[-0.03em]">Franchise in {s.name}</h2><LeadForm type="FRANCHISE" state={s.name} /></div></aside>
       </div>
+      {hub && <LocationHub g={hub} />}
     </>
   );
 }

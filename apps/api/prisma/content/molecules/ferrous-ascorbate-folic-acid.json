@@ -1,0 +1,125 @@
+{
+  "slug": "ferrous-ascorbate-folic-acid",
+  "name": "Ferrous Ascorbate + Folic Acid",
+  "therapeuticClass": "Iron and folate supplement",
+  "category": "vitamins-minerals-nutraceuticals",
+  "aliases": [
+    "iron folic acid tablets"
+  ],
+  "metaTitle": "Ferrous Ascorbate + Folic Acid: Uses",
+  "metaDescription": "Ferrous ascorbate with folic acid treats and prevents iron and folate deficiency, especially in pregnancy. See side effects and cautions.",
+  "components": [
+    "ferrous-ascorbate"
+  ],
+  "regulatoryNote": "This pair is not on the CDSCO prohibited lists we checked in December 2026. Added ingredients change the status, so check the full composition.",
+  "description": "Ferrous ascorbate with folic acid provides iron in a form bound to vitamin C together with folate. It is prescribed to treat or prevent deficiency of both, commonly in pregnancy and after blood loss. A blood test should confirm anaemia and its type, since other causes need different treatment.",
+  "schedule": "",
+  "mechanism": "Iron is built into haemoglobin, and the ascorbate part helps keep it in the absorbable ferrous state. Folic acid is needed to make DNA in dividing cells, including red cells and the developing baby. Stores refill more slowly than haemoglobin rises.",
+  "uses": [
+    "Iron deficiency anaemia, including with folate deficiency",
+    "Prevention of iron and folate deficiency in pregnancy and breastfeeding"
+  ],
+  "sideEffects": {
+    "common": [
+      "Dark stools",
+      "Constipation",
+      "Nausea",
+      "Stomach pain",
+      "Diarrhoea"
+    ],
+    "serious": [
+      "Allergic reaction",
+      "Poisoning from accidental overdose in children",
+      "Iron build-up in those with iron overload disorders"
+    ]
+  },
+  "precautions": [
+    "Keep away from children, because iron overdose can be fatal",
+    "Do not take in haemochromatosis or repeated-transfusion iron overload",
+    "Folic acid can hide vitamin B12 deficiency while nerve damage continues",
+    "Tea, milk, calcium and antacids reduce iron absorption",
+    "Space apart from levothyroxine, tetracyclines and quinolones",
+    "Black tarry stools with pain need a doctor",
+    "In pregnancy or breastfeeding, take only the product and amount your doctor advises"
+  ],
+  "forms": "Commonly marketed in India as tablets with elemental iron 100 mg and folic acid 1.1 to 1.5 mg, and as syrups or drops in lower strengths.",
+  "storage": "Keep strips and bottles closed, dry and out of reach of children.",
+  "tradeNote": "A high-volume antenatal and nutrition product prescribed by gynaecologists and general physicians. Check the licence category on the label, drug or food supplement, and store away from moisture.",
+  "faq": [
+    {
+      "q": "Why are iron and folic acid given together?",
+      "a": "Pregnancy and blood loss can deplete both, and both are needed to make healthy red cells."
+    },
+    {
+      "q": "Why are my stools black?",
+      "a": "Unabsorbed iron darkens stools and this is usually harmless. Tarry stools with pain or weakness should be checked."
+    },
+    {
+      "q": "Can I take it with tea or milk?",
+      "a": "Both reduce iron absorption. Take it apart from them, as your doctor or pharmacist advises."
+    },
+    {
+      "q": "Is vitamin C in this enough to matter?",
+      "a": "The ascorbate helps absorption of the iron in the same tablet. It is not a replacement for dietary vitamin C."
+    },
+    {
+      "q": "How soon does haemoglobin improve?",
+      "a": "It usually rises over weeks, and stores take months to refill. A repeat test tells the doctor whether to continue."
+    }
+  ],
+  "hi": {
+    "name": "फेरस एस्कॉर्बेट + फोलिक एसिड",
+    "title": "फेरस एस्कॉर्बेट + फोलिक एसिड के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह iron और folate की कमी पूरी करने वाला मिश्रण है, जो गर्भावस्था और खून की कमी में डॉक्टर की सलाह से दिया जाता है।",
+    "uses": [
+      "iron की कमी वाला anaemia, folate की कमी के साथ भी",
+      "गर्भावस्था और स्तनपान में iron-folate की कमी से बचाव"
+    ],
+    "howItWorks": "iron से haemoglobin बनता है और folic acid से नई कोशिकाएं।",
+    "sideEffects": [
+      "काला मल",
+      "कब्ज",
+      "मितली",
+      "पेट दर्द"
+    ],
+    "precautions": [
+      "बच्चों से दूर रखें",
+      "iron अधिक जमा होने के रोग में न लें",
+      "B12 की कमी भी जांचें",
+      "चाय-दूध से अलग लें",
+      "गर्भावस्था या स्तनपान में डॉक्टर की बताई दवा और मात्रा ही लें"
+    ],
+    "faq": [
+      {
+        "q": "काला मल खतरनाक है?",
+        "a": "आम तौर पर नहीं।"
+      },
+      {
+        "q": "क्या गर्भावस्था में ले सकते हैं?",
+        "a": "हां, डॉक्टर की सलाह से।"
+      },
+      {
+        "q": "कब्ज हो तो?",
+        "a": "पानी और रेशेदार खाना लें, डॉक्टर को बताएं।"
+      },
+      {
+        "q": "कितने महीने लें?",
+        "a": "जांच के आधार पर डॉक्टर तय करते हैं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "MedlinePlus: Iron supplements",
+      "url": "https://medlineplus.gov/druginfo/meds/a682778.html"
+    },
+    {
+      "title": "MedlinePlus: Folic acid",
+      "url": "https://medlineplus.gov/druginfo/meds/a682591.html"
+    },
+    {
+      "title": "CDSCO: 156 fixed dose combinations prohibited, August 2024",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/List%20of%20Prohibited%20FDC%20drugs_%20156%20FDCs_%20dated%2002.08.2024.pdf"
+    }
+  ]
+}

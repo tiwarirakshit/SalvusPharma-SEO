@@ -1,0 +1,121 @@
+{
+  "slug": "ambroxol",
+  "name": "Ambroxol",
+  "therapeuticClass": "Mucolytic expectorant",
+  "category": "respiratory-cold-cough",
+  "aliases": [
+    "Ambroxol hydrochloride"
+  ],
+  "metaTitle": "Ambroxol: Uses, Side Effects and Cautions",
+  "metaDescription": "Ambroxol helps loosen mucus in bronchitis and other lung disease. Read uses, rare severe skin reaction warning, cautions and common forms.",
+  "regulatoryNote": "Single-ingredient ambroxol is sold in India. Many fixed dose cough and cold combinations containing ambroxol are prohibited under Section 26A notifications, including several in the 2016, 2018 and August 2024 lists. Check the current CDSCO list for any combination.",
+  "description": "Ambroxol is a mucolytic that helps loosen and clear phlegm in acute and chronic lung and bronchial diseases with abnormal mucus. It does not treat infection or stop the cough reflex. The European regulator reviewed it and noted a small risk of severe skin reactions. It is not FDA approved.",
+  "schedule": "",
+  "mechanism": "Ambroxol, an active breakdown product of bromhexine, increases watery airway secretion and reduces the stickiness of mucus. It encourages lung cells to release surfactant and improves the beating of cilia that carry mucus upward. The result is phlegm that is easier to cough out.",
+  "uses": [
+    "Productive cough in acute and chronic lung and bronchial disease with thick or abnormal mucus"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Vomiting",
+      "Diarrhoea",
+      "Dry mouth",
+      "Altered taste or numb mouth"
+    ],
+    "serious": [
+      "Severe skin reactions such as Stevens-Johnson syndrome and erythema multiforme",
+      "Anaphylaxis and angioedema",
+      "Bronchospasm"
+    ]
+  },
+  "precautions": [
+    "Stop at once if a progressive rash, blisters or mouth sores appear",
+    "Not for people allergic to ambroxol or bromhexine",
+    "Care with stomach ulcer and severe kidney or liver disease",
+    "Do not add a cough suppressant without advice",
+    "Not for children under 2 years unless a doctor advises it",
+    "In pregnancy, especially the first three months, take it only if a doctor advises it",
+    "Ask a doctor before taking it while breastfeeding"
+  ],
+  "forms": "Commonly marketed in India as 30 mg tablets, 75 mg sustained release capsules, syrups, drops and in many cough combinations.",
+  "storage": "Store as directed on the pack, usually at room temperature, away from moisture, heat and direct light, and out of the reach of children.",
+  "tradeNote": "Ambroxol is one of the most used items in the cough segment, prescribed by general physicians, paediatricians and chest specialists. Many ambroxol combinations are prohibited, so check each one before stocking. Follow the schedule warning printed on the pack.",
+  "faq": [
+    {
+      "q": "What is ambroxol used for?",
+      "a": "It helps clear thick phlegm in bronchitis and similar chest conditions. It is not an antibiotic and does not cure an infection."
+    },
+    {
+      "q": "Is ambroxol good for dry cough?",
+      "a": "It is meant for cough with mucus. A dry cough has other causes, so see a doctor if it persists."
+    },
+    {
+      "q": "Are all ambroxol combinations legal in India?",
+      "a": "No. Several cough and cold mixtures containing ambroxol have been prohibited. Check the current CDSCO list."
+    },
+    {
+      "q": "Can ambroxol cause a serious allergy?",
+      "a": "Rarely. A spreading rash, blisters, swelling or breathing difficulty needs urgent care, and the medicine must be stopped."
+    },
+    {
+      "q": "Is ambroxol the same as bromhexine?",
+      "a": "They are related. Ambroxol is formed from bromhexine in the body. Do not take both together without advice."
+    }
+  ],
+  "hi": {
+    "name": "एम्ब्रोक्सोल",
+    "title": "एम्ब्रोक्सोल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "एम्ब्रोक्सोल बलगम पतला करके निकालने में मदद करने वाली दवा है। यह संक्रमण का इलाज नहीं करती। दुर्लभ मामलों में गंभीर त्वचा प्रतिक्रिया हो सकती है।",
+    "uses": [
+      "गाढ़े या असामान्य बलगम वाले तीव्र और पुराने फेफड़े-श्वसनी रोग में बलगम वाली खांसी"
+    ],
+    "howItWorks": "यह पतला स्राव बढ़ाती है और cilia को बलगम ऊपर ले जाने में मदद करती है।",
+    "sideEffects": [
+      "जी मिचलाना",
+      "दस्त",
+      "स्वाद बदलना",
+      "गंभीर: त्वचा पर छाले, सूजन, सांस में तकलीफ"
+    ],
+    "precautions": [
+      "rash या छाले हों तो तुरंत बंद करें",
+      "अल्सर, लिवर, किडनी रोग बताएं",
+      "2 साल से छोटे बच्चों को डॉक्टर की सलाह के बिना न दें",
+      "खांसी दबाने वाली दवा साथ न लें",
+      "गर्भावस्था में, खासकर पहले तीन महीनों में, डॉक्टर की सलाह पर ही लें",
+      "स्तनपान के दौरान लेने से पहले डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "यह किस खांसी में है?",
+        "a": "बलगम वाली खांसी में।"
+      },
+      {
+        "q": "क्या यह antibiotic है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "क्या सभी combination वैध हैं?",
+        "a": "नहीं, कई प्रतिबंधित हैं।"
+      },
+      {
+        "q": "bromhexine के साथ लें?",
+        "a": "बिना सलाह के नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "EMA: Ambroxol and bromhexine referral, safety information to be updated",
+      "url": "https://www.ema.europa.eu/en/documents/referral/ambroxol-and-bromhexine-article-31-referral-ambroxol-and-bromhexine-expectorants-safety-information-be-updated_en.pdf"
+    },
+    {
+      "title": "EMA PRAC assessment report: ambroxol and bromhexine",
+      "url": "https://www.ema.europa.eu/en/documents/referral/ambroxol-and-bromhexine-article-31-referral-prac-assessment-report_en.pdf"
+    },
+    {
+      "title": "CDSCO: List of drugs prohibited under Section 26A",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadAlertsFiles/banneddrugs.pdf"
+    }
+  ]
+}

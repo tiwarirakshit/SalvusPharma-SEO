@@ -1,0 +1,118 @@
+{
+  "slug": "cefixime",
+  "description": "Cefixime is a third-generation cephalosporin antibiotic taken by mouth for certain bacterial infections. It does not work against colds, flu or other viral infections. In India it is a Schedule H1 drug, so it is sold only on prescription and every retail sale is recorded in a separate register.",
+  "schedule": "Schedule H1 (prescription only, separate sales register)",
+  "mechanism": "Cefixime stops bacteria from building their cell wall, which kills susceptible organisms. It covers many Gram-negative bacteria and some Gram-positive ones, but not all. Using it without need encourages resistance, which is one reason India controls its sale under Schedule H1.",
+  "uses": [
+    "Susceptible urinary tract infections",
+    "Middle ear infections",
+    "Throat and tonsil infections",
+    "Bronchitis and other susceptible respiratory infections",
+    "Uncomplicated gonorrhoea as per current treatment guidelines",
+    "Other infections such as enteric fever only as a doctor judges under current guidance"
+  ],
+  "sideEffects": {
+    "common": [
+      "Diarrhoea",
+      "Nausea",
+      "Vomiting",
+      "Stomach pain",
+      "Gas or heartburn"
+    ],
+    "serious": [
+      "Severe allergic reaction with swelling or breathing difficulty",
+      "Severe watery or bloody diarrhoea, even months after the course",
+      "Serious skin reactions",
+      "New signs of infection after treatment"
+    ]
+  },
+  "precautions": [
+    "Not for people allergic to cefixime or other cephalosporins; tell the doctor about penicillin allergy",
+    "Tell the doctor about colitis or other gut disease, and kidney or liver disease, which may need dose adjustment",
+    "May reduce the effect of hormonal contraceptives; use additional protection",
+    "Some chewable tablets contain aspartame, relevant in phenylketonuria",
+    "Complete the prescribed course and do not reuse leftovers",
+    "Pregnancy: use only on a doctor's advice",
+    "Breastfeeding: it is not known whether it passes into human milk; use only on a doctor's advice"
+  ],
+  "forms": "Commonly seen as 100 mg and 200 mg tablets, dispersible tablets, dry syrup and combinations such as cefixime with ofloxacin or clavulanic acid.",
+  "storage": "Store as directed on the label; follow the discard date for reconstituted syrup.",
+  "tradeNote": "Cefixime is a major anti-infective prescribed by physicians, paediatricians, ENT specialists and gynaecologists. As a Schedule H1 drug, the pack carries a red Rx symbol and red-bordered warning box, and each retail supply must be entered in a separate register with prescriber, patient, drug and quantity, kept for three years. Wholesalers should supply only licensed buyers with batch-wise records.",
+  "faq": [
+    {
+      "q": "What is cefixime used for?",
+      "a": "It treats certain bacterial infections, such as urinary, ear, throat and chest infections. Only a doctor can decide whether it suits your infection."
+    },
+    {
+      "q": "Why is cefixime a Schedule H1 drug?",
+      "a": "India places several important antibiotics in Schedule H1 to curb misuse and resistance. It can be sold only on prescription, and the chemist must record the sale in a separate register."
+    },
+    {
+      "q": "Can I buy cefixime without a prescription?",
+      "a": "No. Retail sale needs a prescription from a registered medical practitioner. Buying antibiotics without one is risky and fuels resistance."
+    },
+    {
+      "q": "Can cefixime be taken for viral fever?",
+      "a": "No. It does not act on viruses. A doctor should find the cause of the fever before any antibiotic is considered."
+    },
+    {
+      "q": "Is cefixime safe if I am allergic to penicillin?",
+      "a": "Tell your doctor first. Some people with penicillin allergy also react to cephalosporins, especially if the earlier reaction was severe."
+    }
+  ],
+  "hi": {
+    "name": "सेफिक्साइम",
+    "title": "सेफिक्साइम के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "सेफिक्साइम सेफालोस्पोरिन वर्ग की एंटीबायोटिक है, जो कुछ बैक्टीरियल इन्फेक्शन में दी जाती है। भारत में यह Schedule H1 दवा है, इसलिए केवल पर्चे पर मिलती है। इसे डॉक्टर की सलाह पर ही लें।",
+    "uses": [
+      "पेशाब का इन्फेक्शन",
+      "कान और गले का इन्फेक्शन",
+      "ब्रोंकाइटिस और कुछ सांस के इन्फेक्शन",
+      "डॉक्टर की राय से कुछ अन्य बैक्टीरियल इन्फेक्शन"
+    ],
+    "howItWorks": "यह बैक्टीरिया की कोशिका दीवार बनने से रोकती है, जिससे वे मर जाते हैं।",
+    "sideEffects": [
+      "दस्त, मितली, उल्टी",
+      "पेट दर्द, गैस",
+      "गंभीर: एलर्जी, सांस में तकलीफ",
+      "गंभीर: तेज या खून वाले दस्त"
+    ],
+    "precautions": [
+      "cefixime या दूसरे cephalosporin से एलर्जी हो तो न लें; पेनिसिलिन एलर्जी के बारे में बताएं",
+      "colitis या आंत की दूसरी बीमारी और किडनी या लिवर की बीमारी बताएं; खुराक बदलनी पड़ सकती है",
+      "गर्भनिरोधक गोली का असर घट सकता है; अतिरिक्त सुरक्षा अपनाएं",
+      "कुछ chewable tablet में aspartame होता है, जो phenylketonuria में मायने रखता है",
+      "कोर्स पूरा करें और बची दवा दोबारा न लें",
+      "गर्भावस्था: डॉक्टर की सलाह पर ही लें",
+      "स्तनपान: मां के दूध में जाती है या नहीं, यह पता नहीं; डॉक्टर की सलाह पर ही लें"
+    ],
+    "faq": [
+      {
+        "q": "सेफिक्साइम किस काम आती है?",
+        "a": "पेशाब, कान, गले और छाती के कुछ बैक्टीरियल इन्फेक्शन में। डॉक्टर तय करते हैं।"
+      },
+      {
+        "q": "Schedule H1 का क्या मतलब है?",
+        "a": "ऐसी दवा सिर्फ पर्चे पर बिकती है और केमिस्ट को अलग रजिस्टर में बिक्री दर्ज करनी होती है।"
+      },
+      {
+        "q": "क्या वायरल बुखार में ले सकते हैं?",
+        "a": "नहीं। एंटीबायोटिक वायरस पर काम नहीं करती।"
+      },
+      {
+        "q": "पेनिसिलिन एलर्जी में क्या यह सुरक्षित है?",
+        "a": "पहले डॉक्टर को एलर्जी बताएं, कुछ लोगों को दोनों से रिएक्शन होता है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "MedlinePlus Drug Information: Cefixime",
+      "url": "https://medlineplus.gov/druginfo/meds/a690007.html"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act 1940 and Rules 1945 (Schedules H and H1, Rules 65 and 97)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

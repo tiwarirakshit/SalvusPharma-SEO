@@ -1,0 +1,120 @@
+{
+  "slug": "paradichlorobenzene-benzocaine",
+  "name": "Paradichlorobenzene + Benzocaine Ear Drops",
+  "therapeuticClass": "Ear wax softening drops",
+  "category": "analgesics-nsaids",
+  "aliases": [
+    "Ear wax drops",
+    "PDCB benzocaine chlorbutol turpentine oil"
+  ],
+  "metaTitle": "Paradichlorobenzene + Benzocaine Ear Drops",
+  "metaDescription": "Ear wax drops with paradichlorobenzene and benzocaine: what each does, when not to use them, side effects and the Indian status.",
+  "regulatoryNote": "We did not find paradichlorobenzene + benzocaine ear drops in the CDSCO prohibited lists checked in December 2026. The 2024 list prohibits gamma benzene hexachloride + benzocaine, a different product. Confirm approval of the exact composition with the manufacturer and licensing authority.",
+  "description": "Paradichlorobenzene with benzocaine is used in Indian ear drops meant to soften and loosen hard ear wax, usually along with chlorbutol and turpentine oil. It is an older formulation without strong modern trial evidence or US or EU prescription labelling. It must never go into an ear with a perforated eardrum, discharge or recent ear surgery.",
+  "schedule": "",
+  "mechanism": "Paradichlorobenzene and turpentine oil act as solvents that help break up wax. Benzocaine is a local anaesthetic that dulls discomfort in the canal. Chlorbutol, commonly the third ingredient, has mild preservative and soothing action. The drops do not treat ear infection.",
+  "uses": [
+    "Softening hard or impacted ear wax"
+  ],
+  "sideEffects": {
+    "common": [
+      "Warmth or stinging in the ear",
+      "Itching",
+      "Temporary blocked feeling as wax swells"
+    ],
+    "serious": [
+      "Allergic reaction with swelling or rash",
+      "Severe pain or dizziness if the drum is damaged",
+      "Methaemoglobinaemia from benzocaine, mainly in infants (blue or grey skin, breathlessness)"
+    ]
+  },
+  "precautions": [
+    "Do not use with a perforated eardrum or suspected perforation",
+    "Do not use with ear discharge, infection, eczema of the canal or grommets",
+    "Avoid in children under 2 years unless a doctor prescribes",
+    "Do not push the dropper or cotton buds into the ear",
+    "Stop if pain, hearing loss or dizziness develops",
+    "Ear drops only; do not swallow",
+    "Pregnancy and breastfeeding: use these ear drops only if a doctor advises, as safety has not been established"
+  ],
+  "forms": "Sold in India as small dropper bottles of ear drops, commonly with chlorbutol and turpentine oil. Strengths differ between products.",
+  "storage": "Close tightly after use and store away from heat and flame, as turpentine oil is flammable.",
+  "tradeNote": "A small-volume ENT item sold on general physician and ENT advice. Check the exact composition on each pack, store away from heat, and confirm the product holds a current manufacturing approval.",
+  "faq": [
+    {
+      "q": "What are paradichlorobenzene ear drops for?",
+      "a": "They soften hard ear wax so that it comes out more easily or can be removed by a doctor."
+    },
+    {
+      "q": "Can I use them for ear pain?",
+      "a": "Not without an examination. Ear pain may be infection or a damaged eardrum, where these drops can harm."
+    },
+    {
+      "q": "Are they safe for children?",
+      "a": "Ask a doctor first, and do not use under 2 years on your own. Benzocaine carries a blood oxygen risk in the very young."
+    },
+    {
+      "q": "My hearing got worse after the drops. Why?",
+      "a": "Softened wax can swell and block the canal for a while. If it persists or hurts, see a doctor."
+    },
+    {
+      "q": "Is this combination banned?",
+      "a": "We did not find it in the CDSCO prohibited lists checked. A different benzocaine mix, with gamma benzene hexachloride, is prohibited."
+    }
+  ],
+  "hi": {
+    "name": "पैराडाइक्लोरोबेंज़ीन + बेंज़ोकेन ईयर ड्रॉप",
+    "title": "कान का मैल नरम करने की ड्रॉप: उपयोग और सावधानियां",
+    "description": "यह कान का कड़ा मैल नरम करने की ड्रॉप है, जिसमें अक्सर chlorbutol और turpentine oil भी होते हैं। कान का पर्दा फटा हो तो कभी न डालें।",
+    "uses": [
+      "कान का कड़ा या जमा हुआ मैल नरम करना"
+    ],
+    "howItWorks": "solvent मैल को ढीला करते हैं और बेंज़ोकेन हल्का सुन्न करती है।",
+    "sideEffects": [
+      "गर्माहट या जलन",
+      "खुजली",
+      "थोड़ी देर कान बंद लगना",
+      "गंभीर: तेज दर्द, चक्कर",
+      "शिशु में त्वचा नीली पड़ना"
+    ],
+    "precautions": [
+      "पर्दा फटा हो या मवाद आता हो तो न डालें",
+      "2 साल से छोटे बच्चे में खुद से न डालें",
+      "कान में तीली न डालें",
+      "आग से दूर रखें",
+      "गर्भावस्था और स्तनपान: ये कान की बूंदें डॉक्टर की सलाह पर ही डालें, क्योंकि सुरक्षा स्थापित नहीं है"
+    ],
+    "faq": [
+      {
+        "q": "यह किस काम आती है?",
+        "a": "कान का कड़ा मैल नरम करने में।"
+      },
+      {
+        "q": "कान दर्द में डालें?",
+        "a": "पहले जांच कराएं।"
+      },
+      {
+        "q": "बच्चों को दे सकते हैं?",
+        "a": "डॉक्टर से पूछकर ही।"
+      },
+      {
+        "q": "ड्रॉप के बाद कम सुनाई दे तो?",
+        "a": "मैल फूल सकता है; बना रहे तो डॉक्टर को दिखाएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Apollo Pharmacy: benzocaine, chlorbutol, paradichlorobenzene and turpentine oil ear drops",
+      "url": "https://www.apollopharmacy.in/salt/BENZOCAINE%2BCHLORBUTOL%2BPARADICHLOROBENZENE%2BTURPENTINE%20OIL"
+    },
+    {
+      "title": "CDSCO: list of 156 prohibited FDCs dated 02.08.2024",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/List%20of%20Prohibited%20FDC%20drugs_%20156%20FDCs_%20dated%2002.08.2024.pdf"
+    },
+    {
+      "title": "CDSCO: consolidated list of drugs prohibited under Section 26A (status as on 22.11.2021)",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/Updated%20Banned%20Drugs%20List.pdf"
+    }
+  ]
+}

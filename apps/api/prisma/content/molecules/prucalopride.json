@@ -1,0 +1,116 @@
+{
+  "slug": "prucalopride",
+  "name": "Prucalopride",
+  "therapeuticClass": "5-HT4 agonist prokinetic",
+  "category": "gastroenterology-antacids",
+  "aliases": [
+    "Prucalopride succinate"
+  ],
+  "metaTitle": "Prucalopride: Uses in Constipation, Safety",
+  "metaDescription": "Prucalopride for chronic idiopathic constipation in adults: how it works, mood warning, bowel obstruction, kidney cautions and strengths.",
+  "description": "Prucalopride is a prokinetic medicine for chronic constipation of no known structural cause in adults, usually when ordinary laxatives have not worked. It stimulates bowel movement through serotonin 5-HT4 receptors. It must not be used with intestinal obstruction, and mood changes or suicidal thoughts should be reported at once.",
+  "schedule": "",
+  "mechanism": "Prucalopride selectively activates 5-HT4 receptors on gut nerves, which triggers stronger coordinated contractions that push stool through the colon. Unlike older agents such as cisapride, it has little action on the heart potassium channel. The result is more frequent, complete bowel movements over days to weeks.",
+  "uses": [
+    "Chronic constipation in adults when laxatives have not worked well enough"
+  ],
+  "sideEffects": {
+    "common": [
+      "Headache",
+      "Abdominal pain",
+      "Nausea",
+      "Diarrhoea",
+      "Bloating",
+      "Dizziness"
+    ],
+    "serious": [
+      "Suicidal thoughts or behaviour, or worsening depression",
+      "Severe or persistent diarrhoea with fainting or palpitations",
+      "Allergic reaction"
+    ]
+  },
+  "precautions": [
+    "Contraindicated with intestinal obstruction or perforation",
+    "Contraindicated in Crohn's disease, ulcerative colitis and toxic megacolon",
+    "Dose review in severe kidney impairment; not for patients on dialysis",
+    "Monitor mood, especially in the first weeks",
+    "Diarrhoea may reduce absorption of oral contraceptives",
+    "Pregnancy and breastfeeding: ask before use; it passes into breast milk and effects on the baby are not known"
+  ],
+  "forms": "Commonly marketed in India as 1 mg and 2 mg tablets.",
+  "storage": "Keep in the pack, below the label temperature, away from moisture and out of the reach of children.",
+  "tradeNote": "A specialist gastrointestinal product prescribed by gastroenterologists and physicians. Demand is smaller than for laxatives, so stock modestly, watch expiry and supply on prescription.",
+  "faq": [
+    {
+      "q": "What is prucalopride used for?",
+      "a": "Long-standing constipation in adults without an obvious blockage or disease cause, often after laxatives have failed."
+    },
+    {
+      "q": "How is it different from a laxative?",
+      "a": "It makes the colon contract through nerve receptors, while most laxatives soften or irritate stool."
+    },
+    {
+      "q": "What warning should families know?",
+      "a": "Report low mood, self-harm thoughts or unusual behaviour immediately and stop the medicine."
+    },
+    {
+      "q": "Who cannot take it?",
+      "a": "People with bowel obstruction or perforation, or severe inflammatory bowel disease."
+    },
+    {
+      "q": "What side effects appear early?",
+      "a": "Headache, tummy pain and loose stools are most common at the start and often settle."
+    }
+  ],
+  "hi": {
+    "name": "प्रूकैलोप्राइड",
+    "title": "प्रूकैलोप्राइड के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "प्रूकैलोप्राइड वयस्कों के पुराने कब्ज की दवा है, जब सामान्य laxative से लाभ न हो। यह आंत की गति बढ़ाती है।",
+    "uses": [
+      "वयस्कों का पुराना कब्ज, जब laxative से पूरा लाभ न हो"
+    ],
+    "howItWorks": "यह आंत के 5-HT4 receptor को सक्रिय कर संकुचन बढ़ाती है।",
+    "sideEffects": [
+      "सिरदर्द",
+      "पेट दर्द",
+      "मतली",
+      "दस्त",
+      "गंभीर: आत्महत्या के विचार"
+    ],
+    "precautions": [
+      "आंत में रुकावट में न लें",
+      "गंभीर आंत रोग में न लें",
+      "किडनी रोग बताएं; dialysis में न लें",
+      "मन में बदलाव पर तुरंत बताएं",
+      "गर्भावस्था और स्तनपान: लेने से पहले पूछें; दवा स्तन के दूध में जाती है और बच्चे पर असर ज्ञात नहीं है"
+    ],
+    "faq": [
+      {
+        "q": "यह कब दी जाती है?",
+        "a": "जब पुराना कब्ज laxative से ठीक न हो।"
+      },
+      {
+        "q": "क्या बच्चों के लिए है?",
+        "a": "नहीं, वयस्कों के लिए।"
+      },
+      {
+        "q": "मन उदास हो तो?",
+        "a": "दवा रोककर डॉक्टर से संपर्क करें।"
+      },
+      {
+        "q": "दस्त होने पर गर्भनिरोधक गोली?",
+        "a": "असर घट सकता है, पूछें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Prucalopride tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6d82dfbd-f171-4045-9f7a-268e189a658a"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Prucalopride",
+      "url": "https://medlineplus.gov/druginfo/meds/a619011.html"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "slug": "luliconazole",
+  "name": "Luliconazole",
+  "therapeuticClass": "Imidazole antifungal",
+  "category": "antifungals",
+  "aliases": [
+    "Luliconazole cream",
+    "लुलिकोनाज़ोल"
+  ],
+  "metaTitle": "Luliconazole Cream: Uses, Side Effects, Forms",
+  "metaDescription": "Luliconazole is a topical azole antifungal for ringworm, jock itch and athlete’s foot. Read its uses, side effects, precautions and forms.",
+  "description": "Luliconazole is an azole antifungal applied to the skin for fungal infections such as ringworm of the body, jock itch and athlete’s foot. It is for external use only, not for the eyes, mouth or vagina. Use it as prescribed by a registered medical practitioner.",
+  "schedule": "",
+  "mechanism": "Luliconazole blocks lanosterol demethylase, an enzyme the fungus needs to make ergosterol for its cell membrane. Without it, the membrane becomes faulty and fungal growth is stopped. It stays in the outer skin layer, so it is applied only to the affected area and its surroundings.",
+  "uses": [
+    "Athlete’s foot between the toes (interdigital tinea pedis)",
+    "Jock itch (tinea cruris)",
+    "Ringworm of the body (tinea corporis)"
+  ],
+  "sideEffects": {
+    "common": [
+      "Redness or burning at the application site"
+    ],
+    "serious": [
+      "Contact dermatitis",
+      "Cellulitis-like skin reaction"
+    ]
+  },
+  "precautions": [
+    "For skin use only; keep out of eyes, mouth and vagina",
+    "Stop and see a doctor if strong irritation or swelling occurs",
+    "Tell the doctor about allergy to other azole antifungals",
+    "Stopping as soon as itching stops can let the infection return",
+    "Avoid mixing with steroid creams unless a doctor prescribes it",
+    "In pregnancy, apply it only if a doctor advises",
+    "It is not known whether it passes into breast milk; ask a doctor first and do not apply it on the breast or nipple"
+  ],
+  "forms": "Commonly marketed in India as 1% cream, and also as lotion or solution.",
+  "storage": "Store as directed on the pack, usually below 25 to 30 degrees C, dry and away from light, out of the reach of children.",
+  "tradeNote": "Luliconazole belongs to the dermatology antifungal segment, prescribed mainly by dermatologists and general physicians. Demand tends to rise in hot and humid months. Keep tubes capped, note expiry dates and keep the sale records your drug licence requires.",
+  "faq": [
+    {
+      "q": "What is luliconazole cream used for?",
+      "a": "It treats fungal skin infections such as ringworm, jock itch and athlete’s foot. A doctor should confirm the rash is fungal, because eczema and other conditions can look similar."
+    },
+    {
+      "q": "Can luliconazole be used on the face or private parts?",
+      "a": "It is for skin use only and is not meant for the eyes, mouth or inside the vagina. Ask your doctor before using it on delicate areas."
+    },
+    {
+      "q": "How is luliconazole different from clotrimazole?",
+      "a": "Both are azole antifungals that act on the fungal membrane. Their approved regimens and length of use differ, so follow the prescription and do not swap them yourself."
+    },
+    {
+      "q": "Why does ringworm come back after luliconazole?",
+      "a": "Recurrence can follow early stopping, reinfection from clothes or family members, or steroid cream misuse. Tell your doctor if the rash returns."
+    },
+    {
+      "q": "Is luliconazole safe for children?",
+      "a": "Approval depends on age and infection site. A doctor should decide for any child."
+    }
+  ],
+  "hi": {
+    "name": "लुलिकोनाज़ोल",
+    "title": "लुलिकोनाज़ोल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "लुलिकोनाज़ोल त्वचा पर लगाने वाली एंटीफंगल दवा है, जो दाद, जांघ की खुजली और पैरों के फंगल संक्रमण में दी जाती है। केवल बाहरी उपयोग के लिए, डॉक्टर की सलाह पर।",
+    "uses": [
+      "दाद (शरीर का ringworm)",
+      "जांघ के जोड़ का फंगल संक्रमण",
+      "पैरों की उंगलियों के बीच का संक्रमण"
+    ],
+    "howItWorks": "यह फंगस की झिल्ली बनाने वाले एंजाइम को रोककर उसकी बढ़त थामती है।",
+    "sideEffects": [
+      "लगाने की जगह पर लालिमा या जलन",
+      "कभी-कभी तेज त्वचा प्रतिक्रिया"
+    ],
+    "precautions": [
+      "आंख, मुंह में न जाने दें",
+      "तेज जलन या सूजन हो तो डॉक्टर को दिखाएं",
+      "खुजली रुकते ही दवा बंद न करें",
+      "गर्भावस्था में डॉक्टर की सलाह पर ही लगाएं",
+      "स्तनपान: पता नहीं कि दवा मां के दूध में जाती है या नहीं; पहले डॉक्टर से पूछें और स्तन या निप्पल पर न लगाएं"
+    ],
+    "faq": [
+      {
+        "q": "लुलिकोनाज़ोल क्रीम किस काम आती है?",
+        "a": "दाद और दूसरे त्वचा फंगल संक्रमण में। पहले डॉक्टर से पक्का कराएं कि दाने फंगल ही हैं।"
+      },
+      {
+        "q": "क्या इसे चेहरे पर लगा सकते हैं?",
+        "a": "डॉक्टर की सलाह के बिना नाजुक जगहों पर न लगाएं; आंखों से दूर रखें।"
+      },
+      {
+        "q": "क्या स्टेरॉयड वाली क्रीम के साथ लगाएं?",
+        "a": "खुद से नहीं। स्टेरॉयड मिश्रण से संक्रमण बिगड़ सकता है।"
+      },
+      {
+        "q": "दाद दोबारा क्यों होता है?",
+        "a": "अधूरा इलाज, घर में दूसरे संक्रमित व्यक्ति या गीले कपड़े कारण हो सकते हैं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Luliconazole prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7ccda3ba-9c98-468d-83c6-7f0cc7c88c33"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

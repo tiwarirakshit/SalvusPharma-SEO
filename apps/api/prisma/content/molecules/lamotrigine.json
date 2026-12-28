@@ -1,0 +1,124 @@
+{
+  "slug": "lamotrigine",
+  "name": "Lamotrigine",
+  "therapeuticClass": "Antiepileptic and mood stabiliser",
+  "category": "neurology-neuropathic-pain",
+  "aliases": [
+    "lamotrigine DT"
+  ],
+  "metaTitle": "Lamotrigine: Uses, Rash Warning, Forms",
+  "metaDescription": "Lamotrigine treats epilepsy and bipolar I maintenance. The boxed warning for serious rash, valproate interaction, side effects and cautions.",
+  "description": "Lamotrigine is used for several types of epilepsy and to delay mood episodes in bipolar I disorder. It can cause serious, sometimes fatal skin rashes, so the dose is raised very slowly, especially with valproate. Any rash needs immediate medical advice.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Lamotrigine blocks voltage-sensitive sodium channels and reduces release of the excitatory transmitter glutamate. This stabilises overactive nerve membranes. It is cleared mainly by glucuronidation in the liver, which other medicines can slow or speed.",
+  "uses": [
+    "Add-on for partial-onset, primary generalised tonic-clonic and Lennox-Gastaut seizures",
+    "Monotherapy conversion for partial-onset seizures in older adolescents and adults",
+    "Maintenance treatment of bipolar I disorder"
+  ],
+  "sideEffects": {
+    "common": [
+      "Dizziness",
+      "Headache",
+      "Double vision",
+      "Sleepiness or insomnia",
+      "Nausea"
+    ],
+    "serious": [
+      "Stevens-Johnson syndrome and toxic epidermal necrolysis",
+      "Multi-organ hypersensitivity",
+      "Haemophagocytic lymphohistiocytosis",
+      "Aseptic meningitis",
+      "Suicidal thoughts"
+    ]
+  },
+  "precautions": [
+    "Boxed warning: serious skin rash, higher in children and with fast dose increases",
+    "Valproate roughly doubles lamotrigine levels",
+    "Carbamazepine, phenytoin and rifampicin lower levels",
+    "Oestrogen contraceptives lower levels and need dose review",
+    "Restarting after a gap needs gradual re-titration",
+    "Do not stop suddenly; heart conduction disease needs care",
+    "Pregnancy: do not start or stop on your own; levels change and the dose needs specialist review. Breastfeeding: it passes into milk, so ask first and watch the baby for sleepiness, poor feeding or rash"
+  ],
+  "forms": "Commonly marketed in India as 25 mg, 50 mg, 100 mg and 200 mg tablets, including dispersible and extended-release forms.",
+  "storage": "Store dispersible tablets in a tightly closed pack to keep out moisture.",
+  "tradeNote": "A neurology and psychiatry line prescribed by neurologists and psychiatrists. Starter and higher strengths should both be available so titration is not interrupted. Supply strictly on prescription and do not substitute release types.",
+  "faq": [
+    {
+      "q": "What is lamotrigine used for?",
+      "a": "For certain epilepsies and for preventing mood episodes in bipolar I disorder. It is not established for treating acute mania."
+    },
+    {
+      "q": "Why is the dose increased slowly?",
+      "a": "Fast increases raise the risk of a dangerous rash. Follow the schedule exactly."
+    },
+    {
+      "q": "What should I do if I get a rash?",
+      "a": "Contact a doctor at once. Fever, blisters, mouth sores or eye redness are emergency signs."
+    },
+    {
+      "q": "Does the contraceptive pill affect lamotrigine?",
+      "a": "Yes. Oestrogen can lower lamotrigine levels, and levels can rise in pill-free days. Tell your doctor."
+    },
+    {
+      "q": "Can I restart after missing several days?",
+      "a": "Do not resume the old dose without advice. A slow restart may be needed."
+    }
+  ],
+  "hi": {
+    "name": "लैमोट्रिजीन",
+    "title": "लैमोट्रिजीन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "लैमोट्रिजीन मिर्गी और bipolar I विकार में दी जाती है। इससे गंभीर त्वचा चकत्ते हो सकते हैं, इसलिए खुराक धीरे बढ़ाई जाती है। चकत्ते दिखें तो तुरंत डॉक्टर को बताएं।",
+    "uses": [
+      "focal, generalised tonic-clonic और Lennox-Gastaut वाली मिर्गी",
+      "bipolar I में mood के दौरे टालना"
+    ],
+    "howItWorks": "यह नसों के sodium channel रोककर glutamate घटाती है।",
+    "sideEffects": [
+      "चक्कर",
+      "सिरदर्द",
+      "दोहरा दिखना",
+      "गंभीर: त्वचा पर जानलेवा चकत्ते"
+    ],
+    "precautions": [
+      "खुराक खुद न बढ़ाएं",
+      "valproate बताएं",
+      "गर्भनिरोधक गोली बताएं",
+      "अचानक बंद न करें",
+      "गर्भावस्था: खुद शुरू या बंद न करें; दवा का स्तर बदलता है और विशेषज्ञ को खुराक की समीक्षा करनी होती है। स्तनपान: दवा दूध में जाती है, इसलिए पहले पूछें और बच्चे में नींद, कम दूध पीना या चकत्ते पर नजर रखें"
+    ],
+    "faq": [
+      {
+        "q": "खुराक धीरे क्यों बढ़ती है?",
+        "a": "चकत्ते का खतरा घटाने के लिए।"
+      },
+      {
+        "q": "चकत्ते हों तो?",
+        "a": "तुरंत डॉक्टर से मिलें।"
+      },
+      {
+        "q": "गोली छूट जाए कई दिन?",
+        "a": "डॉक्टर से पूछे बिना पुरानी खुराक न शुरू करें।"
+      },
+      {
+        "q": "क्या गर्भनिरोधक असर डालती है?",
+        "a": "हां, स्तर घट सकता है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Lamotrigine prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=003663e5-c0c7-4fc1-a64d-313f2a5b10d2"
+    },
+    {
+      "title": "MedlinePlus: Lamotrigine",
+      "url": "https://medlineplus.gov/druginfo/meds/a695007.html"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

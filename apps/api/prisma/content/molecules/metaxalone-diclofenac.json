@@ -1,0 +1,130 @@
+{
+  "slug": "metaxalone-diclofenac",
+  "name": "Metaxalone + Diclofenac",
+  "therapeuticClass": "Muscle relaxant and NSAID combination",
+  "category": "orthopedics",
+  "aliases": [
+    "Diclofenac potassium and metaxalone",
+    "मेटाक्सालोन डाइक्लोफेनाक"
+  ],
+  "metaTitle": "Metaxalone + Diclofenac: Uses, Side Effects",
+  "metaDescription": "Metaxalone with diclofenac for painful muscle spasm: what each part does, approval status, serious warnings and dosage forms in India.",
+  "components": [
+    "diclofenac"
+  ],
+  "regulatoryNote": "Metaxalone 400 mg with diclofenac potassium 50 mg tablets appears in the CDSCO list of FDCs approved by DCG(I) (22 February 2005). No prohibition of this pair was found in the CDSCO prohibition lists checked in December 2026. Other strengths or additions need their own approval.",
+  "description": "Metaxalone plus diclofenac combines a centrally acting muscle relaxant with an NSAID for short-term treatment of painful musculoskeletal conditions in adults. CDSCO lists the diclofenac potassium pairing as an approved combination. It should be used only on a registered medical practitioner’s prescription.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Diclofenac blocks cyclo-oxygenase and lowers prostaglandins, reducing pain and inflammation. Metaxalone’s action is thought to come from general calming of the central nervous system rather than a direct effect on muscle. It adds relief of spasm that an NSAID alone may not give.",
+  "uses": [
+    "Acute painful musculoskeletal conditions in adults, such as low back pain or strain with muscle spasm"
+  ],
+  "sideEffects": {
+    "common": [
+      "Drowsiness",
+      "Dizziness",
+      "Headache",
+      "Nausea",
+      "Stomach pain or acidity"
+    ],
+    "serious": [
+      "Stomach bleeding or ulcer",
+      "Heart attack or stroke",
+      "Kidney or liver injury",
+      "Serotonin syndrome with serotonergic medicines",
+      "Severe allergic or skin reaction"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in known tendency to drug-induced or other anaemias and in significant liver or kidney impairment (metaxalone)",
+    "Do not use around heart bypass surgery",
+    "Avoid alcohol and other sedatives",
+    "Care with blood thinners, antidepressants and blood pressure medicines",
+    "Pregnancy: avoid from about 20 weeks unless advised, and not at all from about 30 weeks. Breastfeeding: take only if a doctor decides it is needed",
+    "Not for children under the labelled age",
+    "Do not add a second NSAID"
+  ],
+  "forms": "Marketed in India as tablets, typically metaxalone 400 mg with diclofenac 50 mg.",
+  "storage": "Store as directed on the pack, usually below 25 to 30 degrees C, dry and away from light, out of the reach of children.",
+  "tradeNote": "This is an orthopaedic and pain segment product prescribed by orthopaedicians, physicians and physiotherapy clinics’ referring doctors. It is Schedule H, so supply on prescription and keep sale records.",
+  "faq": [
+    {
+      "q": "What is metaxalone with diclofenac used for?",
+      "a": "Short-term pain with muscle spasm, such as acute low back pain or strains, alongside rest and physiotherapy."
+    },
+    {
+      "q": "Is metaxalone plus diclofenac approved in India?",
+      "a": "The DCG(I) approval list shows metaxalone 400 mg with diclofenac potassium 50 mg, approved in February 2005 for acute painful musculoskeletal conditions in adults."
+    },
+    {
+      "q": "Can it make you sleepy?",
+      "a": "Yes. Metaxalone can cause drowsiness and dizziness, more so with alcohol. Avoid driving until you know the effect."
+    },
+    {
+      "q": "Why not use only a painkiller?",
+      "a": "A relaxant is added when spasm is a clear part of the pain. It also adds side effects, so doctors keep the course short."
+    },
+    {
+      "q": "Who should not take it?",
+      "a": "People with active ulcer, serious heart, kidney or liver disease, certain anaemias or allergy to NSAIDs should not take it without specialist advice."
+    }
+  ],
+  "hi": {
+    "name": "मेटाक्सालोन + डाइक्लोफेनाक",
+    "title": "मेटाक्सालोन + डाइक्लोफेनाक के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह मांसपेशी की ऐंठन वाले दर्द में दी जाने वाली मसल रिलैक्सेंट और दर्द निवारक की संयुक्त दवा है। डॉक्टर के पर्चे पर थोड़े समय के लिए।",
+    "uses": [
+      "वयस्कों में मांसपेशी की ऐंठन के साथ अचानक दर्द, जैसे कमर दर्द या मोच"
+    ],
+    "howItWorks": "डाइक्लोफेनाक सूजन-दर्द घटाता है और मेटाक्सालोन ऐंठन से राहत देता है।",
+    "sideEffects": [
+      "नींद, चक्कर",
+      "पेट में जलन",
+      "पेट में रक्तस्राव (गंभीर)",
+      "दिल और गुर्दे पर असर"
+    ],
+    "precautions": [
+      "अल्सर, गंभीर गुर्दे या लिवर रोग या खून की कमी की प्रवृत्ति हो तो न लें",
+      "शराब न लें",
+      "दूसरी दर्द दवा साथ न लें",
+      "गर्भावस्था: लगभग 20 हफ्ते से डॉक्टर की सलाह के बिना न लें, लगभग 30 हफ्ते से बिल्कुल नहीं",
+      "स्तनपान: डॉक्टर जरूरी समझें तभी लें"
+    ],
+    "faq": [
+      {
+        "q": "यह दवा कब दी जाती है?",
+        "a": "ऐंठन के साथ मांसपेशी या कमर दर्द में।"
+      },
+      {
+        "q": "क्या इससे नींद आती है?",
+        "a": "आ सकती है, इसलिए सावधानी रखें।"
+      },
+      {
+        "q": "क्या लंबे समय तक लें?",
+        "a": "नहीं, आम तौर पर थोड़े दिन।"
+      },
+      {
+        "q": "क्या खाली पेट लें?",
+        "a": "पर्चे के निर्देश मानें; पेट की तकलीफ हो तो डॉक्टर को बताएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Metaxalone prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a23ca660-b066-1396-e053-2a95a90a30b2"
+    },
+    {
+      "title": "DailyMed: Diclofenac sodium prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c7431496-c0ef-403a-9716-92d942709b3d"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to June 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalNewDrugs/dciApprovedfdc.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

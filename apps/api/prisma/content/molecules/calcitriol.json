@@ -1,0 +1,121 @@
+{
+  "slug": "calcitriol",
+  "name": "Calcitriol",
+  "therapeuticClass": "Active vitamin D analogue",
+  "category": "vitamins-minerals-nutraceuticals",
+  "aliases": [
+    "1,25-dihydroxycholecalciferol"
+  ],
+  "metaTitle": "Calcitriol: Uses, Side Effects, Precautions",
+  "metaDescription": "Calcitriol is active vitamin D for kidney bone disease and hypoparathyroidism. Read about high calcium risk, interactions and forms.",
+  "description": "Calcitriol is the active form of vitamin D. It is used for low calcium and bone disease in chronic kidney disease, including dialysis, for hypoparathyroidism and for some types of rickets. It is much more potent than ordinary vitamin D and can cause high calcium, so blood tests are needed.",
+  "schedule": "",
+  "mechanism": "Calcitriol binds vitamin D receptors in the gut, bone, kidney and parathyroid glands. It increases absorption of calcium and phosphate and suppresses parathyroid hormone. It does not need activation by the kidney, which matters in renal disease.",
+  "uses": [
+    "Hypocalcaemia and bone disease in patients on dialysis",
+    "Secondary hyperparathyroidism in chronic kidney disease before dialysis",
+    "Hypoparathyroidism",
+    "Vitamin D-resistant or dependent rickets"
+  ],
+  "sideEffects": {
+    "common": [
+      "Weakness or headache",
+      "Nausea and constipation",
+      "Dry mouth and metallic taste",
+      "Muscle or bone pain"
+    ],
+    "serious": [
+      "Hypercalcaemia",
+      "Kidney stones or calcium deposits in vessels and kidneys",
+      "Allergic reaction"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in high calcium or vitamin D toxicity",
+    "Do not add other vitamin D products unless advised",
+    "Monitor calcium, phosphate and kidney function",
+    "Magnesium antacids in dialysis patients raise magnesium",
+    "Thiazides can raise calcium; cholestyramine lowers absorption",
+    "Digoxin patients need close watch",
+    "Pregnancy: use only if a doctor finds the benefit justifies the risk. Breastfeeding: not advised while taking it"
+  ],
+  "forms": "Commonly marketed in India as 0.25 microgram soft gelatin capsules, often in combinations with calcium and other nutrients.",
+  "storage": "Protect soft capsules from heat, light and moisture as labelled.",
+  "tradeNote": "Calcitriol is widely sold in orthopaedic and nephrology combinations. Orthopaedicians and nephrologists prescribe it. Soft gelatin capsules are heat sensitive, so avoid hot storage, and do not market it as a daily tonic.",
+  "faq": [
+    {
+      "q": "Is calcitriol the same as vitamin D3?",
+      "a": "No. D3 (cholecalciferol) must be activated by the body. Calcitriol is already active and far more potent."
+    },
+    {
+      "q": "Why do kidney patients get calcitriol?",
+      "a": "Damaged kidneys cannot activate enough vitamin D, so calcium falls and parathyroid hormone rises."
+    },
+    {
+      "q": "What are the signs of too much calcitriol?",
+      "a": "Nausea, constipation, thirst, frequent urination, weakness and confusion can signal high calcium. See a doctor."
+    },
+    {
+      "q": "Can I take it with a calcium tablet?",
+      "a": "Only if your doctor advises both, as the pair can raise calcium. Testing guides the amount."
+    },
+    {
+      "q": "Can I take calcitriol for general weakness?",
+      "a": "No. It should follow a diagnosis, not be used as a tonic."
+    }
+  ],
+  "hi": {
+    "name": "कैल्सिट्रिओल",
+    "title": "कैल्सिट्रिओल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "कैल्सिट्रिओल vitamin D का सक्रिय रूप है, जो किडनी रोग में कम कैल्शियम और हड्डी रोग, और hypoparathyroidism में दी जाती है। ज्यादा लेने से कैल्शियम बढ़ सकता है।",
+    "uses": [
+      "डायलिसिस में कम कैल्शियम",
+      "किडनी रोग का secondary hyperparathyroidism",
+      "hypoparathyroidism",
+      "कुछ प्रकार के rickets"
+    ],
+    "howItWorks": "यह आंत से कैल्शियम का अवशोषण बढ़ाती और parathyroid हार्मोन घटाती है।",
+    "sideEffects": [
+      "कमजोरी",
+      "कब्ज",
+      "मुंह सूखना",
+      "गंभीर: कैल्शियम बढ़ना, पथरी"
+    ],
+    "precautions": [
+      "कैल्शियम ज्यादा हो तो न लें; नियमित जांच कराएं",
+      "अन्य vitamin D साथ न लें",
+      "digoxin हो तो बताएं",
+      "डॉक्टर की पर्ची पर ही लें",
+      "गर्भावस्था: डॉक्टर फायदा जोखिम से ज्यादा समझें तभी लें",
+      "स्तनपान: इस दवा के दौरान स्तनपान न कराने की सलाह है"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह साधारण vitamin D जैसी है?",
+        "a": "नहीं, यह ज्यादा ताकतवर है।"
+      },
+      {
+        "q": "ज्यादा कैल्शियम के लक्षण क्या हैं?",
+        "a": "प्यास, कब्ज, उल्टी और भ्रम।"
+      },
+      {
+        "q": "क्या टॉनिक की तरह लें?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "क्या धूप में रख सकते हैं?",
+        "a": "नहीं, गर्मी और रोशनी से बचाएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Calcitriol capsules prescribing information or drug label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ff8aa12c-e6de-4d9c-aaa8-f9528a578c35"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Calcitriol",
+      "url": "https://medlineplus.gov/druginfo/meds/a682335.html"
+    }
+  ]
+}

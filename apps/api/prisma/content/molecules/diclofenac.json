@@ -1,0 +1,124 @@
+{
+  "slug": "diclofenac",
+  "description": "Diclofenac is a non-steroidal anti-inflammatory drug (NSAID) used for pain and inflammation, including arthritis, painful periods and migraine in certain forms. It carries major warnings for heart attack, stroke and stomach bleeding. Tablets and injections need a prescription; use the lowest effective amount for the shortest time.",
+  "schedule": "Schedule H for oral and injectable forms (topical preparations are excluded from the Schedule)",
+  "mechanism": "Diclofenac blocks cyclo-oxygenase enzymes and so lowers prostaglandins, which drive pain, fever and inflammation. Prostaglandins also protect the stomach and help the kidneys and circulation, so blocking them can cause ulcers, fluid retention, kidney injury and raised cardiovascular risk. These effects depend on amount and duration.",
+  "uses": [
+    "Osteoarthritis",
+    "Rheumatoid arthritis",
+    "Ankylosing spondylitis",
+    "Mild to moderate acute pain",
+    "Painful menstrual periods",
+    "Migraine attacks, with specific formulations"
+  ],
+  "sideEffects": {
+    "common": [
+      "Diarrhoea or constipation",
+      "Gas or bloating",
+      "Headache",
+      "Dizziness",
+      "Ringing in the ears"
+    ],
+    "serious": [
+      "Heart attack or stroke, which can be fatal",
+      "Stomach or intestinal ulcer, bleeding or perforation",
+      "Kidney injury and fluid retention with swelling",
+      "Liver injury with jaundice",
+      "Severe skin or allergic reactions"
+    ]
+  },
+  "precautions": [
+    "Major warning: cardiovascular and gastrointestinal risk rises with higher amounts and longer use",
+    "Not right before or after heart bypass surgery (CABG), generally not after a recent heart attack, and not with active ulcer or bleeding",
+    "Avoid after aspirin or NSAID allergy or asthma",
+    "Caution in heart disease, high blood pressure, diabetes, kidney or liver disease and older age",
+    "Do not combine with other NSAIDs; tell the doctor about blood thinners, steroids, SSRIs and aspirin",
+    "Pregnancy: avoid in the last three months; from about 20 weeks, and earlier, use only if a doctor advises",
+    "Breastfeeding: it may pass into breast milk; use only on a doctor's advice"
+  ],
+  "forms": "Commonly seen as 50 mg tablets, 75 mg and 100 mg sustained-release tablets, injections, gels, eye drops, suppositories and combinations with paracetamol.",
+  "storage": "Store in a cool, dry place away from direct light, in the original pack, as directed on the label and out of reach of children.",
+  "tradeNote": "Diclofenac is a high-volume pain product prescribed by orthopaedic doctors, physicians, surgeons and dentists. Oral and injectable forms carry the Schedule H warning and need a prescription; topical gels fall outside that Schedule. Keep batch records and check combinations against the current banned FDC list.",
+  "faq": [
+    {
+      "q": "What is diclofenac used for?",
+      "a": "It relieves pain and inflammation, for example in arthritis, period pain and injuries. It does not treat the underlying cause."
+    },
+    {
+      "q": "Is diclofenac safe for the heart?",
+      "a": "It can raise the risk of heart attack and stroke, especially with long use or higher amounts. People with heart disease or high blood pressure should ask a doctor before using it."
+    },
+    {
+      "q": "Is diclofenac gel safer than tablets?",
+      "a": "Much less of the medicine reaches the blood from a gel, so risks are generally lower, though not zero. Do not use it on broken skin or along with NSAID tablets without advice."
+    },
+    {
+      "q": "Can diclofenac damage kidneys?",
+      "a": "It can cause kidney injury, especially with dehydration, older age, kidney disease or some blood pressure medicines and diuretics."
+    },
+    {
+      "q": "Can I take diclofenac for fever or dengue?",
+      "a": "Do not take it for unexplained fever. In suspected dengue, NSAIDs can increase bleeding risk. See a doctor."
+    }
+  ],
+  "hi": {
+    "name": "डाइक्लोफेनाक",
+    "title": "डाइक्लोफेनाक के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "डाइक्लोफेनाक दर्द और सूजन कम करने वाली NSAID दवा है। इससे हार्ट अटैक, स्ट्रोक और पेट से खून आने का गंभीर खतरा हो सकता है। गोली या इंजेक्शन डॉक्टर की सलाह और पर्चे पर ही लें।",
+    "uses": [
+      "गठिया और जोड़ों का दर्द",
+      "एंकायलोजिंग स्पॉन्डिलाइटिस",
+      "पीरियड का दर्द",
+      "कम से मध्यम तेज दर्द"
+    ],
+    "howItWorks": "यह प्रोस्टाग्लैंडिन बनना कम करती है, जिससे दर्द और सूजन घटती है।",
+    "sideEffects": [
+      "दस्त, कब्ज, गैस",
+      "सिर दर्द, चक्कर",
+      "गंभीर: हार्ट अटैक या स्ट्रोक",
+      "गंभीर: पेट में अल्सर या खून",
+      "गंभीर: किडनी या लिवर पर असर"
+    ],
+    "precautions": [
+      "बड़ी चेतावनी: ज्यादा मात्रा और लंबे इस्तेमाल से दिल और पेट-आंत का खतरा बढ़ता है",
+      "बाईपास सर्जरी (CABG) से ठीक पहले या बाद में न लें, हाल के हार्ट अटैक के बाद आम तौर पर न लें, और सक्रिय अल्सर या ब्लीडिंग में न लें",
+      "aspirin या दूसरी NSAID से एलर्जी या अस्थमा हुआ हो तो न लें",
+      "दिल की बीमारी, हाई BP, डायबिटीज, किडनी या लिवर की बीमारी और बुजुर्गों में सावधानी रखें",
+      "दूसरी NSAID साथ न लें; खून पतला करने वाली दवा, स्टेरॉयड, SSRI और aspirin के बारे में डॉक्टर को बताएं",
+      "गर्भावस्था: आखिरी तीन महीनों में न लें; लगभग 20 हफ्ते से, और उससे पहले भी, डॉक्टर कहें तभी लें",
+      "स्तनपान: दवा मां के दूध में जा सकती है; डॉक्टर की सलाह पर ही लें"
+    ],
+    "faq": [
+      {
+        "q": "डाइक्लोफेनाक किस काम आती है?",
+        "a": "गठिया, चोट और पीरियड जैसे दर्द और सूजन में।"
+      },
+      {
+        "q": "क्या यह दिल के लिए खतरनाक है?",
+        "a": "लंबे समय या ज्यादा मात्रा में लेने पर खतरा बढ़ता है। दिल या BP के मरीज डॉक्टर से पूछें।"
+      },
+      {
+        "q": "क्या जेल गोली से सुरक्षित है?",
+        "a": "जेल से दवा खून में कम जाती है, पर सावधानी फिर भी जरूरी है।"
+      },
+      {
+        "q": "क्या बुखार या डेंगू में ले सकते हैं?",
+        "a": "नहीं। डेंगू में खून बहने का खतरा बढ़ सकता है, डॉक्टर को दिखाएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "MedlinePlus Drug Information: Diclofenac",
+      "url": "https://medlineplus.gov/druginfo/meds/a689002.html"
+    },
+    {
+      "title": "NHS medicines guide: Diclofenac",
+      "url": "https://www.nhs.uk/medicines/diclofenac/"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act 1940 and Rules 1945 (Schedules H and H1, Rules 65 and 97)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

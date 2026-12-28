@@ -1,0 +1,128 @@
+{
+  "slug": "etoricoxib",
+  "name": "Etoricoxib",
+  "therapeuticClass": "Selective COX-2 inhibitor",
+  "category": "analgesics-nsaids",
+  "aliases": [],
+  "metaTitle": "Etoricoxib: Uses, Side Effects, Forms",
+  "metaDescription": "Etoricoxib is a COX-2 selective painkiller for arthritis, gout and short-term pain. See blood pressure, heart and pregnancy warnings.",
+  "regulatoryNote": "Etoricoxib alone is not on the CDSCO prohibited lists we checked in December 2026. Combinations need separate checking.",
+  "description": "Etoricoxib is a selective COX-2 inhibitor, a type of NSAID, used for osteoarthritis, rheumatoid arthritis, ankylosing spondylitis, acute gouty arthritis and short-term dental surgery pain. It can raise blood pressure and heart risk. It is not approved by the US FDA but is approved in Europe and India, on prescription.",
+  "schedule": "",
+  "mechanism": "Etoricoxib mainly blocks COX-2, the enzyme that rises at sites of inflammation, and largely spares COX-1 that protects the stomach lining. This lowers, but does not remove, ulcer risk. Effects on salt and water balance and on blood vessels explain its blood pressure and clotting concerns.",
+  "uses": [
+    "Osteoarthritis",
+    "Rheumatoid arthritis",
+    "Ankylosing spondylitis",
+    "Acute gouty arthritis",
+    "Short-term moderate pain after dental surgery"
+  ],
+  "sideEffects": {
+    "common": [
+      "Swelling of ankles",
+      "Raised blood pressure",
+      "Dizziness or headache",
+      "Abdominal pain or indigestion",
+      "Palpitations"
+    ],
+    "serious": [
+      "Heart attack or stroke",
+      "Heart failure",
+      "Very high blood pressure",
+      "Stomach bleeding",
+      "Kidney injury",
+      "Severe skin reaction"
+    ]
+  },
+  "precautions": [
+    "Do not use in ischaemic heart disease, stroke, peripheral artery disease or heart failure of NYHA class II to IV",
+    "Do not use if blood pressure stays above 140/90 mmHg",
+    "Not for pregnancy, breastfeeding or under 16 years",
+    "Avoid in active ulcer, inflammatory bowel disease and severe liver or kidney disease",
+    "Check blood pressure soon after starting",
+    "Care with warfarin, lithium, methotrexate and ACE inhibitors"
+  ],
+  "forms": "Commonly marketed in India as 60 mg, 90 mg and 120 mg tablets, and with paracetamol or thiocolchicoside.",
+  "storage": "Store the tablets in the original blister, protected from moisture, at the temperature shown on the carton.",
+  "tradeNote": "Etoricoxib is prescribed by orthopaedicians, rheumatologists and physicians. Treat it as a prescription medicine and check the schedule warning printed on the pack before supply; verify each combination against CDSCO lists.",
+  "faq": [
+    {
+      "q": "What is etoricoxib used for?",
+      "a": "Arthritis, ankylosing spondylitis, acute gout and short-term dental surgery pain. It eases pain and swelling but does not treat the underlying disease."
+    },
+    {
+      "q": "Why should blood pressure be checked?",
+      "a": "Etoricoxib can raise it, sometimes quickly. A check in the first weeks and then at intervals helps the doctor decide whether to continue."
+    },
+    {
+      "q": "Is etoricoxib approved in the USA?",
+      "a": "No, the US FDA has not approved it. It is authorised in European countries and in India."
+    },
+    {
+      "q": "Is it gentler on the stomach than other painkillers?",
+      "a": "It tends to cause fewer ulcers than older NSAIDs, but bleeding can still occur, and low dose aspirin reduces that advantage."
+    },
+    {
+      "q": "Can heart patients take it?",
+      "a": "People with established heart disease, stroke or significant heart failure should not take it. Tell your doctor your history."
+    }
+  ],
+  "hi": {
+    "name": "एटोरिकॉक्सिब",
+    "title": "एटोरिकॉक्सिब के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "एटोरिकॉक्सिब गठिया और gout के दर्द में दी जाने वाली, COX-2 रोकने वाली दवा है। यह BP और दिल का खतरा बढ़ा सकती है, इसलिए डॉक्टर की सलाह से ही लें।",
+    "uses": [
+      "osteoarthritis",
+      "rheumatoid arthritis",
+      "ankylosing spondylitis",
+      "gout का अचानक दौरा",
+      "दांत के ऑपरेशन का दर्द"
+    ],
+    "howItWorks": "यह सूजन वाले COX-2 enzyme को रोकती है।",
+    "sideEffects": [
+      "पैरों में सूजन",
+      "BP बढ़ना",
+      "चक्कर",
+      "अपच",
+      "गंभीर: सीने में दर्द"
+    ],
+    "precautions": [
+      "दिल की बीमारी या stroke में न लें",
+      "अनियंत्रित BP में न लें",
+      "गर्भावस्था और स्तनपान में न लें",
+      "16 साल से कम में नहीं"
+    ],
+    "faq": [
+      {
+        "q": "क्या BP के मरीज ले सकते हैं?",
+        "a": "BP काबू में न हो तो नहीं; डॉक्टर से पूछें।"
+      },
+      {
+        "q": "क्या यह अमेरिका में मंजूर है?",
+        "a": "नहीं, पर भारत और यूरोप में है।"
+      },
+      {
+        "q": "क्या पेट के लिए सुरक्षित है?",
+        "a": "खतरा कम है, खत्म नहीं।"
+      },
+      {
+        "q": "पैर सूज जाएं तो?",
+        "a": "डॉक्टर को बताएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "emc: Etoricoxib film-coated tablets, Summary of Product Characteristics",
+      "url": "https://www.medicines.org.uk/emc/product/100657/smpc"
+    },
+    {
+      "title": "CDSCO: Drugs prohibited under Section 26A, status as on 22.11.2021",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/Updated%20Banned%20Drugs%20List.pdf"
+    },
+    {
+      "title": "CDSCO: 156 fixed dose combinations prohibited, August 2024",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/List%20of%20Prohibited%20FDC%20drugs_%20156%20FDCs_%20dated%2002.08.2024.pdf"
+    }
+  ]
+}

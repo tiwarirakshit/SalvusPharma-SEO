@@ -1,0 +1,128 @@
+{
+  "slug": "progesterone",
+  "name": "Progesterone",
+  "therapeuticClass": "Progestogen hormone",
+  "category": "gynaecology",
+  "aliases": [
+    "Micronised progesterone",
+    "Natural progesterone"
+  ],
+  "metaTitle": "Progesterone: Uses, Side Effects, Forms",
+  "metaDescription": "Micronised progesterone for menstrual, menopausal and pregnancy support uses: clot and breast cancer warnings, peanut oil and forms.",
+  "description": "Progesterone is the natural hormone that prepares and supports the womb lining. Medicines containing it are used for absent periods, to protect the womb lining during oestrogen therapy after menopause and, in India and elsewhere, for fertility and pregnancy support under a gynaecologist. It is not suitable for people with certain clots or breast cancer.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Progesterone acts on receptors in the womb lining, changing it from a growing to a secretory state that can hold a pregnancy. When the hormone falls, the lining sheds. Micronising improves absorption by mouth, and vaginal forms deliver more directly to the womb.",
+  "uses": [
+    "Secondary amenorrhoea (absent periods)",
+    "Preventing womb lining overgrowth in post-menopausal women on oestrogen",
+    "Luteal phase support in assisted reproduction, where approved"
+  ],
+  "sideEffects": {
+    "common": [
+      "Drowsiness",
+      "Dizziness",
+      "Breast tenderness",
+      "Bloating",
+      "Headache",
+      "Mood change"
+    ],
+    "serious": [
+      "Blood clot in leg or lung",
+      "Stroke or heart attack",
+      "Breast cancer, and dementia from age 65, with combined hormone therapy",
+      "Sudden vision loss",
+      "Allergic reaction"
+    ]
+  },
+  "precautions": [
+    "Contraindicated with unexplained vaginal bleeding",
+    "Contraindicated with breast cancer or active or past clot, stroke or heart attack",
+    "Some capsules contain peanut oil",
+    "Care in liver disease, migraine, epilepsy and depression",
+    "Oral capsules can cause sleepiness; often taken at night",
+    "Use in pregnancy only as a gynaecologist prescribes, with a product meant for it; some oral capsule labels say not to use",
+    "It passes into breast milk, so tell the doctor if breastfeeding"
+  ],
+  "forms": "Commonly marketed in India as 100 mg, 200 mg and 400 mg soft capsules (oral or vaginal), sustained-release tablets, gel and injection.",
+  "storage": "Keep in the pack, below the label temperature, away from moisture and out of the reach of children.",
+  "tradeNote": "A gynaecology product prescribed by gynaecologists and fertility specialists. Keep oral, vaginal, gel and oily injection forms distinct, protect from heat, and supply only on prescription.",
+  "faq": [
+    {
+      "q": "What is progesterone used for?",
+      "a": "Irregular or absent periods, womb lining protection with oestrogen, and fertility or pregnancy support as a gynaecologist decides. In pregnancy, use only a product meant for it that your gynaecologist prescribes, because some oral capsule labels say not to use them then."
+    },
+    {
+      "q": "Does progesterone prevent miscarriage?",
+      "a": "It helps only in selected situations. It does not prevent every miscarriage, so a specialist must assess the case."
+    },
+    {
+      "q": "Can the same capsule be used vaginally?",
+      "a": "Some Indian products are approved for both routes and others are not. Follow the label and prescription."
+    },
+    {
+      "q": "Why do I feel sleepy after the capsule?",
+      "a": "Oral progesterone has a sedating effect. Doctors often suggest bedtime."
+    },
+    {
+      "q": "Is it safe with a peanut allergy?",
+      "a": "Some capsules contain peanut oil. Check the ingredients and tell your doctor."
+    }
+  ],
+  "hi": {
+    "name": "प्रोजेस्टेरोन",
+    "title": "प्रोजेस्टेरोन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "प्रोजेस्टेरोन गर्भाशय की परत को तैयार रखने वाला हार्मोन है। दवा के रूप में माहवारी की समस्या, menopause उपचार और गर्भावस्था सहायता में स्त्री रोग विशेषज्ञ देते हैं।",
+    "uses": [
+      "माहवारी रुकना (secondary amenorrhoea)",
+      "menopause के बाद oestrogen लेते समय गर्भाशय परत की सुरक्षा",
+      "IVF जैसे उपचार में सहायता, जहां स्वीकृत हो"
+    ],
+    "howItWorks": "यह गर्भाशय की परत को गर्भ ठहरने योग्य बनाता है।",
+    "sideEffects": [
+      "नींद",
+      "चक्कर",
+      "स्तन में दर्द",
+      "पेट फूलना",
+      "गंभीर: खून का थक्का, stroke, breast cancer का खतरा"
+    ],
+    "precautions": [
+      "थक्का, stroke, heart attack या breast cancer रहा हो तो न लें",
+      "बिना कारण योनि से रक्तस्राव हो तो न लें, जांच कराएं",
+      "मूंगफली एलर्जी बताएं",
+      "गर्भावस्था में खुद से न लें; स्त्री रोग विशेषज्ञ का लिखा उपयुक्त product ही लें (कुछ खाने वाले capsule के लेबल में मना है)",
+      "यह मां के दूध में जाता है; स्तनपान में डॉक्टर को बताएं"
+    ],
+    "faq": [
+      {
+        "q": "यह किस काम आता है?",
+        "a": "माहवारी और गर्भावस्था सहायता से जुड़े मामलों में। गर्भावस्था में स्त्री रोग विशेषज्ञ का लिखा उपयुक्त product ही लें, क्योंकि कुछ खाने वाले capsule के लेबल में मना है।"
+      },
+      {
+        "q": "क्या इससे हर गर्भपात रुकता है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "रात में क्यों लेते हैं?",
+        "a": "नींद आ सकती है।"
+      },
+      {
+        "q": "क्या बिना पर्ची लें?",
+        "a": "नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Progesterone capsules prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=41c9546c-a854-4395-9506-d1be61f4e60f"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Progesterone",
+      "url": "https://medlineplus.gov/druginfo/meds/a604017.html"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

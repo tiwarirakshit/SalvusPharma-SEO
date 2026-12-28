@@ -1,0 +1,123 @@
+{
+  "slug": "ofloxacin",
+  "description": "Ofloxacin is a fluoroquinolone antibiotic used to treat certain bacterial infections of the lungs, urinary tract, skin and reproductive organs. It does not work against colds or flu. It carries serious warnings for tendon, nerve and brain effects, so it is taken only as prescribed by a registered medical practitioner.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Ofloxacin blocks two bacterial enzymes, DNA gyrase and topoisomerase IV, which bacteria need to copy and repair their DNA. Without them the bacteria die. It has no action against viruses. Unnecessary use encourages resistant bacteria, so it is meant for infections where a doctor judges it appropriate.",
+  "uses": [
+    "Certain lower respiratory tract infections",
+    "Skin and soft tissue infections",
+    "Urinary tract and prostate infections",
+    "Certain sexually transmitted and pelvic infections",
+    "Used only when a doctor finds it appropriate"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea or vomiting",
+      "Diarrhoea or constipation",
+      "Headache",
+      "Dizziness",
+      "Difficulty sleeping",
+      "Change in taste or dry mouth"
+    ],
+    "serious": [
+      "Tendinitis or tendon rupture",
+      "Nerve damage with tingling, numbness or pain",
+      "Seizures, confusion, anxiety or other brain effects",
+      "Irregular heartbeat (QT prolongation)",
+      "Low or high blood sugar",
+      "Severe diarrhoea, allergic or skin reaction"
+    ]
+  },
+  "precautions": [
+    "Boxed warning: disabling and possibly permanent effects on tendons, nerves and the central nervous system; stop and contact a doctor at the first sign",
+    "Boxed warning: can worsen muscle weakness in myasthenia gravis; avoid",
+    "Tendon risk is higher above 60 years, with steroids or after organ transplant",
+    "Caution with epilepsy, aortic aneurysm, heart rhythm problems and diabetes",
+    "Antacids, iron, zinc, calcium and sucralfate reduce absorption if taken together",
+    "Avoid strong sunlight and use care while driving",
+    "Discuss pregnancy, breastfeeding, kidney disease and use in children with a doctor"
+  ],
+  "forms": "Commonly marketed in India as 200 mg and 400 mg tablets, suspension, infusion, eye and ear drops, and in combinations such as ofloxacin with ornidazole.",
+  "storage": "Store as directed on the pack, usually at room temperature, away from moisture, heat and direct light, and out of the reach of children.",
+  "tradeNote": "Ofloxacin is an anti-infective product used in several practice areas, where antibiotic stewardship matters. Usual prescribers include physicians, urologists, surgeons, gynaecologists, ENT and eye specialists. It is a Schedule H medicine, so supply only against a valid prescription and keep the purchase and sale records that your drug licence requires.",
+  "faq": [
+    {
+      "q": "What is ofloxacin used for?",
+      "a": "Ofloxacin is used for certain bacterial infections such as some chest, urinary, skin, prostate and pelvic infections. It does not treat viral colds or flu. A doctor must decide if an antibiotic is needed."
+    },
+    {
+      "q": "Can ofloxacin be taken for loose motions?",
+      "a": "Most loose motions do not need an antibiotic, and the main need is fluid replacement. Ofloxacin should be taken for diarrhoea only if a doctor diagnoses a bacterial cause and prescribes it."
+    },
+    {
+      "q": "Can ofloxacin damage tendons?",
+      "a": "Yes. Tendon pain, swelling or rupture can occur during treatment or months later, especially in older people or those on steroids. Stop and contact your doctor if a tendon hurts."
+    },
+    {
+      "q": "Can I take ofloxacin with milk, antacids or supplements?",
+      "a": "Antacids and supplements containing aluminium, magnesium, calcium, iron or zinc can block absorption. Ask your doctor or pharmacist how far apart to take them."
+    },
+    {
+      "q": "Should I stop ofloxacin when I feel better?",
+      "a": "Do not stop or extend the course on your own. Take it as prescribed, and contact your doctor promptly if you notice tendon, nerve or mood symptoms."
+    }
+  ],
+  "hi": {
+    "name": "ओफ्लोक्सासिन",
+    "title": "ओफ्लोक्सासिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "ओफ्लोक्सासिन fluoroquinolone antibiotic है, जो कुछ बैक्टीरियल इन्फेक्शन में दी जाती है। सर्दी-फ्लू पर असर नहीं करती। इससे नस और tendon को गंभीर नुकसान हो सकता है, इसलिए डॉक्टर की सलाह पर ही लें।",
+    "uses": [
+      "कुछ फेफड़ों के इन्फेक्शन",
+      "त्वचा के इन्फेक्शन",
+      "पेशाब और prostate के इन्फेक्शन",
+      "कुछ pelvic और यौन संचारित इन्फेक्शन"
+    ],
+    "howItWorks": "यह बैक्टीरिया के DNA बनाने वाले एंजाइम रोकती है, जिससे बैक्टीरिया मर जाते हैं।",
+    "sideEffects": [
+      "मतली",
+      "दस्त",
+      "सिरदर्द और चक्कर",
+      "गंभीर: tendon में दर्द या टूटना",
+      "हाथ-पैर में झनझनाहट, दौरे या भ्रम"
+    ],
+    "precautions": [
+      "myasthenia gravis में न लें",
+      "60 साल से ऊपर या steroid लेने वाले खास सावधानी रखें",
+      "antacid, iron, zinc साथ में न लें",
+      "तेज धूप से बचें",
+      "गर्भावस्था, स्तनपान और बच्चों में डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "ओफ्लोक्सासिन किस काम आती है?",
+        "a": "कुछ बैक्टीरियल इन्फेक्शन में। डॉक्टर की सलाह पर ही लें।"
+      },
+      {
+        "q": "क्या दस्त में ले सकते हैं?",
+        "a": "ज्यादातर दस्त में antibiotic की जरूरत नहीं होती, ORS जरूरी है। डॉक्टर के कहे बिना न लें।"
+      },
+      {
+        "q": "क्या इससे पैर की नस या tendon पर असर होता है?",
+        "a": "हां। दर्द या सूजन हो तो दवा रोककर तुरंत डॉक्टर से बात करें।"
+      },
+      {
+        "q": "आराम होने पर course रोक दें?",
+        "a": "खुद से न रोकें, डॉक्टर के अनुसार लें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Ofloxacin tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=93ed9f70-b44f-496b-bdfc-c1bd5f1c260b"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Ofloxacin",
+      "url": "https://medlineplus.gov/druginfo/meds/a691005.html"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

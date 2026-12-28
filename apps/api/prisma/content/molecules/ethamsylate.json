@@ -1,0 +1,123 @@
+{
+  "slug": "ethamsylate",
+  "name": "Ethamsylate",
+  "therapeuticClass": "Haemostatic",
+  "category": "gynaecology",
+  "aliases": [
+    "etamsylate"
+  ],
+  "metaTitle": "Ethamsylate: Uses, Side Effects, Forms",
+  "metaDescription": "Ethamsylate is a haemostatic for capillary bleeding around surgery. See its uses, the heavy periods caution, porphyria warning and Indian forms.",
+  "description": "Ethamsylate, also spelt etamsylate, is a haemostatic medicine that reduces oozing from small blood vessels. It is prescribed for some surgical bleeding. UK NICE guidance says it should not be used for heavy menstrual bleeding. It does not replace a search for the cause of bleeding and needs a prescription.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Ethamsylate appears to strengthen capillary walls and help platelets stick at the site of small vessel injury. It does not act as a clotting factor and does not work like antifibrinolytic drugs. The exact mechanism is not fully settled. It therefore suits oozing more than bleeding from a large vessel.",
+  "uses": [
+    "Capillary (small vessel) bleeding, including around surgery",
+    "Prevention of periventricular haemorrhage in low birth weight newborns, injection, under specialist care"
+  ],
+  "sideEffects": {
+    "common": [
+      "Headache",
+      "Nausea",
+      "Diarrhoea",
+      "Skin rash",
+      "Tiredness"
+    ],
+    "serious": [
+      "Severe allergic reaction, including with sulphite-containing injection",
+      "Fall in blood pressure during injection",
+      "Attack of acute porphyria"
+    ]
+  },
+  "precautions": [
+    "Do not use in acute porphyria or known allergy to ethamsylate",
+    "Injections containing sulphites can trigger asthma in sensitive people",
+    "Fever during treatment should be reported and the doctor may stop it",
+    "Heavy or unusual bleeding needs examination for fibroids, polyps, pregnancy problems or cancer",
+    "Pregnancy use is the doctor’s decision; breastfeeding is not advised during treatment"
+  ],
+  "forms": "Commonly marketed in India as 250 mg and 500 mg tablets and as injection, and in combination with tranexamic acid.",
+  "storage": "Store ampoules and tablets away from light and heat as the label directs; discard discoloured injection.",
+  "tradeNote": "Ethamsylate sits in the haemostatic group used by surgeons and gynaecologists, with tablet and ampoule lines. It is a Schedule H medicine; keep prescriptions and batch records, and protect ampoules from light and breakage.",
+  "faq": [
+    {
+      "q": "What is ethamsylate used for?",
+      "a": "Mainly to reduce small vessel bleeding, such as some surgical oozing. The doctor first looks for the reason behind the bleeding."
+    },
+    {
+      "q": "How is ethamsylate different from tranexamic acid?",
+      "a": "Tranexamic acid stops clots from breaking down, while ethamsylate acts on small vessels and platelets. They are not interchangeable."
+    },
+    {
+      "q": "Is it used for heavy periods?",
+      "a": "Some labels list it, but UK NICE guidance says etamsylate should not be used for heavy menstrual bleeding. Ask a gynaecologist about treatments with better evidence."
+    },
+    {
+      "q": "Is it approved in the US?",
+      "a": "It is not an approved medicine in the United States. It has been licensed in some European countries and is marketed in India."
+    },
+    {
+      "q": "Who must not take it?",
+      "a": "People with acute porphyria or allergy to the drug. Those with asthma should ask about sulphites in the injection."
+    }
+  ],
+  "hi": {
+    "name": "एथामसाइलेट",
+    "title": "एथामसाइलेट के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "एथामसाइलेट खून की छोटी नलियों से रिसने वाले खून को कम करने की दवा है, जो कुछ ऑपरेशन के रक्तस्राव में दी जाती है। UK की NICE guidance के अनुसार भारी माहवारी में इसका उपयोग नहीं करना चाहिए।",
+    "uses": [
+      "छोटी रक्त नलियों से रिसाव, जैसे ऑपरेशन के आसपास",
+      "कम वजन वाले नवजात में दिमाग के रक्तस्राव से बचाव, केवल विशेषज्ञ की देखरेख में injection"
+    ],
+    "howItWorks": "यह capillary की दीवार और platelet के चिपकने में मदद करता है।",
+    "sideEffects": [
+      "सिरदर्द",
+      "मितली",
+      "दस्त",
+      "त्वचा पर चकत्ते",
+      "गंभीर: एलर्जी"
+    ],
+    "precautions": [
+      "porphyria में न लें",
+      "दमा हो तो injection से पहले बताएं",
+      "रक्तस्राव का कारण जांचें",
+      "गर्भावस्था में डॉक्टर से पूछें; इलाज के दौरान स्तनपान की सलाह नहीं है"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह हार्मोन है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "क्या यह tranexamic acid जैसा ही है?",
+        "a": "नहीं, दोनों अलग तरह से काम करते हैं।"
+      },
+      {
+        "q": "क्या भारी माहवारी में ले सकते हैं?",
+        "a": "UK की NICE guidance के अनुसार इसमें इसका उपयोग नहीं करना चाहिए। डॉक्टर से जांच कराएं।"
+      },
+      {
+        "q": "बुखार आ जाए तो?",
+        "a": "डॉक्टर को तुरंत बताएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "HPRA Ireland: Dicynene (etamsylate) injection, Summary of Product Characteristics",
+      "url": "https://assets.hpra.ie/products/Human/24890/LicenseSPC_PA1108-001-001_17072014154114.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    },
+    {
+      "title": "Torrent Pharma: Styptovit E (etamsylate 500 mg tablets) product information",
+      "url": "https://torrentpharma.com/assets/3101_ebc26ba1a9.pdf"
+    },
+    {
+      "title": "NICE: heavy menstrual bleeding, full guideline (etamsylate section)",
+      "url": "https://www.nice.org.uk/guidance/ng88/evidence/full-guideline-pdf-4782291810"
+    }
+  ]
+}

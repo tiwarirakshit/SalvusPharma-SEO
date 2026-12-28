@@ -1,0 +1,117 @@
+{
+  "slug": "permethrin",
+  "name": "Permethrin",
+  "therapeuticClass": "Synthetic pyrethroid (scabies and lice)",
+  "category": "dermatology",
+  "aliases": [
+    "Permethrin cream",
+    "Permethrin lotion"
+  ],
+  "metaTitle": "Permethrin: Uses for Scabies and Head Lice",
+  "metaDescription": "Permethrin 5% cream for scabies and 1% lotion for head lice: how it works, correct-use cautions, side effects and household measures.",
+  "description": "Permethrin is an insect-killing medicine applied to the skin or hair. The 5% cream treats scabies and the 1% lotion treats head lice. It is for external use only. Success depends on following the label exactly and treating close contacts together where the doctor advises, otherwise reinfestation is common.",
+  "schedule": "",
+  "mechanism": "Permethrin disturbs sodium channels in the nerve cells of mites and lice, keeping them open. The parasite is paralysed and dies. Human skin absorbs very little and breaks it down quickly, which explains its good safety when applied as directed.",
+  "uses": [
+    "Scabies (5% cream)",
+    "Head lice (1% lotion or rinse)"
+  ],
+  "sideEffects": {
+    "common": [
+      "Burning or stinging",
+      "Itching",
+      "Redness",
+      "Numbness or tingling"
+    ],
+    "serious": [
+      "Allergic reaction with rash or breathing trouble",
+      "Secondary skin infection from scratching needing treatment"
+    ]
+  },
+  "precautions": [
+    "Do not use with allergy to pyrethroids or pyrethrins",
+    "External use only; avoid eyes, nose and mouth",
+    "Ask a doctor before use in infants under 2 months",
+    "Itching may persist for weeks after successful treatment",
+    "Wash clothing and bedding used recently in hot water",
+    "In pregnancy, use only if a doctor finds it clearly needed",
+    "While breastfeeding, ask the doctor first and keep it off the nipple area"
+  ],
+  "forms": "Commonly marketed in India as 5% cream and lotion, 1% lotion or shampoo, and soap.",
+  "storage": "Keep below the temperature stated on the pack, away from damp and sunlight, and out of the reach of children.",
+  "tradeNote": "A dermatology product where one household may need several packs at once. Prescribers are dermatologists, paediatricians and general physicians. Keep the 1% and 5% strengths clearly separate to avoid dispensing errors.",
+  "faq": [
+    {
+      "q": "What is permethrin used for?",
+      "a": "The 5% cream is for scabies and the 1% preparation is for head lice. They are not interchangeable."
+    },
+    {
+      "q": "Why am I still itching after treatment?",
+      "a": "Itching from dead mites can continue for two to four weeks. New burrows or rash needs a doctor's check."
+    },
+    {
+      "q": "Do family members need treatment for scabies?",
+      "a": "Usually close contacts are treated at the same time, even without itching. Follow your doctor's advice."
+    },
+    {
+      "q": "Can permethrin be used on babies?",
+      "a": "The 5% cream is generally labelled from 2 months of age. A doctor should guide use in any infant."
+    },
+    {
+      "q": "Is permethrin safe on broken skin?",
+      "a": "Irritation is more likely. Tell the doctor if the skin is raw, infected or has eczema."
+    }
+  ],
+  "hi": {
+    "name": "परमेथ्रिन",
+    "title": "परमेथ्रिन के उपयोग: खाज (scabies) और जूं",
+    "description": "परमेथ्रिन त्वचा या बालों पर लगाने की दवा है। 5% क्रीम खाज (scabies) में और 1% लोशन सिर की जूं में काम आता है। केवल बाहरी उपयोग करें।",
+    "uses": [
+      "खाज (scabies, 5% क्रीम)",
+      "सिर की जूं (1% लोशन)"
+    ],
+    "howItWorks": "यह परजीवी की नसों को लकवाग्रस्त करके उन्हें मार देती है।",
+    "sideEffects": [
+      "जलन",
+      "खुजली",
+      "लाली",
+      "झनझनाहट",
+      "गंभीर: एलर्जी वाली सूजन"
+    ],
+    "precautions": [
+      "आंख-मुंह से बचाएं",
+      "2 महीने से छोटे शिशु में डॉक्टर से पूछें",
+      "कपड़े और बिस्तर गर्म पानी से धोएं",
+      "गर्भावस्था में डॉक्टर जरूरी मानें तभी लगाएं",
+      "स्तनपान में पहले डॉक्टर से पूछें और निप्पल के आसपास न लगाएं"
+    ],
+    "faq": [
+      {
+        "q": "5% और 1% में क्या फर्क है?",
+        "a": "5% खाज के लिए, 1% जूं के लिए।"
+      },
+      {
+        "q": "इलाज के बाद भी खुजली क्यों?",
+        "a": "कुछ हफ्तों तक रह सकती है।"
+      },
+      {
+        "q": "क्या परिवार को भी इलाज चाहिए?",
+        "a": "खाज में अक्सर हां।"
+      },
+      {
+        "q": "क्या निगल सकते हैं?",
+        "a": "बिल्कुल नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Permethrin cream 5% prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=31de941a-d5b9-8de5-6695-daca8b57d010"
+    },
+    {
+      "title": "DailyMed: Permethrin lotion for head lice prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4ddc2aef-daef-13a9-e063-6394a90af3e3"
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "slug": "ondansetron",
+  "description": "Ondansetron is a serotonin 5-HT3 receptor blocker used to prevent nausea and vomiting caused by cancer chemotherapy, radiotherapy and surgery. It can affect heart rhythm, especially in people with long QT syndrome or low potassium or magnesium. It is used as prescribed by a registered medical practitioner.",
+  "schedule": "",
+  "mechanism": "Chemotherapy, radiation and surgery can release serotonin in the gut, which activates 5-HT3 receptors on nerves that signal the vomiting centre in the brain. Ondansetron blocks these receptors in the gut and the brain, reducing nausea and vomiting. It is much less useful for motion sickness, which works through other pathways.",
+  "uses": [
+    "Nausea and vomiting due to cancer chemotherapy",
+    "Nausea and vomiting due to radiotherapy",
+    "Prevention of nausea and vomiting after surgery"
+  ],
+  "sideEffects": {
+    "common": [
+      "Headache",
+      "Constipation",
+      "Tiredness or drowsiness",
+      "Weakness",
+      "Chills or fever"
+    ],
+    "serious": [
+      "Irregular heartbeat or QT prolongation",
+      "Serotonin syndrome with other serotonin medicines",
+      "Severe allergic reaction",
+      "Temporary vision changes",
+      "Chest pain or signs of reduced blood flow to the heart"
+    ]
+  },
+  "precautions": [
+    "Contraindicated with apomorphine because of severe low blood pressure and loss of consciousness",
+    "Avoid in congenital long QT syndrome; caution with heart failure, slow heartbeat and QT-prolonging medicines, and correct low potassium or magnesium first",
+    "Watch for serotonin syndrome with SSRIs, SNRIs, tramadol and similar medicines",
+    "It may hide signs of bowel obstruction after abdominal surgery; liver disease needs dose review",
+    "Some mouth-dissolving tablets contain aspartame",
+    "Pregnancy: UK labelling says not to use it in the first three months (possible cleft lip or palate risk); later only on a doctor's advice",
+    "Breastfeeding: UK labelling advises not to breastfeed while taking it, though low levels are reported in milk; ask the doctor"
+  ],
+  "forms": "Commonly marketed in India as 4 mg and 8 mg tablets and mouth-dissolving tablets, oral solution and injection.",
+  "storage": "Store as directed on the pack, usually at room temperature, away from moisture, heat and direct light, and out of the reach of children.",
+  "tradeNote": "Ondansetron is an antiemetic stocked by both retail and hospital channels. Usual prescribers include oncologists, surgeons, anaesthetists, paediatricians and physicians. Supply as advised by a registered medical practitioner, keep batch and expiry records, and confirm the current schedule status with your State Drugs Control authority.",
+  "faq": [
+    {
+      "q": "What is ondansetron used for?",
+      "a": "Ondansetron prevents nausea and vomiting from chemotherapy, radiotherapy and surgery. Doctors may also use it for other causes of vomiting. The reason for repeated vomiting should be checked."
+    },
+    {
+      "q": "Can ondansetron be given to children for vomiting?",
+      "a": "Only a doctor should decide. In a child with vomiting, fluids and checking for dehydration matter most, and danger signs such as blood, green vomit or drowsiness need urgent care."
+    },
+    {
+      "q": "Is ondansetron safe in pregnancy?",
+      "a": "UK labelling says not to use ondansetron in the first three months of pregnancy, because of a possible risk of cleft lip or palate. Later in pregnancy, take it only on a doctor's advice. Tell your gynaecologist if you are or may be pregnant."
+    },
+    {
+      "q": "Does ondansetron affect the heart?",
+      "a": "It can prolong the QT interval and cause an irregular heartbeat. Tell your doctor about heart disease, family history of sudden death and all medicines. Fainting or palpitations need urgent care."
+    },
+    {
+      "q": "Why does ondansetron cause constipation?",
+      "a": "It slows movement in the bowel. Mention it to your doctor if it is troublesome, and seek care for severe abdominal pain or swelling."
+    }
+  ],
+  "hi": {
+    "name": "ओनडेनसेट्रॉन",
+    "title": "ओनडेनसेट्रॉन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "ओनडेनसेट्रॉन उल्टी और मतली रोकने की दवा है, खासकर chemotherapy, radiotherapy और operation के बाद। दिल की धड़कन पर असर हो सकता है, इसलिए डॉक्टर की सलाह पर ही लें।",
+    "uses": [
+      "chemotherapy से होने वाली उल्टी",
+      "radiotherapy से होने वाली उल्टी",
+      "operation के बाद उल्टी रोकना"
+    ],
+    "howItWorks": "यह serotonin के 5-HT3 receptor को रोकती है, जो उल्टी का संकेत दिमाग तक पहुंचाते हैं।",
+    "sideEffects": [
+      "सिरदर्द",
+      "कब्ज",
+      "थकान",
+      "गंभीर: धड़कन अनियमित होना या बेहोशी",
+      "एलर्जी"
+    ],
+    "precautions": [
+      "apomorphine के साथ न लें; BP बहुत गिर सकता है और बेहोशी हो सकती है",
+      "जन्मजात long QT में न लें; हार्ट फेल्योर, धीमी धड़कन और QT बढ़ाने वाली दवाओं के साथ सावधानी, और potassium या magnesium की कमी पहले ठीक करें",
+      "SSRI, SNRI, tramadol जैसी दवाओं के साथ serotonin syndrome पर नजर रखें",
+      "पेट के ऑपरेशन के बाद आंत की रुकावट के लक्षण छिपा सकती है; लिवर रोग में खुराक की समीक्षा जरूरी है",
+      "कुछ मुंह में घुलने वाली tablet में aspartame होता है",
+      "गर्भावस्था: UK लेबल के अनुसार पहले तीन महीनों में न लें (कटे होंठ या तालू का संभावित खतरा); बाद में भी डॉक्टर की सलाह पर ही",
+      "स्तनपान: दूध में कम मात्रा पाई गई है, फिर भी UK लेबल इसे लेते समय स्तनपान न कराने की सलाह देता है; डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "ओनडेनसेट्रॉन किस काम आती है?",
+        "a": "उल्टी और मतली रोकने में। डॉक्टर की सलाह पर ही लें।"
+      },
+      {
+        "q": "क्या बच्चों को दे सकते हैं?",
+        "a": "केवल डॉक्टर की सलाह पर। पानी की कमी का ध्यान रखें।"
+      },
+      {
+        "q": "क्या गर्भावस्था में ले सकते हैं?",
+        "a": "UK लेबल के अनुसार गर्भावस्था के पहले तीन महीनों में न लें, क्योंकि कटे होंठ या तालू का संभावित खतरा है। बाद में भी डॉक्टर की सलाह पर ही लें।"
+      },
+      {
+        "q": "क्या इससे कब्ज होता है?",
+        "a": "हां, हो सकता है। ज्यादा पेट दर्द या फूलना हो तो डॉक्टर को दिखाएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Ondansetron tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00327696-c496-4c83-a63e-9e29fd6246d4"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Ondansetron",
+      "url": "https://medlineplus.gov/druginfo/meds/a601209.html"
+    }
+  ]
+}

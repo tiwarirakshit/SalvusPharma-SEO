@@ -1,0 +1,144 @@
+{
+  "slug": "nimesulide-paracetamol",
+  "name": "Nimesulide + Paracetamol",
+  "therapeuticClass": "NSAID and analgesic-antipyretic combination",
+  "category": "analgesics-nsaids",
+  "aliases": [
+    "Paracetamol and nimesulide",
+    "निमेसुलाइड पैरासिटामोल"
+  ],
+  "metaTitle": "Nimesulide + Paracetamol: Ban Status, Safety",
+  "metaDescription": "Nimesulide with paracetamol in India: dispersible tablets are banned, under-12s must not use nimesulide, plus liver warnings and limits.",
+  "components": [
+    "paracetamol"
+  ],
+  "regulatoryNote": "Banned in part. Nimesulide + Paracetamol dispersible tablets are prohibited (14 FDC list dated 2 June 2023, S.O. 2394(E); also in the 2016 list). Nimesulide formulations for children below 12 years are prohibited. Immediate-release oral nimesulide above 100 mg was prohibited by a Section 26A notification of 29 December 2025. The injection (S.O. 4393(E)) and suspension (S.O. 4413(E)) were also prohibited on 7 September 2018. Nimesulide 100 mg + Paracetamol 500 mg tablets appear in the DCG(I) approved FDC list. Verify the current status with CDSCO.",
+  "description": "Nimesulide plus paracetamol is a pain and fever combination. In India the dispersible tablet, suspension and injection forms are prohibited, nimesulide is barred for children under 12, and immediate-release oral nimesulide above 100 mg is banned. Nimesulide can harm the liver, so use only a permitted product prescribed by a registered medical practitioner.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Nimesulide is an NSAID that mainly blocks cyclo-oxygenase-2 and lowers inflammatory prostaglandins. Paracetamol adds pain and fever relief mostly through the nervous system. Both are processed by the liver, which is why dose stacking is dangerous.",
+  "uses": [
+    "Short-term acute pain in adults where a doctor considers the pair necessary"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Stomach pain",
+      "Diarrhoea",
+      "Rash",
+      "Sweating or dizziness"
+    ],
+    "serious": [
+      "Severe liver injury",
+      "Stomach bleeding",
+      "Kidney injury",
+      "Severe skin reaction",
+      "Heart attack or stroke risk"
+    ]
+  },
+  "precautions": [
+    "Not for children under 12 years",
+    "Dispersible tablets, suspension and injection of this pair are prohibited",
+    "Avoid with liver disease, alcohol misuse or other liver-toxic medicines",
+    "Stop for jaundice, dark urine or loss of appetite",
+    "Avoid in ulcer, severe kidney or heart disease and in pregnancy",
+    "Do not add other paracetamol products",
+    "Shortest duration only",
+    "While breastfeeding, do not take it unless a doctor specifically advises"
+  ],
+  "forms": "Permitted products in India are tablets with nimesulide not above 100 mg in immediate release, usually with paracetamol 325 mg or 500 mg; dispersible tablets, suspension and injection are banned.",
+  "storage": "Store as directed on the pack, usually below 25 to 30 degrees C, dry and away from light, out of the reach of children.",
+  "tradeNote": "Treat this as a restricted pain segment line prescribed for adults by physicians and orthopaedicians. Check each pack for form and strength, remove any dispersible, suspension, injection or over-strength stock and supply only on prescription with records.",
+  "faq": [
+    {
+      "q": "Is nimesulide with paracetamol banned in India?",
+      "a": "Partly. Dispersible tablets were prohibited in June 2023, and the suspension and injection in September 2018. Nimesulide is barred under 12, and immediate-release oral nimesulide above 100 mg was banned in December 2025."
+    },
+    {
+      "q": "Can children take nimesulide paracetamol?",
+      "a": "No, not under 12 years. Use of nimesulide formulations in that age group is prohibited."
+    },
+    {
+      "q": "Why is nimesulide restricted?",
+      "a": "Its main concern is serious liver injury. European regulators limit it to short, second-line use."
+    },
+    {
+      "q": "What symptoms mean I should stop?",
+      "a": "Yellow eyes, dark urine, unusual tiredness, nausea or upper abdominal pain need prompt medical review."
+    },
+    {
+      "q": "Can it be used for viral fever?",
+      "a": "It is not a routine fever medicine. Ask your doctor, especially if dengue is possible, because NSAIDs raise bleeding risk."
+    }
+  ],
+  "hi": {
+    "name": "निमेसुलाइड + पैरासिटामोल",
+    "title": "निमेसुलाइड + पैरासिटामोल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "भारत में इसकी dispersible गोली, सस्पेंशन और इंजेक्शन प्रतिबंधित हैं, 12 साल से कम बच्चों को निमेसुलाइड नहीं दे सकते, और 100 mg से ऊपर की immediate-release निमेसुलाइड भी बैन है। लिवर पर खतरा है; डॉक्टर के पर्चे पर ही लें।",
+    "uses": [
+      "वयस्कों में थोड़े समय का तेज दर्द, जब डॉक्टर दोनों दवाएं जरूरी समझें"
+    ],
+    "howItWorks": "एक दवा सूजन घटाती है और दूसरी दर्द व बुखार।",
+    "sideEffects": [
+      "पेट दर्द, मितली",
+      "दस्त, चकत्ते",
+      "लिवर को गंभीर नुकसान",
+      "पेट में रक्तस्राव"
+    ],
+    "precautions": [
+      "12 साल से कम को न दें",
+      "लिवर रोग या शराब में न लें",
+      "पीलिया के लक्षण पर तुरंत रोकें",
+      "दूसरी पैरासिटामोल साथ न लें",
+      "गर्भावस्था में न लें",
+      "स्तनपान में डॉक्टर की खास सलाह के बिना न लें"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह भारत में बैन है?",
+        "a": "dispersible गोली, सस्पेंशन और इंजेक्शन बैन हैं; बाकी पर उम्र और मात्रा की सीमा है।"
+      },
+      {
+        "q": "क्या बच्चों को दें?",
+        "a": "12 साल से कम को नहीं।"
+      },
+      {
+        "q": "सबसे बड़ा खतरा क्या है?",
+        "a": "लिवर को नुकसान।"
+      },
+      {
+        "q": "कितने दिन लें?",
+        "a": "सिर्फ डॉक्टर के बताए थोड़े दिन।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: Prohibited FDC drugs, 14 FDCs dated 02.06.2023",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/List%20of%20Prohibited%20FDC%20drugs_%2014%20FDCs_%20dated%2002.06.2023.pdf"
+    },
+    {
+      "title": "Akashvani News: Government bans oral nimesulide above 100 mg",
+      "url": "https://www.newsonair.gov.in/govt-bans-manufacturing-sale-and-distribution-of-oral-drug-nimesulide-above-100-mg"
+    },
+    {
+      "title": "CDSCO: List of drugs prohibited for manufacture and sale",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadAlertsFiles/banneddrugs.pdf"
+    },
+    {
+      "title": "EMA: Questions and answers on the review of systemic nimesulide",
+      "url": "https://www.ema.europa.eu/en/documents/referral/questions-and-answers-review-systemic-medicines-containing-nimesulide_en.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    },
+    {
+      "title": "CDSCO: Consolidated list of drugs prohibited under Section 26A",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/Updated%20Banned%20Drugs%20List.pdf"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to June 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalNewDrugs/dciApprovedfdc.pdf"
+    }
+  ]
+}

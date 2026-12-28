@@ -1,0 +1,133 @@
+{
+  "slug": "tranexamic-acid-mefenamic-acid",
+  "name": "Tranexamic Acid + Mefenamic Acid",
+  "therapeuticClass": "Antifibrinolytic and NSAID",
+  "category": "gynaecology",
+  "aliases": [
+    "Mefenamic acid and tranexamic acid"
+  ],
+  "metaTitle": "Tranexamic Acid + Mefenamic Acid: Uses",
+  "metaDescription": "Tranexamic acid with mefenamic acid for painful, heavy periods: what each adds, clot and NSAID warnings, and which related combination is banned.",
+  "components": [
+    "tranexamic-acid"
+  ],
+  "regulatoryNote": "The two-drug combination appears on the CDSCO approved list (primary dysmenorrhoea and pain associated with menorrhagia). Tranexamic acid + mefenamic acid + vitamin K1 is prohibited (S.O. 3344(E), August 2024). Status checked December 2026; confirm on the current CDSCO list.",
+  "description": "Tranexamic acid + mefenamic acid is a fixed-dose tablet used for painful and heavy periods. Tranexamic acid reduces blood loss, while mefenamic acid, an anti-inflammatory painkiller, eases cramps. The two-drug product is on India's approved list; adding vitamin K1 made a three-drug mixture that is prohibited. Prescription only.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Heavy, cramping periods involve faster clot breakdown in the womb lining and high prostaglandin levels. Tranexamic acid slows clot breakdown. Mefenamic acid blocks the COX enzymes that make prostaglandins, which lowers cramp pain and may modestly reduce flow.",
+  "uses": [
+    "Period pain (primary dysmenorrhoea) and pain associated with heavy periods (menorrhagia)"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Stomach pain",
+      "Diarrhoea",
+      "Headache",
+      "Dizziness"
+    ],
+    "serious": [
+      "Blood clots",
+      "Stomach bleeding or ulcer",
+      "Heart attack or stroke risk with NSAIDs",
+      "Kidney injury",
+      "Severe skin reaction",
+      "Seizure",
+      "Visual disturbance"
+    ]
+  },
+  "precautions": [
+    "Not for anyone with current or past clots",
+    "Not in aspirin or NSAID-sensitive asthma, or around heart bypass surgery",
+    "Avoid with active ulcer or significant kidney disease, and from about 20 weeks of pregnancy; earlier only on advice",
+    "Not with combined hormonal contraceptives, as clot risk rises",
+    "Do not add other NSAID painkillers",
+    "Stop for diarrhoea or rash",
+    "Heavy bleeding needs a cause to be investigated",
+    "Both ingredients can pass into breast milk; take while breastfeeding only on a doctor's advice"
+  ],
+  "forms": "Commonly marketed in India as tablets containing tranexamic acid 500 mg with mefenamic acid 250 mg.",
+  "storage": "Keep strips dry and cool, and out of reach of children.",
+  "tradeNote": "A common gynaecology and general practice line. Do not accept or stock the vitamin K1 version, verify the composition printed on each batch, and keep prescription sale records.",
+  "faq": [
+    {
+      "q": "Why are tranexamic acid and mefenamic acid combined?",
+      "a": "One targets the bleeding and the other the cramps, which often occur together in heavy periods."
+    },
+    {
+      "q": "Should it be taken all month?",
+      "a": "It is normally used only for the period days and only as long as the doctor wrote."
+    },
+    {
+      "q": "Is the combination banned in India?",
+      "a": "The two-drug tablet is on the approved combination list. The version with vitamin K1 was prohibited in August 2024."
+    },
+    {
+      "q": "Who should avoid it?",
+      "a": "People with clot history, stomach ulcer, NSAID allergy, serious kidney or heart disease, unless a doctor has assessed the risk."
+    },
+    {
+      "q": "My periods are suddenly very heavy. Can I just take this?",
+      "a": "See a doctor first. Fibroids, thyroid disease, pregnancy complications and other causes need to be ruled out."
+    }
+  ],
+  "hi": {
+    "name": "ट्रानेक्सामिक एसिड + मेफेनामिक एसिड",
+    "title": "ट्रानेक्सामिक एसिड + मेफेनामिक एसिड के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह दर्द वाली और ज्यादा खून वाली माहवारी की संयुक्त गोली है: ट्रानेक्सामिक एसिड रक्तस्राव और मेफेनामिक एसिड ऐंठन घटाती है। दो दवाओं वाला मेल मंजूर है, vitamin K1 वाला तीन दवाओं का मेल प्रतिबंधित है।",
+    "uses": [
+      "माहवारी का दर्द और ज्यादा रक्तस्राव से जुड़ा दर्द"
+    ],
+    "howItWorks": "एक थक्के को टिकाती है, दूसरी दर्द बढ़ाने वाले prostaglandin घटाती है।",
+    "sideEffects": [
+      "पेट दर्द",
+      "मितली",
+      "दस्त",
+      "गंभीर: काला मल, पैर में सूजन"
+    ],
+    "precautions": [
+      "थक्के या अल्सर की हिस्ट्री, गंभीर किडनी रोग या aspirin से होने वाले अस्थमा में न लें",
+      "दूसरी दर्द की दवा साथ न लें",
+      "गर्भावस्था के लगभग 20 हफ्ते बाद न लें; पहले भी डॉक्टर की सलाह पर ही",
+      "भारी रक्तस्राव की जांच कराएं",
+      "हार्मोन वाली गर्भनिरोधक (combined) गोली के साथ न लें",
+      "दोनों दवाएं मां के दूध में जा सकती हैं; स्तनपान में सलाह पर ही लें"
+    ],
+    "faq": [
+      {
+        "q": "क्या इसे पूरे महीने लें?",
+        "a": "नहीं, आम तौर पर केवल माहवारी के दिनों में।"
+      },
+      {
+        "q": "क्या यह बैन है?",
+        "a": "दो दवाओं वाली गोली मंजूर सूची में है; vitamin K1 वाली बैन है।"
+      },
+      {
+        "q": "खाली पेट लें?",
+        "a": "खाने के साथ लेने से पेट कम खराब होता है, पर्चा देखें।"
+      },
+      {
+        "q": "अस्थमा हो तो?",
+        "a": "पहले डॉक्टर को बताएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/01.07.2021%20Approved%20FDC%20list%20till%2031st%20Dec%202019.pdf"
+    },
+    {
+      "title": "CDSCO: List of prohibited FDCs (156), dated 2 August 2024",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/List%20of%20Prohibited%20FDC%20drugs_%20156%20FDCs_%20dated%2002.08.2024.pdf"
+    },
+    {
+      "title": "DailyMed: Mefenamic acid capsules prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d15733a9-d5fd-4d5f-86ce-e7ed8c706c7f"
+    },
+    {
+      "title": "DailyMed: Tranexamic acid tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e5a52dad-e328-48f2-9182-4df46f5572ef"
+    }
+  ]
+}

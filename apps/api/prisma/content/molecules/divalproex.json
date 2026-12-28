@@ -1,0 +1,127 @@
+{
+  "slug": "divalproex",
+  "name": "Divalproex",
+  "therapeuticClass": "Antiepileptic and mood stabiliser (valproate)",
+  "category": "neurology-neuropathic-pain",
+  "aliases": [
+    "Divalproex sodium",
+    "Valproate semisodium"
+  ],
+  "metaTitle": "Divalproex: Uses, Pregnancy and Liver Risks",
+  "metaDescription": "Divalproex is a valproate used for epilepsy, bipolar mania and migraine prevention. Boxed warnings on liver, pancreas and pregnancy harm.",
+  "description": "Divalproex is a valproate medicine used for certain seizures, manic episodes of bipolar disorder and prevention of migraine. It carries serious warnings for liver failure, pancreatitis and major harm to an unborn baby. Women who could become pregnant need specialist advice. Use only as prescribed by a registered medical practitioner.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Divalproex splits into valproate in the gut. Valproate raises the activity of GABA, the brain's calming messenger, and dampens excess nerve firing through sodium and calcium channel effects. This steadies seizure-prone and mood circuits.",
+  "uses": [
+    "Complex partial seizures",
+    "Absence seizures, alone or with other seizure types",
+    "Manic episodes of bipolar disorder",
+    "Prevention of migraine headaches"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea and vomiting",
+      "Sleepiness",
+      "Tremor",
+      "Dizziness",
+      "Hair thinning",
+      "Weight gain",
+      "Abdominal pain"
+    ],
+    "serious": [
+      "Liver failure, especially in children under 2 and people with mitochondrial disease",
+      "Pancreatitis",
+      "Birth defects and lower IQ after use in pregnancy",
+      "Low platelets and bleeding",
+      "High ammonia with confusion",
+      "Suicidal thoughts"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in liver disease, urea cycle disorders and certain POLG-related conditions",
+    "Monitor liver tests and platelets",
+    "Carbapenem antibiotics sharply lower valproate levels",
+    "Do not stop suddenly in epilepsy",
+    "Pregnancy: high risk of birth defects and developmental harm. Never use for migraine prevention in pregnancy or without effective contraception; for other uses, only if no alternative suits",
+    "Breastfeeding: valproate passes into milk, so decide with your specialist and watch the baby for jaundice, bruising or unusual sleepiness"
+  ],
+  "forms": "Marketed in India as delayed-release and extended-release tablets, commonly 125 mg, 250 mg, 500 mg and higher, and as sprinkle capsules.",
+  "storage": "Store at room temperature, dry, in the original pack because the coating is moisture sensitive.",
+  "tradeNote": "A neurology and psychiatry line prescribed for long-term use, so avoid stock breaks. Keep patient warning material with the pack, supply only on prescription and record batches.",
+  "faq": [
+    {
+      "q": "Is divalproex safe in pregnancy?",
+      "a": "No, it carries a high risk of birth defects and developmental problems. Speak to your doctor before pregnancy; do not stop on your own."
+    },
+    {
+      "q": "Is divalproex the same as sodium valproate?",
+      "a": "Both deliver valproate, but the salts and release forms differ. A switch needs medical advice and sometimes blood level checks."
+    },
+    {
+      "q": "Which symptoms need urgent attention?",
+      "a": "Severe abdominal pain, persistent vomiting, jaundice, unusual bruising, confusion or thoughts of self-harm need immediate care."
+    },
+    {
+      "q": "Can it affect contraception planning?",
+      "a": "Effective contraception is important for anyone who could become pregnant. Oestrogen pills can also change levels of some antiepileptics, so discuss options."
+    },
+    {
+      "q": "Why are blood tests needed?",
+      "a": "They help detect liver damage and low platelets and, where needed, check the drug level."
+    }
+  ],
+  "hi": {
+    "name": "डाइवैलप्रोएक्स",
+    "title": "डाइवैलप्रोएक्स के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "डाइवैलप्रोएक्स valproate दवा है, जो मिर्गी, bipolar mania और migraine रोकथाम में दी जाती है। liver, pancreas और गर्भ के बच्चे पर गंभीर खतरे हैं। डॉक्टर की निगरानी जरूरी है।",
+    "uses": [
+      "complex partial दौरे",
+      "absence दौरे",
+      "bipolar के manic episode",
+      "migraine की रोकथाम"
+    ],
+    "howItWorks": "यह GABA का असर बढ़ाकर नसों की अत्यधिक गतिविधि घटाती है।",
+    "sideEffects": [
+      "मितली",
+      "नींद",
+      "कंपन",
+      "बाल झड़ना",
+      "गंभीर: liver खराब होना, pancreas में सूजन"
+    ],
+    "precautions": [
+      "liver रोग, urea cycle विकार या POLG mitochondrial रोग में न लें",
+      "खून की जांच कराते रहें",
+      "अचानक बंद न करें",
+      "गर्भावस्था: जन्म दोष और विकास को नुकसान का बड़ा खतरा। गर्भावस्था में या प्रभावी गर्भनिरोध के बिना migraine रोकने के लिए कभी न लें; दूसरे उपयोग में तभी जब कोई और विकल्प उपयुक्त न हो",
+      "स्तनपान: valproate दूध में जाती है, इसलिए विशेषज्ञ के साथ निर्णय लें और बच्चे में पीलिया, नील पड़ना या ज्यादा नींद पर नजर रखें"
+    ],
+    "faq": [
+      {
+        "q": "क्या गर्भावस्था में सुरक्षित है?",
+        "a": "नहीं, बच्चे को नुकसान का खतरा है।"
+      },
+      {
+        "q": "क्या sodium valproate जैसी है?",
+        "a": "असर वही, पर रूप अलग; खुद न बदलें।"
+      },
+      {
+        "q": "कब तुरंत अस्पताल जाएं?",
+        "a": "तेज पेट दर्द, पीलिया या भ्रम होने पर।"
+      },
+      {
+        "q": "जांच क्यों?",
+        "a": "liver और platelets देखने के लिए।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Divalproex sodium delayed-release tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5e59609f-d79d-414b-a6fc-7efb1ba5b200"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Valproic acid",
+      "url": "https://medlineplus.gov/druginfo/meds/a682412.html"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "slug": "acetylcysteine-ambroxol",
+  "name": "Acetylcysteine + Ambroxol",
+  "therapeuticClass": "Mucolytic + mucoregulator",
+  "category": "respiratory-cold-cough",
+  "aliases": [
+    "Ambroxol and N-acetylcysteine"
+  ],
+  "metaTitle": "Acetylcysteine + Ambroxol: Uses and Safety",
+  "metaDescription": "Acetylcysteine with ambroxol is a double mucus medicine for productive cough in airway disease. Read cautions, forms and the CDSCO position.",
+  "components": [
+    "acetylcysteine",
+    "ambroxol"
+  ],
+  "regulatoryNote": "CDSCO's 22 May 2019 notice lists acetylcysteine 300 mg + ambroxol 30 mg tablet among Kokate Committee combinations with a condition of active post-marketing surveillance. We did not find the two-drug pair in the prohibition lists checked in December 2026. Some larger mixtures containing both, for example with phenylephrine and levocetirizine, are prohibited.",
+  "description": "Acetylcysteine + ambroxol is a combination of two mucus-acting medicines. Acetylcysteine breaks down the structure of thick sputum, and ambroxol helps the airways produce thinner secretions and clear them. A doctor may use it in bronchitis or other chest disease with sticky mucus. It does not treat the underlying infection.",
+  "schedule": "",
+  "mechanism": "Acetylcysteine splits disulphide links in mucus proteins, which lowers viscosity directly. Ambroxol acts on the mucus producing cells and on type II lung cells, increasing watery secretion and surfactant, which reduces stickiness and helps the tiny hair-like cilia move mucus upward. The two therefore work at different stages of mucus formation and clearance.",
+  "uses": [
+    "Productive cough with thick sputum in acute or chronic bronchitis"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Vomiting",
+      "Diarrhoea",
+      "Stomach discomfort",
+      "Altered taste"
+    ],
+    "serious": [
+      "Bronchospasm",
+      "Severe skin reactions such as Stevens-Johnson syndrome",
+      "Anaphylaxis"
+    ]
+  },
+  "precautions": [
+    "Not for people allergic to either ingredient",
+    "Use care in asthma and stop if breathing worsens",
+    "Caution with stomach ulcer and severe kidney or liver disease",
+    "Avoid combining with cough suppressants without advice",
+    "Ask a doctor before use in young children",
+    "Stop at once if a progressive rash or mouth sores appear",
+    "Use in pregnancy, especially early pregnancy, or while breastfeeding only on a doctor's advice"
+  ],
+  "forms": "Commonly marketed in India as tablets with acetylcysteine 300 mg and ambroxol 30 mg, effervescent tablets and oral liquids.",
+  "storage": "Store as directed on the pack, usually at room temperature, away from moisture, heat and direct light, and out of the reach of children.",
+  "tradeNote": "A respiratory combination prescribed by physicians and pulmonologists, with higher demand in cold and polluted months. Moisture protection matters for effervescent packs. Check each strength against CDSCO records before listing it.",
+  "faq": [
+    {
+      "q": "Why combine two mucus medicines?",
+      "a": "Acetylcysteine breaks up thick mucus chemically, while ambroxol changes how mucus is secreted and cleared. A doctor decides if both are needed."
+    },
+    {
+      "q": "Is this a cough suppressant?",
+      "a": "No. It helps you cough mucus out. It does not stop the cough reflex, and a suppressant should not be added without advice."
+    },
+    {
+      "q": "What rash should worry me?",
+      "a": "A spreading rash, blisters, peeling skin or sores in the mouth or eyes need urgent medical care. Stop the medicine at once."
+    },
+    {
+      "q": "Is it banned in India?",
+      "a": "This two-drug pair was not in the prohibition lists we checked. CDSCO's 2019 notice lists a 300 mg and 30 mg tablet with a post-marketing surveillance condition."
+    },
+    {
+      "q": "Can people with a stomach ulcer take it?",
+      "a": "Tell your doctor first. Mucolytics are used with caution where there is a history of ulcer."
+    }
+  ],
+  "hi": {
+    "name": "एसिटाइलसिस्टीन + एम्ब्रोक्सोल",
+    "title": "एसिटाइलसिस्टीन + एम्ब्रोक्सोल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह बलगम पर काम करने वाली दो दवाओं का combination है, जो गाढ़े बलगम वाली खांसी में दिया जाता है। संक्रमण का इलाज अलग होता है। डॉक्टर की सलाह पर लें।",
+    "uses": [
+      "तीव्र या पुरानी bronchitis में गाढ़े बलगम वाली खांसी"
+    ],
+    "howItWorks": "एक दवा बलगम के बंधन तोड़ती है, दूसरी पतला स्राव और सफाई बढ़ाती है।",
+    "sideEffects": [
+      "जी मिचलाना",
+      "दस्त",
+      "स्वाद बदलना",
+      "गंभीर: त्वचा पर छाले, सांस में तकलीफ"
+    ],
+    "precautions": [
+      "asthma में सावधानी",
+      "खांसी दबाने वाली दवा बिना पूछे न लें",
+      "अल्सर, लिवर या किडनी रोग बताएं",
+      "छोटे बच्चों को देने से पहले डॉक्टर से पूछें",
+      "गर्भावस्था (खासकर शुरुआती महीने) और स्तनपान में सिर्फ डॉक्टर की सलाह पर लें"
+    ],
+    "faq": [
+      {
+        "q": "दो mucus दवाएं क्यों?",
+        "a": "दोनों अलग तरीके से काम करती हैं।"
+      },
+      {
+        "q": "क्या यह खांसी रोक देती है?",
+        "a": "नहीं, यह बलगम निकालने में मदद करती है।"
+      },
+      {
+        "q": "rash हो तो?",
+        "a": "दवा रोकें और तुरंत डॉक्टर के पास जाएं।"
+      },
+      {
+        "q": "क्या यह बैन है?",
+        "a": "हमारी जांची सूचियों में यह जोड़ी नहीं मिली।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO public notice, 22 May 2019: FDCs in category d of the Kokate Committee report",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadPublic_NoticesFiles/22.05.2019_Public%20Notice.pdf"
+    },
+    {
+      "title": "EMA: Ambroxol and bromhexine referral, safety information to be updated",
+      "url": "https://www.ema.europa.eu/en/documents/referral/ambroxol-and-bromhexine-article-31-referral-ambroxol-and-bromhexine-expectorants-safety-information-be-updated_en.pdf"
+    },
+    {
+      "title": "DailyMed: Acetylcysteine solution prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5558a5f5-e821-473b-7d8a-5d33d09f0586"
+    },
+    {
+      "title": "CDSCO: List of drugs prohibited under Section 26A",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadAlertsFiles/banneddrugs.pdf"
+    }
+  ]
+}

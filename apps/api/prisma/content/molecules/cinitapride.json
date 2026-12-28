@@ -1,0 +1,119 @@
+{
+  "slug": "cinitapride",
+  "name": "Cinitapride",
+  "therapeuticClass": "Prokinetic (5-HT4 agonist and D2 antagonist)",
+  "category": "gastroenterology-antacids",
+  "aliases": [],
+  "metaTitle": "Cinitapride: Uses, Side Effects, Precautions",
+  "metaDescription": "Cinitapride prokinetic for dyspepsia and reflux: labelled uses, movement disorder risk, interactions, forms and Indian combination notes.",
+  "regulatoryNote": "Not FDA approved. CDSCO's list of approved fixed dose combinations records cinitapride 3 mg extended release with pantoprazole 40 mg and with omeprazole 20 mg (2010). Confirm the approval of any other strength, partner or dosage form on current CDSCO lists.",
+  "description": "Cinitapride is a prokinetic medicine that speeds emptying of the upper gut. It is used for mild to moderate dysmotility-type dyspepsia and as an add-on in reflux disease when acid-reducing drugs are not enough. It is approved in Spain and India, among others, but not by the US FDA.",
+  "schedule": "",
+  "mechanism": "It stimulates serotonin 5-HT4 receptors and blocks some 5-HT2 and dopamine D2 receptors in the gut wall. The result is more coordinated stomach and intestinal movement and tighter closure at the lower food pipe.",
+  "uses": [
+    "Mild to moderate functional dyspepsia of the dysmotility type",
+    "Add-on in gastro-oesophageal reflux not controlled by a proton pump inhibitor"
+  ],
+  "sideEffects": {
+    "common": [
+      "Drowsiness or tiredness",
+      "Diarrhoea",
+      "Dry mouth",
+      "Headache"
+    ],
+    "serious": [
+      "Involuntary movements (dystonia or tardive dyskinesia)",
+      "Raised prolactin with breast changes",
+      "Allergic reaction",
+      "Marked sedation with other depressants"
+    ]
+  },
+  "precautions": [
+    "Not for gut bleeding, blockage or perforation",
+    "Not for people with proven neuroleptic tardive dyskinesia",
+    "Elderly on long courses need watch for movement effects",
+    "Strong CYP3A4 inhibitors raise levels",
+    "Alcohol and sedatives add to drowsiness",
+    "Not advised in children, adolescents, pregnancy or breastfeeding without a doctor"
+  ],
+  "forms": "Sold in India as 1 mg tablets, 3 mg sustained-release forms and capsules combined with pantoprazole or rabeprazole.",
+  "storage": "Keep at room temperature in the original pack, away from moisture.",
+  "tradeNote": "Cinitapride mostly sells as a combination with an acid reducer to general physicians and gastroenterologists. Verify each strength has approval, and do not promote open-ended repeat use.",
+  "faq": [
+    {
+      "q": "What is cinitapride used for?",
+      "a": "Indigestion with fullness or bloating, and reflux that does not settle with acid medicines alone."
+    },
+    {
+      "q": "Is cinitapride an antacid?",
+      "a": "No. It does not lower or neutralise acid; it improves movement of the stomach and intestine."
+    },
+    {
+      "q": "Can cinitapride cause shaking or stiffness?",
+      "a": "Rarely. Any unusual movements of the face, tongue or limbs need prompt medical advice."
+    },
+    {
+      "q": "Why is it taken before meals?",
+      "a": "Taking it shortly before food lets it act while the stomach is emptying."
+    },
+    {
+      "q": "Is it approved in the USA?",
+      "a": "No. It is used in some countries including Spain and India."
+    }
+  ],
+  "hi": {
+    "name": "सिनिटाप्राइड",
+    "title": "सिनिटाप्राइड के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "सिनिटाप्राइड पेट और आंत की गति बढ़ाने वाली prokinetic दवा है, जो अपच और reflux में दी जाती है।",
+    "uses": [
+      "पेट की धीमी गति से जुड़ी हल्की से मध्यम अपच",
+      "proton pump inhibitor से काबू न होने वाले reflux में साथ में"
+    ],
+    "howItWorks": "यह आंत की मांसपेशियों की हरकत को तालमेल में लाती है।",
+    "sideEffects": [
+      "नींद आना",
+      "दस्त",
+      "मुंह सूखना",
+      "गंभीर: अनचाही हरकतें, अकड़न"
+    ],
+    "precautions": [
+      "आंत में रुकावट या bleeding में न लें",
+      "बुजुर्ग लंबे समय तक न लें",
+      "शराब से बचें",
+      "azole antifungal या macrolide बताएं",
+      "गर्भावस्था और स्तनपान में डॉक्टर की सलाह बिना न लें"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह antacid है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "कब लें?",
+        "a": "भोजन से कुछ पहले।"
+      },
+      {
+        "q": "क्या हाथ कांप सकते हैं?",
+        "a": "दुर्लभ रूप से हां, डॉक्टर को बताएं।"
+      },
+      {
+        "q": "बच्चों को दें?",
+        "a": "नहीं, जब तक डॉक्टर न कहें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "AEMPS CIMA: Cidine (cinitapride) ficha tecnica",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/58459/FT_58459.html"
+    },
+    {
+      "title": "CDSCO: fixed dose combination page",
+      "url": "https://cdsco.gov.in/opencms/opencms/en/Drugs/FDC/"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to December 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/01.07.2021%20Approved%20FDC%20list%20till%2031st%20Dec%202019.pdf"
+    }
+  ]
+}

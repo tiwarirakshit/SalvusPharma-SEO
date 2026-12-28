@@ -1,0 +1,119 @@
+{
+  "slug": "travoprost",
+  "name": "Travoprost",
+  "therapeuticClass": "Prostaglandin F2-alpha analogue (eye drops)",
+  "category": "ophthalmology",
+  "aliases": [
+    "Travoprost ophthalmic solution"
+  ],
+  "metaTitle": "Travoprost Eye Drops: Uses and Side Effects",
+  "metaDescription": "Travoprost eye drops lower eye pressure in open-angle glaucoma and ocular hypertension. Eyelash and iris colour changes, precautions and storage.",
+  "description": "Travoprost is an eye drop that lowers raised pressure inside the eye in open-angle glaucoma and ocular hypertension. It is usually used once a day. It can permanently darken the iris and change eyelashes and eyelid skin. It should be used only on an eye specialist's prescription.",
+  "schedule": "",
+  "mechanism": "Travoprost is converted in the eye to its active acid, which stimulates prostaglandin FP receptors. This increases drainage of the watery fluid (aqueous humour) through the uveoscleral and trabecular pathways. Pressure falls, which protects the optic nerve from further damage.",
+  "uses": [
+    "Lowering intraocular pressure in open-angle glaucoma",
+    "Lowering intraocular pressure in ocular hypertension"
+  ],
+  "sideEffects": {
+    "common": [
+      "Red eye",
+      "Itching or discomfort",
+      "Darker eyelid skin",
+      "Longer or thicker lashes",
+      "Foreign body sensation",
+      "Blurred vision"
+    ],
+    "serious": [
+      "Permanent brown darkening of the iris",
+      "Macular oedema",
+      "Eye inflammation (uveitis)",
+      "Corneal infection from a contaminated bottle"
+    ]
+  },
+  "precautions": [
+    "Iris pigment change may be permanent, important if only one eye is treated",
+    "Caution with active uveitis",
+    "Caution in people without a natural lens or with a torn lens capsule",
+    "Remove contact lenses as the pack directs",
+    "Do not touch the dropper tip to the eye, and space other eye drops a few minutes apart",
+    "Avoid in pregnancy and breastfeeding unless the eye doctor advises it",
+    "Do not use more often than prescribed, as pressure control can worsen"
+  ],
+  "forms": "Commonly marketed in India as 0.004% eye drops, alone and in combination with timolol.",
+  "storage": "Follow the pack for storage and note the discard period after opening the bottle.",
+  "tradeNote": "An ophthalmology product with lifelong refills. Check storage conditions and short in-use life with retailers, rotate stock by expiry and keep prescription records.",
+  "faq": [
+    {
+      "q": "What is travoprost used for?",
+      "a": "To lower eye pressure in glaucoma or ocular hypertension, which helps protect sight."
+    },
+    {
+      "q": "Will travoprost change my eye colour?",
+      "a": "It can gradually add brown pigment to the iris, and this may not reverse. Ask your eye doctor before starting."
+    },
+    {
+      "q": "Why are my eyelashes longer?",
+      "a": "Prostaglandin drops stimulate lash growth. It usually settles after stopping."
+    },
+    {
+      "q": "What if I miss a drop?",
+      "a": "Use the next dose at the usual time. Do not double up."
+    },
+    {
+      "q": "Can I stop once my pressure is normal?",
+      "a": "No, not without advice. Pressure usually rises again and glaucoma damage gives no early warning."
+    }
+  ],
+  "hi": {
+    "name": "ट्रावोप्रोस्ट",
+    "title": "ट्रावोप्रोस्ट के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "ट्रावोप्रोस्ट आंख की बूंद है, जो ग्लूकोमा या आंख के बढ़े दबाव को घटाती है। इससे आंख के रंगीन हिस्से (iris) का रंग स्थायी रूप से गहरा हो सकता है और पलकें बदल सकती हैं। नेत्र विशेषज्ञ के पर्चे पर लें।",
+    "uses": [
+      "open-angle glaucoma",
+      "आंख का बढ़ा दबाव"
+    ],
+    "howItWorks": "यह आंख के पानी का निकास बढ़ाती है।",
+    "sideEffects": [
+      "आंख लाल होना",
+      "खुजली",
+      "पलकें घनी होना",
+      "गंभीर: धुंधलापन, तेज सूजन"
+    ],
+    "precautions": [
+      "बूंद की नोक आंख से न छुएं",
+      "lens निकालकर डालें",
+      "बताई गई बार से ज्यादा न डालें",
+      "आंख की सूजन की हिस्ट्री बताएं",
+      "गर्भावस्था और स्तनपान में बिना सलाह न डालें"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह रोज़ डालनी होती है?",
+        "a": "हां, पर्चे के अनुसार।"
+      },
+      {
+        "q": "क्या रंग बदल सकता है?",
+        "a": "हां, और बदलाव स्थायी हो सकता है।"
+      },
+      {
+        "q": "दो तरह की drops हों तो?",
+        "a": "कुछ मिनट का अंतर रखें।"
+      },
+      {
+        "q": "खुली बोतल कब तक चलेगी?",
+        "a": "पैक पर लिखी अवधि तक।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Travoprost ophthalmic solution prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=efe2861a-f7ca-ae06-e053-2995a90a50e9"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Travoprost ophthalmic",
+      "url": "https://medlineplus.gov/druginfo/meds/a602027.html"
+    }
+  ]
+}

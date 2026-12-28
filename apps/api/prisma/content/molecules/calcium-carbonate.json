@@ -1,0 +1,111 @@
+{
+  "slug": "calcium-carbonate",
+  "description": "Calcium carbonate is a calcium salt used as a supplement when the diet does not give enough calcium, and as an antacid for heartburn, acid indigestion and upset stomach. It can reduce the absorption of several medicines, so the timing matters. People with kidney disease need medical advice first.",
+  "schedule": "",
+  "mechanism": "As a supplement, calcium carbonate supplies calcium that the body needs for bones, muscles, nerves and the heart. As an antacid, it reacts with stomach acid and neutralises it, giving quick but temporary relief. Stomach acid helps it dissolve, so it is generally taken with food.",
+  "uses": [
+    "Prevention and treatment of low dietary calcium intake",
+    "Support of bone health, often with vitamin D, as advised by a doctor",
+    "Heartburn relief",
+    "Acid indigestion and upset stomach"
+  ],
+  "sideEffects": {
+    "common": [
+      "Constipation",
+      "Gas or belching",
+      "Stomach pain or upset",
+      "Dry mouth or metallic taste",
+      "Loss of appetite"
+    ],
+    "serious": [
+      "High blood calcium with nausea, vomiting, confusion or excessive urination",
+      "Kidney stones in susceptible people",
+      "Allergic reaction with rash or swelling"
+    ]
+  },
+  "precautions": [
+    "Keep a gap of 1 to 2 hours from other medicines, and longer where the doctor or pharmacist advises",
+    "Can reduce absorption of some antibiotics such as ciprofloxacin and doxycycline, iron and thyroid medicine",
+    "Tell the doctor about kidney disease, kidney stones or stomach conditions",
+    "Do not combine several calcium products without advice",
+    "Avoid long-term self-use as an antacid; persistent symptoms need checking",
+    "Discuss use in pregnancy and breastfeeding with the doctor"
+  ],
+  "forms": "Commonly seen as tablets and chewable tablets, often providing 500 mg elemental calcium with vitamin D3, plus suspensions and antacid combinations.",
+  "storage": "Store in a cool, dry place away from direct light, in the original pack, as directed on the label and out of reach of children.",
+  "tradeNote": "Calcium carbonate is a nutritional and orthopaedic support product, recommended by orthopaedic doctors, gynaecologists and physicians. Check the pack to see whether a given brand is licensed as a drug or as a nutraceutical, because licensing and label duties differ.",
+  "faq": [
+    {
+      "q": "What is calcium carbonate used for?",
+      "a": "It is used to make up for low calcium in the diet and as an antacid for heartburn and indigestion. A doctor can tell you whether you need a calcium supplement at all."
+    },
+    {
+      "q": "Should calcium carbonate be taken with food?",
+      "a": "It is usually absorbed better with food, because stomach acid helps it dissolve. Follow the pack or your doctor's instructions."
+    },
+    {
+      "q": "Can I take calcium with other medicines?",
+      "a": "Calcium can stop several medicines being absorbed properly, including some antibiotics, iron and thyroid tablets. Keep a gap and ask your pharmacist how long it should be."
+    },
+    {
+      "q": "Why does calcium cause constipation?",
+      "a": "Constipation and gas are common with calcium carbonate. Fluids and fibre may help. If it continues, ask your doctor about a change of product or salt."
+    },
+    {
+      "q": "Is calcium safe for people with kidney stones?",
+      "a": "People with kidney stones or kidney disease should not take calcium supplements without medical advice, because extra calcium may not be safe for them."
+    }
+  ],
+  "hi": {
+    "name": "कैल्शियम कार्बोनेट",
+    "title": "कैल्शियम कार्बोनेट के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "कैल्शियम कार्बोनेट कैल्शियम की कमी पूरी करने वाली दवा है और एसिडिटी, सीने में जलन में एंटासिड के रूप में भी ली जाती है। कई दवाओं के साथ अंतर रखना जरूरी है। इसे डॉक्टर की सलाह पर ही लें, खासकर किडनी की बीमारी में।",
+    "uses": [
+      "खाने में कैल्शियम की कमी",
+      "हड्डियों की सेहत (अक्सर विटामिन D के साथ)",
+      "एसिडिटी और सीने में जलन"
+    ],
+    "howItWorks": "यह शरीर को कैल्शियम देती है और पेट के एसिड को बेअसर करके जलन से राहत देती है।",
+    "sideEffects": [
+      "कब्ज, गैस, डकार",
+      "पेट दर्द, मुंह सूखना",
+      "गंभीर: खून में कैल्शियम बहुत बढ़ना",
+      "गंभीर: किडनी स्टोन"
+    ],
+    "precautions": [
+      "दूसरी दवाओं से कम से कम 1-2 घंटे का अंतर रखें",
+      "किडनी की बीमारी या पथरी हो तो पहले डॉक्टर से पूछें",
+      "कई कैल्शियम प्रोडक्ट एक साथ न लें",
+      "गर्भावस्था में डॉक्टर से सलाह लें",
+      "स्तनपान में लेने से पहले डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "कैल्शियम कार्बोनेट किस काम आती है?",
+        "a": "कैल्शियम की कमी पूरी करने और एसिडिटी में राहत के लिए। जरूरत है या नहीं, यह डॉक्टर बताएं।"
+      },
+      {
+        "q": "क्या इसे खाने के साथ लेना चाहिए?",
+        "a": "आमतौर पर खाने के साथ लेने पर यह बेहतर घुलती है। डॉक्टर या पैक के निर्देश मानें।"
+      },
+      {
+        "q": "क्या आयरन के साथ ले सकते हैं?",
+        "a": "एक साथ नहीं। कैल्शियम आयरन का असर कम कर सकता है, अंतर रखें।"
+      },
+      {
+        "q": "इससे कब्ज क्यों होती है?",
+        "a": "यह इसका आम साइड इफेक्ट है। पानी और फाइबर लें, परेशानी रहे तो डॉक्टर को बताएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "MedlinePlus Drug Information: Calcium carbonate",
+      "url": "https://medlineplus.gov/druginfo/meds/a601032.html"
+    },
+    {
+      "title": "MedlinePlus Medical Encyclopedia: Calcium supplements",
+      "url": "https://medlineplus.gov/ency/article/002488.htm"
+    }
+  ]
+}

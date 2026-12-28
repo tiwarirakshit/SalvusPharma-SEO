@@ -1,0 +1,119 @@
+{
+  "slug": "ginseng-multivitamin-multimineral",
+  "name": "Ginseng + Multivitamins + Multiminerals",
+  "therapeuticClass": "Nutraceutical supplement",
+  "category": "vitamins-minerals-nutraceuticals",
+  "aliases": [
+    "ginseng multivitamin capsules"
+  ],
+  "metaTitle": "Ginseng Multivitamin Multimineral Capsules",
+  "metaDescription": "Ginseng with vitamins and minerals is a supplement with limited evidence for energy claims. See interactions and safety cautions.",
+  "regulatoryNote": "This mixture is not named on the CDSCO prohibited lists we checked. Ginseng extract with Ginkgo biloba extract is prohibited (S.O. 3351(E), August 2024). Check the exact composition and licence type.",
+  "description": "Ginseng with multivitamins and multiminerals is a nutritional supplement. The vitamins and minerals help fill dietary gaps; evidence that ginseng improves energy, stamina or immunity is limited. It does not treat any disease. People with diabetes, on blood thinners, pregnant or breastfeeding should ask a doctor first.",
+  "schedule": "",
+  "mechanism": "Vitamins and minerals act as helpers in normal body processes and matter most when intake is low. Ginseng contains compounds called ginsenosides that have been studied for many effects, but results are inconsistent and product content varies. Supplements do not replace a balanced diet.",
+  "uses": [
+    "Vitamin and mineral supplementation when the diet is inadequate"
+  ],
+  "sideEffects": {
+    "common": [
+      "Trouble sleeping",
+      "Headache",
+      "Stomach upset",
+      "Loose stools"
+    ],
+    "serious": [
+      "Severe rash or allergic reaction",
+      "Liver injury reported rarely with ginseng",
+      "Changes in blood sugar",
+      "Bleeding or clotting changes",
+      "Vitamin or mineral toxicity from stacking products"
+    ]
+  },
+  "precautions": [
+    "Ginseng may lower blood sugar, so diabetics need monitoring",
+    "It may affect clotting and interact with anticoagulants",
+    "Use caution in autoimmune disease",
+    "Avoid in children, pregnancy and breastfeeding unless a doctor advises",
+    "Do not combine several vitamin products without counting totals",
+    "Long-term safety of ginseng is not well established"
+  ],
+  "forms": "Sold in India as soft gelatin capsules, tablets and syrups with differing ginseng extract and nutrient levels.",
+  "storage": "Keep soft gel capsules away from heat and humidity so they do not soften or stick.",
+  "tradeNote": "A nutraceutical counter product. Check the licence on the label, avoid disease or performance claims in promotion, and rotate stock because soft gels suffer in heat.",
+  "faq": [
+    {
+      "q": "Does ginseng really increase stamina?",
+      "a": "Research is mixed and generally weak. Tiredness that persists deserves a medical check rather than a supplement."
+    },
+    {
+      "q": "Can diabetics take this capsule?",
+      "a": "Only after asking a doctor, as ginseng may change sugar readings."
+    },
+    {
+      "q": "Is it safe to take daily for months?",
+      "a": "Long-term safety of ginseng is uncertain. Review the need with a doctor instead of taking it indefinitely."
+    },
+    {
+      "q": "Why is it keeping me awake?",
+      "a": "Sleeplessness is the most common ginseng effect. Stop and discuss it if it continues."
+    },
+    {
+      "q": "Is every ginseng combination allowed in India?",
+      "a": "No. For example, ginseng with ginkgo biloba is on the August 2024 prohibited list, so check the full composition."
+    }
+  ],
+  "hi": {
+    "name": "जिनसेंग + मल्टीविटामिन + मिनरल",
+    "title": "जिनसेंग + मल्टीविटामिन + मिनरल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह पोषण supplement है। जिनसेंग से ताकत या immunity बढ़ने का प्रमाण सीमित है और यह किसी बीमारी का इलाज नहीं है।",
+    "uses": [
+      "आहार पर्याप्त न हो तो vitamin और mineral की पूर्ति"
+    ],
+    "howItWorks": "vitamin और mineral शरीर की सामान्य क्रियाओं में मदद करते हैं।",
+    "sideEffects": [
+      "नींद न आना",
+      "सिरदर्द",
+      "पेट खराब",
+      "गंभीर: चकत्ते, liver पर असर"
+    ],
+    "precautions": [
+      "शुगर के मरीज पूछें",
+      "खून पतला करने की दवा बताएं",
+      "गर्भावस्था और स्तनपान में न लें जब तक डॉक्टर न कहें",
+      "कई vitamin साथ न लें"
+    ],
+    "faq": [
+      {
+        "q": "क्या इससे कमजोरी दूर होगी?",
+        "a": "कमी हो तो मदद मिल सकती है, कारण जांचें।"
+      },
+      {
+        "q": "क्या रोज ले सकते हैं?",
+        "a": "डॉक्टर की सलाह पर, सीमित समय।"
+      },
+      {
+        "q": "बच्चों को दें?",
+        "a": "बिना सलाह नहीं।"
+      },
+      {
+        "q": "क्या यह दवा है?",
+        "a": "label देखें; अधिकतर पोषण उत्पाद की तरह बिकता है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "NCCIH: Asian Ginseng, usefulness and safety",
+      "url": "https://www.nccih.nih.gov/health/asian-ginseng"
+    },
+    {
+      "title": "CDSCO: 156 fixed dose combinations prohibited, August 2024",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/List%20of%20Prohibited%20FDC%20drugs_%20156%20FDCs_%20dated%2002.08.2024.pdf"
+    },
+    {
+      "title": "CDSCO: Fixed Dose Combinations page",
+      "url": "https://cdsco.gov.in/opencms/opencms/en/Drugs/FDC/"
+    }
+  ]
+}

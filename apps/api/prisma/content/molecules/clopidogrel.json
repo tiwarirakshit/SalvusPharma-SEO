@@ -1,0 +1,120 @@
+{
+  "slug": "clopidogrel",
+  "description": "Clopidogrel is an antiplatelet medicine that helps prevent clots, lowering the risk of repeat heart attack and stroke. It must be activated by the liver enzyme CYP2C19, so it works less well in some people and with medicines such as omeprazole or esomeprazole. It raises bleeding risk.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Clopidogrel is a prodrug. The liver, mainly through CYP2C19, converts it into an active form that blocks the P2Y12 receptor on platelets. Platelets then stick together less, so clots form less easily. The effect lasts for the life of the platelet.",
+  "uses": [
+    "Prevention of repeat events after heart attack",
+    "Acute coronary syndrome, including after stent placement",
+    "Prevention of repeat stroke",
+    "Peripheral arterial disease"
+  ],
+  "sideEffects": {
+    "common": [
+      "Easy bruising",
+      "Nosebleed",
+      "Headache or dizziness",
+      "Nausea, diarrhoea or stomach pain",
+      "Tiredness"
+    ],
+    "serious": [
+      "Serious bleeding, including black stools, bloody vomit or pink urine",
+      "Bleeding in the brain with weakness or slurred speech",
+      "A rare blood clotting disorder (TTP) with fever and purple patches",
+      "Severe allergic reaction with swelling"
+    ]
+  },
+  "precautions": [
+    "Major warning: poor CYP2C19 metabolisers get reduced effect and higher risk of heart attack or stroke; testing may be advised",
+    "Avoid omeprazole and esomeprazole unless the doctor specifically directs; ask about other acid medicines",
+    "Not for people with active bleeding such as a bleeding ulcer or brain haemorrhage",
+    "Aspirin, NSAIDs and blood thinners raise bleeding risk; combine only on medical advice. Tell surgeons and dentists; do not stop without the cardiologist's advice",
+    "Tell the doctor about liver or kidney disease and avoid grapefruit juice",
+    "Pregnancy: UK labelling says it is preferable not to use it, as a precaution; only a doctor should decide",
+    "Breastfeeding: UK labelling says not to continue breastfeeding during treatment; ask the doctor before doing either"
+  ],
+  "forms": "Commonly seen as 75 mg tablets and fixed-dose combinations with aspirin or atorvastatin.",
+  "storage": "Store in a cool, dry place away from direct light, in the original pack, as directed on the label and out of reach of children.",
+  "tradeNote": "Clopidogrel is a chronic cardiac and neurology product prescribed by cardiologists, neurologists, vascular surgeons and physicians, with regular repeat demand. As a Schedule H drug, the pack carries the Rx warning and retail sale needs a registered medical practitioner's prescription; keep purchase and sale records with batch numbers as your drug licence requires.",
+  "faq": [
+    {
+      "q": "What is clopidogrel used for?",
+      "a": "It helps prevent clots in people who have had a heart attack, stroke, unstable angina, stent placement or peripheral arterial disease."
+    },
+    {
+      "q": "Which acidity medicine should be avoided with clopidogrel?",
+      "a": "Omeprazole and esomeprazole can reduce its effect. If you need acid protection, ask your doctor which medicine is suitable rather than choosing one yourself."
+    },
+    {
+      "q": "Why does clopidogrel not work for some people?",
+      "a": "It must be activated by the CYP2C19 enzyme. Some people have a genetic variant that activates it poorly. A doctor may advise a test or another medicine."
+    },
+    {
+      "q": "Can I stop clopidogrel before dental treatment or surgery?",
+      "a": "Do not stop on your own. Stopping can cause a clot, especially with a stent. Tell your dentist or surgeon and let your cardiologist decide."
+    },
+    {
+      "q": "Is bruising normal with clopidogrel?",
+      "a": "Easy bruising and longer bleeding from cuts are expected. Black stools, blood in vomit or urine, or a sudden severe headache need emergency care."
+    }
+  ],
+  "hi": {
+    "name": "क्लोपिडोग्रेल",
+    "title": "क्लोपिडोग्रेल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "क्लोपिडोग्रेल खून में थक्का बनने से रोकने वाली दवा है, जो दोबारा हार्ट अटैक और स्ट्रोक का खतरा घटाती है। कुछ लोगों में इसका असर कम होता है और omeprazole या esomeprazole इसे कमजोर कर सकते हैं। डॉक्टर की सलाह पर ही लें।",
+    "uses": [
+      "हार्ट अटैक के बाद बचाव",
+      "स्टेंट लगने के बाद",
+      "स्ट्रोक के बाद बचाव",
+      "पैरों की धमनियों की बीमारी"
+    ],
+    "howItWorks": "यह प्लेटलेट्स को आपस में चिपकने से रोकती है, जिससे थक्का कम बनता है।",
+    "sideEffects": [
+      "आसानी से नील पड़ना, नाक से खून",
+      "सिर दर्द, मितली, पेट दर्द",
+      "गंभीर: काला मल या खून की उल्टी",
+      "गंभीर: अचानक कमजोरी या बोलने में दिक्कत"
+    ],
+    "precautions": [
+      "बड़ी चेतावनी: CYP2C19 के धीमे metaboliser में असर कम होता है और हार्ट अटैक या स्ट्रोक का खतरा ज्यादा रहता है; जांच की सलाह दी जा सकती है",
+      "डॉक्टर खास तौर पर न कहें तो omeprazole और esomeprazole से बचें; एसिडिटी की दूसरी दवा पूछें",
+      "अल्सर से खून या दिमाग में ब्लीडिंग जैसी सक्रिय ब्लीडिंग हो तो न लें",
+      "aspirin, NSAID और खून पतला करने वाली दवाएं ब्लीडिंग का खतरा बढ़ाती हैं; डॉक्टर की सलाह पर ही साथ लें। सर्जन और दांत के डॉक्टर को बताएं; cardiologist की सलाह बिना बंद न करें",
+      "लिवर या किडनी की बीमारी बताएं और grapefruit juice से बचें",
+      "गर्भावस्था: UK लेबल के अनुसार सावधानी के तौर पर न लेना बेहतर है; फैसला डॉक्टर ही करें",
+      "स्तनपान: UK लेबल के अनुसार इलाज के दौरान स्तनपान जारी न रखें; कुछ भी तय करने से पहले डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "क्लोपिडोग्रेल किस काम आती है?",
+        "a": "हार्ट अटैक, स्ट्रोक या स्टेंट के बाद थक्का बनने से रोकने के लिए।"
+      },
+      {
+        "q": "इसके साथ कौन सी गैस की दवा नहीं लेनी चाहिए?",
+        "a": "omeprazole और esomeprazole इसका असर घटा सकती हैं। डॉक्टर से सही दवा पूछें।"
+      },
+      {
+        "q": "क्या खुद दवा बंद कर सकते हैं?",
+        "a": "बिल्कुल नहीं। खासकर स्टेंट वाले मरीजों में थक्का बन सकता है।"
+      },
+      {
+        "q": "नील पड़ना सामान्य है?",
+        "a": "हल्की नील आम है, लेकिन काला मल या खून की उल्टी हो तो तुरंत अस्पताल जाएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "MedlinePlus Drug Information: Clopidogrel",
+      "url": "https://medlineplus.gov/druginfo/meds/a601040.html"
+    },
+    {
+      "title": "NHS medicines guide: Clopidogrel",
+      "url": "https://www.nhs.uk/medicines/clopidogrel/"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act 1940 and Rules 1945 (Schedules H and H1, Rules 65 and 97)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

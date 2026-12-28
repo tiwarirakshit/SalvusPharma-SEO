@@ -1,0 +1,126 @@
+{
+  "slug": "ibuprofen",
+  "description": "Ibuprofen is a non-steroidal anti-inflammatory drug (NSAID) used to relieve pain, fever and inflammation, including arthritis, period pain and dental or muscle pain. It can harm the stomach, kidneys and heart, especially with long use, so it should be taken only as advised by a registered medical practitioner.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Ibuprofen blocks cyclo-oxygenase (COX-1 and COX-2) enzymes, which the body uses to make prostaglandins. Prostaglandins drive pain, fever and swelling, so lowering them eases these symptoms. Some prostaglandins also protect the stomach lining and support kidney blood flow, which explains several of its main side effects.",
+  "uses": [
+    "Osteoarthritis pain, stiffness and swelling",
+    "Rheumatoid arthritis",
+    "Mild to moderate pain, such as dental or muscle pain",
+    "Painful periods (dysmenorrhoea)",
+    "Fever"
+  ],
+  "sideEffects": {
+    "common": [
+      "Indigestion or heartburn",
+      "Nausea",
+      "Constipation or diarrhoea",
+      "Gas or bloating",
+      "Dizziness",
+      "Ringing in the ears"
+    ],
+    "serious": [
+      "Stomach or intestinal bleeding, ulcer or perforation",
+      "Heart attack or stroke",
+      "Kidney injury",
+      "Severe allergic reaction or asthma attack",
+      "Serious skin reactions with blistering or peeling",
+      "Liver injury"
+    ]
+  },
+  "precautions": [
+    "NSAID warning: higher risk of heart attack, stroke and serious stomach bleeding, which can occur without warning signs",
+    "Not just before or after heart bypass (CABG) surgery, or after asthma, hives or allergy with aspirin or another NSAID",
+    "Use with caution in kidney, liver or heart disease, high blood pressure and older age",
+    "Bleeding risk rises with blood thinners, aspirin, steroids and SSRI antidepressants",
+    "Do not combine with other pain medicines without medical advice",
+    "Pregnancy: avoid from around 20 weeks unless a doctor specifically advises it, avoid at about 30 weeks and later, and ask a doctor before use at any stage",
+    "Breastfeeding: use only on a doctor's advice"
+  ],
+  "forms": "Commonly marketed in India as 200 mg, 400 mg and 600 mg tablets and as oral suspension, also in combination products such as ibuprofen with paracetamol.",
+  "storage": "Store as directed on the pack, usually at room temperature, away from moisture, heat and direct light, and out of the reach of children.",
+  "tradeNote": "Ibuprofen sits in the pain, fever and anti-inflammatory segment. Usual prescribers include general physicians, orthopaedicians, dentists, gynaecologists and paediatricians. It is a Schedule H medicine, so supply only against a valid prescription and keep the purchase and sale records that your drug licence requires.",
+  "faq": [
+    {
+      "q": "What is ibuprofen used for?",
+      "a": "Ibuprofen is used for pain, fever and inflammation, including arthritis, period pain, dental pain and muscle pain. A doctor should confirm that it is suitable for you, especially if you have stomach, kidney or heart problems."
+    },
+    {
+      "q": "Can ibuprofen be taken on an empty stomach?",
+      "a": "Ibuprofen can irritate the stomach, and doctors or pack leaflets often advise taking it with food or milk. Food does not remove the risk of ulcer or bleeding, so tell your doctor if you have had either."
+    },
+    {
+      "q": "Is ibuprofen safe during pregnancy?",
+      "a": "Do not take ibuprofen around or after 20 weeks of pregnancy unless your doctor tells you to. It may harm the baby and cause problems at delivery. Ask your doctor before using it at any stage."
+    },
+    {
+      "q": "What is the difference between ibuprofen and paracetamol?",
+      "a": "Both relieve pain and fever. Ibuprofen is an NSAID that also reduces inflammation but can harm the stomach and kidneys. Paracetamol has little anti-inflammatory action and its main danger is liver damage from too much."
+    },
+    {
+      "q": "Can ibuprofen affect blood pressure or kidneys?",
+      "a": "Yes. NSAIDs such as ibuprofen can raise blood pressure, cause fluid retention and injure the kidneys. The risk is higher in older people, in dehydration and with some blood pressure medicines."
+    }
+  ],
+  "hi": {
+    "name": "आइबुप्रोफेन",
+    "title": "आइबुप्रोफेन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "आइबुप्रोफेन एक NSAID दर्द निवारक दवा है जो दर्द, बुखार और सूजन कम करती है। इसे डॉक्टर की सलाह पर ही लें, क्योंकि गलत या लंबे इस्तेमाल से पेट, किडनी और दिल को नुकसान हो सकता है।",
+    "uses": [
+      "ऑस्टियोआर्थराइटिस में जोड़ों का दर्द और सूजन",
+      "रूमेटॉइड आर्थराइटिस",
+      "हल्का से मध्यम दर्द, जैसे दांत या मांसपेशियों का दर्द",
+      "पीरियड का दर्द",
+      "बुखार"
+    ],
+    "howItWorks": "यह शरीर में COX एंजाइम को रोकती है, जिससे दर्द, बुखार और सूजन पैदा करने वाले prostaglandins कम बनते हैं।",
+    "sideEffects": [
+      "एसिडिटी या पेट में जलन",
+      "मतली",
+      "कब्ज या दस्त",
+      "चक्कर आना",
+      "गंभीर: पेट में ब्लीडिंग (काला मल), सीने में दर्द, सांस फूलना, चेहरे पर सूजन"
+    ],
+    "precautions": [
+      "NSAID चेतावनी: हार्ट अटैक, स्ट्रोक और पेट की गंभीर ब्लीडिंग का खतरा बढ़ता है, जो बिना पूर्व संकेत के भी हो सकती है",
+      "बाईपास सर्जरी (CABG) से ठीक पहले या बाद में, या aspirin/दूसरी NSAID से अस्थमा, पित्ती या एलर्जी हुई हो तो न लें",
+      "किडनी, लिवर या दिल की बीमारी, हाई BP और बुढ़ापे में सावधानी रखें",
+      "खून पतला करने वाली दवा, aspirin, स्टेरॉयड और SSRI के साथ ब्लीडिंग का खतरा बढ़ता है",
+      "डॉक्टर की सलाह बिना दूसरी दर्द की दवा साथ न लें",
+      "गर्भावस्था: लगभग 20 हफ्ते से डॉक्टर के खास तौर पर कहे बिना न लें, लगभग 30 हफ्ते और उसके बाद न लें, और किसी भी चरण में लेने से पहले डॉक्टर से पूछें",
+      "स्तनपान: डॉक्टर की सलाह पर ही लें"
+    ],
+    "faq": [
+      {
+        "q": "आइबुप्रोफेन किस काम आती है?",
+        "a": "यह दर्द, बुखार और सूजन में काम आती है, जैसे गठिया, दांत दर्द और पीरियड दर्द। इसे डॉक्टर की सलाह पर ही लें।"
+      },
+      {
+        "q": "क्या आइबुप्रोफेन खाली पेट ले सकते हैं?",
+        "a": "इससे पेट में जलन हो सकती है, इसलिए अक्सर खाने के साथ लेने की सलाह दी जाती है। पहले अल्सर रहा हो तो डॉक्टर को जरूर बताएं।"
+      },
+      {
+        "q": "क्या गर्भावस्था में आइबुप्रोफेन ले सकते हैं?",
+        "a": "लगभग 20 हफ्ते के बाद यह बच्चे को नुकसान पहुंचा सकती है। डॉक्टर से पूछे बिना न लें।"
+      },
+      {
+        "q": "क्या आइबुप्रोफेन से किडनी पर असर होता है?",
+        "a": "हां, खासकर बुजुर्गों, पानी की कमी या BP की कुछ दवाओं के साथ। लंबे समय तक खुद से न लें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Ibuprofen tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00872852-680a-41b3-901b-b991b12a176d"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Ibuprofen",
+      "url": "https://medlineplus.gov/druginfo/meds/a682159.html"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

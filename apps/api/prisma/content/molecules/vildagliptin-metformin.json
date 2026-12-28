@@ -1,0 +1,135 @@
+{
+  "slug": "vildagliptin-metformin",
+  "name": "Vildagliptin + Metformin",
+  "therapeuticClass": "DPP-4 inhibitor and biguanide",
+  "category": "antidiabetics",
+  "aliases": [
+    "Metformin vildagliptin"
+  ],
+  "metaTitle": "Vildagliptin + Metformin: Uses and Safety",
+  "metaDescription": "Vildagliptin with metformin for type 2 diabetes: when it is used, liver and kidney checks, lactic acidosis warning, side effects and forms.",
+  "components": [
+    "vildagliptin",
+    "metformin"
+  ],
+  "regulatoryNote": "Approved in India: the CDSCO approved fixed-dose combination list includes vildagliptin with metformin (2008). Sustained-release versions have separate approvals, so check the current CDSCO list for a specific strength.",
+  "description": "Vildagliptin + metformin is a fixed-dose combination for adults with type 2 diabetes who need both medicines. Vildagliptin boosts meal-time insulin release and metformin lowers liver glucose output. Kidney and liver function must be checked, and lactic acidosis is a rare serious risk. Prescription only.",
+  "schedule": "Schedule G (contains metformin; take under medical supervision)",
+  "mechanism": "The pair attacks two faults at once. Metformin cuts excess glucose production by the liver and helps tissues respond to insulin. Vildagliptin prolongs the action of incretin hormones, improving how the pancreas reacts to glucose. Sustained-release versions release the drugs slowly through the day.",
+  "uses": [
+    "Type 2 diabetes in adults not controlled by metformin alone, or already taking both medicines separately",
+    "With a sulfonylurea or insulin when a doctor advises triple therapy"
+  ],
+  "sideEffects": {
+    "common": [
+      "Diarrhoea",
+      "Nausea",
+      "Stomach upset",
+      "Dizziness",
+      "Headache",
+      "Metallic taste"
+    ],
+    "serious": [
+      "Lactic acidosis",
+      "Liver dysfunction",
+      "Pancreatitis",
+      "Vitamin B12 deficiency",
+      "Blistering skin disease",
+      "Low sugar with insulin or sulfonylurea"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in severe kidney impairment and metabolic acidosis including ketoacidosis",
+    "Not in liver impairment, heart or breathing failure, shock or heavy alcohol use",
+    "Liver tests before and during treatment",
+    "Pause for iodinated contrast imaging and major surgery as advised",
+    "Check B12 if there is numbness or anaemia; elderly need kidney review",
+    "Not for type 1 diabetes",
+    "Pregnancy: not used unless a doctor finds the benefit outweighs the risk. Breastfeeding: should not be taken"
+  ],
+  "forms": "Commonly marketed in India as vildagliptin 50 mg with metformin 500 mg, 850 mg or 1000 mg, and sustained-release versions.",
+  "storage": "Store dry in the sealed strip; hygroscopic tablets should not be kept loose in pill boxes for long.",
+  "tradeNote": "One of the most prescribed diabetes pairs, with many strengths. Verify strength and release type on every invoice and keep records of prescription sales.",
+  "faq": [
+    {
+      "q": "Why combine vildagliptin with metformin?",
+      "a": "They lower sugar by different routes and one tablet can improve regular use."
+    },
+    {
+      "q": "Which tests should I have?",
+      "a": "Kidney function, liver enzymes, HbA1c and sometimes vitamin B12, at intervals your doctor sets."
+    },
+    {
+      "q": "What is lactic acidosis?",
+      "a": "A rare build-up of acid in blood. Deep fast breathing, severe weakness and muscle pain need emergency care."
+    },
+    {
+      "q": "Can I drink alcohol?",
+      "a": "Heavy drinking raises the lactic acidosis risk. Discuss any alcohol use with your doctor."
+    },
+    {
+      "q": "Is it approved in India?",
+      "a": "Yes. The CDSCO approved list includes vildagliptin with metformin for type 2 diabetes."
+    }
+  ],
+  "hi": {
+    "name": "विल्डाग्लिप्टिन + मेटफॉर्मिन",
+    "title": "विल्डाग्लिप्टिन + मेटफॉर्मिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह टाइप 2 डायबिटीज़ की दो दवाओं वाली गोली है: विल्डाग्लिप्टिन खाने के समय इंसुलिन बढ़ाने में मदद करती है और मेटफॉर्मिन लिवर से शुगर बनना घटाती है। किडनी और लिवर जांच जरूरी है।",
+    "uses": [
+      "वयस्कों में टाइप 2 डायबिटीज़, जब अकेली metformin से काबू न हो या दोनों दवाएं पहले से अलग ली जा रही हों",
+      "डॉक्टर की सलाह पर sulfonylurea या insulin के साथ"
+    ],
+    "howItWorks": "दोनों अलग रास्तों से शुगर घटाती हैं।",
+    "sideEffects": [
+      "दस्त",
+      "मितली",
+      "चक्कर",
+      "गंभीर: तेज सांस, पीलिया"
+    ],
+    "precautions": [
+      "गंभीर किडनी रोग या किसी भी लिवर रोग में न लें",
+      "शराब से बचें",
+      "CT contrast से पहले बताएं",
+      "B12 जांच कराएं",
+      "गर्भावस्था: डॉक्टर फायदा जोखिम से ज्यादा समझें तभी लें",
+      "स्तनपान के दौरान न लें"
+    ],
+    "faq": [
+      {
+        "q": "क्या खाने के साथ लें?",
+        "a": "आम तौर पर हां, पर्चे के अनुसार।"
+      },
+      {
+        "q": "सांस तेज हो जाए तो?",
+        "a": "आपात स्थिति है, अस्पताल जाएं।"
+      },
+      {
+        "q": "क्या इससे वजन बढ़ता है?",
+        "a": "आम तौर पर नहीं।"
+      },
+      {
+        "q": "क्या यह मंजूर कॉम्बिनेशन है?",
+        "a": "हां, CDSCO की मंजूर सूची में है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/01.07.2021%20Approved%20FDC%20list%20till%2031st%20Dec%202019.pdf"
+    },
+    {
+      "title": "Medsafe: Galvus (vildagliptin) data sheet",
+      "url": "https://www.medsafe.govt.nz/Profs/Datasheet/g/galvustab.pdf"
+    },
+    {
+      "title": "Rwanda FDA: Galvus Met SmPC",
+      "url": "https://rwandafda.gov.rw/wp-content/uploads/2024/02/GALVUS%20MET_50-500_-%20Vildagliptin_50mg%20and%20Metformin_500mg%20tablet%20-%20SmPC.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (schedules)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

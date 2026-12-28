@@ -1,0 +1,130 @@
+{
+  "slug": "olmesartan-amlodipine-hydrochlorothiazide",
+  "name": "Olmesartan + Amlodipine + Hydrochlorothiazide",
+  "therapeuticClass": "Triple antihypertensive combination",
+  "category": "cardiovascular-hypertension",
+  "aliases": [
+    "Olmesartan amlodipine HCTZ",
+    "ओल्मेसार्टन एम्लोडिपिन हाइड्रोक्लोरोथियाज़ाइड"
+  ],
+  "metaTitle": "Olmesartan + Amlodipine + HCTZ: Safety",
+  "metaDescription": "Triple combination of olmesartan, amlodipine and hydrochlorothiazide for hypertension: who it suits, warnings and label checks.",
+  "components": [
+    "olmesartan",
+    "amlodipine"
+  ],
+  "regulatoryNote": "The DCG(I) approved FDC list includes this three-drug tablet for essential hypertension (23 November 2011), in strengths up to olmesartan 40 mg + amlodipine 10 mg + hydrochlorothiazide 25 mg. No prohibition was found in the CDSCO lists checked in December 2026; the prohibited product with a similar name is Olmesartan + Hydrochlorothiazide + Chlorthalidone. Confirm the exact strength.",
+  "description": "Olmesartan, amlodipine and hydrochlorothiazide together make a three-drug tablet for high blood pressure. It is generally for people already needing all three, not for a first start. It must not be taken in pregnancy and needs close monitoring under a registered medical practitioner.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Olmesartan blocks the angiotensin II receptor, amlodipine relaxes artery muscle by blocking calcium, and hydrochlorothiazide removes salt and water through the kidney. The three act on different causes of raised pressure.",
+  "uses": [
+    "Hypertension not controlled on two medicines, or already controlled on the same three taken separately"
+  ],
+  "sideEffects": {
+    "common": [
+      "Dizziness",
+      "Ankle swelling",
+      "Headache",
+      "Tiredness",
+      "Muscle spasms"
+    ],
+    "serious": [
+      "Fetal harm",
+      "Fainting from low pressure",
+      "Low sodium or potassium changes",
+      "Acute angle-closure glaucoma",
+      "Kidney injury",
+      "Severe chronic diarrhoea"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in anuria, in sulfonamide allergy and with aliskiren in diabetes",
+    "Care in gout, diabetes and liver disease",
+    "Long-term hydrochlorothiazide is linked to non-melanoma skin cancer, so protect from sun",
+    "Lithium toxicity risk; check electrolytes and creatinine",
+    "Sudden eye pain or blurred vision needs urgent care",
+    "Pregnancy: can injure or kill the unborn baby, so stop at once if pregnant and tell the doctor. Breastfeeding is not recommended"
+  ],
+  "forms": "Marketed in India as tablets such as olmesartan 20 mg or 40 mg with amlodipine 5 mg and hydrochlorothiazide 12.5 mg.",
+  "storage": "Store as directed on the pack, usually below 25 to 30 degrees C, dry and away from light, out of the reach of children.",
+  "tradeNote": "This triple combination serves people on multiple cardiac drugs, prescribed by cardiologists, nephrologists and physicians. Verify that each strength holds approval before stocking and supply only against prescription.",
+  "faq": [
+    {
+      "q": "Who needs a three-drug blood pressure tablet?",
+      "a": "People whose pressure stays high on two medicines, as judged by their doctor. It is not usually the first treatment."
+    },
+    {
+      "q": "What does hydrochlorothiazide add?",
+      "a": "It removes extra salt and water, which strengthens the effect of the other two."
+    },
+    {
+      "q": "What tests are needed?",
+      "a": "Blood pressure, kidney function, sodium, potassium, sugar and uric acid are usually followed."
+    },
+    {
+      "q": "Can I take it with a water pill already?",
+      "a": "Tell your doctor about all medicines. Doubling diuretics can cause dangerous salt loss and dehydration."
+    },
+    {
+      "q": "What if I get eye pain suddenly?",
+      "a": "Hydrochlorothiazide can rarely cause acute glaucoma. Seek eye care immediately."
+    }
+  ],
+  "hi": {
+    "name": "ओल्मेसार्टन + एम्लोडिपिन + हाइड्रोक्लोरोथियाज़ाइड",
+    "title": "ओल्मेसार्टन + एम्लोडिपिन + हाइड्रोक्लोरोथियाज़ाइड के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह हाई BP की तीन दवाओं वाली गोली है, आम तौर पर जब तीनों की जरूरत हो। गर्भावस्था में न लें; नियमित जांच के साथ लें।",
+    "uses": [
+      "दो दवाओं से काबू न होने वाला हाई BP, या जब यही तीन दवाएं पहले से अलग-अलग चल रही हों"
+    ],
+    "howItWorks": "एक angiotensin रोकती है, दूसरी नली ढीली करती है, तीसरी नमक-पानी निकालती है।",
+    "sideEffects": [
+      "चक्कर, थकान",
+      "टखने में सूजन",
+      "नमक या पोटैशियम बिगड़ना",
+      "अचानक आंख दर्द (गंभीर)"
+    ],
+    "precautions": [
+      "पेशाब बंद हो तो न लें",
+      "धूप से बचाव करें",
+      "गठिया (gout) या शुगर हो तो बताएं",
+      "गर्भावस्था: अजन्मे बच्चे को गंभीर नुकसान या मृत्यु हो सकती है, इसलिए गर्भ ठहरते ही रोककर डॉक्टर को बताएं। स्तनपान की सलाह नहीं दी जाती"
+    ],
+    "faq": [
+      {
+        "q": "क्या पहली बार BP में दी जाती है?",
+        "a": "आम तौर पर नहीं।"
+      },
+      {
+        "q": "कौन सी जांच जरूरी?",
+        "a": "गुर्दे, नमक, पोटैशियम, शुगर।"
+      },
+      {
+        "q": "आंख में तेज दर्द हो तो?",
+        "a": "तुरंत इलाज लें।"
+      },
+      {
+        "q": "धूप में सावधानी क्यों?",
+        "a": "हाइड्रोक्लोरोथियाज़ाइड से त्वचा का जोखिम जुड़ा है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to June 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalNewDrugs/dciApprovedfdc.pdf"
+    },
+    {
+      "title": "CDSCO: List of drugs prohibited for manufacture and sale",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadAlertsFiles/banneddrugs.pdf"
+    },
+    {
+      "title": "DailyMed: Olmesartan medoxomil, amlodipine and hydrochlorothiazide prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9fb71df8-f70f-47dc-9465-8d8748261caf"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

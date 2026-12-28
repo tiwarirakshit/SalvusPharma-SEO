@@ -1,0 +1,140 @@
+{
+  "slug": "rabeprazole-levosulpiride",
+  "name": "Rabeprazole + Levosulpiride",
+  "therapeuticClass": "PPI and dopamine-blocking prokinetic",
+  "category": "gastroenterology-antacids",
+  "aliases": [
+    "Levosulpiride and rabeprazole"
+  ],
+  "metaTitle": "Rabeprazole + Levosulpiride: Uses, Risks",
+  "metaDescription": "Rabeprazole with levosulpiride for reflux with slow digestion: movement and prolactin side effects, contraindications and approval notes.",
+  "components": [
+    "rabeprazole"
+  ],
+  "regulatoryNote": "The CDSCO approved FDC lists include levosulpiride 75 mg SR with rabeprazole 20 mg (19 August 2011) and 40 mg (29 January 2024) for GERD. We did not find it in the prohibited lists checked in December 2026. Verify the permission for any other strength.",
+  "description": "Rabeprazole with levosulpiride is an Indian prescription combination for reflux disease where fullness and bloating suggest slow stomach emptying. Rabeprazole cuts acid and levosulpiride speeds movement. The second drug crosses into the brain and can cause tremor, stiffness and hormone changes, so it is not for routine acidity.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Rabeprazole switches off acid-secreting pumps. Levosulpiride is the left-handed form of sulpiride: it blocks D2 dopamine receptors and stimulates 5-HT4 receptors in the gut, increasing contractions. Its brain dopamine blockade underlies the neurological and prolactin effects.",
+  "uses": [
+    "Gastro-oesophageal reflux disease (GERD) that has not settled with a PPI alone"
+  ],
+  "sideEffects": {
+    "common": [
+      "Sleepiness",
+      "Headache",
+      "Breast pain or discharge",
+      "Irregular periods",
+      "Dry mouth or constipation"
+    ],
+    "serious": [
+      "Parkinson-like tremor and rigidity",
+      "Tardive dyskinesia with prolonged use",
+      "Neuroleptic malignant syndrome",
+      "Sexual dysfunction from raised prolactin",
+      "Low magnesium or fracture with long PPI use"
+    ]
+  },
+  "precautions": [
+    "Do not use in phaeochromocytoma",
+    "Do not use with gut bleeding, blockage or perforation",
+    "Avoid in breast cancer that depends on prolactin",
+    "Care in the elderly, Parkinson's disease, seizures and mental illness",
+    "Not in pregnancy or breastfeeding",
+    "Avoid alcohol and sedatives"
+  ],
+  "forms": "Commonly marketed in India as capsules with rabeprazole 20 mg and levosulpiride 75 mg sustained release.",
+  "storage": "Keep in the pack, below the label temperature, away from moisture and out of the reach of children.",
+  "tradeNote": "A prescription gastrointestinal combination mainly from gastroenterologists and physicians. Supply against prescription only, avoid promoting it for simple acidity and forward reports of movement or hormone side effects.",
+  "faq": [
+    {
+      "q": "Who is rabeprazole with levosulpiride for?",
+      "a": "People with reflux who also have slow-digestion symptoms, as judged by a doctor."
+    },
+    {
+      "q": "What side effect should make me stop and call?",
+      "a": "Shaking, stiffness, restlessness, unusual face movements, or fever with rigidity."
+    },
+    {
+      "q": "Can men be affected by its hormone effect?",
+      "a": "Yes. Raised prolactin can cause breast swelling and reduced libido in men."
+    },
+    {
+      "q": "Can it be taken in pregnancy?",
+      "a": "No, available labelling advises against use in pregnancy and breastfeeding."
+    },
+    {
+      "q": "Is it approved by the US FDA?",
+      "a": "Levosulpiride is not. It is marketed in India and some other countries."
+    }
+  ],
+  "hi": {
+    "name": "रैबेप्राज़ोल + लेवोसल्पिराइड",
+    "title": "रैबेप्राज़ोल + लेवोसल्पिराइड के उपयोग और सावधानियां",
+    "description": "इसमें एसिड घटाने वाली रैबेप्राज़ोल और पेट की गति बढ़ाने वाली लेवोसल्पिराइड है। धीमे पाचन वाले reflux में दी जाती है। कंपन या हार्मोन बदलाव हो सकते हैं।",
+    "uses": [
+      "केवल PPI से ठीक न होने वाला reflux (GERD)"
+    ],
+    "howItWorks": "रैबेप्राज़ोल acid pump रोकती है; लेवोसल्पिराइड आंत की गति बढ़ाती है।",
+    "sideEffects": [
+      "नींद",
+      "सिरदर्द",
+      "स्तन से स्राव",
+      "माहवारी अनियमित",
+      "गंभीर: कंपन, अकड़न"
+    ],
+    "precautions": [
+      "phaeochromocytoma, आंत में रक्तस्राव या रुकावट में न लें",
+      "गर्भावस्था और स्तनपान में न लें",
+      "बुजुर्ग और Parkinson के मरीज सावधान रहें",
+      "शराब से बचें"
+    ],
+    "faq": [
+      {
+        "q": "किन लोगों को दी जाती है?",
+        "a": "धीमे पाचन के साथ एसिडिटी वालों को, डॉक्टर के निर्णय से।"
+      },
+      {
+        "q": "हाथ कांपें तो?",
+        "a": "डॉक्टर से तुरंत मिलें।"
+      },
+      {
+        "q": "क्या पुरुषों पर हार्मोन असर होता है?",
+        "a": "हां, हो सकता है।"
+      },
+      {
+        "q": "क्या साधारण एसिडिटी में लें?",
+        "a": "नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Rwanda FDA: levosulpiride 25 mg summary of product characteristics",
+      "url": "https://rwandafda.gov.rw/wp-content/uploads/2025/09//MICROPRIDE-25-Levosulpiride25mgTablet-SmPC.pdf"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Rabeprazole",
+      "url": "https://medlineplus.gov/druginfo/meds/a699060.html"
+    },
+    {
+      "title": "CDSCO: consolidated list of drugs prohibited under Section 26A (status as on 22.11.2021)",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/Updated%20Banned%20Drugs%20List.pdf"
+    },
+    {
+      "title": "CDSCO: list of 156 prohibited FDCs dated 02.08.2024",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/List%20of%20Prohibited%20FDC%20drugs_%20156%20FDCs_%20dated%2002.08.2024.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to December 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/01.07.2021%20Approved%20FDC%20list%20till%2031st%20Dec%202019.pdf"
+    },
+    {
+      "title": "CDSCO: FDCs approved by DCG(I), January to October 2024",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/FIXED%20DOSE%20COMBINATIONS%20APPROVED%20BY%20DCGIoc24.pdf"
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "slug": "heparin",
+  "name": "Heparin",
+  "therapeuticClass": "Anticoagulant",
+  "category": "cardiovascular-hypertension",
+  "aliases": [
+    "heparin sodium",
+    "unfractionated heparin"
+  ],
+  "metaTitle": "Heparin: Uses, Side Effects, Precautions",
+  "metaDescription": "Heparin is a fast-acting anticoagulant for clots. Know bleeding and HIT risks, monitoring needs and vial strength errors.",
+  "description": "Heparin is a fast-acting anticoagulant given by injection to prevent and treat blood clots, including deep vein thrombosis and pulmonary embolism, and to stop clotting during procedures. The main dangers are bleeding and heparin-induced thrombocytopenia. It is a high-alert medicine used under medical supervision.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Heparin binds antithrombin and speeds its inactivation of thrombin and factor Xa. It stops clots from growing but does not dissolve existing ones. Protamine can reverse it. The effect starts quickly after intravenous use and wears off within hours, which helps when bleeding occurs.",
+  "uses": [
+    "Prevention and treatment of venous thrombosis and pulmonary embolism",
+    "Atrial fibrillation with embolism",
+    "Acute and chronic consumptive coagulopathies",
+    "Prevention of clotting in surgery of heart and blood vessels, dialysis and blood transfusion",
+    "Prevention and treatment of peripheral arterial embolism"
+  ],
+  "sideEffects": {
+    "common": [
+      "Bruising",
+      "Pain at injection site",
+      "Minor bleeding from gums or nose",
+      "Raised liver enzymes"
+    ],
+    "serious": [
+      "Major bleeding",
+      "Heparin-induced thrombocytopenia with new clots",
+      "Allergic reaction",
+      "Osteoporosis with long use",
+      "High potassium"
+    ]
+  },
+  "precautions": [
+    "Not for people with active uncontrolled bleeding or a history of HIT",
+    "Platelet counts and clotting tests must be monitored",
+    "Aspirin, NSAIDs, clopidogrel and other anticoagulants raise bleeding",
+    "Check vial strength carefully, because mix-ups have caused fatal errors",
+    "Care around spinal or epidural procedures",
+    "Do not give into muscle",
+    "Used in pregnancy only under medical supervision; a preservative-free injection is preferred",
+    "While breastfeeding, tell the doctor; preservative-free injection is preferred, and gel should not touch the nipple area"
+  ],
+  "forms": "Commonly marketed in India as vials of 1000 IU and 5000 IU per ml, and as topical gels containing heparin.",
+  "storage": "Store vials at the labelled temperature, do not freeze, and discard multidose vials as the label directs.",
+  "tradeNote": "A hospital critical-care item bought by surgeons, physicians and dialysis units. Schedule H. Store strengths apart with clear labels, record batches and be ready for recalls.",
+  "faq": [
+    {
+      "q": "Is heparin a blood thinner?",
+      "a": "It is called that, but it reduces the blood's ability to clot rather than changing thickness."
+    },
+    {
+      "q": "What is HIT?",
+      "a": "Heparin-induced thrombocytopenia is an immune reaction that lowers platelets and, paradoxically, causes clots. It needs immediate stopping."
+    },
+    {
+      "q": "How is heparin different from low molecular weight heparin?",
+      "a": "Low molecular weight products such as enoxaparin act more predictably and usually need less monitoring."
+    },
+    {
+      "q": "Why are blood tests needed?",
+      "a": "Clotting time and platelet counts show whether the dose is effective and safe."
+    },
+    {
+      "q": "Is heparin gel the same as the injection?",
+      "a": "No. The gel is for local skin use and does not replace injected anticoagulation."
+    }
+  ],
+  "hi": {
+    "name": "हेपारिन",
+    "title": "हेपारिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "हेपारिन injection खून के थक्के रोकने और इलाज की तेज असर वाली दवा है। रक्तस्राव का खतरा होने से अस्पताल निगरानी जरूरी है।",
+    "uses": [
+      "नस या फेफड़े के थक्के",
+      "atrial fibrillation में embolism",
+      "dialysis और ऑपरेशन में थक्का रोकना",
+      "पैर या हाथ की artery के थक्के",
+      "consumptive coagulopathy, अस्पताल में"
+    ],
+    "howItWorks": "यह antithrombin का असर तेज करती है।",
+    "sideEffects": [
+      "नील पड़ना",
+      "injection पर दर्द",
+      "हल्का रक्तस्राव",
+      "गंभीर: भारी खून बहना"
+    ],
+    "precautions": [
+      "सक्रिय रक्तस्राव में या पहले HIT हुआ हो तो न दें",
+      "platelet जांच कराएं",
+      "vial की strength दोबारा जांचें",
+      "aspirin जैसी दवा बताएं",
+      "गर्भावस्था में सिर्फ डॉक्टर की निगरानी में; बिना preservative वाला इंजेक्शन बेहतर",
+      "स्तनपान में डॉक्टर को बताएं; बिना preservative वाला इंजेक्शन बेहतर, gel निप्पल के आसपास न लगाएं"
+    ],
+    "faq": [
+      {
+        "q": "HIT क्या है?",
+        "a": "platelet घटने और थक्के बनने की प्रतिक्रिया।"
+      },
+      {
+        "q": "क्या मांसपेशी में लगाएं?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "gel injection की जगह?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "काला मल हो तो?",
+        "a": "तुरंत बताएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Heparin sodium injection prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2edf6d35-5cf3-b7ff-e063-6394a90a4f33"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

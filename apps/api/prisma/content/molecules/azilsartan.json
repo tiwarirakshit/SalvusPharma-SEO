@@ -1,0 +1,112 @@
+{
+  "slug": "azilsartan",
+  "name": "Azilsartan",
+  "therapeuticClass": "Angiotensin II receptor blocker",
+  "category": "cardiovascular-hypertension",
+  "aliases": [
+    "Azilsartan medoxomil",
+    "Azilsartan kamedoxomil"
+  ],
+  "metaTitle": "Azilsartan: Uses, Side Effects, Precautions",
+  "metaDescription": "Azilsartan medoxomil is an ARB for high blood pressure. See the pregnancy boxed warning, side effects, interactions and common strengths.",
+  "description": "Azilsartan is an angiotensin II receptor blocker (ARB) used to treat high blood pressure in adults. It is given as the prodrug azilsartan medoxomil. It can injure or kill an unborn baby, so it must be stopped as soon as pregnancy is detected. It is taken only on a registered medical practitioner's prescription.",
+  "schedule": "",
+  "mechanism": "The medoxomil ester is converted to azilsartan during absorption. Azilsartan blocks the AT1 receptor, so angiotensin II can no longer constrict blood vessels or drive aldosterone release. Vessels relax, salt retention falls and blood pressure comes down over the following weeks.",
+  "uses": [
+    "High blood pressure in adults, alone or with other antihypertensives"
+  ],
+  "sideEffects": {
+    "common": [
+      "Diarrhoea",
+      "Dizziness",
+      "Raised blood creatinine"
+    ],
+    "serious": [
+      "Harm to the unborn baby",
+      "Very low blood pressure in people short of salt or fluid",
+      "Worsening kidney function",
+      "Swelling of face or throat",
+      "High potassium"
+    ]
+  },
+  "precautions": [
+    "Pregnancy: boxed warning for fetal toxicity; stop and see the doctor as soon as pregnancy is detected",
+    "Do not combine with aliskiren in people with diabetes",
+    "Dehydration or high-dose diuretics should be corrected or monitored",
+    "Kidney function and potassium need checking in kidney disease or heart failure",
+    "NSAIDs can weaken the effect and harm the kidneys",
+    "Lithium levels can rise",
+    "Breastfeeding is not recommended during treatment"
+  ],
+  "forms": "Commonly marketed in India as 20 mg, 40 mg and 80 mg tablets of azilsartan medoxomil, and in combinations with chlorthalidone or amlodipine.",
+  "storage": "Store in the original container, protected from light and moisture, as directed on the pack.",
+  "tradeNote": "Azilsartan is a newer branded-generic option in the antihypertensive segment. Physicians, cardiologists, nephrologists and diabetologists usually prescribe it. It is a prescription product, and tablets are moisture sensitive, so keep them in original packs and record purchases and sales.",
+  "faq": [
+    {
+      "q": "What is azilsartan prescribed for?",
+      "a": "It is prescribed to lower high blood pressure in adults, alone or with other medicines. Controlling pressure lowers the risk of stroke and heart attack over time."
+    },
+    {
+      "q": "How is azilsartan different from telmisartan?",
+      "a": "Both are ARBs that block the same receptor. They differ in approved uses, strengths and long-term outcome evidence. A doctor should choose or switch between them."
+    },
+    {
+      "q": "Can I take azilsartan if I am planning a baby?",
+      "a": "Discuss it before conceiving. Drugs acting on the renin-angiotensin system can harm the fetus, so another medicine is usually preferred."
+    },
+    {
+      "q": "Will azilsartan cure blood pressure?",
+      "a": "No. It controls pressure while you take it. Stopping without advice usually lets pressure rise again, often without symptoms."
+    }
+  ],
+  "hi": {
+    "name": "एज़िलसार्टन",
+    "title": "एज़िलसार्टन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "एज़िलसार्टन हाई ब्लड प्रेशर की ARB दवा है। गर्भ पता चलते ही इसे बंद करना होता है क्योंकि यह अजन्मे बच्चे को नुकसान पहुंचा सकती है।",
+    "uses": [
+      "वयस्कों में हाई ब्लड प्रेशर, अकेले या दूसरी BP दवाओं के साथ"
+    ],
+    "howItWorks": "यह angiotensin II का रिसेप्टर रोकती है, जिससे खून की नलियां फैलती हैं और दबाव घटता है।",
+    "sideEffects": [
+      "दस्त",
+      "चक्कर",
+      "क्रिएटिनिन बढ़ना",
+      "गंभीर: बहुत कम BP, चेहरे या गले में सूजन"
+    ],
+    "precautions": [
+      "गर्भावस्था में न लें; गर्भ पता चलते ही दवा बंद कर डॉक्टर से मिलें",
+      "डायबिटीज में aliskiren के साथ न लें",
+      "किडनी और पोटैशियम की जांच कराएं",
+      "दर्द निवारक लेने से पहले पूछें",
+      "स्तनपान के दौरान लेने की सलाह नहीं है"
+    ],
+    "faq": [
+      {
+        "q": "क्या खाली पेट लेना जरूरी है?",
+        "a": "डॉक्टर और पैक के निर्देश के अनुसार लें।"
+      },
+      {
+        "q": "चक्कर आए तो क्या करें?",
+        "a": "धीरे उठें और BP जांचकर डॉक्टर को बताएं।"
+      },
+      {
+        "q": "क्या BP ठीक होने पर दवा छोड़ दें?",
+        "a": "नहीं, डॉक्टर से पूछे बिना बंद न करें।"
+      },
+      {
+        "q": "क्या यह किडनी को प्रभावित करती है?",
+        "a": "कुछ लोगों में करती है, इसलिए जांच कराना जरूरी है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Edarbi (azilsartan kamedoxomil) tablets prescribing information or drug label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=52b27c75-9f5a-4816-bafd-dace9d7d2063"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Azilsartan",
+      "url": "https://medlineplus.gov/druginfo/meds/a611028.html"
+    }
+  ]
+}

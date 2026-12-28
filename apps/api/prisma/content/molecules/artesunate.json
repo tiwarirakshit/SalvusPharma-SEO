@@ -1,0 +1,124 @@
+{
+  "slug": "artesunate",
+  "name": "Artesunate",
+  "therapeuticClass": "Artemisinin antimalarial",
+  "category": "antivirals-antimalarials",
+  "aliases": [],
+  "metaTitle": "Artesunate: Uses, Side Effects and Cautions",
+  "metaDescription": "Artesunate injection is first-line treatment for severe malaria. Read approved use, delayed haemolysis warning, pregnancy advice and forms.",
+  "description": "Artesunate is an artemisinin antimalarial. As an injection it treats severe malaria in adults and children, followed by a full course of an oral antimalarial. It acts very fast, but a delayed breakdown of red blood cells can appear a week or more later, so follow-up blood tests are needed.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Artesunate is converted in the body to dihydroartemisinin. Its special peroxide bridge is activated by iron inside the malaria parasite, producing reactive molecules that damage parasite proteins and membranes. It kills the young ring stage as well as later stages, which clears parasites from the blood quickly.",
+  "uses": [
+    "Initial treatment of severe malaria in adults and children, followed by a full oral antimalarial course",
+    "By mouth, only as part of artemisinin combination therapy under national guidelines"
+  ],
+  "sideEffects": {
+    "common": [
+      "Dizziness",
+      "Nausea",
+      "Temporary taste change",
+      "Fever",
+      "Low reticulocyte count"
+    ],
+    "serious": [
+      "Delayed haemolytic anaemia",
+      "Acute kidney injury",
+      "Jaundice",
+      "Severe allergic reaction including anaphylaxis"
+    ]
+  },
+  "precautions": [
+    "Not for people with serious allergy to artesunate or artemisinins",
+    "Check haemoglobin for at least four weeks after treatment",
+    "Always follow with a full oral antimalarial course",
+    "Severe malaria is an emergency and treatment should not be delayed in pregnancy",
+    "Strong enzyme inducers or inhibitors can change the active metabolite level",
+    "Artesunate alone as tablets invites resistance",
+    "Tell the doctor if breastfeeding"
+  ],
+  "forms": "Commonly marketed in India as 60 mg and 120 mg injection vials with solvents, and in oral combination packs.",
+  "storage": "Store as directed on the pack, usually at room temperature, away from moisture, heat and direct light, and out of the reach of children.",
+  "tradeNote": "A hospital antimalarial used by physicians, paediatricians and intensivists, with demand peaking in and after the monsoon. Check solvent vials and expiry together. Follow national programme rules, as oral artemisinin monotherapy is not permitted.",
+  "faq": [
+    {
+      "q": "What is artesunate injection used for?",
+      "a": "It is used for severe malaria, where it is preferred because it clears parasites quickly. It is followed by oral medicine."
+    },
+    {
+      "q": "Why are blood tests needed after artesunate?",
+      "a": "Red cells can break down a week or more after treatment. Haemoglobin is watched for about four weeks."
+    },
+    {
+      "q": "Can artesunate be given in pregnancy?",
+      "a": "For severe malaria, treatment should not be delayed because the disease endangers mother and baby. Doctors decide."
+    },
+    {
+      "q": "Can I take artesunate tablets alone for fever?",
+      "a": "No. Single-drug oral artemisinin encourages resistance, and fever needs a malaria test first."
+    },
+    {
+      "q": "How should the injection be prepared?",
+      "a": "Only trained staff should reconstitute it with the supplied solvents and use it promptly, as the label states."
+    }
+  ],
+  "hi": {
+    "name": "आर्टिसुनेट",
+    "title": "आर्टिसुनेट के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "आर्टिसुनेट injection गंभीर malaria की दवा है। इसके बाद खाने वाली antimalarial का पूरा course लिया जाता है। बाद में खून की जांच जरूरी है।",
+    "uses": [
+      "वयस्कों और बच्चों के गंभीर malaria का शुरुआती इलाज, जिसके बाद खाने वाली दवा का पूरा course",
+      "खाने में केवल combination therapy के हिस्से के रूप में"
+    ],
+    "howItWorks": "यह शरीर में सक्रिय रूप में बदलकर malaria परजीवी को तेज़ी से नष्ट करती है।",
+    "sideEffects": [
+      "चक्कर",
+      "जी मिचलाना",
+      "बुखार",
+      "गंभीर: देर से खून की कमी, किडनी पर असर, एलर्जी"
+    ],
+    "precautions": [
+      "करीब चार हफ्ते तक haemoglobin जांचें",
+      "oral course पूरा करें",
+      "अकेली गोली खुद न लें",
+      "artemisinin एलर्जी बताएं",
+      "गर्भावस्था या स्तनपान हो तो डॉक्टर को बताएं"
+    ],
+    "faq": [
+      {
+        "q": "गंभीर malaria में क्यों?",
+        "a": "परजीवी जल्दी साफ करती है।"
+      },
+      {
+        "q": "बाद में जांच क्यों?",
+        "a": "लाल कोशिकाएं देर से टूट सकती हैं।"
+      },
+      {
+        "q": "गर्भावस्था में?",
+        "a": "गंभीर malaria में देरी न करें, डॉक्टर तय करेंगे।"
+      },
+      {
+        "q": "खुद से गोली लें?",
+        "a": "नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "US FDA: Artesunate for injection prescribing information",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/213036Orig1s001lbl.pdf"
+    },
+    {
+      "title": "WHO prequalification: artesunate injection product information",
+      "url": "https://extranet.who.int/prequal/sites/default/files/whopar_files/MA051part4.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    },
+    {
+      "title": "Medical Dialogues: DCGI enforcement of the ban on single-drug oral artemisinin",
+      "url": "https://medicaldialogues.in/amp/news/industry/pharma/dcgi-moves-to-enforce-2009-ban-on-single-drug-artemisinin-pills-amid-resistance-concerns-report-160878"
+    }
+  ]
+}

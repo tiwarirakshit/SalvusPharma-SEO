@@ -1,0 +1,125 @@
+{
+  "slug": "riboflavin-folic-acid-niacinamide-lactic-acid-bacillus",
+  "name": "Riboflavin + Folic Acid + Niacinamide + Lactic Acid Bacillus",
+  "therapeuticClass": "B vitamins with probiotic",
+  "category": "vitamins-minerals-nutraceuticals",
+  "aliases": [],
+  "metaTitle": "B Vitamins + Lactic Acid Bacillus: Uses",
+  "metaDescription": "Riboflavin, folic acid and niacinamide with lactic acid bacillus: what each does, limited evidence, safety and Indian regulatory checks.",
+  "regulatoryNote": "We did not find this exact four-ingredient combination in the Section 26A prohibition lists checked in December 2026. Several other combinations containing vitamins or lactic acid bacillus are prohibited, so match the full composition on the pack against the current CDSCO list.",
+  "description": "This capsule combines three B vitamins (riboflavin, folic acid and niacinamide) with spores of lactic acid bacillus. In India it is commonly used as supportive care for B vitamin shortfall, mouth soreness, or alongside antibiotic courses. Evidence for the combined product is limited, and it does not treat infection.",
+  "schedule": "",
+  "mechanism": "Riboflavin and niacinamide form coenzymes that cells use to release energy and renew the lining of the mouth and gut. Folic acid is needed to make DNA and red blood cells. Lactic acid bacillus is a spore-forming microbe intended to support gut flora. Probiotic effects depend on the strain.",
+  "uses": [
+    "Nutritional support where B vitamin intake is low",
+    "Supportive care for angular cracks or mouth soreness linked to vitamin shortfall"
+  ],
+  "sideEffects": {
+    "common": [
+      "Mild bloating or gas",
+      "Yellow urine from riboflavin",
+      "Nausea",
+      "Stomach discomfort"
+    ],
+    "serious": [
+      "Allergic reaction",
+      "Bloodstream infection from live microbes in people with very weak immunity",
+      "Masked vitamin B12 deficiency from folic acid"
+    ]
+  },
+  "precautions": [
+    "Folic acid can hide B12 deficiency while nerve damage progresses",
+    "People with low immunity or central lines should ask before taking live microbes",
+    "Folic acid can affect some antiseizure medicines and methotrexate therapy",
+    "Ask a doctor before use for children",
+    "It does not replace oral rehydration in diarrhoea",
+    "Persistent mouth ulcers need examination",
+    "Pregnancy: take only on a doctor's advice; it does not replace the folic acid your doctor prescribes",
+    "Breastfeeding: take only on a doctor's advice"
+  ],
+  "forms": "Commonly marketed in India as capsules, and sometimes tablets or sachets. Vitamin amounts and spore counts differ widely between labels, so read the composition.",
+  "storage": "Store as directed on the pack, usually below 30°C, protected from moisture and light, and out of the reach of children.",
+  "tradeNote": "This is a low-value, high-frequency add-on in general physician and dental prescriptions. Check the licence category of the product (drug or food supplement), since labelling and licences differ, and follow the storage instruction for the spore count.",
+  "faq": [
+    {
+      "q": "What does this capsule treat?",
+      "a": "It supports B vitamin intake and gut flora. It is not a cure for infection, ulcers or diarrhoea, and the cause of those should be checked."
+    },
+    {
+      "q": "Why is lactic acid bacillus added to vitamins?",
+      "a": "It is added to support gut bacteria, often when antibiotics are used. Evidence depends on the strain and dose, and is limited for many products."
+    },
+    {
+      "q": "Can I take it with antibiotics?",
+      "a": "Many doctors prescribe it that way. Ask your doctor or pharmacist about spacing, and report severe or bloody diarrhoea."
+    },
+    {
+      "q": "Why has my urine turned bright yellow?",
+      "a": "Riboflavin that the body does not need is passed in urine and colours it. This is expected."
+    },
+    {
+      "q": "Is it a medicine or a food supplement?",
+      "a": "Both types of label exist in India. The licence number on the pack shows whether it is made under a drug licence or FSSAI registration."
+    }
+  ],
+  "hi": {
+    "name": "राइबोफ्लेविन + फोलिक एसिड + नियासिनामाइड + लैक्टिक एसिड बैसिलस",
+    "title": "राइबोफ्लेविन + फोलिक एसिड + नियासिनामाइड + लैक्टिक एसिड बैसिलस के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "इसमें तीन B विटामिन और लैक्टिक एसिड बैसिलस हैं। विटामिन की कमी, मुंह के छालों या antibiotic के साथ सहायक रूप में दी जाती है। इसके प्रमाण सीमित हैं।",
+    "uses": [
+      "B विटामिन की कमी में पोषण सहायता",
+      "कमी से जुड़े मुंह के छाले"
+    ],
+    "howItWorks": "विटामिन कोशिकाओं के काम में मदद करते हैं और bacillus आंत के जीवाणुओं को सहारा देता है।",
+    "sideEffects": [
+      "हल्की गैस",
+      "पीला पेशाब",
+      "जी मिचलाना",
+      "गंभीर: एलर्जी"
+    ],
+    "precautions": [
+      "B12 की कमी छिप सकती है",
+      "कम प्रतिरक्षा वाले डॉक्टर से पूछें",
+      "दस्त में ORS ज़रूरी है",
+      "लगातार छाले हों तो जांच कराएं",
+      "गर्भावस्था: डॉक्टर की सलाह पर ही; डॉक्टर के लिखे folic acid की जगह नहीं लेता",
+      "स्तनपान: डॉक्टर की सलाह पर ही"
+    ],
+    "faq": [
+      {
+        "q": "यह किसलिए है?",
+        "a": "पोषण और आंत के सहारे के लिए; संक्रमण की दवा नहीं है।"
+      },
+      {
+        "q": "पेशाब पीला क्यों होता है?",
+        "a": "अतिरिक्त riboflavin के कारण।"
+      },
+      {
+        "q": "antibiotic के साथ ले सकते हैं?",
+        "a": "डॉक्टर या pharmacist से समय पूछकर।"
+      },
+      {
+        "q": "क्या बच्चों को दे सकते हैं?",
+        "a": "केवल डॉक्टर की सलाह पर।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: Consolidated list of drugs prohibited under Section 26A",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/Updated%20Banned%20Drugs%20List.pdf"
+    },
+    {
+      "title": "CDSCO: 156 fixed dose combinations prohibited on 2 August 2024",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/List%20of%20Prohibited%20FDC%20drugs_%20156%20FDCs_%20dated%2002.08.2024.pdf"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Folic acid",
+      "url": "https://medlineplus.gov/druginfo/meds/a682591.html"
+    },
+    {
+      "title": "MedlinePlus: B Vitamins",
+      "url": "https://medlineplus.gov/bvitamins.html"
+    }
+  ]
+}

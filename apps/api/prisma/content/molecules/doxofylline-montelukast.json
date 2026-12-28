@@ -1,0 +1,137 @@
+{
+  "slug": "doxofylline-montelukast",
+  "name": "Doxofylline + Montelukast",
+  "therapeuticClass": "Bronchodilator and leukotriene antagonist combination",
+  "category": "respiratory-cold-cough",
+  "aliases": [],
+  "metaTitle": "Doxofylline + Montelukast: Uses, Warnings",
+  "metaDescription": "Doxofylline with montelukast for asthma with allergic features: what each adds, the montelukast mental health warning and Indian status.",
+  "components": [
+    "doxofylline",
+    "montelukast"
+  ],
+  "regulatoryNote": "CDSCO's May 2019 notice on Kokate Committee category d combinations lists doxofylline 400 mg with montelukast 10 mg tablets, with a Phase IV trial required. We did not find it on the prohibition lists checked in December 2026. Confirm the current approval of the exact product; added third ingredients need separate checking. Not approved by the US FDA.",
+  "description": "Doxofylline with montelukast joins a bronchodilator and an anti-inflammatory leukotriene blocker for maintenance treatment of asthma. It does not relieve a sudden attack. Montelukast carries a US boxed warning for serious mood and behaviour effects. Use only as prescribed by a registered medical practitioner.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Doxofylline widens the airways by relaxing their muscle. Montelukast blocks cysteinyl leukotriene receptors, reducing swelling, mucus and tightening driven by allergy. The pair covers both narrowing and one inflammatory pathway, but does not replace inhaled corticosteroids.",
+  "uses": [
+    "Maintenance treatment of asthma in patients who need both medicines"
+  ],
+  "sideEffects": {
+    "common": [
+      "Headache",
+      "Nausea",
+      "Stomach upset",
+      "Sleeplessness",
+      "Palpitations"
+    ],
+    "serious": [
+      "Agitation, depression, sleep disturbance or suicidal thoughts from montelukast",
+      "Abnormal heart rhythm",
+      "Seizures",
+      "Severe allergic reaction",
+      "Rare vasculitis features"
+    ]
+  },
+  "precautions": [
+    "Watch for mood or behaviour change and contact the doctor",
+    "Not for acute breathlessness",
+    "Contraindications of doxofylline apply: acute heart attack, low blood pressure, breastfeeding",
+    "Do not add theophylline",
+    "Liver or heart disease needs review; ask the doctor before use in pregnancy",
+    "Children need an age-specific product and prescription"
+  ],
+  "forms": "Marketed in India mainly as tablets of doxofylline 400 mg with montelukast 10 mg; lower strengths or syrups also appear.",
+  "storage": "Store dry, below the labelled temperature, protected from light.",
+  "tradeNote": "A respiratory combination prescribed by chest physicians and general practitioners. Stock the exact strength ordered, check for unapproved third ingredients and keep prescription records.",
+  "faq": [
+    {
+      "q": "Why combine these two medicines?",
+      "a": "One opens the airway and the other reduces leukotriene-driven inflammation, which suits some people with allergic asthma."
+    },
+    {
+      "q": "What is the montelukast warning?",
+      "a": "Mood changes, nightmares, aggression and suicidal thoughts have been reported. Stop and contact a doctor if these appear."
+    },
+    {
+      "q": "Can it replace my inhaler?",
+      "a": "No. Keep your reliever and any prescribed steroid inhaler unless your doctor changes the plan."
+    },
+    {
+      "q": "Is it used for ordinary cough?",
+      "a": "No. A cough without asthma needs assessment, and this is not a cough remedy."
+    },
+    {
+      "q": "When should it be taken?",
+      "a": "Montelukast is often taken in the evening. Follow the timing on your prescription."
+    }
+  ],
+  "hi": {
+    "name": "डॉक्सोफाइलिन + मोंटेलुकास्ट",
+    "title": "डॉक्सोफाइलिन + मोंटेलुकास्ट के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह asthma के नियमित इलाज के लिए सांस नली खोलने और सूजन घटाने वाली दवाओं का संयोजन है। अचानक दौरे में काम नहीं आता। montelukast से mood पर गंभीर असर की चेतावनी है।",
+    "uses": [
+      "asthma का नियमित इलाज, जब दोनों दवाओं की जरूरत हो"
+    ],
+    "howItWorks": "एक दवा नली को फैलाती है, दूसरी leukotriene से होने वाली सूजन रोकती है।",
+    "sideEffects": [
+      "सिरदर्द",
+      "मितली",
+      "नींद न आना",
+      "गंभीर: mood बदलना, आत्महत्या के विचार",
+      "धड़कन अनियमित"
+    ],
+    "precautions": [
+      "mood बदले तो डॉक्टर को बताएं",
+      "दौरे में inhaler लें",
+      "heart attack या low BP में न लें",
+      "theophylline साथ न लें",
+      "गर्भावस्था में लेने से पहले डॉक्टर से पूछें",
+      "स्तनपान में न लें"
+    ],
+    "faq": [
+      {
+        "q": "दोनों क्यों साथ?",
+        "a": "अलग-अलग तरीके से सांस में मदद करती हैं।"
+      },
+      {
+        "q": "चेतावनी क्या है?",
+        "a": "mood और व्यवहार में बदलाव।"
+      },
+      {
+        "q": "क्या inhaler छोड़ें?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "क्या यह खांसी की दवा है?",
+        "a": "नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "MedlinePlus Drug Information: Montelukast",
+      "url": "https://medlineplus.gov/druginfo/meds/a600014.html"
+    },
+    {
+      "title": "Medex: Doxofylline prescribing information",
+      "url": "https://medex.com.bd/attachments/S8JdUwRFD6gWa5fRXmq7cE3gcLzhvH/doxophylline-prescribing-information"
+    },
+    {
+      "title": "CDSCO: List of 156 prohibited FDCs dated 02.08.2024",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/List%20of%20Prohibited%20FDC%20drugs_%20156%20FDCs_%20dated%2002.08.2024.pdf"
+    },
+    {
+      "title": "CDSCO: Updated list of banned drugs and prohibited combinations",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/Updated%20Banned%20Drugs%20List.pdf"
+    },
+    {
+      "title": "CDSCO public notice, 22 May 2019: FDCs in category d of the Kokate Committee report",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadPublic_NoticesFiles/22.05.2019_Public%20Notice.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs Rules, 1945, compiled up to July 2024 (Schedules G and H)",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/drug_rules/Drugs%20Rules%201945_2024%2009.pdf"
+    }
+  ]
+}

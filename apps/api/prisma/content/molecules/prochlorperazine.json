@@ -1,0 +1,132 @@
+{
+  "slug": "prochlorperazine",
+  "name": "Prochlorperazine",
+  "therapeuticClass": "Phenothiazine antiemetic",
+  "category": "gastroenterology-antacids",
+  "aliases": [
+    "Prochlorperazine maleate",
+    "Prochlorperazine mesylate"
+  ],
+  "metaTitle": "Prochlorperazine: Uses, Side Effects, Safety",
+  "metaDescription": "Prochlorperazine for severe nausea, vomiting and other labelled uses: movement side effects, elderly dementia warning, forms and storage.",
+  "description": "Prochlorperazine is a phenothiazine medicine used to control severe nausea and vomiting; its labelling also includes schizophrenia and short-term anxiety, and in some countries vertigo. It can cause sudden muscle spasms and long-lasting movement disorders, and carries a boxed warning about higher death rates in elderly people with dementia.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Prochlorperazine blocks dopamine D2 receptors, including those in the brain area that triggers vomiting. The same blockade elsewhere in the brain explains restlessness, stiffness and raised prolactin. It also has some sedative and blood pressure lowering action.",
+  "uses": [
+    "Severe nausea and vomiting",
+    "Schizophrenia",
+    "Short-term non-psychotic anxiety, not as first choice",
+    "Vertigo including Meniere's disease, where the approved label includes it"
+  ],
+  "sideEffects": {
+    "common": [
+      "Drowsiness",
+      "Dizziness",
+      "Blurred vision",
+      "Low blood pressure",
+      "Missed periods",
+      "Skin reactions"
+    ],
+    "serious": [
+      "Acute dystonia and other extrapyramidal reactions",
+      "Tardive dyskinesia",
+      "Neuroleptic malignant syndrome",
+      "Jaundice",
+      "Low white cell count",
+      "Seizures"
+    ]
+  },
+  "precautions": [
+    "Not for children under 2 years or under 9 kg",
+    "Not in coma or with heavy sedative or alcohol effect",
+    "Not for dementia-related psychosis",
+    "Care in Parkinson's disease, epilepsy, liver disease and glaucoma",
+    "Can hide signs of other causes of vomiting",
+    "Additive sedation with sleeping pills and opioids",
+    "Pregnancy: not recommended except for severe vomiting when a doctor finds it necessary; late use can affect the newborn. Breastfeeding: it can pass into milk, so ask first"
+  ],
+  "forms": "Commonly marketed in India as 5 mg and 10 mg tablets, mouth-dissolving tablets and injection.",
+  "storage": "Keep in the pack, below the label temperature, away from moisture and out of the reach of children.",
+  "tradeNote": "An antiemetic bought by clinics, hospitals and chemists, prescribed by physicians and ENT specialists. Protect injection ampoules from light, keep tablets and injections separate and supply on prescription.",
+  "faq": [
+    {
+      "q": "What is prochlorperazine used for?",
+      "a": "Mainly severe nausea and vomiting, and vertigo where labelled. It also has psychiatric uses under specialist care."
+    },
+    {
+      "q": "What is the neck or jaw stiffness some people get?",
+      "a": "It can be an acute dystonic reaction, more common in children and young adults. It needs urgent medical care, and it is treatable."
+    },
+    {
+      "q": "Can elderly people take it?",
+      "a": "With great care. In dementia-related psychosis antipsychotics raise the risk of death."
+    },
+    {
+      "q": "Will it make me sleepy?",
+      "a": "It can. Avoid alcohol and driving until you know how it affects you."
+    },
+    {
+      "q": "Is it safe for any vomiting?",
+      "a": "No. Vomiting can signal obstruction, poisoning or brain illness that needs diagnosis, especially in children."
+    }
+  ],
+  "hi": {
+    "name": "प्रोक्लोरपेराज़ीन",
+    "title": "प्रोक्लोरपेराज़ीन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "प्रोक्लोरपेराज़ीन तेज मतली और उल्टी रोकने की दवा है; कुछ मानसिक रोगों और चक्कर में भी दी जाती है। इससे मांसपेशियों में अचानक अकड़न हो सकती है।",
+    "uses": [
+      "तेज मतली और उल्टी",
+      "schizophrenia (विशेषज्ञ की देखरेख में)",
+      "थोड़े समय के लिए चिंता, पहली पसंद नहीं",
+      "Meniere रोग सहित चक्कर (जहां label में हो)"
+    ],
+    "howItWorks": "यह दिमाग के dopamine receptor को रोककर उल्टी का संकेत दबाती है।",
+    "sideEffects": [
+      "नींद",
+      "चक्कर",
+      "धुंधलापन",
+      "गंभीर: गर्दन-जबड़े की अकड़न",
+      "अनैच्छिक हरकत"
+    ],
+    "precautions": [
+      "2 साल से छोटे बच्चे को न दें",
+      "शराब और नींद की दवा से बचें",
+      "Parkinson हो तो बताएं",
+      "dementia वाले बुजुर्गों में मृत्यु का खतरा बढ़ता है",
+      "गर्भावस्था: गंभीर उल्टी में डॉक्टर जरूरी समझें, इसके अलावा लेने की सलाह नहीं; आखिरी महीनों में नवजात पर असर हो सकता है",
+      "स्तनपान: दवा दूध में जा सकती है, पहले पूछें"
+    ],
+    "faq": [
+      {
+        "q": "यह किस काम आती है?",
+        "a": "तेज उल्टी और मतली रोकने में।"
+      },
+      {
+        "q": "जबड़ा या गर्दन अकड़े तो?",
+        "a": "तुरंत अस्पताल जाएं।"
+      },
+      {
+        "q": "क्या बच्चों को दे सकते हैं?",
+        "a": "डॉक्टर के बिना नहीं।"
+      },
+      {
+        "q": "क्या गाड़ी चलाएं?",
+        "a": "नींद आए तो नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Prochlorperazine maleate tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2cf363d6-b9e4-2c22-e063-6394a90a7649"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Prochlorperazine",
+      "url": "https://medlineplus.gov/druginfo/meds/a682116.html"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

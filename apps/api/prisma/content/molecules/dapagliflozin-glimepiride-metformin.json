@@ -1,0 +1,130 @@
+{
+  "slug": "dapagliflozin-glimepiride-metformin",
+  "name": "Dapagliflozin + Glimepiride + Metformin",
+  "therapeuticClass": "Triple oral antidiabetic",
+  "category": "antidiabetics",
+  "aliases": [],
+  "metaTitle": "Dapagliflozin + Glimepiride + Metformin: Uses",
+  "metaDescription": "Three-drug diabetes tablet: what glimepiride adds, hypoglycaemia and lactic acidosis risks, who should avoid it and Indian status.",
+  "components": [
+    "dapagliflozin",
+    "glimepiride",
+    "metformin"
+  ],
+  "regulatoryNote": "CDSCO's 2023 approval list records this combination with extended-release metformin for adults with type 2 diabetes (first entry 10 October 2023), in strengths of dapagliflozin 5 mg or 10 mg, glimepiride 1 mg or 2 mg and metformin 500 mg or 1000 mg. Not approved by FDA or EMA. Check the exact strength and manufacturer.",
+  "description": "Dapagliflozin + Glimepiride + Metformin is a three-drug tablet for adults with type 2 diabetes whose sugar stays high on two medicines. It is approved in India and is not an FDA or EMA approved combination. Glimepiride adds insulin release, which improves sugar control but brings a real risk of low blood sugar.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Metformin curbs liver glucose output, dapagliflozin removes glucose in urine and glimepiride, a sulfonylurea, makes pancreatic beta cells release more insulin.",
+  "uses": [
+    "Type 2 diabetes in adults, with diet and exercise, when two medicines are not enough"
+  ],
+  "sideEffects": {
+    "common": [
+      "Low blood sugar",
+      "Weight change",
+      "Diarrhoea",
+      "Genital infections",
+      "Passing more urine"
+    ],
+    "serious": [
+      "Severe hypoglycaemia",
+      "Lactic acidosis",
+      "Ketoacidosis",
+      "Dehydration",
+      "Haemolytic anaemia in G6PD deficiency with glimepiride"
+    ]
+  },
+  "precautions": [
+    "Not for type 1 diabetes, ketoacidosis or severe kidney disease",
+    "Elderly people and those who skip meals are prone to low sugar",
+    "Alcohol raises both low sugar and lactic acidosis risk",
+    "Sulfa-type allergy needs caution with glimepiride",
+    "Hold for contrast scans, surgery or acute illness on advice",
+    "Avoid in pregnancy and breastfeeding"
+  ],
+  "forms": "Usually tablets with dapagliflozin 5 mg or 10 mg, glimepiride 1 mg or 2 mg and extended-release metformin 500 mg or 1000 mg.",
+  "storage": "Store below the labelled temperature in the sealed strip.",
+  "tradeNote": "A newer triple combination prescribed by diabetologists and physicians. Check the CDSCO approval for each strength before stocking and keep the glimepiride variants clearly apart.",
+  "faq": [
+    {
+      "q": "When is a three-drug diabetes tablet used?",
+      "a": "When sugar stays above target on two medicines and the doctor wants to reduce pill count."
+    },
+    {
+      "q": "Which of the three causes low sugar?",
+      "a": "Mainly glimepiride. Carry fast sugar and learn the warning signs: sweating, shakiness, confusion."
+    },
+    {
+      "q": "Is it approved outside India?",
+      "a": "Not by the FDA or EMA as a three-drug combination."
+    },
+    {
+      "q": "Can I skip breakfast after taking it?",
+      "a": "No. Missed meals can lead to hypoglycaemia."
+    },
+    {
+      "q": "What if my kidneys are weak?",
+      "a": "The metformin part is barred at very low function and dapagliflozin lowers sugar less. Tests are needed."
+    }
+  ],
+  "hi": {
+    "name": "डापाग्लिफ्लोज़िन + ग्लिमेपिराइड + मेटफॉर्मिन",
+    "title": "डापाग्लिफ्लोज़िन + ग्लिमेपिराइड + मेटफॉर्मिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह तीन दवाओं वाली diabetes गोली है। ग्लिमेपिराइड के कारण sugar बहुत कम होने का खतरा रहता है। यह भारत में स्वीकृत है, FDA या EMA से नहीं।",
+    "uses": [
+      "वयस्कों की type 2 diabetes, आहार और व्यायाम के साथ, जब दो दवाएं काफी न हों"
+    ],
+    "howItWorks": "तीन अलग रास्तों से sugar घटती है: liver, पेशाब और insulin स्राव।",
+    "sideEffects": [
+      "sugar कम होना",
+      "दस्त",
+      "जननांग संक्रमण",
+      "गंभीर: बेहोशी, lactic acidosis"
+    ],
+    "precautions": [
+      "भोजन न छोड़ें",
+      "गंभीर kidney रोग में नहीं",
+      "शराब से बचें",
+      "गर्भावस्था में न लें",
+      "type 1 diabetes या ketoacidosis में न लें",
+      "contrast scan, operation या बीमारी में डॉक्टर से पूछें",
+      "स्तनपान में न लें"
+    ],
+    "faq": [
+      {
+        "q": "low sugar के लक्षण?",
+        "a": "पसीना, कंपकंपी, भ्रम।"
+      },
+      {
+        "q": "क्या FDA से मंज़ूर है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "भोजन छोड़ सकते हैं?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "kidney कमजोर हो तो?",
+        "a": "जांच और डॉक्टर की सलाह ज़रूरी।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Dapagliflozin and metformin prescribing information (two ingredients)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=54027b70-53e7-3710-e063-6394a90aa04c"
+    },
+    {
+      "title": "MedlinePlus: Glimepiride",
+      "url": "https://medlineplus.gov/druginfo/meds/a696016.html"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I) in 2023",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/FIXED%20DOSE%20COMBINATIONS%20APPROVED%20BY%20DCG(I)%20From%20January%202023%20to%20December%202023%20.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs Rules, 1945, compiled up to July 2024 (Schedules G and H)",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/drug_rules/Drugs%20Rules%201945_2024%2009.pdf"
+    }
+  ]
+}

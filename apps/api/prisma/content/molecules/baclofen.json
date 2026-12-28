@@ -1,0 +1,125 @@
+{
+  "slug": "baclofen",
+  "name": "Baclofen",
+  "therapeuticClass": "Skeletal muscle relaxant (antispastic)",
+  "category": "neurology-neuropathic-pain",
+  "aliases": [],
+  "metaTitle": "Baclofen: Uses, Side Effects, Forms",
+  "metaDescription": "Baclofen treats spasticity in multiple sclerosis and spinal cord disease. Learn about withdrawal risk, kidney caution and dosage forms.",
+  "description": "Baclofen is a muscle relaxant acting on the spinal cord. It is used for spasticity from multiple sclerosis and may help in spinal cord injury or disease. It is not meant for muscle spasm from rheumatic conditions. Stopping suddenly can cause hallucinations and seizures. It needs a prescription.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Baclofen activates GABA-B receptors in the spinal cord. This reduces the release of excitatory signals in the reflex arcs that keep muscles over-active, so stiffness, flexor spasms and clonus ease. It also has sedating effects in the brain.",
+  "uses": [
+    "Spasticity due to multiple sclerosis",
+    "Spasticity in spinal cord injury or disease",
+    "Severe spasticity by intrathecal pump in specialist centres"
+  ],
+  "sideEffects": {
+    "common": [
+      "Drowsiness",
+      "Dizziness",
+      "Weakness and tiredness",
+      "Nausea",
+      "Confusion or headache",
+      "Constipation"
+    ],
+    "serious": [
+      "Seizures and hallucinations on sudden withdrawal",
+      "Severe sedation or breathing depression, especially with alcohol or opioids",
+      "Toxicity in kidney impairment",
+      "Low blood pressure",
+      "Withdrawal symptoms in a newborn after use in pregnancy"
+    ]
+  },
+  "precautions": [
+    "Do not stop abruptly; the doctor tapers it",
+    "Cleared mainly by the kidneys, so kidney disease needs caution",
+    "Alcohol and other sedatives add to drowsiness",
+    "Avoid driving until its effect is known",
+    "Care in epilepsy, psychiatric illness and after stroke",
+    "Pregnancy: only if a doctor finds the benefit outweighs the risk; birth defects and newborn withdrawal have been reported",
+    "Breastfeeding: only on a doctor's advice"
+  ],
+  "forms": "Commonly marketed in India as 5 mg, 10 mg and 25 mg tablets, modified-release capsules or tablets, and intrathecal injection for specialist use.",
+  "storage": "Store as directed on the pack, away from moisture and heat, and keep locked away from children.",
+  "tradeNote": "Baclofen is used in neurology, physical medicine and orthopaedic practice. Neurologists and rehabilitation specialists are typical prescribers, and patients refill for long periods, so continuity of stock matters. Sell only on prescription and record Schedule H sales.",
+  "faq": [
+    {
+      "q": "Is baclofen a painkiller?",
+      "a": "No. It relaxes spastic muscles through the spinal cord. Pain may ease when spasm eases, but it is not a general pain medicine."
+    },
+    {
+      "q": "Why should baclofen not be stopped suddenly?",
+      "a": "Sudden withdrawal can trigger hallucinations, seizures and, with pump therapy, life-threatening reactions. Any stop or reduction should be planned by the doctor."
+    },
+    {
+      "q": "Does baclofen help ordinary back spasm?",
+      "a": "The US label says it is not indicated for muscle spasm from rheumatic disorders. Ask your doctor what suits your problem."
+    },
+    {
+      "q": "Can kidney patients take baclofen?",
+      "a": "Only with care. It leaves the body through the kidneys and can accumulate, causing confusion and deep sleepiness."
+    },
+    {
+      "q": "Does baclofen cause sleepiness?",
+      "a": "Yes, drowsiness is the commonest effect, especially at the start. Do not drive or use machines until you know how you react."
+    }
+  ],
+  "hi": {
+    "name": "बैक्लोफेन",
+    "title": "बैक्लोफेन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "बैक्लोफेन रीढ़ की हड्डी पर काम करने वाली मांसपेशी-शिथिल करने की दवा है, जो मल्टीपल स्क्लेरोसिस या रीढ़ की चोट से होने वाली जकड़न में दी जाती है। अचानक बंद न करें।",
+    "uses": [
+      "मल्टीपल स्क्लेरोसिस की मांसपेशी जकड़न",
+      "रीढ़ की चोट या बीमारी से जकड़न",
+      "गंभीर जकड़न में विशेषज्ञ केंद्र पर intrathecal pump से"
+    ],
+    "howItWorks": "यह GABA-B रिसेप्टर को सक्रिय कर रीढ़ से मांसपेशियों तक जाने वाले अति-सक्रिय संकेत घटाती है।",
+    "sideEffects": [
+      "नींद आना",
+      "चक्कर",
+      "कमजोरी",
+      "गंभीर: अचानक बंद करने पर दौरे या मतिभ्रम"
+    ],
+    "precautions": [
+      "खुद से बंद न करें",
+      "किडनी रोग में डॉक्टर को बताएं",
+      "शराब के साथ न लें",
+      "असर समझे बिना गाड़ी न चलाएं",
+      "गर्भावस्था: डॉक्टर फायदा ज़्यादा समझें तभी; जन्मदोष और नवजात में withdrawal के मामले बताए गए हैं",
+      "स्तनपान: केवल डॉक्टर की सलाह पर"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह दर्द की आम दवा है?",
+        "a": "नहीं, यह जकड़न घटाने की दवा है।"
+      },
+      {
+        "q": "दवा छूट जाए तो क्या करें?",
+        "a": "डॉक्टर या फार्मासिस्ट से पूछें, दोगुनी खुराक खुद न लें।"
+      },
+      {
+        "q": "क्या इससे नींद आती है?",
+        "a": "हां, खासकर शुरुआत में।"
+      },
+      {
+        "q": "क्या साधारण कमर दर्द में काम आती है?",
+        "a": "हर दर्द के लिए नहीं है, डॉक्टर तय करें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Baclofen tablets prescribing information or drug label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2517f71f-f452-1f56-e063-6394a90a6ef1"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Baclofen",
+      "url": "https://medlineplus.gov/druginfo/meds/a682530.html"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules H and H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

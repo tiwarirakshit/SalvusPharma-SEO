@@ -1,0 +1,129 @@
+{
+  "slug": "enoxaparin",
+  "name": "Enoxaparin",
+  "therapeuticClass": "Low molecular weight heparin",
+  "category": "cardiovascular-hypertension",
+  "aliases": [
+    "Enoxaparin sodium",
+    "LMWH"
+  ],
+  "metaTitle": "Enoxaparin: Uses, Bleeding Risks, Forms",
+  "metaDescription": "Enoxaparin is a low molecular weight heparin injection to prevent and treat blood clots. Spinal haematoma warning, cautions and forms.",
+  "description": "Enoxaparin is a low molecular weight heparin injection that prevents and treats blood clots, including deep vein thrombosis, pulmonary embolism and clots in heart attack and unstable angina. It carries a boxed warning about spinal bleeding with spinal procedures. It must be prescribed and monitored by a registered medical practitioner.",
+  "schedule": "",
+  "mechanism": "Enoxaparin binds antithrombin and greatly increases its ability to block factor Xa, and to a lesser degree thrombin. This stops clots from forming and growing. It does not dissolve existing clots; the body does that over time.",
+  "uses": [
+    "Prevention of deep vein thrombosis after abdominal, hip or knee surgery",
+    "Prevention in medical patients with restricted mobility",
+    "Treatment of deep vein thrombosis with or without pulmonary embolism",
+    "Unstable angina and non-Q-wave heart attack, with aspirin",
+    "Acute ST-elevation heart attack"
+  ],
+  "sideEffects": {
+    "common": [
+      "Bruising or pain at injection site",
+      "Mild bleeding",
+      "Fever",
+      "Raised liver enzymes",
+      "Anaemia"
+    ],
+    "serious": [
+      "Major bleeding",
+      "Spinal or epidural haematoma causing paralysis",
+      "Heparin-induced thrombocytopenia",
+      "Severe allergy",
+      "High potassium"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in active major bleeding or past heparin-induced thrombocytopenia",
+    "Kidney impairment needs dose change",
+    "Care with aspirin, NSAIDs and other blood thinners; low body weight and older age raise bleeding risk",
+    "Not interchangeable unit for unit with other heparins",
+    "Do not rub the injection site or expel the air bubble from prefilled syringes",
+    "Mechanical heart valves need specialist planning",
+    "Pregnancy: used only under specialist supervision with dose monitoring; tell the doctor, especially with a mechanical heart valve",
+    "Breastfeeding: tell the doctor; passage into milk is expected to be very low, and the doctor decides"
+  ],
+  "forms": "Marketed in India as prefilled syringes, commonly 20 mg, 40 mg, 60 mg and 80 mg.",
+  "storage": "Store syringes at room temperature or as the pack says; do not freeze.",
+  "tradeNote": "A hospital and critical care item with biosimilar brands. Maintain proper storage, batch traceability and hospital purchase records.",
+  "faq": [
+    {
+      "q": "Why is enoxaparin injected into the belly?",
+      "a": "Under-the-skin fat there absorbs it evenly. A nurse can teach the technique if it is prescribed at home."
+    },
+    {
+      "q": "Does it dissolve a clot?",
+      "a": "No. It stops the clot growing while the body breaks it down."
+    },
+    {
+      "q": "What is the spinal warning?",
+      "a": "With a spinal or epidural needle or catheter, bleeding around the spine can cause permanent paralysis, so timing is planned carefully."
+    },
+    {
+      "q": "Which warning signs matter?",
+      "a": "Black stools, blood in urine, severe headache, leg weakness or numbness need urgent care."
+    },
+    {
+      "q": "Is it the same as heparin?",
+      "a": "It is a smaller form of heparin with more predictable action, but doses are not interchangeable."
+    }
+  ],
+  "hi": {
+    "name": "एनोक्सापारिन",
+    "title": "एनोक्सापारिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "एनोक्सापारिन खून के थक्के रोकने और इलाज करने वाला injection है। spine की प्रक्रिया के साथ गंभीर रक्तस्राव की चेतावनी है। डॉक्टर की निगरानी जरूरी है।",
+    "uses": [
+      "पेट, hip या knee की सर्जरी के बाद DVT रोकथाम",
+      "कम चल पाने वाले मरीजों में रोकथाम",
+      "DVT और pulmonary embolism का इलाज",
+      "aspirin के साथ unstable angina और non-Q-wave heart attack",
+      "ST-elevation heart attack"
+    ],
+    "howItWorks": "यह clot बनाने वाले factor Xa को रोकता है।",
+    "sideEffects": [
+      "injection की जगह नील",
+      "हल्का रक्तस्राव",
+      "गंभीर: भारी रक्तस्राव",
+      "spine में खून जमना",
+      "platelet घटना"
+    ],
+    "precautions": [
+      "भारी रक्तस्राव में या पहले heparin से platelet घटे हों (HIT) तो न लें",
+      "गुर्दे की बीमारी बताएं",
+      "aspirin, NSAID या spine में सुई या epidural की योजना बताएं",
+      "injection की जगह न रगड़ें",
+      "गर्भावस्था: केवल विशेषज्ञ की निगरानी में; mechanical heart valve हो तो ज़रूर बताएं",
+      "स्तनपान: डॉक्टर को बताएं; दूध में बहुत कम जाने की उम्मीद है, निर्णय डॉक्टर का"
+    ],
+    "faq": [
+      {
+        "q": "पेट में क्यों लगाते हैं?",
+        "a": "वहां की चर्बी से ठीक अवशोषण होता है।"
+      },
+      {
+        "q": "क्या clot घोलता है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "खतरे के लक्षण?",
+        "a": "काला मल, तेज सिरदर्द, पैर सुन्न होना।"
+      },
+      {
+        "q": "क्या साधारण heparin जैसा है?",
+        "a": "मिलता-जुलता पर dose अलग।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Enoxaparin sodium injection prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=45a66675-b159-42b8-9f18-ff80f28e1503"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Enoxaparin",
+      "url": "https://medlineplus.gov/druginfo/meds/a601210.html"
+    }
+  ]
+}

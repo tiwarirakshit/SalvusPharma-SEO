@@ -1,0 +1,118 @@
+{
+  "slug": "paracetamol",
+  "description": "Paracetamol (acetaminophen) is a medicine used to relieve mild to moderate pain and to reduce fever. It is well tolerated when used as directed, but taking too much can cause severe liver damage, liver failure or death. Follow the pack label and the advice of a registered medical practitioner.",
+  "schedule": "",
+  "mechanism": "Paracetamol mainly acts in the brain and spinal cord, where it reduces the pain signal and resets the body's temperature control to bring down fever. Its exact mechanism is not fully understood. Unlike NSAIDs it has little anti-inflammatory action. The liver processes it, and large amounts produce a toxic by-product.",
+  "uses": [
+    "Fever",
+    "Headache",
+    "Toothache, muscle pain and backache",
+    "Mild to moderate pain such as joint or period pain"
+  ],
+  "sideEffects": {
+    "common": [
+      "Usually few side effects when used as directed",
+      "Nausea",
+      "Stomach discomfort",
+      "Mild rash"
+    ],
+    "serious": [
+      "Liver damage from overdose",
+      "Serious skin reactions with redness, blistering or peeling",
+      "Severe allergic reaction with swelling or breathing difficulty"
+    ]
+  },
+  "precautions": [
+    "Boxed warning on US labels: too much can cause liver failure and death",
+    "Never take two products containing paracetamol together; check cold, cough and pain combinations",
+    "Tell the doctor about liver disease, regular alcohol use, low body weight, poor nutrition, or warfarin or epilepsy medicines",
+    "Get medical help at once after a suspected overdose, even if the person feels well",
+    "Children's doses depend on age and weight and need medical or label guidance; ask a doctor if fever or pain persists",
+    "Pregnancy: often the first choice for pain and fever, but take it on a doctor's advice and for as short a time as needed",
+    "Breastfeeding: small amounts pass into breast milk; take it on a doctor's advice"
+  ],
+  "forms": "Commonly marketed in India as 500 mg and 650 mg tablets, drops, syrups or suspensions for children, suppositories, infusion and many fixed-dose combinations.",
+  "storage": "Store as directed on the pack, usually at room temperature, away from moisture, heat and direct light, and out of the reach of children.",
+  "tradeNote": "Paracetamol is a very high-volume fever and pain product, seasonal peaks included. Prescribers include general physicians, paediatricians and most specialists. Confirm the schedule and labelling status of each combination or strength you stock, and keep batch and expiry records.",
+  "faq": [
+    {
+      "q": "What is paracetamol used for?",
+      "a": "Paracetamol is used for fever and mild to moderate pain such as headache, toothache, body ache and period pain. It does not treat the cause of the fever, so see a doctor if it persists."
+    },
+    {
+      "q": "Can too much paracetamol damage the liver?",
+      "a": "Yes. Overdose can cause severe liver damage, which may not show symptoms at first. Seek emergency care immediately if more than the labelled amount has been taken."
+    },
+    {
+      "q": "Is paracetamol safe in pregnancy?",
+      "a": "It is often the pain and fever medicine doctors consider first in pregnancy, but take it only on your doctor's advice and for as short a time as needed."
+    },
+    {
+      "q": "Can I take paracetamol with a cold and cough medicine?",
+      "a": "Check the label first. Many cold and pain combinations already contain paracetamol, and taking both can lead to accidental overdose."
+    },
+    {
+      "q": "Can paracetamol be taken after drinking alcohol?",
+      "a": "Regular or heavy drinking raises the risk of liver damage. Tell your doctor how much you drink before using paracetamol."
+    },
+    {
+      "q": "Is paracetamol an antibiotic?",
+      "a": "No. It only relieves fever and pain. It does not kill bacteria or viruses."
+    }
+  ],
+  "hi": {
+    "name": "पैरासिटामोल",
+    "title": "पैरासिटामोल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "पैरासिटामोल बुखार और हल्के से मध्यम दर्द की दवा है। जरूरत से ज्यादा लेने पर लिवर को गंभीर नुकसान हो सकता है। डॉक्टर की सलाह और पैक के निर्देश के अनुसार ही लें।",
+    "uses": [
+      "बुखार",
+      "सिरदर्द",
+      "दांत, मांसपेशी और कमर दर्द",
+      "जोड़ों या पीरियड का हल्का दर्द"
+    ],
+    "howItWorks": "यह दिमाग और रीढ़ की नसों पर असर करके दर्द का एहसास और बुखार कम करती है।",
+    "sideEffects": [
+      "सही तरीके से लेने पर साइड इफेक्ट कम होते हैं",
+      "मतली",
+      "गंभीर: ओवरडोज से लिवर खराब होना",
+      "त्वचा पर छाले या एलर्जी"
+    ],
+    "precautions": [
+      "US लेबल की बॉक्स्ड चेतावनी: ज्यादा मात्रा से लिवर फेल और मौत हो सकती है",
+      "पैरासिटामोल वाली दो दवाएं कभी साथ न लें; सर्दी, खांसी और दर्द की combination दवाएं जांचें",
+      "लिवर रोग, नियमित शराब, कम वजन, कुपोषण, या warfarin अथवा मिर्गी की दवा के बारे में बताएं",
+      "ज्यादा मात्रा का शक हो तो ठीक महसूस होने पर भी तुरंत अस्पताल जाएं",
+      "बच्चों की खुराक उम्र और वजन पर निर्भर है, डॉक्टर या लेबल के अनुसार दें; बुखार या दर्द बना रहे तो डॉक्टर से मिलें",
+      "गर्भावस्था: दर्द-बुखार में अक्सर पहली पसंद है, पर डॉक्टर की सलाह से और जितना जरूरी हो उतने ही समय लें",
+      "स्तनपान: थोड़ी मात्रा दूध में जाती है; डॉक्टर की सलाह से लें"
+    ],
+    "faq": [
+      {
+        "q": "पैरासिटामोल किस काम आती है?",
+        "a": "बुखार और हल्के दर्द में। डॉक्टर की सलाह पर ही लें।"
+      },
+      {
+        "q": "क्या ज्यादा लेने से लिवर खराब होता है?",
+        "a": "हां, ओवरडोज खतरनाक है, भले शुरू में लक्षण न दिखें।"
+      },
+      {
+        "q": "क्या गर्भावस्था में ले सकते हैं?",
+        "a": "डॉक्टर से पूछकर, जितनी जरूरत हो उतने समय के लिए।"
+      },
+      {
+        "q": "क्या इसे सर्दी की दवा के साथ ले सकते हैं?",
+        "a": "पहले लेबल देखें, उसमें भी पैरासिटामोल हो सकती है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "MedlinePlus Drug Information: Acetaminophen (paracetamol)",
+      "url": "https://medlineplus.gov/druginfo/meds/a681004.html"
+    },
+    {
+      "title": "NHS: Paracetamol for adults",
+      "url": "https://www.nhs.uk/medicines/paracetamol-for-adults/about-paracetamol-for-adults/"
+    }
+  ]
+}

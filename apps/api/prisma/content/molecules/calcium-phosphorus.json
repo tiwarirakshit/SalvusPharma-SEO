@@ -1,0 +1,107 @@
+{
+  "slug": "calcium-phosphorus",
+  "name": "Calcium + Phosphorus",
+  "therapeuticClass": "Mineral supplement",
+  "category": "vitamins-minerals-nutraceuticals",
+  "aliases": [
+    "Calcium phosphate"
+  ],
+  "metaTitle": "Calcium and Phosphorus Supplement: Uses",
+  "metaDescription": "Calcium with phosphorus supplements for bones and teeth: when they help, kidney cautions, interactions and common Indian forms.",
+  "regulatoryNote": "We did not find plain calcium with phosphorus in the CDSCO prohibited lists checked in December 2026. Check the current CDSCO list and the licence on the product.",
+  "description": "Calcium with phosphorus is a mineral supplement for bones and teeth, often given as dibasic calcium phosphate or in syrups for children. Most diets already provide plenty of phosphorus, so it helps mainly where intake of both is short or a doctor identifies a need.",
+  "schedule": "",
+  "mechanism": "Calcium and phosphate together form the hydroxyapatite crystals that give bone and teeth their strength. Phosphate also takes part in energy transfer in every cell.",
+  "uses": [
+    "Dietary supplementation when intake of calcium and phosphorus is inadequate, including in growth, pregnancy and breastfeeding on medical advice"
+  ],
+  "sideEffects": {
+    "common": [
+      "Constipation",
+      "Stomach discomfort",
+      "Nausea"
+    ],
+    "serious": [
+      "High calcium or phosphate with excess or in kidney disease",
+      "Calcium deposits in soft tissue"
+    ]
+  },
+  "precautions": [
+    "Avoid in chronic kidney disease unless the nephrologist asks, as phosphate builds up",
+    "Avoid in high calcium states",
+    "Space from tetracyclines, quinolones, iron and thyroid medicine",
+    "Do not stack with other calcium products",
+    "Vitamin D status affects absorption",
+    "Pregnancy and breastfeeding: take only as your doctor advises, as calcium and vitamin D needs and other supplements must be considered together"
+  ],
+  "forms": "Commonly marketed in India as syrups, suspensions and chewable tablets, often with vitamin D3.",
+  "storage": "Shake liquid products and store as labelled, capped tightly.",
+  "tradeNote": "These syrups and tablets sell in paediatric and maternity ranges. Paediatricians and gynaecologists recommend them. Check elemental amounts and sugar content, and confirm whether the product holds a drug or FSSAI licence.",
+  "faq": [
+    {
+      "q": "Do most people need extra phosphorus?",
+      "a": "No. Phosphorus is plentiful in food. A supplement is for specific shortfall or as part of a product the doctor picked."
+    },
+    {
+      "q": "Can kidney patients take calcium phosphate?",
+      "a": "Usually not without a nephrologist's advice, because phosphate can accumulate."
+    },
+    {
+      "q": "Is calcium phosphorus syrup good for height?",
+      "a": "It cannot increase height beyond what nutrition and genes allow. It only corrects a shortfall."
+    },
+    {
+      "q": "Should it be taken with vitamin D?",
+      "a": "Vitamin D helps absorption, but the doctor decides if you need a separate amount."
+    }
+  ],
+  "hi": {
+    "name": "कैल्शियम और फास्फोरस",
+    "title": "कैल्शियम-फास्फोरस सप्लीमेंट के उपयोग और सावधानियां",
+    "description": "कैल्शियम और फास्फोरस हड्डी और दांत के लिए खनिज पूरक हैं। आम भोजन में फास्फोरस पर्याप्त होता है, इसलिए जरूरत डॉक्टर तय करें।",
+    "uses": [
+      "कैल्शियम और फास्फोरस की खान-पान की कमी पूरी करना; बढ़ती उम्र, गर्भावस्था और स्तनपान में सलाह पर"
+    ],
+    "howItWorks": "दोनों मिलकर हड्डी को मजबूत करने वाले क्रिस्टल बनाते हैं।",
+    "sideEffects": [
+      "कब्ज",
+      "पेट में तकलीफ",
+      "मितली"
+    ],
+    "precautions": [
+      "किडनी रोग में बिना सलाह न लें",
+      "कुछ एंटीबायोटिक से अंतर रखें",
+      "कई कैल्शियम उत्पाद साथ न लें",
+      "ज्यादा मात्रा न लें",
+      "गर्भावस्था और स्तनपान: केवल डॉक्टर की सलाह के अनुसार लें, क्योंकि कैल्शियम, vitamin D और दूसरे सप्लीमेंट को साथ में देखना होता है"
+    ],
+    "faq": [
+      {
+        "q": "क्या इससे लंबाई बढ़ती है?",
+        "a": "कमी दूर करने से आगे नहीं।"
+      },
+      {
+        "q": "किडनी मरीज ले सकते हैं?",
+        "a": "nephrologist से पूछें।"
+      },
+      {
+        "q": "क्या बच्चों को रोज दें?",
+        "a": "बाल रोग विशेषज्ञ की सलाह पर।"
+      },
+      {
+        "q": "क्या चीनी होती है?",
+        "a": "कुछ syrup में होती है, लेबल देखें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "MedlinePlus: Phosphorus in diet",
+      "url": "https://medlineplus.gov/ency/article/002424.htm"
+    },
+    {
+      "title": "MedlinePlus: Calcium and bones",
+      "url": "https://medlineplus.gov/ency/article/002062.htm"
+    }
+  ]
+}

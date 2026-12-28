@@ -1,0 +1,122 @@
+{
+  "slug": "nebivolol",
+  "name": "Nebivolol",
+  "therapeuticClass": "Cardioselective vasodilating beta-blocker",
+  "category": "cardiovascular-hypertension",
+  "aliases": [
+    "Nebivolol hydrochloride",
+    "नेबिवोलोल"
+  ],
+  "metaTitle": "Nebivolol: Uses, Side Effects, Precautions",
+  "metaDescription": "Nebivolol is a beta-blocker for high blood pressure with a nitric oxide effect. Read cautions, interactions and dosage forms.",
+  "description": "Nebivolol is a beta-blocker used to treat high blood pressure, on its own or with other medicines. It mainly acts on the heart and also widens blood vessels through nitric oxide. It should not be stopped suddenly and needs a registered medical practitioner’s prescription.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Nebivolol blocks beta-1 receptors, slowing the heart and lowering renin, and increases nitric oxide release from blood vessel lining, which relaxes them. Its selectivity falls in people who metabolise it slowly and at higher exposure.",
+  "uses": [
+    "Hypertension, alone or with other antihypertensives",
+    "Stable mild to moderate heart failure in elderly patients as add-on (approved in Europe, not in US labelling)"
+  ],
+  "sideEffects": {
+    "common": [
+      "Headache",
+      "Tiredness",
+      "Dizziness",
+      "Nausea",
+      "Diarrhoea"
+    ],
+    "serious": [
+      "Slow heart rate or heart block",
+      "Worsening heart failure",
+      "Angina or heart attack after abrupt withdrawal",
+      "Bronchospasm",
+      "Masked low sugar"
+    ]
+  },
+  "precautions": [
+    "Do not stop suddenly",
+    "Contraindicated in severe bradycardia, advanced heart block, cardiogenic shock, decompensated failure and severe liver impairment",
+    "CYP2D6 inhibitors raise levels",
+    "Care with verapamil, diltiazem, digoxin and clonidine",
+    "Care in asthma, diabetes and thyroid disease",
+    "Inform the anaesthetist before surgery",
+    "In pregnancy, take only if the doctor decides it is needed; use late in pregnancy can cause slow heartbeat or low sugar in the newborn",
+    "Not recommended while breastfeeding"
+  ],
+  "forms": "Marketed in India as tablets, commonly 2.5 mg and 5 mg, and in combinations with telmisartan, amlodipine or others.",
+  "storage": "Store as directed on the pack, usually below 25 to 30 degrees C, dry and away from light, out of the reach of children.",
+  "tradeNote": "Nebivolol is a steady chronic-therapy cardiac product prescribed by cardiologists, physicians and diabetologists. Keep strengths separate, ensure refill supply and dispense only on prescription.",
+  "faq": [
+    {
+      "q": "What is nebivolol used for?",
+      "a": "It is used to lower high blood pressure. In some countries it is also approved for heart failure in older people."
+    },
+    {
+      "q": "How is nebivolol different from metoprolol?",
+      "a": "Both mainly block beta-1 receptors. Nebivolol also releases nitric oxide, which widens vessels. Switching needs a doctor."
+    },
+    {
+      "q": "Can nebivolol cause tiredness?",
+      "a": "Yes, tiredness and dizziness can occur. Report it if it affects daily activity."
+    },
+    {
+      "q": "Is it safe in diabetes?",
+      "a": "It may be used, but it can hide warning signs of low sugar, so monitor glucose."
+    },
+    {
+      "q": "What if I miss taking it for days?",
+      "a": "Do not restart or double up on your own. Contact your doctor, because pressure and heart rate can change."
+    }
+  ],
+  "hi": {
+    "name": "नेबिवोलोल",
+    "title": "नेबिवोलोल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "नेबिवोलोल हाई BP की beta-blocker दवा है, जो रक्त वाहिकाओं को भी फैलाती है। डॉक्टर के बिना बंद न करें।",
+    "uses": [
+      "हाई ब्लड प्रेशर",
+      "बुजुर्गों में स्थिर हार्ट फेल्योर (कुछ देशों में)"
+    ],
+    "howItWorks": "यह धड़कन धीमी करती है और नाइट्रिक ऑक्साइड से नलियां ढीली करती है।",
+    "sideEffects": [
+      "सिरदर्द, थकान",
+      "चक्कर",
+      "बहुत धीमी धड़कन (गंभीर)",
+      "सांस में घरघराहट"
+    ],
+    "precautions": [
+      "अचानक बंद न करें",
+      "heart block या गंभीर लिवर रोग में न लें",
+      "दमा या शुगर हो तो बताएं",
+      "दूसरी BP दवा के बारे में बताएं",
+      "गर्भावस्था में डॉक्टर जरूरी माने तभी लें; आखिरी महीनों में लेने से नवजात की धड़कन धीमी या शुगर कम हो सकती है",
+      "स्तनपान के दौरान इसकी सलाह नहीं दी जाती"
+    ],
+    "faq": [
+      {
+        "q": "यह किस काम आती है?",
+        "a": "हाई BP में।"
+      },
+      {
+        "q": "क्या अचानक बंद करें?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "शुगर के मरीज ले सकते हैं?",
+        "a": "डॉक्टर की निगरानी में।"
+      },
+      {
+        "q": "धड़कन धीमी लगे तो?",
+        "a": "तुरंत डॉक्टर से मिलें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Nebivolol prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e7e2b988-afc9-490e-9526-cd53b20c5652"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

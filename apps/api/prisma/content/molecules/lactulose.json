@@ -1,0 +1,121 @@
+{
+ "slug": "lactulose",
+ "name": "Lactulose",
+ "therapeuticClass": "Osmotic laxative",
+ "category": "gastroenterology-antacids",
+ "aliases": [
+  "lactulose solution"
+ ],
+ "metaTitle": "Lactulose: Uses, Side Effects and Forms",
+ "metaDescription": "Lactulose is an osmotic laxative for constipation and a treatment for hepatic encephalopathy. How it works, gas and cramps, and cautions.",
+ "description": "Lactulose is a synthetic sugar that is not digested in the small intestine. It is used as a laxative for constipation and to prevent or treat hepatic encephalopathy in liver disease. It works in the colon, so relief of constipation can take a day or two.",
+ "schedule": "",
+ "mechanism": "Colon bacteria break lactulose into organic acids, which draw water into the bowel and soften stool. The acidic contents also turn ammonia into ammonium that stays in the gut and is passed out, which lowers blood ammonia in liver disease.",
+ "uses": [
+  "Constipation",
+  "Prevention of hepatic encephalopathy",
+  "Treatment of hepatic encephalopathy including pre-coma and coma as part of hospital care"
+ ],
+ "sideEffects": {
+  "common": [
+   "Gas and bloating",
+   "Abdominal cramps",
+   "Belching",
+   "Sweet taste with nausea",
+   "Loose stools"
+  ],
+  "serious": [
+   "Severe diarrhoea with dehydration",
+   "Low potassium",
+   "High sodium"
+  ]
+ },
+ "precautions": [
+  "Contraindicated in people needing a low-galactose diet",
+  "Not for use in suspected bowel obstruction or unexplained abdominal pain",
+  "Diabetics should note the sugar content",
+  "Too much causes watery stool and fluid loss",
+  "Tell the doctor before colon procedures involving electrocautery",
+  "Check electrolytes in long use and in older people",
+  "Pregnancy: ask a doctor before regular use",
+  "Breastfeeding: ask a doctor first; it is not known whether it passes into milk"
+ ],
+ "forms": "Commonly marketed in India as oral solution in bottles, often 10 g per 15 ml, and as combination laxative syrups.",
+ "storage": "Keep the syrup at room temperature; darkening can occur with heat, and freezing should be avoided.",
+ "tradeNote": "A steady syrup line prescribed by physicians, gastroenterologists, gynaecologists and paediatricians. Bottles are heavy and breakable, so plan packing and storage accordingly and rotate by expiry.",
+ "faq": [
+  {
+   "q": "What is lactulose used for?",
+   "a": "For constipation, and in liver disease to lower ammonia and reduce confusion from hepatic encephalopathy."
+  },
+  {
+   "q": "How long does lactulose take to work?",
+   "a": "For constipation it may take 24 to 48 hours. It is not an instant purgative."
+  },
+  {
+   "q": "Why does lactulose cause gas?",
+   "a": "Gut bacteria ferment it. Bloating often settles, but the doctor may adjust the amount."
+  },
+  {
+   "q": "Can a person with diabetes take it?",
+   "a": "Often yes under advice, but it contains small amounts of absorbable sugars, so mention diabetes."
+  },
+  {
+   "q": "Is lactulose habit forming?",
+   "a": "It does not act by irritating the bowel, but long-term constipation still needs a doctor to look for a cause."
+  }
+ ],
+ "hi": {
+  "name": "लैक्टुलोज़",
+  "title": "लैक्टुलोज़ के उपयोग, साइड इफेक्ट और सावधानियां",
+  "description": "लैक्टुलोज़ एक ऐसी शर्करा है जो आंत में पानी खींचकर मल नरम करती है। कब्ज और liver रोग की hepatic encephalopathy में उपयोग होती है।",
+  "uses": [
+   "कब्ज",
+   "hepatic encephalopathy से बचाव",
+   "hepatic encephalopathy का इलाज"
+  ],
+  "howItWorks": "आंत के bacteria इसे तोड़ते हैं, पानी खिंचता है और ammonia बाहर निकलती है।",
+  "sideEffects": [
+   "गैस",
+   "पेट फूलना",
+   "मरोड़",
+   "गंभीर: ज्यादा दस्त और पानी की कमी"
+  ],
+  "precautions": [
+   "galactose परहेज वाले न लें",
+   "आंत रुकावट में न लें",
+   "diabetes बताएं",
+   "ज्यादा न लें",
+   "गर्भावस्था: नियमित लेने से पहले डॉक्टर से पूछें",
+   "स्तनपान: पहले डॉक्टर से पूछें; दूध में जाती है या नहीं, पता नहीं"
+  ],
+  "faq": [
+   {
+    "q": "असर कब होता है?",
+    "a": "एक-दो दिन लग सकते हैं।"
+   },
+   {
+    "q": "गैस क्यों बनती है?",
+    "a": "आंत के bacteria के कारण।"
+   },
+   {
+    "q": "क्या liver रोग में काम आती है?",
+    "a": "हां, ammonia घटाने के लिए।"
+   },
+   {
+    "q": "क्या इसकी आदत पड़ती है?",
+    "a": "आमतौर पर नहीं, पर कारण की जांच कराएं।"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "title": "DailyMed: Lactulose solution prescribing information",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00c42c5c-d19e-4130-aa08-a8bbd47d3e5b"
+  },
+  {
+   "title": "MedlinePlus: Lactulose",
+   "url": "https://medlineplus.gov/druginfo/meds/a682338.html"
+  }
+ ]
+}

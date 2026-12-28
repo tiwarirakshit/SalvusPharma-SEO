@@ -1,0 +1,124 @@
+{
+  "slug": "atenolol",
+  "name": "Atenolol",
+  "therapeuticClass": "Cardioselective beta blocker",
+  "category": "cardiovascular-hypertension",
+  "aliases": [],
+  "metaTitle": "Atenolol: Uses, Side Effects and Cautions",
+  "metaDescription": "Atenolol is a heart-selective beta blocker for blood pressure, angina and after heart attack. Read the stopping warning, cautions and forms.",
+  "description": "Atenolol is a beta blocker that acts mainly on the heart. It is used for high blood pressure, angina and after an acute heart attack in suitable patients. It slows the pulse and lowers the heart's oxygen demand. Stopping it suddenly can be dangerous, especially with coronary disease.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Atenolol blocks beta-1 adrenergic receptors, mostly in the heart and kidney. Heart rate, contraction force and blood pressure fall, and renin release is reduced. It crosses into the brain relatively little and is removed by the kidneys rather than the liver, so kidney function decides how long it stays.",
+  "uses": [
+    "Hypertension",
+    "Angina pectoris due to coronary artery disease",
+    "Acute myocardial infarction in haemodynamically stable patients"
+  ],
+  "sideEffects": {
+    "common": [
+      "Tiredness",
+      "Cold hands and feet",
+      "Dizziness",
+      "Slow pulse",
+      "Nausea"
+    ],
+    "serious": [
+      "Severe slow heart rate or heart block",
+      "Heart failure",
+      "Worsening angina or heart attack on sudden withdrawal",
+      "Bronchospasm",
+      "Fainting from low pressure"
+    ]
+  },
+  "precautions": [
+    "Never stop abruptly without medical advice",
+    "Not in sinus bradycardia, higher degree heart block, cardiogenic shock or overt heart failure",
+    "Care in asthma and COPD",
+    "May hide signs of low blood sugar and overactive thyroid",
+    "Dose is reduced in kidney impairment",
+    "Verapamil, diltiazem, digoxin and clonidine need caution",
+    "Can harm the unborn baby; in pregnancy use it only if the doctor decides the benefit outweighs the risk",
+    "Passes into breast milk and can cause slow heartbeat or low sugar in the baby, so take it while breastfeeding only on medical advice"
+  ],
+  "forms": "Commonly marketed in India as 25 mg, 50 mg and 100 mg tablets, alone and with amlodipine, chlorthalidone or other medicines.",
+  "storage": "Store as directed on the pack, usually at room temperature, away from moisture, heat and direct light, and out of the reach of children.",
+  "tradeNote": "A long-established, low-cost cardiac product used by physicians and cardiologists. Patients depend on continuous supply, so avoid stock gaps. Sell on prescription and keep routine records.",
+  "faq": [
+    {
+      "q": "What is atenolol used for?",
+      "a": "It treats high blood pressure and angina and is used after some heart attacks. A doctor decides whether it suits you."
+    },
+    {
+      "q": "Why must atenolol not be stopped suddenly?",
+      "a": "The heart can rebound, causing severe angina, heart attack or rhythm problems. The doctor reduces it gradually."
+    },
+    {
+      "q": "Does atenolol cause tiredness?",
+      "a": "It can, especially early on. Tell the doctor if tiredness, dizziness or a very slow pulse persists."
+    },
+    {
+      "q": "Is atenolol safe for people with diabetes?",
+      "a": "It can mask warning signs of low sugar. Monitor sugar and discuss this with your doctor."
+    },
+    {
+      "q": "Can asthma patients use atenolol?",
+      "a": "It is heart-selective but can still tighten airways. Tell your doctor about asthma first."
+    }
+  ],
+  "hi": {
+    "name": "एटेनोलोल",
+    "title": "एटेनोलोल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "एटेनोलोल दिल पर असर करने वाली beta blocker है, जो BP, angina और heart attack के बाद दी जाती है। इसे अचानक बंद न करें।",
+    "uses": [
+      "उच्च रक्तचाप",
+      "angina",
+      "heart attack के स्थिर मरीज़"
+    ],
+    "howItWorks": "यह दिल के beta-1 receptor रोककर धड़कन और BP घटाती है।",
+    "sideEffects": [
+      "थकान",
+      "ठंडे हाथ-पैर",
+      "चक्कर",
+      "गंभीर: बहुत धीमी धड़कन, heart failure"
+    ],
+    "precautions": [
+      "अचानक बंद न करें",
+      "asthma, diabetes, किडनी रोग बताएं",
+      "बहुत धीमी धड़कन, heart block या heart failure में न लें",
+      "गर्भस्थ शिशु को नुकसान हो सकता है; गर्भावस्था में तभी लें जब डॉक्टर फायदा जोखिम से ज्यादा माने",
+      "मां के दूध में जाती है और बच्चे की धड़कन धीमी या शुगर कम कर सकती है; स्तनपान में डॉक्टर की सलाह पर ही लें"
+    ],
+    "faq": [
+      {
+        "q": "अचानक बंद करें तो?",
+        "a": "दिल पर खतरा हो सकता है।"
+      },
+      {
+        "q": "थकान क्यों?",
+        "a": "धड़कन धीमी होने से।"
+      },
+      {
+        "q": "diabetes में?",
+        "a": "कम शुगर के लक्षण छिप सकते हैं।"
+      },
+      {
+        "q": "asthma में?",
+        "a": "पहले डॉक्टर को बताएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Atenolol tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c7a8830a-5eda-4f0e-bf03-61ee8ed6558d"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Atenolol",
+      "url": "https://medlineplus.gov/druginfo/meds/a684031.html"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

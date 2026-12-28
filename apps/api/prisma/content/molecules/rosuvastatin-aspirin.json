@@ -1,0 +1,126 @@
+{
+  "slug": "rosuvastatin-aspirin",
+  "name": "Rosuvastatin + Aspirin",
+  "therapeuticClass": "Statin + antiplatelet",
+  "category": "cardiovascular-hypertension",
+  "aliases": [],
+  "metaTitle": "Rosuvastatin + Aspirin: Uses and Cautions",
+  "metaDescription": "Rosuvastatin with aspirin capsules combine cholesterol lowering and antiplatelet action for secondary prevention. Bleeding and muscle risks.",
+  "components": [
+    "rosuvastatin"
+  ],
+  "regulatoryNote": "The DCG(I) approved FDC list includes capsules of rosuvastatin 5 mg or 10 mg (30 March 2011) and 20 mg (8 August 2016) with enteric coated aspirin 75 mg or 150 mg. We did not find the pair in the Section 26A prohibition lists checked in December 2026. A related three-drug capsule (rosuvastatin, clopidogrel and aspirin 150 mg) was listed by CDSCO as unapproved in April 2025. Confirm the approval of the exact strength before buying.",
+  "description": "Rosuvastatin with aspirin is a fixed capsule for people who need both cholesterol lowering and antiplatelet therapy, typically after a heart attack or ischaemic stroke. It is not meant for general prevention in healthy people, because aspirin can cause serious bleeding. A doctor must decide that both medicines are needed.",
+  "schedule": "",
+  "mechanism": "Rosuvastatin reduces cholesterol production in the liver and lowers LDL. Aspirin permanently blocks platelet cyclo-oxygenase, which cuts thromboxane and makes platelets less sticky for their whole life. One acts on plaque build-up, the other on clot formation over a plaque.",
+  "uses": [
+    "Dyslipidaemia with atherosclerotic arterial disease, in patients at risk of heart attack, stroke or peripheral vascular disease who need both medicines"
+  ],
+  "sideEffects": {
+    "common": [
+      "Indigestion and stomach upset",
+      "Easy bruising",
+      "Muscle aches",
+      "Headache",
+      "Nausea"
+    ],
+    "serious": [
+      "Stomach or intestinal bleeding",
+      "Bleeding in the brain",
+      "Muscle breakdown",
+      "Liver injury",
+      "Asthma attack or severe allergy to aspirin"
+    ]
+  },
+  "precautions": [
+    "Not for people with active ulcer or bleeding disorders",
+    "Avoid with NSAID or aspirin allergy and aspirin-sensitive asthma",
+    "Not for children or teenagers because of Reye syndrome risk",
+    "Pregnancy: usually avoided, especially late pregnancy; tell the doctor as soon as you are pregnant. Breastfeeding: not recommended",
+    "Anticoagulants, other antiplatelets and NSAIDs add bleeding risk",
+    "Severe liver disease and severe kidney impairment need specialist review"
+  ],
+  "forms": "Commonly marketed in India as capsules containing rosuvastatin 5 mg, 10 mg or 20 mg with aspirin 75 mg or 150 mg, usually with aspirin in gastro-resistant pellets.",
+  "storage": "Store as directed on the pack, usually below 30°C, protected from moisture and light, and out of the reach of children.",
+  "tradeNote": "This capsule serves cardiology follow-up prescriptions with repeat demand. It can be moisture sensitive, so keep strips intact, and confirm the approval of the exact strength from the manufacturer before adding it to your list.",
+  "faq": [
+    {
+      "q": "Why combine a statin with aspirin?",
+      "a": "After a heart attack or stroke many patients need both. One capsule can reduce pill burden."
+    },
+    {
+      "q": "Should healthy people take it to prevent heart disease?",
+      "a": "No. In people without cardiovascular disease, aspirin bleeding risk may outweigh benefit. Only a doctor should decide."
+    },
+    {
+      "q": "What are warning signs of bleeding?",
+      "a": "Black stools, vomiting blood or coffee-like material, unusual bruising or sudden severe headache need urgent care."
+    },
+    {
+      "q": "Can the capsule be opened?",
+      "a": "Do not open or crush it unless the pharmacist confirms. The aspirin pellets are usually coated to protect the stomach."
+    },
+    {
+      "q": "What if I need a dental extraction?",
+      "a": "Tell the dentist you take aspirin. Do not stop it on your own, since stopping carries a clot risk."
+    }
+  ],
+  "hi": {
+    "name": "रोसुवास्टेटिन + एस्पिरिन",
+    "title": "रोसुवास्टेटिन + एस्पिरिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "इस कैप्सूल में कोलेस्ट्रॉल घटाने वाली रोसुवास्टेटिन और प्लेटलेट रोकने वाली एस्पिरिन है। हार्ट अटैक या स्ट्रोक के बाद डॉक्टर इसे देते हैं।",
+    "uses": [
+      "धमनियों के रोग (atherosclerosis) के साथ हाई कोलेस्ट्रॉल, जब दोनों दवाओं की ज़रूरत हो"
+    ],
+    "howItWorks": "एक दवा कोलेस्ट्रॉल घटाती है, दूसरी थक्का बनना रोकती है।",
+    "sideEffects": [
+      "अपच",
+      "नील पड़ना",
+      "मांसपेशी दर्द",
+      "गंभीर: पेट से खून"
+    ],
+    "precautions": [
+      "अल्सर या रक्तस्राव में न लें",
+      "एस्पिरिन से एलर्जी या उससे बढ़ने वाला दमा हो तो न लें",
+      "बच्चों और किशोरों के लिए नहीं (Reye syndrome का खतरा)",
+      "गर्भावस्था में आम तौर पर नहीं दी जाती, खासकर आखिरी महीनों में; गर्भ पता चलते ही डॉक्टर को बताएं",
+      "स्तनपान के दौरान लेने की सलाह नहीं है"
+    ],
+    "faq": [
+      {
+        "q": "दोनों साथ क्यों?",
+        "a": "कई हृदय रोगियों को दोनों की ज़रूरत होती है।"
+      },
+      {
+        "q": "स्वस्थ लोग ले सकते हैं?",
+        "a": "खुद से नहीं; रक्तस्राव का खतरा है।"
+      },
+      {
+        "q": "काला मल आए तो?",
+        "a": "तुरंत अस्पताल जाएं।"
+      },
+      {
+        "q": "दांत निकलवाना हो तो?",
+        "a": "dentist को बताएं, खुद बंद न करें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Rosuvastatin calcium tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1c97c9da-687b-47c1-9b9e-61f9a37bb9c4"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Aspirin",
+      "url": "https://medlineplus.gov/druginfo/meds/a682878.html"
+    },
+    {
+      "title": "CDSCO: Fixed dose combination page (approval and prohibition lists)",
+      "url": "https://cdsco.gov.in/opencms/opencms/en/Drugs/FDC/"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to June 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalNewDrugs/dciApprovedfdc.pdf"
+    }
+  ]
+}

@@ -110,6 +110,8 @@ export class CatalogController {
       letter: m.letter,
       description: m.description,
       therapeuticClass: m.therapeuticClass,
+      monograph: m.monograph,
+      updatedAt: m.updatedAt,
       faq: (m.faq as unknown as { q: string; a: string }[]) || [],
       products: m.products.map(mapProduct),
       relatedPosts: posts.map(mapPostSummary),

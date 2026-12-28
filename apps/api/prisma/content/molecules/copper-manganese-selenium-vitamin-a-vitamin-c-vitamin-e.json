@@ -1,0 +1,123 @@
+{
+  "slug": "copper-manganese-selenium-vitamin-a-vitamin-c-vitamin-e",
+  "name": "Copper + Manganese + Selenium + Vitamin A + Vitamin C + Vitamin E",
+  "therapeuticClass": "Antioxidant vitamin and mineral supplement",
+  "category": "vitamins-minerals-nutraceuticals",
+  "aliases": [
+    "antioxidant multivitamin"
+  ],
+  "metaTitle": "Antioxidant Mix: Vitamins A, C, E and Minerals",
+  "metaDescription": "Antioxidant capsule with vitamins A, C, E, selenium, copper and manganese: what each adds, limited evidence, pregnancy and smoker cautions.",
+  "components": [
+    "copper"
+  ],
+  "regulatoryNote": "Treated as a nutritional supplement. It was not found by this exact composition on the lists checked in December 2026, but several multi-nutrient combinations are prohibited, so verify the full ingredient list.",
+  "description": "This is an antioxidant supplement combining vitamins A, C and E with the trace minerals selenium, copper and manganese. It is sold to fill dietary gaps. Trials have generally not shown that antioxidant supplements prevent heart disease, cancer or ageing in well-nourished people, so it should not be presented as a treatment.",
+  "schedule": "",
+  "mechanism": "Vitamins C and E neutralise free radicals in watery and fatty parts of cells. Selenium, copper and manganese are parts of the body's own antioxidant enzymes. Vitamin A supports eyes, skin and immunity.",
+  "uses": [
+    "Nutritional supplementation when intake or absorption of these nutrients is inadequate"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Stomach upset",
+      "Loose stools",
+      "Metallic taste"
+    ],
+    "serious": [
+      "Vitamin A toxicity and birth defects with excess",
+      "Selenium toxicity with hair and nail loss",
+      "Bleeding risk with high vitamin E",
+      "Kidney stones with high vitamin C"
+    ]
+  },
+  "precautions": [
+    "High beta-carotene supplements have raised lung cancer risk in smokers",
+    "Vitamin E may add to blood thinners",
+    "Avoid in Wilson disease because of copper",
+    "Liver disease affects manganese and copper",
+    "Check total intake if taking other multivitamins",
+    "In pregnancy take only if a doctor advises it, as excess vitamin A can harm the baby",
+    "Ask a doctor before taking it while breastfeeding"
+  ],
+  "forms": "Sold as capsules, softgels and tablets; the amount of each nutrient differs widely between brands.",
+  "storage": "Keep tightly closed, away from heat, light and humidity, as vitamins lose potency.",
+  "tradeNote": "A general wellness supplement. Verify the nutrient table and the FSSAI or drug licence, keep within permitted levels and do not claim it cures or prevents disease.",
+  "faq": [
+    {
+      "q": "Do antioxidant capsules prevent cancer?",
+      "a": "Large studies have not shown that, and some high-dose supplements caused harm in certain groups."
+    },
+    {
+      "q": "Who might need such a mix?",
+      "a": "People with poor intake or absorption problems, after a doctor assesses them."
+    },
+    {
+      "q": "Is it safe in pregnancy?",
+      "a": "Only if a doctor advises, mainly because excess preformed vitamin A can harm the baby."
+    },
+    {
+      "q": "Can I take it with a daily multivitamin?",
+      "a": "That may double some nutrients. Compare labels first."
+    },
+    {
+      "q": "Does the source matter, food or capsule?",
+      "a": "Fruit, vegetables, nuts and whole grains give antioxidants with fibre and are preferred."
+    }
+  ],
+  "hi": {
+    "name": "एंटीऑक्सीडेंट सप्लीमेंट (विटामिन A, C, E और खनिज)",
+    "title": "एंटीऑक्सीडेंट सप्लीमेंट (विटामिन A, C, E और खनिज) के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह विटामिन A, C, E के साथ selenium, copper और manganese वाला supplement है। यह किसी बीमारी का इलाज नहीं है।",
+    "uses": [
+      "जब भोजन या अवशोषण से ये पोषक तत्व पर्याप्त न मिलें, तब पूरक पोषण"
+    ],
+    "howItWorks": "विटामिन और खनिज शरीर की कोशिकाओं को free radicals से बचाने वाली प्रक्रिया में मदद करते हैं।",
+    "sideEffects": [
+      "मतली",
+      "पेट खराब",
+      "धातु जैसा स्वाद",
+      "गंभीर: विटामिन की अधिकता"
+    ],
+    "precautions": [
+      "धूम्रपान करने वाले high beta-carotene से बचें",
+      "blood thinner बताएं",
+      "दो multivitamin साथ न लें",
+      "गर्भावस्था में डॉक्टर की सलाह पर ही लें, क्योंकि ज्यादा विटामिन A बच्चे को नुकसान पहुंचा सकता है",
+      "स्तनपान के दौरान लेने से पहले डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "क्या इससे बीमारी रुकती है?",
+        "a": "ठोस प्रमाण नहीं है।"
+      },
+      {
+        "q": "किसे चाहिए?",
+        "a": "जिनमें पोषण की कमी हो।"
+      },
+      {
+        "q": "गर्भावस्था में?",
+        "a": "केवल सलाह पर।"
+      },
+      {
+        "q": "भोजन बेहतर या capsule?",
+        "a": "फल-सब्ज़ी बेहतर।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "MedlinePlus: Antioxidants",
+      "url": "https://medlineplus.gov/antioxidants.html"
+    },
+    {
+      "title": "NCCIH: Antioxidant supplements, what you need to know",
+      "url": "https://www.nccih.nih.gov/health/antioxidant-supplements-what-you-need-to-know"
+    },
+    {
+      "title": "MedlinePlus: Selenium in diet",
+      "url": "https://medlineplus.gov/ency/article/002414.htm"
+    }
+  ]
+}

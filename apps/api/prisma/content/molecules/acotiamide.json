@@ -1,0 +1,116 @@
+{
+  "slug": "acotiamide",
+  "name": "Acotiamide",
+  "therapeuticClass": "Prokinetic (acetylcholinesterase inhibitor)",
+  "category": "gastroenterology-antacids",
+  "aliases": [
+    "Acotiamide hydrochloride hydrate"
+  ],
+  "metaTitle": "Acotiamide: Uses, Side Effects and Forms",
+  "metaDescription": "Acotiamide is a prokinetic for fullness, bloating and early satiety in functional dyspepsia. Read uses, cautions and approval status.",
+  "description": "Acotiamide is a prokinetic medicine for functional dyspepsia, where it targets fullness after meals, upper abdominal bloating and feeling full too soon. It was developed and approved in Japan and is marketed in India. It is not FDA or EMA approved. A doctor should first rule out other causes of symptoms.",
+  "schedule": "",
+  "mechanism": "Acotiamide blocks the enzyme acetylcholinesterase and also muscarinic autoreceptors on nerve endings in the gut. Both actions increase the amount of acetylcholine available to stomach muscle. This improves the way the stomach relaxes to receive food and then empties it, which is often disturbed in functional dyspepsia.",
+  "uses": [
+    "Functional dyspepsia with fullness after meals, upper abdominal bloating or early satiation"
+  ],
+  "sideEffects": {
+    "common": [
+      "Diarrhoea",
+      "Constipation",
+      "Raised prolactin levels",
+      "Raised liver enzymes",
+      "Nausea"
+    ],
+    "serious": [
+      "Allergic reaction with rash or swelling",
+      "Marked rise in liver enzymes",
+      "Persistent diarrhoea with dehydration"
+    ]
+  },
+  "precautions": [
+    "Alarm signs such as weight loss, black stool, vomiting or trouble swallowing need investigation first",
+    "Not for obstruction, bleeding or perforation of the gut",
+    "Not for people allergic to acotiamide",
+    "Anticholinergic medicines may reduce its effect",
+    "Cholinergic medicines and other cholinesterase inhibitors may add to it",
+    "Data in children are limited",
+    "Data in pregnancy are limited, so use it in pregnancy only on a doctor's advice",
+    "Data in breastfeeding are limited, so ask the doctor before taking it while breastfeeding"
+  ],
+  "forms": "Commonly marketed in India as 100 mg tablets and 300 mg extended release tablets.",
+  "storage": "Store as directed on the pack, usually at room temperature, away from moisture, heat and direct light, and out of the reach of children.",
+  "tradeNote": "A gastroenterology segment product prescribed by physicians and gastroenterologists, usually alongside or after acid suppressants. It is a relatively specialised molecule, so confirm approval papers for the strength and release type you intend to handle. Sell on prescription.",
+  "faq": [
+    {
+      "q": "What is acotiamide used for?",
+      "a": "It is used for meal-related symptoms of functional dyspepsia: fullness, bloating and early satiety. It is not mainly a heartburn medicine."
+    },
+    {
+      "q": "Is acotiamide an antacid?",
+      "a": "No. It does not neutralise or reduce acid. It helps the stomach muscles move and relax better."
+    },
+    {
+      "q": "Is acotiamide approved in India?",
+      "a": "Yes, it has been marketed with CDSCO approval since about 2016. It was first approved in Japan and is not FDA approved."
+    },
+    {
+      "q": "When should acotiamide be taken?",
+      "a": "Labelling directs it before meals. Follow the timing on your prescription, and tell the doctor if symptoms do not improve."
+    },
+    {
+      "q": "Can acotiamide be used for any bloating?",
+      "a": "No. Bloating has many causes, including constipation and infections. A doctor should assess it first, especially if it is new."
+    }
+  ],
+  "hi": {
+    "name": "एकोटियामाइड",
+    "title": "एकोटियामाइड के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "एकोटियामाइड functional dyspepsia की prokinetic दवा है, जो खाने के बाद भारीपन, पेट फूलना और जल्दी पेट भरना कम करने के लिए दी जाती है। डॉक्टर की सलाह पर लें।",
+    "uses": [
+      "functional dyspepsia में भोजन के बाद भारीपन, ऊपरी पेट फूलना या जल्दी पेट भरना"
+    ],
+    "howItWorks": "यह acetylcholine को बढ़ाकर पेट की गति और ढीला होने की क्षमता सुधारती है।",
+    "sideEffects": [
+      "दस्त",
+      "कब्ज",
+      "prolactin बढ़ना",
+      "गंभीर: एलर्जी, लिवर enzyme बढ़ना"
+    ],
+    "precautions": [
+      "वजन घटना, काला मल या निगलने में दिक्कत हो तो पहले जांच कराएं",
+      "आंत में रुकावट, छेद या रक्तस्राव हो तो न लें",
+      "अपनी बाकी दवाएं बताएं",
+      "गर्भावस्था में जानकारी सीमित है, इसलिए डॉक्टर की सलाह पर ही लें",
+      "स्तनपान के दौरान लेने से पहले डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "यह किस काम आती है?",
+        "a": "functional dyspepsia के भारीपन और पेट फूलने में।"
+      },
+      {
+        "q": "क्या यह antacid है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "कब लेनी होती है?",
+        "a": "आम तौर पर भोजन से पहले, डॉक्टर के अनुसार।"
+      },
+      {
+        "q": "क्या भारत में स्वीकृत है?",
+        "a": "हां, लगभग 2016 से बाज़ार में है। FDA से स्वीकृत नहीं है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "PMDA: Report on the deliberation results, acotiamide (Acofide)",
+      "url": "https://www.pmda.go.jp/files/000153467.pdf"
+    },
+    {
+      "title": "Lupin: approval for acotiamide tablets in functional dyspepsia",
+      "url": "https://www.lupin.com/lupin-receives-approval-for-acotiamide-tablets-to-treat-functional-dyspepsia"
+    }
+  ]
+}

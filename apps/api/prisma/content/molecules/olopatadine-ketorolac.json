@@ -1,0 +1,134 @@
+{
+  "slug": "olopatadine-ketorolac",
+  "name": "Olopatadine + Ketorolac",
+  "therapeuticClass": "Antihistamine and NSAID eye drops",
+  "category": "ophthalmology",
+  "aliases": [
+    "Ketorolac and olopatadine eye drops"
+  ],
+  "metaTitle": "Olopatadine + Ketorolac Eye Drops: Uses",
+  "metaDescription": "Olopatadine with ketorolac eye drops: what each drug adds, when doctors use it, corneal safety warnings and the Indian status.",
+  "components": [
+    "ketorolac",
+    "olopatadine"
+  ],
+  "regulatoryNote": "The CDSCO approved FDC list includes ketorolac 0.4% + olopatadine 0.1% for seasonal allergic conjunctivitis in adults only (21 November 2011). We did not find it in the prohibited lists checked in December 2026. The 2024 list prohibits other ketorolac eye combinations, for example with fluorometholone, and with chlorpheniramine and phenylephrine. Check the current CDSCO list.",
+  "description": "Olopatadine with ketorolac is a combination eye drop: an antiallergy drug plus a non-steroidal anti-inflammatory drug (NSAID). Doctors in India may prescribe it for allergic conjunctivitis where itching comes with marked inflammation or discomfort. The NSAID part needs care, because NSAID eye drops can delay healing and damage the cornea.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Olopatadine blocks histamine and calms mast cells, which targets itching. Ketorolac blocks cyclo-oxygenase, so the eye makes fewer prostaglandins that add to pain, redness and itching. The second ingredient treats inflammation, not the allergy trigger.",
+  "uses": [
+    "Seasonal allergic conjunctivitis in adults"
+  ],
+  "sideEffects": {
+    "common": [
+      "Stinging or burning on instillation",
+      "Eye irritation",
+      "Headache",
+      "Temporary blurred vision"
+    ],
+    "serious": [
+      "Keratitis or corneal thinning",
+      "Corneal ulcer or perforation",
+      "Delayed wound healing",
+      "Increased bleeding in the eye around surgery",
+      "Allergic reaction"
+    ]
+  },
+  "precautions": [
+    "Avoid in known allergy to ketorolac, aspirin or other NSAIDs without medical advice",
+    "Extra care in dry eye, diabetes, corneal disease and after eye surgery",
+    "Tell the doctor about blood thinners or bleeding disorders",
+    "Approved for adults only; do not use with contact lenses in place",
+    "Avoid long or unsupervised use",
+    "Pregnancy: not recommended, especially in late pregnancy; use only if a doctor decides",
+    "Breastfeeding: should not be used; ask the doctor for another option"
+  ],
+  "forms": "Marketed in India as sterile ophthalmic solutions, commonly olopatadine 0.1% with ketorolac 0.4%. Confirm the strength on the approved label.",
+  "storage": "Store as directed, protect from light, and discard after the in-use period on the pack.",
+  "tradeNote": "An ophthalmic specialty combination prescribed mainly by eye specialists. Supply only against prescription, keep sale records, and do not promote it as an everyday soothing drop.",
+  "faq": [
+    {
+      "q": "Why is ketorolac added to olopatadine?",
+      "a": "Ketorolac reduces prostaglandin-driven inflammation and discomfort, which an antihistamine alone may not fully control. It also adds NSAID risks to the eye."
+    },
+    {
+      "q": "Can I use these drops every day for months?",
+      "a": "Not without review. Long NSAID drop use can harm the corneal surface. Follow the period your eye doctor gives."
+    },
+    {
+      "q": "Who should be careful with it?",
+      "a": "People with dry eye, diabetes, corneal disease, recent eye surgery, bleeding problems or NSAID allergy need medical advice first."
+    },
+    {
+      "q": "Is this combination banned in India?",
+      "a": "We did not find olopatadine with ketorolac in the CDSCO prohibited lists checked. Some other ketorolac eye combinations were prohibited in 2024."
+    },
+    {
+      "q": "What warning signs need urgent care?",
+      "a": "Eye pain, a fall in vision, light sensitivity or a white spot on the cornea. Stop the drops and see an eye doctor."
+    }
+  ],
+  "hi": {
+    "name": "ओलोपाटाडीन + कीटोरोलैक",
+    "title": "ओलोपाटाडीन + कीटोरोलैक आई ड्रॉप के उपयोग और सावधानियां",
+    "description": "इस आई ड्रॉप में एलर्जी की दवा ओलोपाटाडीन और सूजन घटाने वाली NSAID कीटोरोलैक है। एलर्जी के साथ सूजन हो तो डॉक्टर देते हैं। लंबे समय तक खुद से न डालें।",
+    "uses": [
+      "वयस्कों में मौसमी एलर्जी वाली conjunctivitis"
+    ],
+    "howItWorks": "एक दवा histamine रोकती है, दूसरी सूजन पैदा करने वाले prostaglandin घटाती है।",
+    "sideEffects": [
+      "जलन या चुभन",
+      "हल्का धुंधलापन",
+      "सिरदर्द",
+      "गंभीर: cornea पर घाव",
+      "नजर कम होना"
+    ],
+    "precautions": [
+      "aspirin या NSAID से एलर्जी हो तो बताएं",
+      "आंख की सर्जरी के बाद डॉक्टर से पूछें",
+      "केवल वयस्कों के लिए; लेंस लगाकर न डालें",
+      "गर्भावस्था: सलाह नहीं दी जाती, खासकर आखिरी महीनों में; डॉक्टर तय करें तभी",
+      "स्तनपान: इस्तेमाल न करें; डॉक्टर से विकल्प पूछें"
+    ],
+    "faq": [
+      {
+        "q": "इसमें दो दवाएं क्यों हैं?",
+        "a": "खुजली के साथ सूजन पर भी असर के लिए।"
+      },
+      {
+        "q": "क्या महीनों तक डाल सकते हैं?",
+        "a": "नहीं, बिना जांच के नहीं।"
+      },
+      {
+        "q": "आंख में दर्द हो तो?",
+        "a": "ड्रॉप रोकें और तुरंत आंख के डॉक्टर को दिखाएं।"
+      },
+      {
+        "q": "क्या बिना पर्ची मिलती है?",
+        "a": "नहीं, यह पर्ची की दवा है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Olopatadine hydrochloride ophthalmic solution prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ec0c8c56-68d2-e63e-e053-2995a90a8db2"
+    },
+    {
+      "title": "DailyMed: Ketorolac tromethamine ophthalmic solution prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8432a1c5-15e5-4e3d-8e2d-49646e6b7eda"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    },
+    {
+      "title": "CDSCO: list of 156 prohibited FDCs dated 02.08.2024",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/List%20of%20Prohibited%20FDC%20drugs_%20156%20FDCs_%20dated%2002.08.2024.pdf"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to December 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/01.07.2021%20Approved%20FDC%20list%20till%2031st%20Dec%202019.pdf"
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "slug": "eberconazole",
+  "name": "Eberconazole",
+  "therapeuticClass": "Imidazole antifungal (topical)",
+  "category": "antifungals",
+  "aliases": [
+    "Eberconazole nitrate"
+  ],
+  "metaTitle": "Eberconazole Cream: Uses, Side Effects",
+  "metaDescription": "Eberconazole is a topical imidazole antifungal for ringworm and related skin fungal infections. Use, side effects, precautions and storage.",
+  "regulatoryNote": "Eberconazole is not approved by the US FDA. It is marketed in India and some other countries; confirm the CDSCO approval for the product you trade.",
+  "description": "Eberconazole is an imidazole antifungal cream for superficial skin infections such as ringworm of the body, groin and feet. It works on the skin only. It is used as directed by a registered medical practitioner, and steroid mixtures should be avoided.",
+  "schedule": "",
+  "mechanism": "Eberconazole blocks the enzyme that fungi need to make ergosterol, a building block of their cell membrane. The membrane weakens and the fungus stops growing. It also shows some activity against certain bacteria and yeasts.",
+  "uses": [
+    "Tinea corporis (ringworm of the body)",
+    "Tinea cruris (groin)",
+    "Tinea pedis (athlete's foot)"
+  ],
+  "sideEffects": {
+    "common": [
+      "Burning at the site",
+      "Itching",
+      "Redness",
+      "Dryness"
+    ],
+    "serious": [
+      "Allergic contact dermatitis",
+      "Blistering or worsening rash",
+      "Failure of treatment from resistant or misdiagnosed infection"
+    ]
+  },
+  "precautions": [
+    "For skin use only; keep away from eyes and mouth",
+    "Do not cover with airtight dressings unless told",
+    "Complete the course even if itch settles",
+    "Avoid if allergic to imidazole antifungals",
+    "Keep the area dry and do not share towels",
+    "In pregnancy, apply it only if a doctor advises",
+    "While breastfeeding, ask a doctor first and do not apply it on the breast or nipple"
+  ],
+  "forms": "Marketed in India as 1% cream and sometimes lotion or combination creams.",
+  "storage": "Store the tube below the labelled temperature, tightly capped; do not freeze.",
+  "tradeNote": "A dermatology line with humid-season demand, prescribed by dermatologists and general practitioners. Avoid steroid-antifungal mixes that are unapproved, and track expiry on tubes.",
+  "faq": [
+    {
+      "q": "How long should ringworm cream be used?",
+      "a": "Usually several weeks, continuing for a short period after the skin looks clear, as your doctor directs."
+    },
+    {
+      "q": "Is eberconazole a steroid?",
+      "a": "No. It is an antifungal. Creams that add a steroid can mask infection and worsen spread."
+    },
+    {
+      "q": "Can it treat nail fungus?",
+      "a": "Nail infections generally need other treatment. See a dermatologist."
+    },
+    {
+      "q": "Why does ringworm come back?",
+      "a": "Stopping early, damp clothing, shared items or untreated family members can cause recurrence. Resistant infection also occurs."
+    },
+    {
+      "q": "Can I use it on the face?",
+      "a": "Only if a doctor advises, keeping it well away from the eyes."
+    }
+  ],
+  "hi": {
+    "name": "एबरकोनाज़ोल",
+    "title": "एबरकोनाज़ोल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "एबरकोनाज़ोल त्वचा पर लगाने वाली antifungal cream है, जो दाद, जांघ और पैर के fungal infection में दी जाती है। steroid मिली cream से बचें।",
+    "uses": [
+      "शरीर का दाद",
+      "जांघ का दाद",
+      "पैर का fungal infection (athlete foot)"
+    ],
+    "howItWorks": "यह fungus की कोशिका झिल्ली बनने से रोकती है।",
+    "sideEffects": [
+      "जलन",
+      "खुजली",
+      "लाली",
+      "गंभीर: allergy या छाले"
+    ],
+    "precautions": [
+      "आंख और मुंह से दूर रखें",
+      "पूरा course करें",
+      "तौलिया साझा न करें",
+      "गर्भावस्था में डॉक्टर की सलाह पर ही लगाएं",
+      "स्तनपान में पहले डॉक्टर से पूछें और स्तन या निप्पल पर न लगाएं"
+    ],
+    "faq": [
+      {
+        "q": "कितने दिन लगाएं?",
+        "a": "डॉक्टर के बताए कुछ हफ्ते।"
+      },
+      {
+        "q": "क्या यह steroid है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "नाखून के fungus में?",
+        "a": "आम तौर पर दूसरा इलाज चाहिए।"
+      },
+      {
+        "q": "दाद बार-बार क्यों?",
+        "a": "जल्दी बंद करना या नमी।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "PMC: Eberconazole in tinea corporis and cruris, comparative study",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8751703"
+    },
+    {
+      "title": "IJDVL: article on eberconazole",
+      "url": "https://ijdvl.com/?p=12077"
+    }
+  ]
+}

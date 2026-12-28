@@ -1,0 +1,122 @@
+{
+  "slug": "dydrogesterone",
+  "name": "Dydrogesterone",
+  "therapeuticClass": "Oral progestogen",
+  "category": "gynaecology",
+  "aliases": [],
+  "metaTitle": "Dydrogesterone: Uses, Side Effects, Forms",
+  "metaDescription": "Dydrogesterone is an oral progestogen for menstrual disorders, endometriosis, hormone therapy and pregnancy support. Cautions and forms.",
+  "regulatoryNote": "Not approved by the US FDA. It is licensed in the UK, other European countries and India; approved indications differ between countries, so check the Indian pack insert.",
+  "description": "Dydrogesterone is an oral progestogen used where progesterone support is needed, such as irregular or painful periods, endometriosis, hormone replacement therapy and some pregnancy-support situations. Indications differ by country. It is not a contraceptive. It should be used only as prescribed by a registered medical practitioner.",
+  "schedule": "",
+  "mechanism": "It acts on progesterone receptors and turns an oestrogen-primed womb lining into its secretory state, helping regular shedding and protecting against overgrowth. It does not have notable oestrogenic or androgenic effects and usually does not stop ovulation at common doses.",
+  "uses": [
+    "Irregular menstrual cycles and abnormal uterine bleeding",
+    "Painful periods",
+    "Endometriosis",
+    "Protection of the womb lining during oestrogen therapy",
+    "Luteal phase support and threatened or recurrent miscarriage where labelled"
+  ],
+  "sideEffects": {
+    "common": [
+      "Breakthrough bleeding or spotting",
+      "Headache",
+      "Nausea",
+      "Breast tenderness"
+    ],
+    "serious": [
+      "Liver dysfunction with jaundice",
+      "Severe allergic reaction",
+      "Clot risk and breast cancer risk mainly with combined hormone therapy"
+    ]
+  },
+  "precautions": [
+    "Do not use with suspected progestogen-dependent tumours",
+    "Investigate unexplained vaginal bleeding first",
+    "Not for people with severe liver disease",
+    "Monitor history of depression or porphyria",
+    "HRT combinations carry their own warnings",
+    "Enzyme inducers may reduce effect",
+    "Pregnancy: take only for a reason your doctor has prescribed. Breastfeeding: avoid, as it may pass into milk (UK label)"
+  ],
+  "forms": "Marketed in India as 10 mg tablets and sustained-release 20 mg or 30 mg forms.",
+  "storage": "Store at room temperature in the original blister, dry.",
+  "tradeNote": "A gynaecology and fertility practice product with steady prescription demand. Keep batch records, supply only on prescription and verify the release type ordered.",
+  "faq": [
+    {
+      "q": "Can dydrogesterone be taken in pregnancy?",
+      "a": "It is used in some pregnancy situations where a doctor prescribes it. Do not start or stop it yourself."
+    },
+    {
+      "q": "Does it prevent pregnancy?",
+      "a": "No. It is not a contraceptive."
+    },
+    {
+      "q": "Why does bleeding happen after stopping?",
+      "a": "A fall in progestogen lets the womb lining shed, which is often the intended effect in cycle regulation."
+    },
+    {
+      "q": "Is it the same as micronised progesterone?",
+      "a": "No. It is a different molecule with its own dosing, so do not substitute them yourself."
+    },
+    {
+      "q": "Is it approved in the US?",
+      "a": "No, though it is licensed in the UK, other European countries and India."
+    }
+  ],
+  "hi": {
+    "name": "डाइड्रोजेस्टेरोन",
+    "title": "डाइड्रोजेस्टेरोन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "डाइड्रोजेस्टेरोन मुंह से ली जाने वाली progestogen दवा है, जो अनियमित माहवारी, endometriosis, hormone therapy और गर्भावस्था सहायता में दी जाती है। यह गर्भनिरोधक नहीं है।",
+    "uses": [
+      "अनियमित माहवारी और रक्तस्राव",
+      "दर्दनाक माहवारी",
+      "endometriosis",
+      "oestrogen therapy में गर्भाशय की सुरक्षा",
+      "डॉक्टर की सलाह पर गर्भावस्था सहायता"
+    ],
+    "howItWorks": "यह गर्भाशय की परत पर progesterone जैसा असर करती है।",
+    "sideEffects": [
+      "बीच में spotting",
+      "सिरदर्द",
+      "मितली",
+      "स्तन में दर्द",
+      "गंभीर: पीलिया"
+    ],
+    "precautions": [
+      "बिना कारण रक्तस्राव की पहले जांच",
+      "hormone से जुड़े tumour में न लें",
+      "गंभीर liver रोग में न लें",
+      "खुद से बंद न करें",
+      "गर्भावस्था: केवल डॉक्टर द्वारा बताए कारण के लिए लें। स्तनपान: न लें, क्योंकि दवा दूध में जा सकती है (UK लेबल)"
+    ],
+    "faq": [
+      {
+        "q": "गर्भावस्था में ले सकते हैं?",
+        "a": "केवल डॉक्टर की पर्ची पर।"
+      },
+      {
+        "q": "क्या गर्भ रोकती है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "बंद करने पर bleeding क्यों?",
+        "a": "परत उतरती है।"
+      },
+      {
+        "q": "क्या progesterone जैसी ही है?",
+        "a": "अलग दवा है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "EMC: Dydrogesterone 10 mg tablets SmPC",
+      "url": "https://www.medicines.org.uk/emc/product/102829/smpc"
+    },
+    {
+      "title": "Geneesmiddeleninformatiebank: Duphaston SmPC",
+      "url": "https://www.geneesmiddeleninformatiebank.nl/smpc/h05619_smpc.pdf"
+    }
+  ]
+}

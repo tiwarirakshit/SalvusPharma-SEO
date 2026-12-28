@@ -1,0 +1,119 @@
+{
+  "slug": "acebrophylline",
+  "name": "Acebrophylline",
+  "therapeuticClass": "Mucoregulator and bronchodilator (xanthine derivative)",
+  "category": "respiratory-cold-cough",
+  "aliases": [
+    "Acebrofylline"
+  ],
+  "metaTitle": "Acebrophylline: Uses, Side Effects, Forms",
+  "metaDescription": "Acebrophylline is an airway medicine combining ambroxol and a theophylline derivative. Read uses, precautions, banned combinations and forms.",
+  "regulatoryNote": "Single-ingredient acebrophylline is sold in India. Fixed dose combinations of acebrophylline with azithromycin, and of levocetirizine, montelukast and acebrophylline, are listed as prohibited (notifications of 2016 and 2018). Check any combination against the current CDSCO list.",
+  "description": "Acebrophylline is a respiratory medicine made of ambroxol linked to theophylline-7-acetic acid. It is used for bronchopulmonary diseases with airway narrowing and thick mucus, such as chronic bronchitis. It is marketed in India and in some other countries, but it is not an FDA approved medicine. A registered medical practitioner should prescribe it.",
+  "schedule": "",
+  "mechanism": "After absorption the two parts act together. The ambroxol part changes the quality of airway mucus and supports surfactant production, so phlegm is easier to clear. The xanthine part, theophylline-7-acetic acid, has a mild airway widening action and helps keep ambroxol levels up. It is meant for ongoing symptom control, not for sudden attacks.",
+  "uses": [
+    "Chronic bronchitis and similar lung disease with airway narrowing and thick mucus",
+    "COPD with airway narrowing, as part of a treatment plan"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Vomiting",
+      "Stomach upset",
+      "Loose stools"
+    ],
+    "serious": [
+      "Severe skin reactions reported with ambroxol-containing medicines",
+      "Allergic reactions such as swelling and breathing difficulty",
+      "Palpitations or restlessness in sensitive people"
+    ]
+  },
+  "precautions": [
+    "Not for people allergic to acebrophylline, ambroxol or xanthines",
+    "Avoid in severe liver or kidney disease, and in pregnancy or breastfeeding unless a doctor advises otherwise",
+    "Use care with heart disease, high blood pressure, seizures or stomach ulcer",
+    "Tell the doctor about theophylline or other xanthine medicines",
+    "It does not replace a reliever inhaler in an asthma attack",
+    "Stop and seek care for a new rash with blisters or mouth sores"
+  ],
+  "forms": "Commonly marketed in India as 100 mg capsules, 200 mg sustained release tablets and syrup, alone or with acetylcysteine and other ingredients.",
+  "storage": "Store as directed on the pack, usually at room temperature, away from moisture, heat and direct light, and out of the reach of children.",
+  "tradeNote": "Acebrophylline is a frequently prescribed item in the respiratory segment, used by physicians and pulmonologists. Check every combination against the CDSCO prohibition lists before adding it to a product range. Sell as directed by the schedule warning on the pack.",
+  "faq": [
+    {
+      "q": "What is acebrophylline used for?",
+      "a": "It is used for chest diseases where airways are narrowed and mucus is thick, such as chronic bronchitis. A doctor decides whether it suits your condition."
+    },
+    {
+      "q": "Is acebrophylline the same as theophylline?",
+      "a": "No. It contains a theophylline derivative bound to ambroxol. You should still tell your doctor about any theophylline or similar medicine you take."
+    },
+    {
+      "q": "Can acebrophylline stop an asthma attack?",
+      "a": "No. It is not a rescue treatment. Use the reliever your doctor prescribed and get urgent help if breathing gets worse."
+    },
+    {
+      "q": "Which acebrophylline combinations are banned in India?",
+      "a": "Government notifications prohibited combinations such as azithromycin with acebrophylline and levocetirizine with montelukast and acebrophylline. Check the current CDSCO list."
+    },
+    {
+      "q": "Is acebrophylline FDA approved?",
+      "a": "No. It is used in India and some other countries, including Italy, but it is not marketed as an FDA approved drug."
+    }
+  ],
+  "hi": {
+    "name": "एसेब्रोफिलिन",
+    "title": "एसेब्रोफिलिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "एसेब्रोफिलिन सांस की दवा है, जिसमें ambroxol और theophylline से जुड़ा घटक होता है। यह सांस की नली सिकुड़ने और गाढ़े बलगम वाली बीमारियों में दी जाती है। डॉक्टर की सलाह पर लें।",
+    "uses": [
+      "सांस की नली सिकुड़ने और गाढ़े बलगम वाली पुरानी bronchitis जैसी बीमारी",
+      "इलाज योजना के हिस्से के रूप में COPD"
+    ],
+    "howItWorks": "इसका ambroxol भाग बलगम को पतला करने में मदद करता है और xanthine भाग सांस की नली को कुछ चौड़ा करता है।",
+    "sideEffects": [
+      "जी मिचलाना",
+      "उल्टी",
+      "पेट खराब",
+      "गंभीर: त्वचा पर छाले वाले rash, एलर्जी"
+    ],
+    "precautions": [
+      "लिवर या किडनी की गंभीर बीमारी में न लें",
+      "गर्भावस्था और स्तनपान में डॉक्टर से पूछें",
+      "दिल की बीमारी या दौरे हों तो बताएं",
+      "अचानक asthma attack की दवा नहीं है"
+    ],
+    "faq": [
+      {
+        "q": "एसेब्रोफिलिन किस काम आती है?",
+        "a": "गाढ़े बलगम और सिकुड़ी सांस नली वाली बीमारियों में।"
+      },
+      {
+        "q": "क्या यह खांसी की आम दवा है?",
+        "a": "नहीं, इसे जांच के बाद डॉक्टर देते हैं।"
+      },
+      {
+        "q": "कौन से combination प्रतिबंधित हैं?",
+        "a": "azithromycin के साथ, और levocetirizine व montelukast के साथ वाले combination प्रतिबंधित किए गए हैं।"
+      },
+      {
+        "q": "क्या यह asthma attack रोकती है?",
+        "a": "नहीं। राहत वाली inhaler लें और तुरंत डॉक्टर के पास जाएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Ambromucil (acefyllinate of ambroxol) Italian product sheet",
+      "url": "https://www.torrinomedica.it/schede-farmaci/ambromucil/"
+    },
+    {
+      "title": "CDSCO: List of drugs prohibited under Section 26A",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadAlertsFiles/banneddrugs.pdf"
+    },
+    {
+      "title": "EMA: Ambroxol and bromhexine referral, safety information to be updated",
+      "url": "https://www.ema.europa.eu/en/documents/referral/ambroxol-and-bromhexine-article-31-referral-ambroxol-and-bromhexine-expectorants-safety-information-be-updated_en.pdf"
+    }
+  ]
+}

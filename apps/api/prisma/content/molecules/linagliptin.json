@@ -1,0 +1,115 @@
+{
+  "slug": "linagliptin",
+  "name": "Linagliptin",
+  "therapeuticClass": "DPP-4 inhibitor",
+  "category": "antidiabetics",
+  "aliases": [
+    "linagliptin tablets"
+  ],
+  "metaTitle": "Linagliptin: Uses, Side Effects and Forms",
+  "metaDescription": "Linagliptin is a once-daily DPP-4 inhibitor for type 2 diabetes. No kidney dose change, pancreatitis and joint pain warnings, interactions.",
+  "description": "Linagliptin is a DPP-4 inhibitor used with diet and exercise to lower blood sugar in adults with type 2 diabetes. It is removed mainly through bile and gut, so labelling does not require a dose change for kidney impairment. It is not for type 1 diabetes or ketoacidosis.",
+  "schedule": "",
+  "mechanism": "Linagliptin blocks the enzyme that breaks down incretin hormones such as GLP-1. Higher incretin levels increase insulin release and reduce glucagon when glucose is raised, so on its own it rarely causes low sugar.",
+  "uses": [
+    "Type 2 diabetes in adults with diet and exercise, alone or with other glucose-lowering medicines"
+  ],
+  "sideEffects": {
+    "common": [
+      "Cold-like symptoms",
+      "Cough",
+      "Diarrhoea",
+      "Low sugar when combined with insulin or sulfonylurea"
+    ],
+    "serious": [
+      "Acute pancreatitis",
+      "Severe allergic reactions and angioedema",
+      "Disabling joint pain",
+      "Bullous pemphigoid",
+      "Heart failure concern seen with the class"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in hypersensitivity to linagliptin",
+    "Not for type 1 diabetes",
+    "Rifampicin and similar inducers reduce its effect",
+    "Stop and get care for severe abdominal pain",
+    "Report blisters or erosions",
+    "Lower insulin or sulfonylurea dose may be needed",
+    "Pregnancy and breastfeeding: human data are lacking, so a specialist must choose the diabetes treatment"
+  ],
+  "forms": "Commonly marketed in India as 5 mg tablets and fixed combinations with metformin, empagliflozin or dapagliflozin.",
+  "storage": "Keep in the original pack at room temperature, away from bathroom humidity.",
+  "tradeNote": "A large chronic diabetes segment prescribed by physicians, diabetologists, endocrinologists and nephrologists. Keep single and combination packs clearly separated, supply on prescription and check combination approvals.",
+  "faq": [
+    {
+      "q": "What is linagliptin used for?",
+      "a": "To improve sugar control in adults with type 2 diabetes, alone or with other medicines, alongside diet and activity."
+    },
+    {
+      "q": "Is linagliptin safe for kidneys?",
+      "a": "It does not need kidney dose adjustment according to its labelling, but diabetes and kidney health still need regular monitoring."
+    },
+    {
+      "q": "Does linagliptin cause low sugar?",
+      "a": "Rarely on its own. The risk rises with insulin or sulfonylureas."
+    },
+    {
+      "q": "Does it cause weight gain?",
+      "a": "It is generally considered weight neutral."
+    },
+    {
+      "q": "Which symptoms need urgent attention?",
+      "a": "Severe persistent abdominal pain, face or throat swelling, skin blisters or severe joint pain."
+    }
+  ],
+  "hi": {
+    "name": "लिनाग्लिप्टिन",
+    "title": "लिनाग्लिप्टिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "लिनाग्लिप्टिन type 2 diabetes में दी जाने वाली DPP-4 inhibitor गोली है। गुर्दे की कमजोरी में इसकी खुराक बदलने की जरूरत आमतौर पर नहीं होती।",
+    "uses": [
+      "वयस्कों में type 2 diabetes, परहेज और व्यायाम के साथ, अकेले या दूसरी दवाओं के साथ"
+    ],
+    "howItWorks": "यह incretin हार्मोन को टूटने से बचाती है।",
+    "sideEffects": [
+      "जुकाम जैसे लक्षण",
+      "खांसी",
+      "गंभीर: pancreas की सूजन, तेज जोड़ दर्द, छाले"
+    ],
+    "precautions": [
+      "type 1 diabetes में नहीं",
+      "rifampicin बताएं",
+      "पेट में तेज दर्द पर तुरंत जाएं",
+      "insulin के साथ शुगर पर नजर",
+      "गर्भावस्था और स्तनपान: इंसानी जानकारी कम है, डायबिटीज का इलाज विशेषज्ञ तय करें"
+    ],
+    "faq": [
+      {
+        "q": "क्या गुर्दे के लिए सुरक्षित है?",
+        "a": "खुराक बदलना आम तौर पर जरूरी नहीं, पर जांच कराएं।"
+      },
+      {
+        "q": "क्या sugar बहुत गिरती है?",
+        "a": "अकेले लेने पर कम।"
+      },
+      {
+        "q": "वजन बढ़ता है?",
+        "a": "आमतौर पर नहीं।"
+      },
+      {
+        "q": "कब तुरंत डॉक्टर के पास जाएं?",
+        "a": "तेज पेट दर्द, सूजन या छाले होने पर।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Tradjenta (linagliptin) prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b1da67d4-51e0-41b7-9fe1-7f38c0d1baa1"
+    },
+    {
+      "title": "MedlinePlus: Linagliptin",
+      "url": "https://medlineplus.gov/druginfo/meds/a611036.html"
+    }
+  ]
+}

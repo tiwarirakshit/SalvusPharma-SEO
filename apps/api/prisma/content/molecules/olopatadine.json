@@ -1,0 +1,118 @@
+{
+  "slug": "olopatadine",
+  "name": "Olopatadine",
+  "therapeuticClass": "Antihistamine and mast cell stabiliser (eye)",
+  "category": "ophthalmology",
+  "aliases": [
+    "Olopatadine hydrochloride"
+  ],
+  "metaTitle": "Olopatadine Eye Drops: Uses and Side Effects",
+  "metaDescription": "Olopatadine eye drops for itchy, red allergic eyes: how they work, side effects, contact lens advice, strengths and storage.",
+  "description": "Olopatadine is an antiallergy medicine used mainly as eye drops for itching and redness from allergic conjunctivitis. It blocks histamine H1 receptors and also limits release of allergy chemicals from mast cells. Some countries sell it without prescription and also as a nasal spray; in India follow the pack label and your eye doctor.",
+  "schedule": "",
+  "mechanism": "Allergens make mast cells in the conjunctiva release histamine, which causes itching, watering and redness. Olopatadine blocks the H1 receptor where histamine acts and helps stabilise mast cells so that less histamine is released. It acts mostly where it is applied, with little reaching the blood.",
+  "uses": [
+    "Itching and redness of the eyes from allergic conjunctivitis",
+    "Allergic rhinitis symptoms (nasal spray form, where approved)"
+  ],
+  "sideEffects": {
+    "common": [
+      "Headache",
+      "Mild burning or stinging",
+      "Blurred vision for a short while",
+      "Dry eye",
+      "Bitter or altered taste"
+    ],
+    "serious": [
+      "Swelling of eyelids or face from allergy",
+      "Eye pain or change in vision",
+      "Worsening redness that needs review"
+    ]
+  },
+  "precautions": [
+    "Do not use if allergic to any ingredient",
+    "Not for irritation caused by contact lenses",
+    "Remove lenses before use and wait at least 10 minutes before reinserting",
+    "Do not let the dropper tip touch the eye or any surface",
+    "See a doctor if itching worsens or lasts beyond 72 hours",
+    "Ask before use in young children",
+    "Pregnancy and breastfeeding: use these drops only if your doctor advises"
+  ],
+  "forms": "Commonly marketed in India as 0.1% and 0.2% eye drops; nasal sprays and combinations also exist.",
+  "storage": "Keep the bottle closed and upright as directed, and discard after the in-use period printed on the pack.",
+  "tradeNote": "An ophthalmic anti-allergy product with higher demand in pollen and dust seasons. Prescribers include eye specialists and general physicians. Check the in-use period on the label and rotate stock by expiry.",
+  "faq": [
+    {
+      "q": "What are olopatadine eye drops used for?",
+      "a": "They relieve itching and redness of allergic conjunctivitis, for example from pollen or pet dander. They do not treat eye infections."
+    },
+    {
+      "q": "Can I use olopatadine while wearing contact lenses?",
+      "a": "Take the lenses out first and wait at least 10 minutes before putting them back. Do not wear a lens in a red eye."
+    },
+    {
+      "q": "How is olopatadine different from an antibiotic drop?",
+      "a": "Olopatadine calms allergy. It does not kill bacteria. Sticky discharge or pain needs an eye examination."
+    },
+    {
+      "q": "What if my eyes are still itchy after a few days?",
+      "a": "If symptoms worsen or last more than 72 hours, see a doctor to confirm that allergy is really the cause."
+    },
+    {
+      "q": "Does olopatadine cause drowsiness?",
+      "a": "Very little drug reaches the blood from eye drops, so sleepiness is uncommon, but tell your doctor if it happens."
+    }
+  ],
+  "hi": {
+    "name": "ओलोपाटाडीन",
+    "title": "ओलोपाटाडीन आई ड्रॉप के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "ओलोपाटाडीन एलर्जी वाली आंखों की खुजली और लाली कम करने की आई ड्रॉप है। यह histamine को रोकती है। आंख के संक्रमण की दवा नहीं है।",
+    "uses": [
+      "एलर्जी से आंखों में खुजली और लाली",
+      "एलर्जी वाली नाक के लक्षण (केवल स्वीकृत nasal spray)"
+    ],
+    "howItWorks": "यह histamine का असर रोकती है और mast cell से उसका निकलना घटाती है।",
+    "sideEffects": [
+      "सिरदर्द",
+      "हल्की जलन",
+      "थोड़ी देर धुंधलापन",
+      "आंख सूखना",
+      "गंभीर: पलक या चेहरे पर सूजन"
+    ],
+    "precautions": [
+      "contact lens निकालकर डालें",
+      "ड्रॉपर की नोक न छुएं",
+      "दर्द या नजर बदले तो डॉक्टर को दिखाएं",
+      "छोटे बच्चों में पूछकर डालें",
+      "गर्भावस्था और स्तनपान: ये बूंदें डॉक्टर की सलाह पर ही डालें"
+    ],
+    "faq": [
+      {
+        "q": "ओलोपाटाडीन किस काम आती है?",
+        "a": "एलर्जी से आंखों की खुजली और लाली में।"
+      },
+      {
+        "q": "क्या लेंस पहनकर डाल सकते हैं?",
+        "a": "पहले लेंस निकालें और 10 मिनट बाद लगाएं।"
+      },
+      {
+        "q": "क्या यह संक्रमण ठीक करती है?",
+        "a": "नहीं, यह antibiotic नहीं है।"
+      },
+      {
+        "q": "आराम न मिले तो?",
+        "a": "72 घंटे से ज्यादा लक्षण रहें तो जांच कराएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Olopatadine hydrochloride ophthalmic solution prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ec0c8c56-68d2-e63e-e053-2995a90a8db2"
+    },
+    {
+      "title": "DailyMed: Pataday (olopatadine) ophthalmic solution prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1c7d2342-ba1c-4244-9814-d92a05725d4e"
+    }
+  ]
+}

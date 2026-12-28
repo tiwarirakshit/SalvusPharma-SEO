@@ -1,0 +1,119 @@
+{
+  "slug": "white-soft-paraffin-liquid-paraffin",
+  "name": "White Soft Paraffin + Liquid Paraffin",
+  "therapeuticClass": "Emollient",
+  "category": "dermatology",
+  "aliases": [
+    "Paraffin emollient",
+    "petrolatum and mineral oil"
+  ],
+  "metaTitle": "White Soft Paraffin + Liquid Paraffin Uses",
+  "metaDescription": "A paraffin emollient for dry skin in eczema, dermatitis and ichthyosis. How it works, fire risk on fabric, skin reactions and how it differs by strength.",
+  "regulatoryNote": "The CDSCO approved combination list includes a liquid paraffin 6% with white soft paraffin 15% cream for dry skin conditions (2010). Other strengths need their own approval or may be sold as cosmetics; check the label.",
+  "description": "White soft paraffin + liquid paraffin is an emollient that softens dry skin and reduces water loss. It is used in eczema, dermatitis, ichthyosis and other dry skin conditions. It is for external use unless the pack is an eye ointment. Fabric soaked with emollient can catch fire easily.",
+  "schedule": "",
+  "mechanism": "Both ingredients are purified hydrocarbons that sit on the skin and form a film. The film slows evaporation of water from the outer layer, which lets it soften and repair its barrier. Soft paraffin makes a greasier, longer-lasting film; liquid paraffin helps spreading.",
+  "uses": [
+    "Relief of dry skin conditions such as atopic dermatitis, eczema, ichthyosis and xerosis",
+    "Eye lubricant, only as a sterile eye ointment"
+  ],
+  "sideEffects": {
+    "common": [
+      "Greasy feel",
+      "Stinging on broken skin",
+      "Blocked pores or folliculitis",
+      "Temporary blurred vision (eye ointment)"
+    ],
+    "serious": [
+      "Severe burns when residue on fabric ignites",
+      "Allergic contact dermatitis to an excipient",
+      "Lipoid pneumonia if oily material is inhaled"
+    ]
+  },
+  "precautions": [
+    "Keep away from flames and smoking, and wash clothing and bedding often, remembering that washing may not remove all residue",
+    "Not for use near oxygen equipment without advice",
+    "Can weaken latex condoms",
+    "Take care on slippery floors and baths",
+    "Do not put skin cream into the eyes",
+    "Use a clean spoon for tubs to avoid contamination",
+    "See a doctor for infected or spreading rash",
+    "Pregnancy and breastfeeding: little is absorbed through skin, but ask a doctor first, and wash all traces off the breast before feeding"
+  ],
+  "forms": "Marketed in India as creams and ointments, for example white soft paraffin 15% with liquid paraffin 6%, and other strengths.",
+  "storage": "Keep the tube or tub closed, at room temperature and away from heat or flame.",
+  "tradeNote": "Regular demand from dermatologists and paediatricians, rising in winter. Store away from ignition sources and check whether a given product is licensed as a drug or a cosmetic.",
+  "faq": [
+    {
+      "q": "What is this cream used for?",
+      "a": "Moisturising dry, itchy or scaly skin in conditions such as eczema and ichthyosis."
+    },
+    {
+      "q": "Is it a steroid?",
+      "a": "No. The plain combination contains no steroid. Check the label, because some creams add one."
+    },
+    {
+      "q": "Why is there a fire warning?",
+      "a": "Dried residue on clothes, bandages or bedding burns quickly and fiercely. Stay away from naked flames."
+    },
+    {
+      "q": "Can it be used on babies?",
+      "a": "Plain emollients are often used for infants, but ask a paediatrician and avoid the face near the nose and mouth."
+    },
+    {
+      "q": "How often should it be applied?",
+      "a": "As often as your doctor or the pack advises; dry skin usually needs regular use, especially after bathing."
+    }
+  ],
+  "hi": {
+    "name": "व्हाइट सॉफ्ट पैराफिन + लिक्विड पैराफिन",
+    "title": "व्हाइट सॉफ्ट पैराफिन + लिक्विड पैराफिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह रूखी त्वचा को मुलायम रखने वाला emollient है, जो एक्जिमा, dermatitis और ichthyosis में लगाया जाता है। इसकी परत लगे कपड़े आसानी से आग पकड़ सकते हैं।",
+    "uses": [
+      "atopic dermatitis, एक्जिमा, ichthyosis और xerosis जैसी रूखी त्वचा",
+      "आंख की चिकनाई, केवल sterile eye ointment के रूप में"
+    ],
+    "howItWorks": "यह त्वचा पर परत बनाकर पानी उड़ने से रोकता है।",
+    "sideEffects": [
+      "चिपचिपाहट",
+      "हल्की जलन",
+      "बालों की जड़ में दाने",
+      "गंभीर: कपड़ों में आग से जलना"
+    ],
+    "precautions": [
+      "आग और बीड़ी-सिगरेट से दूर रहें",
+      "कपड़े-चादर धोते रहें",
+      "त्वचा वाली cream आंख में न लगाएं",
+      "संक्रमण हो तो डॉक्टर को दिखाएं",
+      "गर्भावस्था और स्तनपान: त्वचा से बहुत कम अवशोषण होता है, फिर भी पहले डॉक्टर से पूछें; स्तनपान से पहले स्तन से cream पूरी तरह धो लें"
+    ],
+    "faq": [
+      {
+        "q": "क्या इसमें steroid है?",
+        "a": "सादे मिश्रण में नहीं, लेबल देखें।"
+      },
+      {
+        "q": "नहाने के बाद लगाएं?",
+        "a": "हां, हल्की नम त्वचा पर अच्छा रहता है।"
+      },
+      {
+        "q": "क्या चेहरे पर लगा सकते हैं?",
+        "a": "दाने की प्रवृत्ति हो तो सावधानी से।"
+      },
+      {
+        "q": "क्या होंठ पर लगाएं?",
+        "a": "पैक और डॉक्टर की सलाह देखें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/01.07.2021%20Approved%20FDC%20list%20till%2031st%20Dec%202019.pdf"
+    },
+    {
+      "title": "MHRA: emollients and risk of severe and fatal burns",
+      "url": "https://www.gov.uk/drug-safety-update/emollients-new-information-about-risk-of-severe-and-fatal-burns-with-paraffin-containing-and-paraffin-free-emollients"
+    }
+  ]
+}

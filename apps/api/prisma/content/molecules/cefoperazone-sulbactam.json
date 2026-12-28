@@ -1,0 +1,131 @@
+{
+  "slug": "cefoperazone-sulbactam",
+  "name": "Cefoperazone + Sulbactam",
+  "therapeuticClass": "Cephalosporin with beta-lactamase inhibitor",
+  "category": "antibacterials-antibiotics",
+  "aliases": [
+    "Cefoperazone sulbactam"
+  ],
+  "metaTitle": "Cefoperazone + Sulbactam: Uses, Cautions",
+  "metaDescription": "Cefoperazone with sulbactam injection for serious infections: bleeding and alcohol warnings, dosing cautions and Indian status.",
+  "regulatoryNote": "The CDSCO approved FDC list includes cefoperazone with sulbactam. We did not find it in the prohibited lists checked in December 2026. Ratios and strengths differ, so check the approval for the one you buy.",
+  "description": "Cefoperazone with sulbactam is an injectable third-generation cephalosporin and beta-lactamase inhibitor used in hospitals for serious respiratory, urinary, abdominal and other infections. It can cause bleeding through vitamin K deficiency and a reaction with alcohol. It is not FDA approved.",
+  "schedule": "Schedule H1 (prescription only, separate sale register)",
+  "mechanism": "Cefoperazone blocks bacterial cell wall synthesis. Sulbactam inhibits many beta-lactamases, protecting cefoperazone, and has some activity of its own against Acinetobacter. Cefoperazone leaves the body mainly in bile.",
+  "uses": [
+    "Respiratory tract infections",
+    "Urinary tract infections",
+    "Intra-abdominal infections such as peritonitis and cholecystitis",
+    "Sepsis and meningitis per approved labelling",
+    "Skin, soft tissue, bone and joint infections",
+    "Pelvic inflammatory disease and other genital infections"
+  ],
+  "sideEffects": {
+    "common": [
+      "Diarrhoea",
+      "Nausea",
+      "Injection site pain or phlebitis",
+      "Rash",
+      "Raised liver enzymes"
+    ],
+    "serious": [
+      "Anaphylaxis",
+      "Bleeding from hypoprothrombinaemia",
+      "C. difficile colitis",
+      "Severe skin reactions",
+      "Low blood counts"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in allergy to penicillins, sulbactam or cephalosporins as labelled",
+    "Watch clotting; vitamin K may be needed, especially with poor diet or anticoagulants",
+    "Avoid alcohol during treatment and for some days after",
+    "Severe liver disease or biliary obstruction with kidney impairment needs dose limits",
+    "Do not mix in the same line with aminoglycosides",
+    "Pregnancy: only when clearly needed. Breastfeeding: small amounts pass into milk, so use with caution on the doctor's advice"
+  ],
+  "forms": "Commonly marketed in India as vials of 1 g (500 mg + 500 mg) and 1.5 g or 2 g presentations in varying ratios.",
+  "storage": "Store dry powder as labelled and use reconstituted solution within the stated time.",
+  "tradeNote": "A hospital injectable with Schedule H1 record duty. Intensivists, surgeons and physicians prescribe it. Buyers compare ratios and vial sizes, so list them precisely and ensure the diluent and storage details are clear.",
+  "faq": [
+    {
+      "q": "Why is bleeding a concern with this injection?",
+      "a": "Cefoperazone can lower vitamin K dependent clotting factors. Persistent bleeding needs tests and stopping the drug if no other cause is found."
+    },
+    {
+      "q": "Can I drink alcohol with it?",
+      "a": "No. Flushing, sweating, headache and fast heartbeat can occur, even some days after the last dose."
+    },
+    {
+      "q": "Why add sulbactam?",
+      "a": "It protects cefoperazone from many bacterial enzymes and adds activity against some organisms."
+    },
+    {
+      "q": "Is this combination approved in India?",
+      "a": "Yes, CDSCO's FDC list includes cefoperazone with sulbactam."
+    },
+    {
+      "q": "Is it given at home?",
+      "a": "It needs medical supervision, usually in hospital."
+    }
+  ],
+  "hi": {
+    "name": "सेफोपेराज़ोन और सल्बैक्टम",
+    "title": "सेफोपेराज़ोन-सल्बैक्टम के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह अस्पताल में दिया जाने वाला एंटीबायोटिक इंजेक्शन है जो गंभीर संक्रमण में काम आता है। इससे vitamin K की कमी से खून बह सकता है और शराब के साथ प्रतिक्रिया होती है।",
+    "uses": [
+      "श्वसन और पेशाब संक्रमण",
+      "पेट के अंदर के संक्रमण",
+      "sepsis और meningitis",
+      "त्वचा, हड्डी और जोड़ संक्रमण",
+      "pelvic और जननांग संक्रमण"
+    ],
+    "howItWorks": "एक दवा बैक्टीरिया की दीवार रोकती है और दूसरी उसे नष्ट होने से बचाती है।",
+    "sideEffects": [
+      "दस्त",
+      "मितली",
+      "इंजेक्शन की जगह दर्द",
+      "गंभीर: खून बहना, एलर्जी शॉक"
+    ],
+    "precautions": [
+      "शराब न पिएं",
+      "खून पतला करने की दवा बताएं",
+      "penicillin या cephalosporin एलर्जी में न दें; लिवर रोग बताएं",
+      "केवल अस्पताल में निगरानी में",
+      "गर्भावस्था: साफ तौर पर जरूरत हो तभी",
+      "स्तनपान: थोड़ी मात्रा दूध में जाती है, डॉक्टर की सलाह से सावधानी के साथ"
+    ],
+    "faq": [
+      {
+        "q": "क्या शराब ले सकते हैं?",
+        "a": "नहीं, इलाज के कुछ दिन बाद तक भी नहीं।"
+      },
+      {
+        "q": "खून निकले तो?",
+        "a": "तुरंत डॉक्टर को बताएं।"
+      },
+      {
+        "q": "क्या घर पर लगवाएं?",
+        "a": "डॉक्टर की निगरानी जरूरी है।"
+      },
+      {
+        "q": "क्या पर्ची जरूरी है?",
+        "a": "हां, Schedule H1।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Pfizer: Sulperazon (cefoperazone and sulbactam) product labelling",
+      "url": "https://labeling.pfizer.com/ShowLabeling.aspx?id=14626"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to December 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/01.07.2021%20Approved%20FDC%20list%20till%2031st%20Dec%202019.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules H and H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

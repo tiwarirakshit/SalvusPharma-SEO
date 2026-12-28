@@ -1,0 +1,115 @@
+{
+  "slug": "ferrous-ascorbate",
+  "description": "Ferrous ascorbate is an iron salt in which iron is bound with ascorbic acid (vitamin C). It is used to treat or prevent iron deficiency anaemia, often combined with folic acid. Too much iron is harmful, and accidental overdose can be dangerous for children, so take it on a doctor's advice.",
+  "schedule": "",
+  "mechanism": "Ferrous ascorbate supplies iron, which the body uses to make haemoglobin, the protein in red blood cells that carries oxygen. The ascorbate part helps keep iron in the ferrous form, which the gut absorbs more readily. Body stores refill gradually, so treatment takes weeks to months.",
+  "uses": [
+    "Iron deficiency anaemia",
+    "Prevention of iron deficiency where a doctor finds higher need",
+    "Iron and folic acid support in pregnancy, in combination products",
+    "Iron deficiency after blood loss, along with treatment of the cause"
+  ],
+  "sideEffects": {
+    "common": [
+      "Constipation or diarrhoea",
+      "Stomach pain or heartburn",
+      "Nausea",
+      "Dark or black stools",
+      "Teeth staining with liquid forms"
+    ],
+    "serious": [
+      "Severe allergic reaction with swelling or breathing difficulty",
+      "Iron poisoning after overdose, especially in children",
+      "Persistent severe stomach pain or vomiting"
+    ]
+  },
+  "precautions": [
+    "Keep out of reach of children; accidental overdose is an emergency",
+    "Not for iron overload, haemochromatosis, repeated blood transfusions or anaemia not caused by low iron",
+    "Caution in thalassaemia, sickle cell disease, stomach ulcer or bowel disease",
+    "Separate from tetracycline antibiotics such as doxycycline, and ask about antacids, calcium and thyroid medicine; do not take two iron products together unless advised",
+    "In folic acid combinations, the doctor should rule out vitamin B12 deficiency",
+    "Pregnancy: iron is often prescribed, but take this product only as the doctor advises",
+    "Breastfeeding: take only on a doctor's advice"
+  ],
+  "forms": "Commonly seen as tablets providing 100 mg elemental iron with folic acid, sometimes with zinc, and as syrups and drops.",
+  "storage": "Store in a cool, dry place away from direct light, in the original pack, as directed on the label and out of reach of children.",
+  "tradeNote": "Ferrous ascorbate is a haematinic prescribed by gynaecologists, physicians and paediatricians, often for antenatal care. Check the pack for how the product is licensed and labelled, and compare elemental iron content instead of salt weight.",
+  "faq": [
+    {
+      "q": "What is ferrous ascorbate used for?",
+      "a": "It is used to treat and prevent iron deficiency anaemia. A blood test helps a doctor confirm that low iron is the reason for your anaemia."
+    },
+    {
+      "q": "Why are my stools black after taking iron?",
+      "a": "Dark stools are common because some iron is not absorbed. Black, tarry stools with weakness or stomach pain should still be checked by a doctor."
+    },
+    {
+      "q": "Should iron be taken with food?",
+      "a": "It absorbs better on an empty stomach, but food can reduce stomach upset. Follow your doctor's advice."
+    },
+    {
+      "q": "Can I take iron with calcium tablets?",
+      "a": "It is better to keep a gap, because calcium can reduce iron absorption. Ask your pharmacist about timing."
+    },
+    {
+      "q": "How long does it take for haemoglobin to rise?",
+      "a": "It usually takes weeks, and refilling iron stores can take longer. Your doctor will recheck blood tests; do not stop or extend treatment on your own."
+    }
+  ],
+  "hi": {
+    "name": "फेरस एस्कॉर्बेट",
+    "title": "फेरस एस्कॉर्बेट के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "फेरस एस्कॉर्बेट आयरन की दवा है, जिसमें आयरन के साथ विटामिन C (ascorbic acid) जुड़ा होता है। यह आयरन की कमी से होने वाले एनीमिया में दी जाती है, अक्सर फोलिक एसिड के साथ। डॉक्टर की सलाह पर ही लें।",
+    "uses": [
+      "आयरन की कमी वाला एनीमिया",
+      "जरूरत बढ़ने पर आयरन की कमी से बचाव",
+      "गर्भावस्था में आयरन और फोलिक एसिड (कॉम्बिनेशन में)"
+    ],
+    "howItWorks": "यह शरीर को आयरन देती है, जिससे खून में हीमोग्लोबिन बनता है। विटामिन C आयरन के सोखने में मदद करता है।",
+    "sideEffects": [
+      "कब्ज या दस्त",
+      "पेट दर्द, जलन, मितली",
+      "काले रंग का मल",
+      "गंभीर: एलर्जी",
+      "गंभीर: ज्यादा मात्रा से आयरन पॉइजनिंग"
+    ],
+    "precautions": [
+      "बच्चों की पहुंच से दूर रखें; गलती से ज्यादा मात्रा लेना इमरजेंसी है",
+      "शरीर में आयरन ज्यादा होने, haemochromatosis, बार-बार खून चढ़ने या बिना आयरन-कमी वाले एनीमिया में न लें",
+      "थैलेसीमिया, sickle cell, पेट के अल्सर या आंत की बीमारी में सावधानी रखें",
+      "doxycycline जैसी tetracycline antibiotic से अंतर रखें और antacid, calcium व thyroid की दवा के बारे में पूछें; बिना सलाह दो आयरन वाली दवाएं साथ न लें",
+      "folic acid वाले combination में डॉक्टर vitamin B12 की कमी की जांच कर लें",
+      "गर्भावस्था: आयरन अक्सर लिखा जाता है, पर यह दवा डॉक्टर के बताए अनुसार ही लें",
+      "स्तनपान: डॉक्टर की सलाह पर ही लें"
+    ],
+    "faq": [
+      {
+        "q": "फेरस एस्कॉर्बेट किस काम आती है?",
+        "a": "आयरन की कमी से हुए एनीमिया के इलाज और बचाव में।"
+      },
+      {
+        "q": "आयरन लेने से मल काला क्यों होता है?",
+        "a": "जो आयरन सोखा नहीं जाता उससे रंग गहरा होता है। साथ में कमजोरी या पेट दर्द हो तो डॉक्टर को दिखाएं।"
+      },
+      {
+        "q": "क्या कैल्शियम के साथ ले सकते हैं?",
+        "a": "एक साथ नहीं, अंतर रखें।"
+      },
+      {
+        "q": "हीमोग्लोबिन कब बढ़ता है?",
+        "a": "कुछ हफ्ते लगते हैं। डॉक्टर के बताए अनुसार लें और जांच कराएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "MedlinePlus Drug Information: Iron supplements",
+      "url": "https://medlineplus.gov/druginfo/meds/a682778.html"
+    },
+    {
+      "title": "NHS medicines guide: Ferrous fumarate (iron salt)",
+      "url": "https://www.nhs.uk/medicines/ferrous-fumarate/"
+    }
+  ]
+}

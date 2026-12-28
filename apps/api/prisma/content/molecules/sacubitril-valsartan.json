@@ -1,0 +1,125 @@
+{
+  "slug": "sacubitril-valsartan",
+  "name": "Sacubitril + Valsartan",
+  "therapeuticClass": "Angiotensin receptor-neprilysin inhibitor (ARNI)",
+  "category": "cardiovascular-hypertension",
+  "aliases": [
+    "LCZ696",
+    "Sacubitril valsartan"
+  ],
+  "metaTitle": "Sacubitril + Valsartan: Uses and Warnings",
+  "metaDescription": "Sacubitril with valsartan (ARNI) for chronic heart failure: how it works, side effects, ACE inhibitor washout and pregnancy warning.",
+  "description": "Sacubitril with valsartan is an angiotensin receptor-neprilysin inhibitor used mainly for chronic heart failure, where it lowers the risk of cardiovascular death and hospital admission. US labelling also covers some children with heart failure. It must never be taken with an ACE inhibitor, and it can harm an unborn baby.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Sacubitril blocks neprilysin, the enzyme that breaks down natriuretic peptides, so these peptides last longer and help the body pass salt and water and relax vessels. Valsartan blocks the angiotensin II receptor, which neprilysin inhibition alone would otherwise leave more active.",
+  "uses": [
+    "Chronic heart failure in adults, especially with reduced ejection fraction",
+    "Symptomatic heart failure with systemic left ventricular dysfunction in children aged one year and older"
+  ],
+  "sideEffects": {
+    "common": [
+      "Low blood pressure",
+      "Dizziness",
+      "High potassium",
+      "Cough",
+      "Kidney function changes"
+    ],
+    "serious": [
+      "Angioedema",
+      "Severe hypotension",
+      "Acute kidney injury",
+      "Dangerous hyperkalaemia",
+      "Fetal injury"
+    ]
+  },
+  "precautions": [
+    "Do not use with ACE inhibitors, and leave 36 hours when switching",
+    "Contraindicated with past angioedema from ACE inhibitor or ARB",
+    "Do not use with aliskiren in diabetes",
+    "Potassium supplements, potassium-sparing diuretics, NSAIDs and lithium interact",
+    "Severe liver impairment: not recommended",
+    "Can harm or kill the unborn baby: do not take in pregnancy, and stop and contact the doctor as soon as pregnancy is detected",
+    "Breastfeeding is not recommended during treatment"
+  ],
+  "forms": "Commonly marketed in India as film coated tablets labelled 50 mg, 100 mg and 200 mg, representing the combined amounts of sacubitril and valsartan.",
+  "storage": "Store as directed on the pack, usually below 30°C, protected from moisture and light, and out of the reach of children.",
+  "tradeNote": "This is a chronic heart failure line prescribed by cardiologists and physicians, with patients on long refills. Check that your strength labelling matches the prescriber convention, since some labels state 24/26 mg and others 50 mg. Retain Schedule H sale records.",
+  "faq": [
+    {
+      "q": "What is sacubitril with valsartan used for?",
+      "a": "Mainly chronic heart failure, to lower the risk of hospital admission and cardiovascular death."
+    },
+    {
+      "q": "Why is a 36 hour gap needed after an ACE inhibitor?",
+      "a": "Taking both sharply raises the risk of angioedema, a swelling that can block the airway. The gap lets the ACE inhibitor clear."
+    },
+    {
+      "q": "What does the 50 mg label mean?",
+      "a": "It usually means the total of both ingredients, about 24 mg sacubitril and 26 mg valsartan. Check the pack."
+    },
+    {
+      "q": "Can I take it with a potassium-rich diet supplement?",
+      "a": "Ask your doctor first. The medicine can raise potassium, and salt substitutes often contain potassium."
+    },
+    {
+      "q": "Is it safe in pregnancy?",
+      "a": "No. It can injure or kill the unborn baby. Speak to your doctor at once if pregnant."
+    }
+  ],
+  "hi": {
+    "name": "सैक्यूबिट्रिल + वाल्सार्टन",
+    "title": "सैक्यूबिट्रिल + वाल्सार्टन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह ARNI वर्ग का संयोजन है, जो क्रोनिक हार्ट फेल्योर में अस्पताल भर्ती और हृदय से मौत का खतरा घटाता है। ACE inhibitor के साथ कभी न लें।",
+    "uses": [
+      "वयस्कों में क्रोनिक हार्ट फेल्योर, खासकर कम ejection fraction वाला",
+      "एक साल या उससे बड़े बच्चों में लक्षण वाला हार्ट फेल्योर"
+    ],
+    "howItWorks": "एक घटक अच्छे peptides को टिकाता है, दूसरा angiotensin का असर रोकता है।",
+    "sideEffects": [
+      "कम ब्लड प्रेशर",
+      "चक्कर",
+      "पोटैशियम बढ़ना",
+      "खांसी",
+      "गंभीर: गले में सूजन"
+    ],
+    "precautions": [
+      "ACE inhibitor बंद करने के 36 घंटे बाद ही शुरू करें",
+      "पहले angioedema हुआ हो तो न लें",
+      "किडनी और पोटैशियम की जांच कराएं",
+      "गर्भस्थ शिशु को नुकसान या मृत्यु हो सकती है: गर्भावस्था में न लें; गर्भ पता चलते ही बंद कर डॉक्टर से मिलें",
+      "इलाज के दौरान स्तनपान की सलाह नहीं दी जाती"
+    ],
+    "faq": [
+      {
+        "q": "यह किस बीमारी की दवा है?",
+        "a": "हार्ट फेल्योर की।"
+      },
+      {
+        "q": "36 घंटे का अंतर क्यों?",
+        "a": "गले की सूजन का खतरा बचाने के लिए।"
+      },
+      {
+        "q": "क्या गर्भावस्था में ले सकते हैं?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "पोटैशियम वाला नमक ले सकते हैं?",
+        "a": "डॉक्टर से पूछकर ही।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Sacubitril and valsartan tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=103c39e2-f3c8-40fc-a57e-3af018fb4af4"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Valsartan",
+      "url": "https://medlineplus.gov/druginfo/meds/a697015.html"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules H and H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

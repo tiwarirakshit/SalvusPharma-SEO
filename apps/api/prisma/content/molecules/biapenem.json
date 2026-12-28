@@ -1,0 +1,126 @@
+{
+  "slug": "biapenem",
+  "name": "Biapenem",
+  "therapeuticClass": "Carbapenem antibiotic",
+  "category": "antibacterials-antibiotics",
+  "aliases": [],
+  "metaTitle": "Biapenem: Uses, Side Effects, Precautions",
+  "metaDescription": "Biapenem is an intravenous carbapenem for serious infections. Read indications, the valproate contraindication, side effects and handling.",
+  "description": "Biapenem is a carbapenem antibiotic given by intravenous infusion for serious bacterial infections such as sepsis, pneumonia, complicated urinary infection and peritonitis. It is a Japanese-origin drug and is not approved by the US FDA. It must not be given with sodium valproate. It is a hospital prescription medicine.",
+  "schedule": "",
+  "mechanism": "Biapenem binds penicillin-binding proteins and stops bacteria from building their cell wall, so susceptible organisms die. It has a broad spectrum covering many Gram-positive, Gram-negative and anaerobic bacteria, but not every resistant strain. Culture results should guide its use.",
+  "uses": [
+    "Sepsis caused by susceptible bacteria",
+    "Pneumonia and lung abscess",
+    "Secondary infection in chronic lung disease",
+    "Complicated cystitis and pyelonephritis",
+    "Peritonitis",
+    "Infection of the tissues around the uterus"
+  ],
+  "sideEffects": {
+    "common": [
+      "Rash and itching",
+      "Diarrhoea and nausea",
+      "Raised liver enzymes",
+      "Raised eosinophils"
+    ],
+    "serious": [
+      "Anaphylactic shock",
+      "Interstitial pneumonia",
+      "Severe colitis with bloody diarrhoea",
+      "Seizures or altered consciousness",
+      "Severe liver or kidney injury",
+      "Severe skin reactions and low blood counts"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in allergy to biapenem",
+    "Contraindicated with sodium valproate, because valproate levels fall and seizures can return",
+    "Caution with allergy to other beta-lactams",
+    "Kidney impairment and old age need dose review by the doctor",
+    "Seizure risk is higher with brain disease or kidney failure",
+    "Pregnancy: only if the doctor judges that the benefit outweighs the risk",
+    "Breastfeeding: the doctor decides whether to continue; animal data show it passes into milk"
+  ],
+  "forms": "Commonly marketed in India as 300 mg powder in vials for intravenous infusion.",
+  "storage": "Store unopened vials as stated on the label and use reconstituted solution within the labelled time.",
+  "tradeNote": "Biapenem is a reserve-class hospital antibiotic bought for intensive care and specialist units. Intensivists, pulmonologists and surgeons prescribe it. Confirm the schedule, storage and hospital antibiotic policy with your licensing authority, and do not promote it for routine infections.",
+  "faq": [
+    {
+      "q": "What is biapenem used for?",
+      "a": "It is used for serious infections such as sepsis, pneumonia, complicated urinary infections and peritonitis caused by susceptible bacteria."
+    },
+    {
+      "q": "Why is valproate not allowed with biapenem?",
+      "a": "Carbapenems can drop valproate levels sharply. Seizures may return, so the Japanese label contraindicates the combination."
+    },
+    {
+      "q": "Is biapenem the same as meropenem?",
+      "a": "Both are carbapenems, but they are different drugs with different approvals. The choice depends on culture results and hospital policy."
+    },
+    {
+      "q": "Can biapenem treat a common cold or viral fever?",
+      "a": "No. Antibiotics do not act on viruses, and unnecessary carbapenem use drives resistance."
+    },
+    {
+      "q": "Is biapenem approved in the US?",
+      "a": "No. It is marketed in Japan and some other Asian countries. Indian supply should be checked for current licensing."
+    }
+  ],
+  "hi": {
+    "name": "बियापेनेम",
+    "title": "बियापेनेम के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "बियापेनेम carbapenem वर्ग की नस में दी जाने वाली एंटीबायोटिक है, जो sepsis, निमोनिया और पेट की झिल्ली के संक्रमण जैसे गंभीर संक्रमणों में अस्पताल में दी जाती है।",
+    "uses": [
+      "sepsis",
+      "निमोनिया और फेफड़े का फोड़ा",
+      "पुराने फेफड़े के रोग में दूसरा संक्रमण",
+      "जटिल पेशाब संक्रमण",
+      "peritonitis",
+      "गर्भाशय के आसपास का संक्रमण"
+    ],
+    "howItWorks": "यह बैक्टीरिया की कोशिका-दीवार बनने से रोकती है।",
+    "sideEffects": [
+      "दाने",
+      "दस्त",
+      "लिवर एंजाइम बढ़ना",
+      "गंभीर: एलर्जी शॉक, दौरे"
+    ],
+    "precautions": [
+      "valproate के साथ न दें",
+      "biapenem से एलर्जी में न दें; penicillin एलर्जी बताएं",
+      "किडनी रोग में खुराक की समीक्षा",
+      "केवल अस्पताल में डॉक्टर की निगरानी में",
+      "गर्भावस्था: डॉक्टर फायदा जोखिम से ज़्यादा समझें तभी",
+      "स्तनपान: जारी रखना है या नहीं, डॉक्टर तय करें; पशु अध्ययन में दवा दूध में पाई गई"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह साधारण बुखार की दवा है?",
+        "a": "नहीं, यह गंभीर संक्रमण के लिए है।"
+      },
+      {
+        "q": "मिर्गी की दवा चल रही हो तो?",
+        "a": "डॉक्टर को तुरंत बताएं, खासकर valproate।"
+      },
+      {
+        "q": "क्या घर पर लगा सकते हैं?",
+        "a": "इसे चिकित्सा निगरानी में ही दें।"
+      },
+      {
+        "q": "दस्त हो तो क्या करें?",
+        "a": "तेज या खूनी दस्त होने पर तुरंत बताएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "KEGG/JAPIC: Biapenem for injection, Japanese package insert",
+      "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00048596"
+    },
+    {
+      "title": "KEGG DRUG: Biapenem (D01057)",
+      "url": "https://www.kegg.jp/entry/D01057"
+    }
+  ]
+}

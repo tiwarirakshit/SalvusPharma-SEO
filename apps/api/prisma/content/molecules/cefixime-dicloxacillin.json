@@ -1,0 +1,127 @@
+{
+  "slug": "cefixime-dicloxacillin",
+  "name": "Cefixime + Dicloxacillin",
+  "therapeuticClass": "Cephalosporin and penicillin combination",
+  "category": "antibacterials-antibiotics",
+  "aliases": [],
+  "metaTitle": "Cefixime + Dicloxacillin: Uses and Status",
+  "metaDescription": "Cefixime with dicloxacillin: what each adds, CDSCO approval details, penicillin allergy warning, Schedule H1 duty and side effects.",
+  "components": [
+    "cefixime"
+  ],
+  "regulatoryNote": "The CDSCO FDC list shows cefixime 200 mg + dicloxacillin ER 500 mg tablets (22 September 2009). Amoxicillin + dicloxacillin is prohibited, which is a different product. We did not find cefixime + dicloxacillin in the prohibited lists checked in December 2026.",
+  "description": "Cefixime with dicloxacillin combines an oral cephalosporin with a penicillin active against some staphylococci. CDSCO's FDC list shows approval of cefixime 200 mg with extended-release dicloxacillin 500 mg for adults with respiratory, skin and soft tissue infections. It is prescription-only and not approved by the FDA.",
+  "schedule": "Schedule H1 (prescription only, separate sale register)",
+  "mechanism": "Both drugs block bacterial cell wall synthesis. Cefixime covers several Gram-negative organisms and streptococci but not staphylococci. Dicloxacillin resists staphylococcal penicillinase, so it adds cover for methicillin-sensitive staphylococci.",
+  "uses": [
+    "Upper and lower respiratory tract infections in adults",
+    "Skin and soft tissue infections in adults"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Diarrhoea",
+      "Stomach pain",
+      "Rash"
+    ],
+    "serious": [
+      "Anaphylaxis",
+      "C. difficile colitis",
+      "Liver injury",
+      "Low blood counts"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in penicillin hypersensitivity; cross-reaction with cephalosporins is possible",
+    "Dicloxacillin is absorbed better on an empty stomach; follow the label",
+    "Warfarin effect needs monitoring",
+    "Kidney impairment needs dose review",
+    "Do not use for viral infections",
+    "Children need age-specific products; this approval text is for adults",
+    "Ask the doctor before use in pregnancy or breastfeeding"
+  ],
+  "forms": "Commonly marketed in India as cefixime 200 mg with dicloxacillin 500 mg extended-release tablets.",
+  "storage": "Store in the original blister below the labelled temperature.",
+  "tradeNote": "A Schedule H1 antibiotic: record every sale in the separate register. Surgeons, physicians and ENT specialists prescribe it. Check that the pack matches the approved strength and release form before stocking.",
+  "faq": [
+    {
+      "q": "What does dicloxacillin add to cefixime?",
+      "a": "It covers penicillinase-producing staphylococci, which cefixime does not treat well."
+    },
+    {
+      "q": "Can someone allergic to penicillin take it?",
+      "a": "No. Dicloxacillin is a penicillin. Tell the doctor about any past reaction."
+    },
+    {
+      "q": "Is it useful for MRSA?",
+      "a": "No. MRSA is resistant to dicloxacillin and cefixime."
+    },
+    {
+      "q": "Is it approved in India?",
+      "a": "The CDSCO list shows approval of the 200 mg plus 500 mg extended-release tablet in September 2009. Check the current list for status."
+    },
+    {
+      "q": "Is a prescription and record needed?",
+      "a": "Yes. It is a Schedule H1 antibiotic."
+    }
+  ],
+  "hi": {
+    "name": "सेफिक्साइम और डाइक्लोक्सासिलिन",
+    "title": "सेफिक्साइम-डाइक्लोक्सासिलिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह cephalosporin और penicillin का संयोजन है, जो वयस्कों के कुछ श्वसन और त्वचा संक्रमणों में दिया जाता है। penicillin एलर्जी वाले न लें।",
+    "uses": [
+      "वयस्कों के ऊपरी और निचले श्वसन संक्रमण",
+      "वयस्कों के त्वचा और कोमल ऊतक संक्रमण"
+    ],
+    "howItWorks": "दोनों बैक्टीरिया की दीवार बनने से रोकते हैं, dicloxacillin कुछ staphylococcus पर असर जोड़ती है।",
+    "sideEffects": [
+      "मितली",
+      "दस्त",
+      "पेट दर्द",
+      "गंभीर: एलर्जी शॉक, आंत की गंभीर सूजन"
+    ],
+    "precautions": [
+      "penicillin या cephalosporin एलर्जी में न लें",
+      "पूरा कोर्स लें",
+      "warfarin हो तो बताएं",
+      "बच्चों को वयस्क गोली न दें",
+      "गर्भावस्था या स्तनपान में लेने से पहले डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "क्या MRSA में काम करती है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "खाली पेट लें?",
+        "a": "लेबल और डॉक्टर के अनुसार।"
+      },
+      {
+        "q": "क्या बिना पर्ची मिलेगी?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "क्या बच्चों के लिए है?",
+        "a": "मंजूरी वयस्कों के लिए है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to December 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/01.07.2021%20Approved%20FDC%20list%20till%2031st%20Dec%202019.pdf"
+    },
+    {
+      "title": "DailyMed: Dicloxacillin sodium capsules prescribing information or drug label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9e2bbe03-44cb-45d1-acdb-b61d9016055e"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Dicloxacillin",
+      "url": "https://medlineplus.gov/druginfo/meds/a685017.html"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules H and H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

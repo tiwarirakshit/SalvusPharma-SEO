@@ -1,0 +1,129 @@
+{
+  "slug": "olanzapine",
+  "name": "Olanzapine",
+  "therapeuticClass": "Second-generation (atypical) antipsychotic",
+  "category": "psychiatry",
+  "aliases": [
+    "Olanzapine tablets",
+    "ओलान्ज़ापिन"
+  ],
+  "metaTitle": "Olanzapine: Uses, Side Effects, Warnings",
+  "metaDescription": "Olanzapine treats schizophrenia and bipolar disorder. Read the boxed warning, weight and sugar monitoring, cautions and forms.",
+  "description": "Olanzapine is an antipsychotic used for schizophrenia and bipolar disorder, including manic or mixed episodes. It can cause weight gain and raise blood sugar and lipids, and it carries a warning against use in dementia-related psychosis. It needs a psychiatrist’s or registered medical practitioner’s prescription.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Olanzapine blocks several receptors, mainly dopamine D2 and serotonin 5-HT2A, which is thought to reduce psychotic and manic symptoms. Blocking histamine and muscarinic receptors explains sleepiness, appetite and dry mouth.",
+  "uses": [
+    "Schizophrenia",
+    "Manic or mixed episodes of bipolar I disorder",
+    "Maintenance treatment in bipolar disorder",
+    "Depressive episodes of bipolar I disorder with fluoxetine",
+    "Treatment-resistant depression with fluoxetine"
+  ],
+  "sideEffects": {
+    "common": [
+      "Weight gain",
+      "Sleepiness",
+      "Increased appetite",
+      "Dry mouth",
+      "Dizziness",
+      "Constipation"
+    ],
+    "serious": [
+      "Neuroleptic malignant syndrome",
+      "High sugar and diabetic crisis",
+      "Tardive dyskinesia",
+      "Severe drug reaction with fever and rash",
+      "Low white cell count",
+      "Falls and seizures"
+    ]
+  },
+  "precautions": [
+    "Not approved for dementia-related psychosis; higher death risk in the elderly",
+    "Monitor weight, glucose and lipids",
+    "Avoid alcohol and care when driving",
+    "Smoking lowers levels and fluvoxamine raises them",
+    "Care with low blood pressure, liver disease, glaucoma and prostate enlargement",
+    "Do not stop suddenly",
+    "Pregnancy: only with specialist advice; newborns exposed late in pregnancy can have movement or withdrawal symptoms",
+    "Breastfeeding: it passes into milk and can sedate the baby; only if the doctor advises"
+  ],
+  "forms": "Marketed in India as tablets (such as 2.5, 5, 7.5 and 10 mg), mouth-dissolving tablets and injections.",
+  "storage": "Store as directed on the pack, usually below 25 to 30 degrees C, dry and away from light, out of the reach of children.",
+  "tradeNote": "Olanzapine belongs to the psychiatry segment, prescribed by psychiatrists. Supply only on prescription, keep records and handle repeat requests discreetly. Injectable forms are for supervised use.",
+  "faq": [
+    {
+      "q": "What is olanzapine used for?",
+      "a": "Schizophrenia and bipolar disorder, sometimes with another medicine for bipolar depression."
+    },
+    {
+      "q": "Does olanzapine cause weight gain?",
+      "a": "Very often. Weight, sugar and cholesterol should be checked from the start and at intervals."
+    },
+    {
+      "q": "Is olanzapine a sleeping pill?",
+      "a": "No. Sleepiness is a side effect, and using it only for sleep is not a labelled use."
+    },
+    {
+      "q": "Can I stop it when I feel better?",
+      "a": "Stopping suddenly can bring symptoms back. Discuss any change with your psychiatrist."
+    },
+    {
+      "q": "Which symptoms are emergencies?",
+      "a": "High fever with stiffness and confusion, very high thirst and urination, or rash with swelling."
+    }
+  ],
+  "hi": {
+    "name": "ओलान्ज़ापिन",
+    "title": "ओलान्ज़ापिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "ओलान्ज़ापिन सिज़ोफ्रेनिया और बाइपोलर विकार की दवा है। इससे वजन और शुगर बढ़ सकती है; डॉक्टर के पर्चे और निगरानी में लें।",
+    "uses": [
+      "सिज़ोफ्रेनिया",
+      "बाइपोलर में उन्माद के दौर",
+      "बाइपोलर का रखरखाव इलाज",
+      "fluoxetine के साथ: बाइपोलर अवसाद और इलाज से ठीक न होने वाला अवसाद"
+    ],
+    "howItWorks": "यह दिमाग में dopamine और serotonin के असर को संतुलित करती है।",
+    "sideEffects": [
+      "वजन और भूख बढ़ना",
+      "नींद, मुंह सूखना",
+      "शुगर बढ़ना",
+      "अकड़न के साथ तेज बुखार (गंभीर)"
+    ],
+    "precautions": [
+      "डिमेंशिया से जुड़े मनोविकार के लिए नहीं; बुजुर्गों में मृत्यु का खतरा बढ़ता है",
+      "शुगर और वजन जांचते रहें",
+      "शराब न लें",
+      "अचानक बंद न करें",
+      "गर्भावस्था: केवल विशेषज्ञ की सलाह पर; आखिरी महीनों में लेने से नवजात में कंपन या withdrawal लक्षण हो सकते हैं",
+      "स्तनपान: दवा दूध में जाकर बच्चे को सुस्त कर सकती है; डॉक्टर कहें तभी"
+    ],
+    "faq": [
+      {
+        "q": "क्या इससे वजन बढ़ता है?",
+        "a": "हां, अक्सर।"
+      },
+      {
+        "q": "क्या इसे नींद के लिए लें?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "ठीक लगे तो बंद करें?",
+        "a": "डॉक्टर से पूछे बिना नहीं।"
+      },
+      {
+        "q": "तेज बुखार और अकड़न हो तो?",
+        "a": "तुरंत अस्पताल जाएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Olanzapine prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cfc0f187-d3ff-4bbb-9129-0e94c6eda0ee"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

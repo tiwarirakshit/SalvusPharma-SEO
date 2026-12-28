@@ -1,0 +1,122 @@
+{
+  "slug": "telmisartan",
+  "description": "Telmisartan is an angiotensin II receptor blocker (ARB) used to treat high blood pressure and to reduce the risk of heart attack and stroke in certain high-risk people aged 55 and above. It can harm an unborn baby and must not be taken in pregnancy. It needs a registered medical practitioner's prescription.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Telmisartan blocks the AT1 receptor, stopping angiotensin II from narrowing blood vessels and triggering aldosterone release. Blood vessels relax, less salt and water are held and blood pressure falls. It has a long duration of action. Because it lowers aldosterone, blood potassium can rise, particularly with kidney disease.",
+  "uses": [
+    "High blood pressure in adults",
+    "Combination treatment of blood pressure with other medicines",
+    "Lowering blood pressure to reduce the risk of stroke and heart attack",
+    "Reducing cardiovascular risk in high-risk adults aged 55 or above who cannot take ACE inhibitors"
+  ],
+  "sideEffects": {
+    "common": [
+      "Back pain",
+      "Sinus pain or blocked nose",
+      "Diarrhoea",
+      "Dizziness",
+      "Upper respiratory infection"
+    ],
+    "serious": [
+      "Harm or death of the unborn baby",
+      "Swelling of face, lips or throat (angioedema)",
+      "Very low blood pressure or fainting",
+      "Kidney impairment",
+      "High blood potassium"
+    ]
+  },
+  "precautions": [
+    "Pregnancy: boxed warning for fetal toxicity. Contraindicated in the last six months, not recommended earlier; stop and contact the doctor as soon as pregnancy is detected",
+    "Do not use with aliskiren in diabetes; avoid combining with an ACE inhibitor unless a specialist advises",
+    "Monitor kidney function and potassium, especially with supplements or potassium-sparing diuretics",
+    "NSAIDs can weaken the effect and harm the kidneys",
+    "Caution in bile duct obstruction, liver disease and dehydration",
+    "It can raise digoxin levels and affect lithium",
+    "Breastfeeding: the US label advises not to breastfeed during treatment; ask the doctor for a suitable alternative"
+  ],
+  "forms": "Commonly marketed in India as 20 mg, 40 mg and 80 mg tablets, and in combinations with amlodipine, hydrochlorothiazide, chlorthalidone or metoprolol.",
+  "storage": "Store as directed on the pack, usually at room temperature, away from moisture, heat and direct light, and out of the reach of children.",
+  "tradeNote": "Telmisartan is a leading chronic-therapy product in the antihypertensive segment with many fixed-dose combinations. Usual prescribers include physicians, cardiologists, nephrologists and diabetologists. It is a Schedule H medicine, so supply only against a valid prescription and keep the purchase and sale records that your drug licence requires.",
+  "faq": [
+    {
+      "q": "What is telmisartan used for?",
+      "a": "Telmisartan is used for high blood pressure and to reduce heart attack and stroke risk in certain high-risk older adults. Doctors may use it in other conditions after assessment."
+    },
+    {
+      "q": "What are the side effects of telmisartan?",
+      "a": "Back pain, sinus congestion, diarrhoea and dizziness can occur. Swelling of the face or throat, fainting or very low urine output need immediate medical attention."
+    },
+    {
+      "q": "Is telmisartan safe in pregnancy?",
+      "a": "No. It can seriously harm or kill the unborn baby. Women planning pregnancy should ask their doctor for another medicine, and contact the doctor at once if pregnant."
+    },
+    {
+      "q": "Can telmisartan be stopped suddenly?",
+      "a": "Do not stop without advice. Blood pressure may rise again and usually gives no warning symptoms. Your doctor can change the plan safely."
+    },
+    {
+      "q": "Which is better, telmisartan or amlodipine?",
+      "a": "They lower blood pressure in different ways and are sometimes used together. The right choice depends on your kidneys, age, other illnesses and response, so your doctor decides."
+    }
+  ],
+  "hi": {
+    "name": "टेल्मिसार्टन",
+    "title": "टेल्मिसार्टन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "टेल्मिसार्टन हाई ब्लड प्रेशर की ARB दवा है, जो कुछ ज्यादा खतरे वाले लोगों में दिल के दौरे और स्ट्रोक का खतरा भी घटाती है। गर्भावस्था में न लें। डॉक्टर की सलाह पर ही लें।",
+    "uses": [
+      "हाई ब्लड प्रेशर",
+      "दूसरी BP दवाओं के साथ",
+      "स्ट्रोक और दिल के दौरे का खतरा घटाने के लिए BP कम करना",
+      "55 साल से ऊपर के ज्यादा खतरे वाले मरीज"
+    ],
+    "howItWorks": "यह angiotensin II का असर रोककर खून की नलियां ढीली करती है, जिससे BP घटता है।",
+    "sideEffects": [
+      "पीठ दर्द",
+      "साइनस या नाक बंद",
+      "दस्त",
+      "चक्कर",
+      "गंभीर: चेहरे या गले में सूजन, बेहोशी"
+    ],
+    "precautions": [
+      "गर्भावस्था: भ्रूण को नुकसान की बॉक्स्ड चेतावनी। आखिरी छह महीनों में बिल्कुल न लें, उससे पहले भी सलाह नहीं है; गर्भ का पता चलते ही बंद करें और डॉक्टर से मिलें",
+      "डायबिटीज में aliskiren के साथ न लें; विशेषज्ञ न कहें तो ACE inhibitor साथ न लें",
+      "किडनी और potassium की जांच कराएं, खासकर supplement या potassium बचाने वाली पेशाब की दवा के साथ",
+      "NSAID दर्द की दवाएं असर घटा सकती हैं और किडनी को नुकसान पहुंचा सकती हैं",
+      "पित्त नली में रुकावट, लिवर रोग और पानी की कमी में सावधानी रखें",
+      "digoxin का स्तर बढ़ा सकती है और lithium पर असर डालती है",
+      "स्तनपान: US लेबल इलाज के दौरान स्तनपान न कराने की सलाह देता है; डॉक्टर से उपयुक्त विकल्प पूछें"
+    ],
+    "faq": [
+      {
+        "q": "टेल्मिसार्टन किस काम आती है?",
+        "a": "हाई ब्लड प्रेशर में। डॉक्टर की सलाह पर ही लें।"
+      },
+      {
+        "q": "क्या इसे अचानक बंद कर सकते हैं?",
+        "a": "नहीं, पहले डॉक्टर से पूछें।"
+      },
+      {
+        "q": "क्या गर्भावस्था में ले सकते हैं?",
+        "a": "नहीं। प्रेगनेंसी पता चलते ही डॉक्टर से संपर्क करें।"
+      },
+      {
+        "q": "क्या इससे चक्कर आता है?",
+        "a": "हो सकता है, खासकर शुरुआत में। धीरे-धीरे उठें और डॉक्टर को बताएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Telmisartan tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=09d31eee-cd22-4918-a889-3eb4d2969525"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Telmisartan",
+      "url": "https://medlineplus.gov/druginfo/meds/a601249.html"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

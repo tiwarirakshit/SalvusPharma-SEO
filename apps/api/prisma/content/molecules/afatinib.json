@@ -1,0 +1,117 @@
+{
+  "slug": "afatinib",
+  "name": "Afatinib",
+  "therapeuticClass": "Irreversible EGFR family kinase inhibitor",
+  "category": "oncology",
+  "aliases": [
+    "Afatinib dimaleate"
+  ],
+  "metaTitle": "Afatinib: Uses, Side Effects and Warnings",
+  "metaDescription": "Afatinib is a targeted oral cancer medicine for certain lung cancers. Read its label uses, diarrhoea, skin and lung warnings, and forms.",
+  "description": "Afatinib is a targeted anticancer tablet for metastatic non-small cell lung cancer. It is used first line when the tumour carries certain EGFR mutations, and for squamous lung cancer that has progressed after platinum chemotherapy. Testing and treatment are directed by an oncologist.",
+  "schedule": "",
+  "mechanism": "Afatinib binds covalently and irreversibly to the kinase part of EGFR, HER2 and HER4, which are growth receptors of the ErbB family. This switches off signals that tell tumour cells to divide and survive. Tumours driven by sensitising EGFR mutations depend heavily on this pathway, which is why mutation testing comes first.",
+  "uses": [
+    "First-line treatment of metastatic NSCLC with non-resistant EGFR mutations",
+    "Metastatic squamous NSCLC progressing after platinum-based chemotherapy"
+  ],
+  "sideEffects": {
+    "common": [
+      "Diarrhoea",
+      "Acne-like rash",
+      "Mouth ulcers",
+      "Infection around nails",
+      "Dry skin and reduced appetite"
+    ],
+    "serious": [
+      "Severe diarrhoea with dehydration and kidney failure",
+      "Blistering or peeling skin reactions",
+      "Interstitial lung disease",
+      "Serious liver injury",
+      "Gut perforation",
+      "Eye inflammation (keratitis)"
+    ]
+  },
+  "precautions": [
+    "Report diarrhoea early, as it can become dangerous",
+    "New breathlessness, cough or fever needs urgent review",
+    "Liver and kidney tests are monitored",
+    "Drugs that inhibit or induce P-glycoprotein change its levels",
+    "Pregnancy: can harm an unborn baby, so avoid it and use effective contraception. Breastfeeding is not advised during treatment and for 2 weeks after"
+  ],
+  "forms": "Commonly marketed in India as 20 mg, 30 mg, 40 mg and 50 mg film coated tablets.",
+  "storage": "Store as directed on the pack, usually at room temperature, away from moisture, heat and direct light, and out of the reach of children.",
+  "tradeNote": "An oncology product prescribed by medical oncologists, usually dispensed through hospital or oncology pharmacies. Patient-specific supply and careful expiry control matter, as packs are costly. Sell only on an oncologist's prescription and follow the caution printed on the pack.",
+  "faq": [
+    {
+      "q": "What is afatinib used for?",
+      "a": "It treats certain advanced non-small cell lung cancers, mainly those with particular EGFR mutations. A tumour test is needed to decide."
+    },
+    {
+      "q": "Is afatinib chemotherapy?",
+      "a": "It is a targeted therapy, not classical chemotherapy. It still has significant side effects and needs specialist supervision."
+    },
+    {
+      "q": "How should diarrhoea on afatinib be handled?",
+      "a": "Tell the oncology team at once. They give anti-diarrhoeal advice and may pause or lower the dose. Keep drinking fluids."
+    },
+    {
+      "q": "Should afatinib be taken with food?",
+      "a": "Labelling directs it on an empty stomach. Follow the timing your oncologist gives."
+    },
+    {
+      "q": "Can it be used in pregnancy?",
+      "a": "No, it can harm the baby. Women who can become pregnant need effective contraception during and for some time after treatment."
+    }
+  ],
+  "hi": {
+    "name": "अफाटिनिब",
+    "title": "अफाटिनिब के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "अफाटिनिब फेफड़े के कुछ प्रकार के cancer की targeted गोली है, खासकर EGFR mutation वाले non-small cell lung cancer में। इसे cancer विशेषज्ञ देते हैं।",
+    "uses": [
+      "EGFR mutation वाले metastatic NSCLC का पहला इलाज",
+      "platinum chemotherapy के बाद बढ़े squamous NSCLC में"
+    ],
+    "howItWorks": "यह tumour कोशिका को बढ़ने का संकेत देने वाले EGFR परिवार के receptors को स्थायी रूप से रोकती है।",
+    "sideEffects": [
+      "दस्त",
+      "दाने",
+      "मुंह के छाले",
+      "गंभीर: फेफड़े में सूजन, त्वचा पर छाले, लिवर को नुकसान"
+    ],
+    "precautions": [
+      "तेज़ दस्त तुरंत बताएं",
+      "सांस फूलना या खांसी बढ़ना बताएं",
+      "दूसरी दवाओं की जानकारी दें",
+      "गर्भावस्था: अजन्मे बच्चे को नुकसान हो सकता है, इसलिए गर्भधारण से बचें और प्रभावी गर्भनिरोध अपनाएं। इलाज के दौरान और 2 हफ़्ते बाद तक स्तनपान न कराएं"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह chemotherapy है?",
+        "a": "नहीं, यह targeted therapy है।"
+      },
+      {
+        "q": "दस्त हो तो?",
+        "a": "तुरंत डॉक्टर को बताएं।"
+      },
+      {
+        "q": "जांच क्यों जरूरी?",
+        "a": "EGFR mutation देखकर ही दवा चुनी जाती है।"
+      },
+      {
+        "q": "गर्भावस्था में?",
+        "a": "नहीं लेनी चाहिए।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Gilotrif (afatinib) tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fd638e5e-8032-e7ca-0179-95e96ab5d387"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Afatinib",
+      "url": "https://medlineplus.gov/druginfo/meds/a613044.html"
+    }
+  ]
+}

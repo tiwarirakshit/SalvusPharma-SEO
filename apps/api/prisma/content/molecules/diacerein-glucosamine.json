@@ -1,0 +1,124 @@
+{
+  "slug": "diacerein-glucosamine",
+  "name": "Diacerein + Glucosamine",
+  "therapeuticClass": "Osteoarthritis combination (slow-acting)",
+  "category": "orthopedics",
+  "aliases": [
+    "Diacerein with glucosamine sulphate"
+  ],
+  "metaTitle": "Diacerein + Glucosamine: Uses and Safety",
+  "metaDescription": "Diacerein with glucosamine is used for osteoarthritis symptoms. See what each adds, the European limits on diacerein, and Indian FDC status.",
+  "regulatoryNote": "CDSCO's 2020 list of combinations considered for continued marketing includes diacerein 50 mg with glucosamine sulphate potassium chloride 750 mg tablets. A different five-ingredient mix (glucosamine hydrochloride + diacerein + menthol + camphor + capsaicin) is prohibited (S.O. 3316(E), 2 August 2024). Confirm the exact strength before stocking.",
+  "description": "Diacerein with glucosamine is an oral combination used for the symptoms of osteoarthritis. Diacerein is restricted in Europe to hip or knee osteoarthritis because of diarrhoea and liver risks, and evidence for glucosamine is mixed. A five-ingredient mix containing both is prohibited in India. Use only as prescribed by a registered medical practitioner.",
+  "schedule": "",
+  "mechanism": "Diacerein is converted to rhein, which reduces interleukin-1 activity involved in cartilage breakdown and inflammation. Glucosamine is a building block of cartilage molecules. Both act slowly, over weeks to months, and neither replaces weight control, exercise or pain relief when needed.",
+  "uses": [
+    "Symptoms of osteoarthritis of the knee or hip"
+  ],
+  "sideEffects": {
+    "common": [
+      "Diarrhoea or loose stools",
+      "Abdominal pain",
+      "Nausea",
+      "Darkened urine from diacerein",
+      "Headache or drowsiness with glucosamine"
+    ],
+    "serious": [
+      "Severe diarrhoea with fluid and potassium loss",
+      "Liver injury",
+      "Allergic reaction, including in people with shellfish allergy to some glucosamine sources"
+    ]
+  },
+  "precautions": [
+    "Not for anyone with current or past liver disease",
+    "European regulators do not recommend diacerein from age 65",
+    "Stop and contact the doctor if diarrhoea develops",
+    "Use care with diuretics or heart glycosides, as potassium loss matters",
+    "Diabetes: monitor glucose with glucosamine",
+    "Warfarin users need monitoring",
+    "Avoid in pregnancy and breastfeeding unless a doctor advises"
+  ],
+  "forms": "Marketed in India as capsules or tablets, commonly diacerein 50 mg with glucosamine sulphate potassium chloride 750 mg.",
+  "storage": "Store below the temperature printed on the pack, dry and away from sunlight.",
+  "tradeNote": "An orthopaedic segment product prescribed by orthopaedicians and physicians for chronic courses. Because a related multi-ingredient mix is prohibited, check the exact composition on every label and keep prescription and batch records.",
+  "faq": [
+    {
+      "q": "Why does diacerein have extra restrictions?",
+      "a": "A European safety review found severe diarrhoea and liver problems. It recommended that older patients and people with liver disease should not use it."
+    },
+    {
+      "q": "Is diacerein plus glucosamine banned in India?",
+      "a": "The five-ingredient mix with menthol, camphor and capsaicin is prohibited. The two-ingredient 50 mg + 750 mg tablet is on a CDSCO list of combinations considered for continued marketing."
+    },
+    {
+      "q": "How soon does it relieve knee pain?",
+      "a": "It is slow acting. Any benefit may take several weeks, so it is not a quick painkiller."
+    },
+    {
+      "q": "Does glucosamine rebuild worn cartilage?",
+      "a": "Reliable proof of rebuilding cartilage is lacking. It may help symptoms in some people, with evidence that remains mixed."
+    },
+    {
+      "q": "Why is my urine darker?",
+      "a": "Diacerein breakdown products can colour urine yellow or darker. Report jaundice, dark urine with tiredness or abdominal pain promptly."
+    }
+  ],
+  "hi": {
+    "name": "डायसेरीन + ग्लूकोसामीन",
+    "title": "डायसेरीन + ग्लूकोसामीन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "डायसेरीन और ग्लूकोसामीन का संयोजन osteoarthritis के लक्षणों में दिया जाता है। डायसेरीन पर दस्त और liver के कारण यूरोप में पाबंदियां हैं। डॉक्टर की सलाह पर ही लें।",
+    "uses": [
+      "घुटने या कूल्हे के osteoarthritis के लक्षण"
+    ],
+    "howItWorks": "डायसेरीन सूजन वाले संकेत घटाता है और ग्लूकोसामीन cartilage का घटक है; असर धीरे आता है।",
+    "sideEffects": [
+      "दस्त",
+      "पेट दर्द",
+      "पेशाब का रंग गहरा होना",
+      "गंभीर: liver को नुकसान"
+    ],
+    "precautions": [
+      "liver रोग हो तो न लें",
+      "65 साल या उससे ऊपर अनुशंसित नहीं",
+      "दस्त हो तो डॉक्टर को बताएं",
+      "diabetes में sugar जांचें",
+      "गर्भावस्था और स्तनपान में डॉक्टर की सलाह के बिना न लें"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह भारत में banned है?",
+        "a": "menthol, camphor और capsaicin वाला पांच घटकों का मिश्रण प्रतिबंधित है। दो दवाओं वाली tablet उस सूची में नहीं है, पर उसकी approval जांचें।"
+      },
+      {
+        "q": "असर कब होता है?",
+        "a": "कई हफ्ते लग सकते हैं।"
+      },
+      {
+        "q": "दस्त हो तो क्या करें?",
+        "a": "डॉक्टर को तुरंत बताएं।"
+      },
+      {
+        "q": "क्या इससे cartilage फिर बन जाता है?",
+        "a": "इसका पक्का प्रमाण नहीं है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "EMA: PRAC recommends diacerein remain available with restrictions",
+      "url": "https://www.ema.europa.eu/de/news/prac-re-examines-diacerein-recommends-it-remain-available-restrictions"
+    },
+    {
+      "title": "CDSCO: List of 156 prohibited FDCs dated 02.08.2024",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/List%20of%20Prohibited%20FDC%20drugs_%20156%20FDCs_%20dated%2002.08.2024.pdf"
+    },
+    {
+      "title": "CDSCO: Updated list of banned drugs and prohibited combinations",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/Updated%20Banned%20Drugs%20List.pdf"
+    },
+    {
+      "title": "CDSCO: FDCs considered for continued marketing under the 18 month policy decision",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadPublic_NoticesFiles/fdcfinalclist28jan20.pdf"
+    }
+  ]
+}

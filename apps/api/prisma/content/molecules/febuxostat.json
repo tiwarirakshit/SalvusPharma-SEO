@@ -1,0 +1,116 @@
+{
+  "slug": "febuxostat",
+  "name": "Febuxostat",
+  "therapeuticClass": "Xanthine oxidase inhibitor",
+  "category": "immunology-rheumatology",
+  "aliases": [],
+  "metaTitle": "Febuxostat: Uses, Side Effects, Warnings",
+  "metaDescription": "Febuxostat lowers uric acid in gout when allopurinol fails or cannot be used. Read the boxed heart warning, interactions and forms.",
+  "description": "Febuxostat is a medicine that lowers blood uric acid and is used for long-term control of high uric acid in gout, mainly when allopurinol is not tolerated, not enough or not advisable. It carries a boxed warning about cardiovascular death. It is not meant for high uric acid without symptoms.",
+  "schedule": "",
+  "mechanism": "Febuxostat blocks xanthine oxidase, the enzyme that turns purines into uric acid. Lower uric acid lets crystals in joints and tissues slowly dissolve. During that early phase gout attacks can become more frequent. It does not relieve the pain of an attack already in progress.",
+  "uses": [
+    "Long-term control of high uric acid in adults with gout when allopurinol has not worked well enough, is not tolerated or is not advisable"
+  ],
+  "sideEffects": {
+    "common": [
+      "Gout flare in early months",
+      "Raised liver tests",
+      "Nausea",
+      "Joint pain",
+      "Rash"
+    ],
+    "serious": [
+      "Heart-related death",
+      "Heart attack or stroke",
+      "Liver failure",
+      "Severe skin reactions such as Stevens-Johnson syndrome",
+      "Severe allergy"
+    ]
+  },
+  "precautions": [
+    "Boxed warning: higher cardiovascular death than allopurinol in a safety trial",
+    "Contraindicated with azathioprine or mercaptopurine",
+    "Flare prevention medicine is usually given when starting",
+    "Report chest pain, breathlessness, weakness or slurred speech at once",
+    "Liver tests and uric acid need monitoring",
+    "Not for asymptomatic hyperuricaemia",
+    "Pregnancy and breastfeeding: human data are lacking, so use only if your doctor advises"
+  ],
+  "forms": "Commonly marketed in India as 40 mg and 80 mg tablets.",
+  "storage": "Keep tablets away from light and moisture at room temperature.",
+  "tradeNote": "Febuxostat is a chronic rheumatology and nephrology line prescribed by physicians and orthopaedicians. Handle as a prescription medicine, and check the pack for its schedule warning; refill records help with batch tracing.",
+  "faq": [
+    {
+      "q": "Who is febuxostat meant for?",
+      "a": "Adults with gout whose uric acid is not controlled by allopurinol or who cannot take it. A high report alone, without gout, is not a label reason."
+    },
+    {
+      "q": "Why did my gout get worse after starting?",
+      "a": "Falling uric acid shifts crystals and can trigger attacks. Doctors usually add a preventive medicine for some months. Do not stop without advice."
+    },
+    {
+      "q": "Is febuxostat bad for the heart?",
+      "a": "A large trial found more cardiovascular deaths with it than with allopurinol. Your doctor weighs this, especially if you have heart disease."
+    },
+    {
+      "q": "Can it be taken with azathioprine?",
+      "a": "No. The combination can cause dangerous blood toxicity. Show your full medicine list to the prescriber."
+    },
+    {
+      "q": "Should I stop when uric acid becomes normal?",
+      "a": "Gout usually needs continued treatment. Stopping lets uric acid climb again, so decide with your doctor."
+    }
+  ],
+  "hi": {
+    "name": "फेबुक्सोस्टेट",
+    "title": "फेबुक्सोस्टेट के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "फेबुक्सोस्टेट gout में uric acid घटाने की दवा है, खासकर जब allopurinol काम न करे या सहन न हो। दिल के खतरे की boxed warning है।",
+    "uses": [
+      "वयस्कों में gout के ज्यादा uric acid का लंबे समय तक नियंत्रण, जब allopurinol काफी न हो, सहन न हो या देना ठीक न हो"
+    ],
+    "howItWorks": "यह xanthine oxidase रोककर uric acid बनना घटाती है।",
+    "sideEffects": [
+      "शुरू में gout का दौरा",
+      "liver जांच बढ़ना",
+      "मितली",
+      "चकत्ते",
+      "गंभीर: सीने में दर्द"
+    ],
+    "precautions": [
+      "azathioprine या mercaptopurine के साथ न लें",
+      "दिल की बीमारी बताएं",
+      "बिना लक्षण वाले uric acid में नहीं",
+      "जांच कराते रहें",
+      "गर्भावस्था और स्तनपान: इंसानों पर पर्याप्त आंकड़े नहीं हैं, इसलिए केवल डॉक्टर की सलाह पर लें"
+    ],
+    "faq": [
+      {
+        "q": "क्या दर्द के दौरे में तुरंत आराम देती है?",
+        "a": "नहीं, यह दर्द की दवा नहीं है।"
+      },
+      {
+        "q": "शुरू में दर्द बढ़े तो?",
+        "a": "डॉक्टर को बताएं, खुद बंद न करें।"
+      },
+      {
+        "q": "क्या दिल के मरीज ले सकते हैं?",
+        "a": "सावधानी से, डॉक्टर तय करें।"
+      },
+      {
+        "q": "uric acid ठीक हो जाए तो?",
+        "a": "डॉक्टर से पूछे बिना बंद न करें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Uloric (febuxostat) tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=54de10ef-fe5f-4930-b91d-6bbb04c664bd"
+    },
+    {
+      "title": "CDSCO: Drugs prohibited under Section 26A, status as on 22.11.2021",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/Updated%20Banned%20Drugs%20List.pdf"
+    }
+  ]
+}

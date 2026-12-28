@@ -1,0 +1,122 @@
+{
+  "slug": "empagliflozin",
+  "name": "Empagliflozin",
+  "therapeuticClass": "SGLT2 inhibitor",
+  "category": "antidiabetics",
+  "aliases": [],
+  "metaTitle": "Empagliflozin: Uses, Side Effects, Forms",
+  "metaDescription": "Empagliflozin is an SGLT2 inhibitor for type 2 diabetes, heart failure and chronic kidney disease. Ketoacidosis and infection warnings.",
+  "description": "Empagliflozin is an SGLT2 inhibitor that makes the kidneys pass glucose into urine. It is used in type 2 diabetes, to reduce cardiovascular death and hospital admission in heart failure, and to slow chronic kidney disease in adults at risk. It is not for type 1 diabetes and needs a prescription.",
+  "schedule": "",
+  "mechanism": "It blocks the sodium-glucose co-transporter 2 in the kidney, so glucose and some salt leave in urine. Blood sugar falls, weight and blood pressure drop slightly, and the change in kidney pressure helps protect heart and kidneys.",
+  "uses": [
+    "Glycaemic control in type 2 diabetes with diet and exercise",
+    "Reducing cardiovascular death in type 2 diabetes with established heart disease",
+    "Heart failure in adults",
+    "Chronic kidney disease at risk of progression"
+  ],
+  "sideEffects": {
+    "common": [
+      "Urinary tract infection",
+      "Genital fungal infection",
+      "Increased urination",
+      "Thirst"
+    ],
+    "serious": [
+      "Ketoacidosis, sometimes with near-normal sugar",
+      "Dehydration and low blood pressure",
+      "Serious urinary infection",
+      "Fournier gangrene",
+      "Allergic reaction",
+      "Low sugar with insulin or sulfonylureas"
+    ]
+  },
+  "precautions": [
+    "Not for type 1 diabetes",
+    "Stop as advised before surgery or prolonged fasting",
+    "Low-carbohydrate diets and heavy alcohol raise ketoacidosis risk",
+    "Care in older people and those on diuretics",
+    "Keep genital area clean and report pain or swelling with fever",
+    "Not recommended in the second and third trimesters of pregnancy or while breastfeeding",
+    "Glucose lowering is weak at low kidney function"
+  ],
+  "forms": "Marketed in India as 10 mg and 25 mg tablets and in fixed combinations with metformin, linagliptin and others.",
+  "storage": "Store at room temperature, dry, in the original pack.",
+  "tradeNote": "A fast-growing anti-diabetic line prescribed by diabetologists, cardiologists and nephrologists. Check price control status for your pack and keep prescription records.",
+  "faq": [
+    {
+      "q": "Why is there sugar in my urine on empagliflozin?",
+      "a": "That is how it works: it moves glucose out through urine. Urine sugar tests will therefore be positive."
+    },
+    {
+      "q": "Is it only for diabetes?",
+      "a": "No. It is also approved for heart failure and chronic kidney disease in certain adults."
+    },
+    {
+      "q": "What are signs of ketoacidosis?",
+      "a": "Nausea, vomiting, abdominal pain, deep breathing and unusual tiredness. Seek care even if sugar reads normal."
+    },
+    {
+      "q": "Should I stop it when unwell?",
+      "a": "Doctors often advise pausing during vomiting, fasting or acute illness. Ask for your own sick-day plan."
+    },
+    {
+      "q": "Does it cause low sugar?",
+      "a": "Rarely on its own, but more likely with insulin or sulfonylureas."
+    }
+  ],
+  "hi": {
+    "name": "एम्पाग्लिफ्लोज़िन",
+    "title": "एम्पाग्लिफ्लोज़िन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "एम्पाग्लिफ्लोज़िन SGLT2 inhibitor है, जो type 2 diabetes, heart failure और पुरानी गुर्दा बीमारी में दी जाती है। type 1 diabetes में नहीं।",
+    "uses": [
+      "type 2 diabetes में sugar नियंत्रण",
+      "हृदय रोग वाले diabetes मरीज में हृदय मृत्यु का जोखिम घटाना",
+      "heart failure",
+      "chronic kidney disease"
+    ],
+    "howItWorks": "यह पेशाब के रास्ते glucose बाहर निकालती है।",
+    "sideEffects": [
+      "पेशाब का infection",
+      "genital fungal infection",
+      "बार-बार पेशाब",
+      "गंभीर: ketoacidosis",
+      "Fournier gangrene"
+    ],
+    "precautions": [
+      "type 1 diabetes में न लें",
+      "सर्जरी या उपवास से पहले पूछें",
+      "पानी की कमी से बचें",
+      "साफ-सफाई रखें",
+      "गर्भावस्था के दूसरे-तीसरे trimester और स्तनपान में न लें"
+    ],
+    "faq": [
+      {
+        "q": "पेशाब में sugar क्यों?",
+        "a": "दवा इसी तरह काम करती है।"
+      },
+      {
+        "q": "क्या केवल diabetes के लिए है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "ketoacidosis के लक्षण?",
+        "a": "उल्टी, पेट दर्द, तेज सांस, थकान।"
+      },
+      {
+        "q": "बीमार हों तो?",
+        "a": "डॉक्टर से sick-day योजना लें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Jardiance (empagliflozin) prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5777b8a8-ada6-4950-8548-43a1de11f075"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Empagliflozin",
+      "url": "https://medlineplus.gov/druginfo/meds/a614043.html"
+    }
+  ]
+}

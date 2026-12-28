@@ -1,0 +1,137 @@
+{
+  "slug": "mefenamic-acid-paracetamol",
+  "name": "Mefenamic Acid + Paracetamol",
+  "therapeuticClass": "NSAID and analgesic-antipyretic combination",
+  "category": "analgesics-nsaids",
+  "aliases": [
+    "Mefenamic acid and paracetamol",
+    "मेफेनामिक एसिड पैरासिटामोल"
+  ],
+  "metaTitle": "Mefenamic Acid + Paracetamol: Uses, Safety",
+  "metaDescription": "Mefenamic acid with paracetamol for pain and fever: what each adds, safety warnings and the Indian ban on the injection form of this combination.",
+  "components": [
+    "paracetamol"
+  ],
+  "regulatoryNote": "Mefenamic Acid + Paracetamol injection is prohibited in India under Section 26A (S.O. 3293(E), 2 August 2024). The CDSCO lists checked in December 2026 showed no prohibition of the plain oral two-drug combination, but it was not seen in the DCG(I) approval list up to June 2019 either, so its approval is unconfirmed. Older combinations that added other ingredients, such as ranitidine with dicyclomine, or doxylamine with pyridoxine, appear in the 2016 prohibition list. Confirm the current position on the CDSCO website.",
+  "description": "Mefenamic acid plus paracetamol is a fixed dose combination for pain with fever, such as period pain, toothache or body ache. The injection form of this combination is prohibited in India. Approval of the oral forms should be confirmed with CDSCO, and they should be used only as prescribed by a registered medical practitioner.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Mefenamic acid is an NSAID that blocks cyclo-oxygenase enzymes and lowers prostaglandins, which helps cramp-type and inflammatory pain. Paracetamol adds pain relief and fever reduction mainly through central action, without the stomach injury typical of NSAIDs.",
+  "uses": [
+    "Period pain (primary dysmenorrhoea)",
+    "Short-term mild to moderate pain such as toothache or muscle pain",
+    "Pain with fever, when a doctor judges both ingredients are needed"
+  ],
+  "sideEffects": {
+    "common": [
+      "Stomach pain or acidity",
+      "Nausea",
+      "Diarrhoea",
+      "Dizziness"
+    ],
+    "serious": [
+      "Stomach or bowel bleeding",
+      "Heart attack or stroke risk with NSAIDs",
+      "Kidney injury",
+      "Liver damage from paracetamol overdose",
+      "Severe skin reactions"
+    ]
+  },
+  "precautions": [
+    "Do not add other paracetamol or NSAID products without advice",
+    "Avoid in active ulcer, severe kidney, liver or heart disease and around heart bypass surgery",
+    "Avoid NSAIDs from about 20 weeks of pregnancy unless a doctor advises; earlier in pregnancy use only on advice",
+    "Stop for persistent diarrhoea or rash and seek advice",
+    "Care with blood thinners, lithium, methotrexate and some blood pressure medicines",
+    "Intended for short-term use only",
+    "Mefenamic acid passes into breast milk, so take it while breastfeeding only on a doctor's advice"
+  ],
+  "forms": "Marketed in India as tablets and paediatric suspensions; strengths vary by product. Injection of this combination is banned.",
+  "storage": "Store as directed on the pack, usually below 25 to 30 degrees C, dry and away from light, out of the reach of children.",
+  "tradeNote": "This is an analgesic-antipyretic segment product prescribed by physicians, gynaecologists, dentists and paediatricians. Do not stock or supply the injection combination, which is prohibited. Supply oral packs against prescription and keep records.",
+  "faq": [
+    {
+      "q": "Is mefenamic acid plus paracetamol banned in India?",
+      "a": "The injection form is prohibited under Section 26A by S.O. 3293(E) dated 2 August 2024. The prohibition listed there is for the injection; check the current CDSCO list for any change affecting oral forms."
+    },
+    {
+      "q": "What does paracetamol add to mefenamic acid?",
+      "a": "Paracetamol adds fever and pain relief by a different action, while mefenamic acid targets prostaglandin-driven pain such as cramps. The pair also carries the risks of both."
+    },
+    {
+      "q": "Can children take this combination?",
+      "a": "Only on a doctor’s prescription for a specific child, using the measured amount advised. Never adjust it yourself or add another paracetamol syrup."
+    },
+    {
+      "q": "Can it be used for dengue fever?",
+      "a": "NSAIDs such as mefenamic acid are generally avoided when dengue is suspected because of bleeding risk. See a doctor for any unexplained fever."
+    },
+    {
+      "q": "How long can it be taken?",
+      "a": "It is for short-term use. Pain that lasts more than a few days needs a medical check."
+    }
+  ],
+  "hi": {
+    "name": "मेफेनामिक एसिड + पैरासिटामोल",
+    "title": "मेफेनामिक एसिड + पैरासिटामोल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह दर्द और बुखार की संयुक्त दवा है। भारत में इस कॉम्बिनेशन का इंजेक्शन प्रतिबंधित है। गोली या सस्पेंशन की मंज़ूरी CDSCO से जांचें और केवल डॉक्टर के पर्चे पर लें।",
+    "uses": [
+      "मासिक धर्म का दर्द",
+      "थोड़े समय का दर्द जैसे दांत दर्द",
+      "बुखार के साथ दर्द"
+    ],
+    "howItWorks": "मेफेनामिक एसिड सूजन वाले रसायन घटाता है और पैरासिटामोल दर्द व बुखार कम करता है।",
+    "sideEffects": [
+      "पेट दर्द, एसिडिटी",
+      "दस्त",
+      "पेट में रक्तस्राव (गंभीर)",
+      "अधिक मात्रा से लिवर को नुकसान"
+    ],
+    "precautions": [
+      "दूसरी पैरासिटामोल या दर्द दवा साथ न लें",
+      "अल्सर, गुर्दे या दिल की बीमारी हो तो बताएं",
+      "गर्भावस्था के 20 हफ्ते बाद डॉक्टर के बिना न लें; पहले भी सलाह पर ही",
+      "डेंगू का शक हो तो न लें",
+      "mefenamic acid मां के दूध में जाता है; स्तनपान में डॉक्टर की सलाह पर ही लें"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह भारत में बैन है?",
+        "a": "इंजेक्शन रूप 2 अगस्त 2024 की अधिसूचना से प्रतिबंधित है। ताज़ा स्थिति CDSCO सूची में देखें।"
+      },
+      {
+        "q": "दोनों दवाएं साथ क्यों?",
+        "a": "एक सूजन-ऐंठन वाले दर्द पर और दूसरी बुखार व दर्द पर काम करती है।"
+      },
+      {
+        "q": "क्या बुखार में खुद ले सकते हैं?",
+        "a": "नहीं, बुखार का कारण जानना जरूरी है।"
+      },
+      {
+        "q": "कितने दिन लें?",
+        "a": "केवल थोड़े दिन, डॉक्टर के अनुसार।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: Prohibited FDC drugs, 156 FDCs dated 02.08.2024",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/List%20of%20Prohibited%20FDC%20drugs_%20156%20FDCs_%20dated%2002.08.2024.pdf"
+    },
+    {
+      "title": "CDSCO: List of drugs prohibited for manufacture and sale",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadAlertsFiles/banneddrugs.pdf"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to June 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalNewDrugs/dciApprovedfdc.pdf"
+    },
+    {
+      "title": "DailyMed: Mefenamic acid prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d15733a9-d5fd-4d5f-86ce-e7ed8c706c7f"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

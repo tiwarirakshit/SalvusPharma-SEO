@@ -1,0 +1,134 @@
+{
+  "slug": "moxifloxacin",
+  "name": "Moxifloxacin",
+  "therapeuticClass": "Fluoroquinolone antibacterial",
+  "category": "antibacterials-antibiotics",
+  "aliases": [
+    "Moxifloxacin hydrochloride",
+    "मोक्सीफ्लोक्सासिन"
+  ],
+  "metaTitle": "Moxifloxacin: Uses, Boxed Warnings, H1 Rules",
+  "metaDescription": "Moxifloxacin is a fluoroquinolone antibiotic for pneumonia and other serious infections. Read boxed warnings, cautions and H1 record duty.",
+  "description": "Moxifloxacin is a fluoroquinolone antibiotic used for certain serious bacterial infections such as community-acquired pneumonia, and as eye drops for bacterial conjunctivitis. Tablets and injection can cause disabling tendon, nerve and mood effects, so doctors reserve them carefully. It needs a registered medical practitioner’s prescription.",
+  "schedule": "Schedule H1 (prescription only, separate sale register)",
+  "mechanism": "Moxifloxacin blocks bacterial DNA gyrase and topoisomerase IV, enzymes needed to copy DNA, so bacteria die. Its activity includes many respiratory organisms and some anaerobes. It does not reach useful levels in urine for urinary infections.",
+  "uses": [
+    "Community-acquired pneumonia",
+    "Complicated intra-abdominal infections",
+    "Skin and skin structure infections",
+    "Acute bacterial sinusitis and bronchitis flare only when no other option is suitable",
+    "Plague",
+    "Bacterial conjunctivitis (eye drops)"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Diarrhoea",
+      "Dizziness",
+      "Headache"
+    ],
+    "serious": [
+      "Tendinitis and tendon rupture",
+      "Peripheral neuropathy",
+      "Confusion, anxiety or other brain effects",
+      "Worsening of myasthenia gravis",
+      "QT prolongation and rhythm problems",
+      "Aortic aneurysm or dissection",
+      "Blood sugar disturbance"
+    ]
+  },
+  "precautions": [
+    "Avoid in myasthenia gravis and in people with earlier serious fluoroquinolone reactions",
+    "Care above 60, with steroids or after transplant (tendon risk); stop and seek help for tendon pain or tingling",
+    "Avoid with QT-prolonging medicines and low potassium",
+    "Antacids, iron and zinc reduce tablet absorption",
+    "Being used in TB regimens needs programme guidance, so avoid casual use",
+    "Generally not for children",
+    "Pregnancy and breastfeeding: avoid tablets and infusion unless a specialist decides, as animal data suggest fetal harm; use eye drops only on a doctor's advice"
+  ],
+  "forms": "Marketed in India as 400 mg tablets, intravenous infusion and 0.5% eye drops.",
+  "storage": "Store as directed on the pack, usually below 25 to 30 degrees C, dry and away from light, out of the reach of children.",
+  "tradeNote": "Moxifloxacin is a Schedule H1 antibiotic, so record each supply in the H1 register with prescriber and patient details and keep it for three years. Prescribers include physicians, chest specialists and ophthalmologists.",
+  "faq": [
+    {
+      "q": "What is moxifloxacin used for?",
+      "a": "Serious bacterial infections such as pneumonia and, as eye drops, bacterial conjunctivitis. It does not treat viral infections."
+    },
+    {
+      "q": "What are the boxed warnings?",
+      "a": "Tendon rupture, nerve damage, brain and mood effects and worsening of myasthenia gravis. Some of these can be long lasting."
+    },
+    {
+      "q": "Is moxifloxacin a Schedule H1 drug?",
+      "a": "Yes. It is listed in Schedule H1, which needs a separate supply register at the retail end."
+    },
+    {
+      "q": "Can it be used for urine infection?",
+      "a": "It is not a labelled choice for urinary infection, because little active drug reaches the urine."
+    },
+    {
+      "q": "Are the eye drops as risky as tablets?",
+      "a": "Eye drops give very little drug to the body, so those systemic effects are far less likely. Allergy can still occur."
+    }
+  ],
+  "hi": {
+    "name": "मोक्सीफ्लोक्सासिन",
+    "title": "मोक्सीफ्लोक्सासिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "मोक्सीफ्लोक्सासिन fluoroquinolone एंटीबायोटिक है, जो निमोनिया जैसे गंभीर संक्रमण और आंख के ड्रॉप के रूप में दी जाती है। गोली और इंजेक्शन से कंडरा (tendon), नसों और मन पर गंभीर असर हो सकता है।",
+    "uses": [
+      "निमोनिया",
+      "पेट और त्वचा के जटिल संक्रमण",
+      "आंख का बैक्टीरियल संक्रमण (ड्रॉप)"
+    ],
+    "howItWorks": "यह बैक्टीरिया का DNA बनने से रोकती है।",
+    "sideEffects": [
+      "मितली, दस्त, चक्कर",
+      "tendon में दर्द या टूटना (गंभीर)",
+      "झनझनाहट, भ्रम",
+      "धड़कन अनियमित"
+    ],
+    "precautions": [
+      "myasthenia gravis में न लें",
+      "tendon दर्द हो तो तुरंत रोकें और डॉक्टर से मिलें",
+      "एंटासिड और आयरन से दूरी रखें",
+      "बच्चों में सामान्यतः नहीं",
+      "गर्भावस्था और स्तनपान: विशेषज्ञ के निर्णय के बिना गोली और infusion न लें, क्योंकि जानवरों के आंकड़े भ्रूण को नुकसान का संकेत देते हैं; आंख की बूंद डॉक्टर की सलाह पर ही डालें"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह H1 दवा है?",
+        "a": "हां, बिक्री का अलग रजिस्टर रखना होता है।"
+      },
+      {
+        "q": "सर्दी-खांसी में लें?",
+        "a": "नहीं, वायरस पर काम नहीं करती।"
+      },
+      {
+        "q": "एड़ी में दर्द हो तो?",
+        "a": "tendon पर असर हो सकता है, तुरंत डॉक्टर को बताएं।"
+      },
+      {
+        "q": "क्या ड्रॉप भी इतने जोखिम वाले हैं?",
+        "a": "शरीर में बहुत कम पहुंचती है, पर एलर्जी हो सकती है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Moxifloxacin prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=815d71cf-02de-4190-9bd1-3fdc67ef0f06"
+    },
+    {
+      "title": "DailyMed: Moxifloxacin ophthalmic solution prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f9dff08a-edb2-86de-e053-6394a90a1043"
+    },
+    {
+      "title": "EMA: Fluoroquinolone and quinolone antibiotics, restrictions for disabling side effects",
+      "url": "https://www.ema.europa.eu/en/documents/referral/quinolone-and-fluoroquinolone-article-31-referral-disabling-and-potentially-permanent-side-effects-lead-suspension-or-restrictions-quinolone-and-fluoroquinolone-antibiotics_en.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

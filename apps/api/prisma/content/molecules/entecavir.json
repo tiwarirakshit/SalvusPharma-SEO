@@ -1,0 +1,113 @@
+{
+  "slug": "entecavir",
+  "name": "Entecavir",
+  "therapeuticClass": "Hepatitis B nucleoside analogue antiviral",
+  "category": "antivirals-antimalarials",
+  "aliases": [],
+  "metaTitle": "Entecavir: Uses, Side Effects, Forms",
+  "metaDescription": "Entecavir treats chronic hepatitis B. Boxed warnings on flares after stopping, HIV co-infection and lactic acidosis, plus forms.",
+  "description": "Entecavir is an antiviral used for chronic hepatitis B in adults and children from 2 years with active virus and liver damage. It suppresses the virus but usually does not cure it. Stopping can cause severe liver flares. It should be started and followed only by a registered medical practitioner experienced in liver disease.",
+  "schedule": "",
+  "mechanism": "Entecavir is a guanosine nucleoside analogue. After activation in liver cells it blocks the hepatitis B polymerase at several steps of viral DNA copying, lowering virus levels in the blood and easing liver inflammation.",
+  "uses": [
+    "Chronic hepatitis B with active viral replication, in adults and children aged 2 years and above"
+  ],
+  "sideEffects": {
+    "common": [
+      "Headache",
+      "Tiredness",
+      "Dizziness",
+      "Nausea"
+    ],
+    "serious": [
+      "Severe hepatitis flare after stopping",
+      "Lactic acidosis with enlarged fatty liver",
+      "HIV resistance if HIV is untreated",
+      "Allergic reaction"
+    ]
+  },
+  "precautions": [
+    "Do not stop without medical supervision; liver tests are needed for months afterwards",
+    "Test for HIV before starting",
+    "Kidney impairment needs dose adjustment",
+    "Label advises an empty stomach; lamivudine resistance affects choice and dose",
+    "Treatment does not prevent spread; protect partners and vaccinate contacts",
+    "Pregnancy and breastfeeding: use only on a specialist's advice; tell the doctor at once if you become pregnant"
+  ],
+  "forms": "Marketed in India as tablets of 0.5 mg and 1 mg.",
+  "storage": "Store at room temperature, tightly closed and away from light.",
+  "tradeNote": "A gastroenterology and hepatology product for long-term use, so continuity of supply is important. Supply on prescription, keep records and track expiry.",
+  "faq": [
+    {
+      "q": "Does entecavir cure hepatitis B?",
+      "a": "Usually not. It keeps the virus suppressed, which reduces liver damage."
+    },
+    {
+      "q": "Why should it not be stopped suddenly?",
+      "a": "The virus can rebound and cause a severe flare, sometimes liver failure."
+    },
+    {
+      "q": "Why is HIV testing needed?",
+      "a": "Using entecavir alone in untreated HIV can make HIV harder to treat."
+    },
+    {
+      "q": "Should it be taken with food?",
+      "a": "The label advises an empty stomach, at least two hours after a meal and two hours before the next."
+    },
+    {
+      "q": "What signs suggest lactic acidosis?",
+      "a": "Unusual weakness, muscle pain, breathlessness, stomach pain with vomiting or feeling cold need urgent care."
+    }
+  ],
+  "hi": {
+    "name": "एंटेकाविर",
+    "title": "एंटेकाविर के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "एंटेकाविर chronic hepatitis B की antiviral दवा है। यह virus दबाती है, आम तौर पर खत्म नहीं करती। अचानक बंद करने से liver का गंभीर flare हो सकता है।",
+    "uses": [
+      "वयस्कों और 2 साल से ऊपर बच्चों में सक्रिय chronic hepatitis B"
+    ],
+    "howItWorks": "यह virus के DNA की नकल बनना रोकती है।",
+    "sideEffects": [
+      "सिरदर्द",
+      "थकान",
+      "चक्कर",
+      "गंभीर: बंद करने पर hepatitis flare",
+      "lactic acidosis"
+    ],
+    "precautions": [
+      "खुद से बंद न करें",
+      "पहले HIV जांच",
+      "गुर्दे की बीमारी बताएं",
+      "खाली पेट लें",
+      "गर्भावस्था और स्तनपान: केवल विशेषज्ञ की सलाह पर लें; गर्भ ठहर जाए तो तुरंत डॉक्टर को बताएं"
+    ],
+    "faq": [
+      {
+        "q": "क्या hepatitis B ठीक होता है?",
+        "a": "आम तौर पर नहीं।"
+      },
+      {
+        "q": "बंद क्यों न करें?",
+        "a": "गंभीर flare हो सकता है।"
+      },
+      {
+        "q": "HIV जांच क्यों?",
+        "a": "resistance का खतरा।"
+      },
+      {
+        "q": "खाने के साथ लें?",
+        "a": "खाली पेट।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Entecavir tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=73dea2a4-a596-477f-b66d-5a80dd019837"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Entecavir",
+      "url": "https://medlineplus.gov/druginfo/meds/a605028.html"
+    }
+  ]
+}

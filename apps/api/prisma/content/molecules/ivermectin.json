@@ -1,0 +1,129 @@
+{
+  "slug": "ivermectin",
+  "name": "Ivermectin",
+  "therapeuticClass": "Antiparasitic (avermectin)",
+  "category": "anthelmintics",
+  "aliases": [
+    "ivermectin dispersible tablet"
+  ],
+  "metaTitle": "Ivermectin: Uses, Side Effects and Forms",
+  "metaDescription": "Ivermectin treats specific parasitic worm and skin mite infections. Approved uses, why it is not a viral treatment, side effects and cautions.",
+  "description": "Ivermectin is an antiparasitic medicine for certain worm infections and, in some countries, scabies and lice. It is not an approved treatment for viral illness such as COVID-19. Dose depends on body weight and the parasite, so it should be taken only on prescription.",
+  "schedule": "",
+  "mechanism": "Ivermectin binds glutamate-gated chloride channels in the nerve and muscle cells of worms and arthropods. Chloride flows in, the parasite is paralysed and dies. Mammals lack these channels, and the blood-brain barrier normally limits its effect on the human brain.",
+  "uses": [
+    "Intestinal strongyloidiasis",
+    "Onchocerciasis (river blindness) against the immature worms",
+    "Scabies where locally approved",
+    "Head lice and rosacea with topical forms where approved",
+    "Lymphatic filariasis in public health programmes with other medicines"
+  ],
+  "sideEffects": {
+    "common": [
+      "Dizziness",
+      "Nausea",
+      "Diarrhoea",
+      "Itching and rash",
+      "Tiredness"
+    ],
+    "serious": [
+      "Severe reaction to dying microfilariae with fever, swelling and low blood pressure",
+      "Brain reaction in heavy Loa loa infection",
+      "Confusion, seizures or coma with overdose",
+      "Severe skin reactions"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in hypersensitivity",
+    "Screen for Loa loa in people from endemic areas",
+    "Safety is not established in young children of low body weight",
+    "Pregnancy use is generally avoided unless a doctor advises",
+    "Warfarin monitoring may be needed",
+    "Never use veterinary products in people",
+    "Passes into breast milk; ask the doctor before use while breastfeeding"
+  ],
+  "forms": "Commonly marketed in India as 6 mg and 12 mg tablets, and as combinations with albendazole and topical creams or lotions.",
+  "storage": "Store tablets at room temperature in a dry place; keep veterinary products out of human stock.",
+  "tradeNote": "Demand comes from deworming, scabies and public health use, prescribed by physicians, paediatricians and dermatologists. Keep prescription records and avoid any promotion for viral illness.",
+  "faq": [
+    {
+      "q": "What is ivermectin used for?",
+      "a": "Parasitic infections such as strongyloidiasis and onchocerciasis, and in some countries scabies and lice, as a doctor prescribes."
+    },
+    {
+      "q": "Does ivermectin treat COVID-19?",
+      "a": "It is not approved for that by the FDA or EMA, and large trials have not shown reliable benefit. Do not use it for viral fever."
+    },
+    {
+      "q": "Should family members be treated for scabies?",
+      "a": "Doctors usually treat close contacts together and advise washing clothes and bedding, to stop reinfection."
+    },
+    {
+      "q": "Is itching normal after ivermectin?",
+      "a": "Itching may continue for some weeks after scabies treatment. Severe swelling, fever or breathing trouble needs urgent care."
+    },
+    {
+      "q": "Can pets' ivermectin be used by people?",
+      "a": "No. Veterinary strengths and ingredients are not made for humans and can cause poisoning."
+    }
+  ],
+  "hi": {
+    "name": "आइवरमेक्टिन",
+    "title": "आइवरमेक्टिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "आइवरमेक्टिन कुछ कृमि संक्रमणों और कुछ देशों में scabies व जूं के लिए दी जाने वाली antiparasitic दवा है। यह viral बीमारी का मंजूर इलाज नहीं है। डॉक्टर की पर्ची पर ही लें।",
+    "uses": [
+      "strongyloidiasis",
+      "onchocerciasis",
+      "scabies, जहां मंजूर हो",
+      "filariasis कार्यक्रम में दूसरी दवाओं के साथ",
+      "जूं और rosacea में लगाने वाला रूप, जहां मंजूर हो"
+    ],
+    "howItWorks": "यह परजीवी की नसों और मांसपेशियों को लकवा कर देती है।",
+    "sideEffects": [
+      "चक्कर",
+      "मतली",
+      "खुजली",
+      "गंभीर: तेज सूजन, दौरे, बेहोशी"
+    ],
+    "precautions": [
+      "पशुओं वाली दवा न लें",
+      "गर्भावस्था में डॉक्टर से पूछें",
+      "छोटे बच्चों में सावधानी",
+      "warfarin लेते हों तो बताएं",
+      "यह मां के दूध में जाती है; स्तनपान में डॉक्टर से पूछें",
+      "Loa loa संक्रमण वाले इलाकों के लोग पहले जांच कराएं"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह COVID की दवा है?",
+        "a": "नहीं, यह इसके लिए मंजूर नहीं है।"
+      },
+      {
+        "q": "scabies में घरवालों का इलाज जरूरी है?",
+        "a": "अक्सर हां, डॉक्टर के अनुसार।"
+      },
+      {
+        "q": "क्या बाद में खुजली रह सकती है?",
+        "a": "कुछ हफ्ते तक रह सकती है।"
+      },
+      {
+        "q": "खुराक कैसे तय होती है?",
+        "a": "वजन और बीमारी के हिसाब से डॉक्टर तय करते हैं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Ivermectin tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=014e33e7-c07d-4feb-a2cf-7cd160b1facd"
+    },
+    {
+      "title": "MedlinePlus: Ivermectin",
+      "url": "https://medlineplus.gov/druginfo/meds/a607069.html"
+    },
+    {
+      "title": "DailyMed: Ivermectin cream 1% label (rosacea)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=de9253c3-7d66-47fe-8ad7-8c0d4ee8ebda"
+    }
+  ]
+}

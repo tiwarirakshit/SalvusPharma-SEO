@@ -1,0 +1,127 @@
+{
+  "slug": "doxylamine-pyridoxine",
+  "name": "Doxylamine + Pyridoxine",
+  "therapeuticClass": "Antiemetic for pregnancy nausea",
+  "category": "gynaecology",
+  "aliases": [
+    "Doxylamine succinate + Pyridoxine hydrochloride",
+    "Doxylamine + Vitamin B6"
+  ],
+  "metaTitle": "Doxylamine + Pyridoxine: Pregnancy Nausea",
+  "metaDescription": "Doxylamine with pyridoxine treats nausea and vomiting of pregnancy when diet measures fail. Drowsiness, cautions and forms explained.",
+  "regulatoryNote": "CDSCO's 2023 approval list records doxylamine 20 mg with pyridoxine 20 mg extended-release tablets for nausea and vomiting of pregnancy. US FDA approved for the same use. A four-drug mix with mefenamic acid and paracetamol is prohibited (2018). Confirm the approval of other strengths.",
+  "description": "Doxylamine with pyridoxine (vitamin B6) is used for nausea and vomiting of pregnancy when changes in food and routine have not helped. It commonly causes drowsiness. It has not been studied for hyperemesis gravidarum, the severe form. A pregnant woman should take it only as prescribed by a registered medical practitioner.",
+  "schedule": "Schedule G (take only under medical supervision)",
+  "mechanism": "Doxylamine is a sedating antihistamine that calms the vomiting pathway. Pyridoxine is vitamin B6, which has its own anti-nausea effect in pregnancy. Delayed-release tablets are timed so that a bedtime dose helps with morning symptoms.",
+  "uses": [
+    "Nausea and vomiting of pregnancy not controlled by conservative measures"
+  ],
+  "sideEffects": {
+    "common": [
+      "Drowsiness",
+      "Dry mouth",
+      "Dizziness",
+      "Headache",
+      "Constipation"
+    ],
+    "serious": [
+      "Severe sleepiness with other sedatives, raising accident risk",
+      "Urine retention",
+      "Raised eye pressure in narrow-angle glaucoma",
+      "Accidental overdose in children, which can be fatal"
+    ]
+  },
+  "precautions": [
+    "Do not take with MAO inhibitors",
+    "Avoid alcohol and other sleep medicines",
+    "Do not drive until you know how it affects you",
+    "Care with asthma, glaucoma, ulcer and bladder neck obstruction",
+    "Not recommended during breastfeeding; use in pregnancy only on a doctor’s prescription",
+    "Persistent vomiting with weight loss or dehydration needs hospital review",
+    "May affect some urine drug screening tests"
+  ],
+  "forms": "Sold as delayed-release or modified tablets, commonly doxylamine 10 mg with pyridoxine 10 mg; other strengths exist.",
+  "storage": "Keep tablets in the moisture-protective pack at room temperature, away from children.",
+  "tradeNote": "An obstetrics staple prescribed by gynaecologists. Check the release type and exact strength before substitution, and supply against prescription with records.",
+  "faq": [
+    {
+      "q": "Is doxylamine with pyridoxine safe in pregnancy?",
+      "a": "It is approved for pregnancy nausea and has been widely studied. A doctor should still decide if you need it."
+    },
+    {
+      "q": "Why is it usually taken at night?",
+      "a": "It causes sleepiness, and delayed release means it acts by the next morning."
+    },
+    {
+      "q": "Can I crush the tablet?",
+      "a": "Delayed-release tablets should be swallowed whole on an empty stomach as the label says."
+    },
+    {
+      "q": "What if vomiting continues despite it?",
+      "a": "Contact your obstetrician. Severe vomiting with dehydration may need fluids and other treatment."
+    },
+    {
+      "q": "Can it be used for motion sickness?",
+      "a": "Its approval is for pregnancy nausea. Ask a doctor about other causes of nausea."
+    }
+  ],
+  "hi": {
+    "name": "डॉक्सिलामीन + पाइरिडॉक्सिन",
+    "title": "डॉक्सिलामीन + पाइरिडॉक्सिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह गर्भावस्था की मितली और उल्टी में दी जाने वाली दवा है, जब खान-पान के बदलाव से आराम न मिले। इससे नींद आती है। डॉक्टर की सलाह पर ही लें।",
+    "uses": [
+      "गर्भावस्था की मितली और उल्टी, जब खान-पान के बदलाव से आराम न मिले"
+    ],
+    "howItWorks": "डॉक्सिलामीन उल्टी के संकेत दबाती है और vitamin B6 मितली घटाता है।",
+    "sideEffects": [
+      "नींद",
+      "मुंह सूखना",
+      "चक्कर",
+      "कब्ज",
+      "गंभीर: अत्यधिक सुस्ती"
+    ],
+    "precautions": [
+      "MAO inhibitor के साथ न लें",
+      "शराब और नींद की दवा से बचें",
+      "सुस्ती हो तो वाहन न चलाएं",
+      "वजन घटे या पानी की कमी हो तो अस्पताल जाएं",
+      "गर्भावस्था में केवल डॉक्टर के पर्चे पर लें; स्तनपान में इसकी सलाह नहीं है"
+    ],
+    "faq": [
+      {
+        "q": "क्या गर्भावस्था में सुरक्षित है?",
+        "a": "इस उपयोग के लिए स्वीकृत है, पर डॉक्टर तय करें।"
+      },
+      {
+        "q": "रात में क्यों?",
+        "a": "नींद आती है और असर सुबह तक रहता है।"
+      },
+      {
+        "q": "क्या तोड़कर लें?",
+        "a": "पूरा निगलें।"
+      },
+      {
+        "q": "उल्टी न रुके तो?",
+        "a": "डॉक्टर को दिखाएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Doxylamine succinate and pyridoxine delayed-release tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0c410285-0ad6-aabc-e063-6294a90abcd8"
+    },
+    {
+      "title": "CDSCO: Updated list of banned drugs and prohibited combinations",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/Updated%20Banned%20Drugs%20List.pdf"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I) in 2023",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/FIXED%20DOSE%20COMBINATIONS%20APPROVED%20BY%20DCG(I)%20From%20January%202023%20to%20December%202023%20.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs Rules, 1945, compiled up to July 2024 (Schedules G and H)",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/drug_rules/Drugs%20Rules%201945_2024%2009.pdf"
+    }
+  ]
+}

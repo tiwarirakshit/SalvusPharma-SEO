@@ -1,0 +1,134 @@
+{
+  "slug": "phenylephrine-chlorpheniramine",
+  "name": "Phenylephrine + Chlorpheniramine",
+  "therapeuticClass": "Decongestant and antihistamine",
+  "category": "respiratory-cold-cough",
+  "aliases": [
+    "Chlorpheniramine maleate and phenylephrine hydrochloride",
+    "CPM PE"
+  ],
+  "metaTitle": "Phenylephrine + Chlorpheniramine: Uses, Bans",
+  "metaDescription": "Chlorpheniramine with phenylephrine for cold symptoms: not for children under four in India, side effects, cautions and FDC status.",
+  "regulatoryNote": "Restricted. S.O. 4595(E) dated 18 August 2026 (Section 26A) applies to all formulations containing chlorpheniramine maleate and phenylephrine hydrochloride: they shall not be used in children below four years, and labels, inserts and promotional literature must say so. Combinations adding other ingredients (for example caffeine, or antipyrine) are prohibited. Read the gazette and the current CDSCO list before trading.",
+  "description": "Not for children below four years: India restricts all chlorpheniramine and phenylephrine combinations (S.O. 4595(E), 18 August 2026). In older children and adults, doctors use the pair for runny nose, sneezing and blocked nose from colds or allergy. It relieves symptoms only, causes drowsiness and can raise blood pressure.",
+  "schedule": "Schedule G (take only under medical supervision)",
+  "mechanism": "Chlorpheniramine is a first-generation antihistamine that blocks H1 receptors and has a drying effect, which reduces sneezing and runny nose. Phenylephrine narrows blood vessels to relieve blockage. Oral phenylephrine is poorly absorbed, and a US FDA advisory committee judged it ineffective as an oral decongestant in 2023.",
+  "uses": [
+    "Runny nose, sneezing and blocked nose of the common cold, above the age limit",
+    "Nasal symptoms of allergic rhinitis, above the age limit"
+  ],
+  "sideEffects": {
+    "common": [
+      "Drowsiness",
+      "Dry mouth",
+      "Dizziness",
+      "Restlessness or poor sleep",
+      "Constipation"
+    ],
+    "serious": [
+      "Marked rise in blood pressure",
+      "Fast or irregular heartbeat",
+      "Urinary retention",
+      "Sudden eye pain from angle-closure glaucoma",
+      "Excessive sleepiness or agitation in children"
+    ]
+  },
+  "precautions": [
+    "Do not use in children below four years",
+    "Avoid with MAO inhibitors or within 14 days of them",
+    "Care in high blood pressure, heart disease, hyperthyroidism and diabetes",
+    "Care in glaucoma and enlarged prostate",
+    "Do not drive if drowsy; avoid alcohol and sedatives",
+    "Check other cold medicines to avoid doubling ingredients",
+    "Ask before use in pregnancy or breastfeeding"
+  ],
+  "forms": "Marketed in India as syrups, drops and tablets; the permitted label must carry the under-four warning.",
+  "storage": "Keep below the temperature stated on the pack, away from damp and sunlight, and out of the reach of children.",
+  "tradeNote": "A seasonal cold product. Verify that every pack, insert and promotional piece carries the statement that the combination shall not be used in children below four years, and do not stock paediatric drops promoted for that age group.",
+  "faq": [
+    {
+      "q": "Can this combination be given to a child under four?",
+      "a": "No. Government notification S.O. 4595(E) of 18 August 2026 requires that it not be used below four years of age."
+    },
+    {
+      "q": "Why does it make me sleepy?",
+      "a": "Chlorpheniramine is an older antihistamine that enters the brain. Avoid driving or machinery until you know its effect."
+    },
+    {
+      "q": "Can people with high blood pressure take it?",
+      "a": "Only after medical advice, because phenylephrine narrows blood vessels and may raise pressure."
+    },
+    {
+      "q": "Does it cure a cold?",
+      "a": "No. It eases some symptoms while the body clears the infection. It does not shorten the illness."
+    },
+    {
+      "q": "Are all phenylephrine cold mixes allowed?",
+      "a": "No. Many larger mixes, for example with added caffeine, have been prohibited. Check the exact composition on the CDSCO list."
+    }
+  ],
+  "hi": {
+    "name": "फिनाइलेफ्रिन + क्लोरफेनिरामिन",
+    "title": "क्लोरफेनिरामिन + फिनाइलेफ्रिन के उपयोग और बच्चों की चेतावनी",
+    "description": "चार साल से छोटे बच्चों को यह न दें: भारत में इस पर रोक है (S.O. 4595(E), 18 अगस्त 2026)। बड़ों में यह सर्दी की बहती और बंद नाक के लक्षण घटाती है।",
+    "uses": [
+      "सर्दी में बहती नाक, छींक और बंद नाक (4 साल से ऊपर)",
+      "एलर्जी वाली नाक के लक्षण (4 साल से ऊपर)"
+    ],
+    "howItWorks": "एक दवा histamine रोकती है, दूसरी नाक की रक्त नलियां सिकोड़ती है।",
+    "sideEffects": [
+      "नींद",
+      "मुंह सूखना",
+      "चक्कर",
+      "गंभीर: BP बढ़ना",
+      "पेशाब रुकना"
+    ],
+    "precautions": [
+      "4 साल से कम बच्चों में न दें",
+      "MAO inhibitor के साथ न लें; BP, दिल, glaucoma या prostate की समस्या बताएं",
+      "शराब से बचें",
+      "नींद आए तो गाड़ी न चलाएं",
+      "गर्भावस्था या स्तनपान में लेने से पहले डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "क्या 2 साल के बच्चे को दे सकते हैं?",
+        "a": "नहीं, 4 साल से कम में प्रतिबंधित है।"
+      },
+      {
+        "q": "क्या इससे नींद आती है?",
+        "a": "हां, क्लोरफेनिरामिन से।"
+      },
+      {
+        "q": "BP के मरीज ले सकते हैं?",
+        "a": "डॉक्टर से पूछे बिना नहीं।"
+      },
+      {
+        "q": "क्या यह सर्दी ठीक करती है?",
+        "a": "नहीं, सिर्फ लक्षण घटाती है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Medical Dialogues: S.O. 4595(E) restricting chlorpheniramine and phenylephrine FDCs below four years",
+      "url": "https://medicaldialogues.in/news/industry/pharma/health-ministry-restricts-chlorpheniramine-phenylephrine-fdcs-for-children-below-4-mandates-warning-labels-177776"
+    },
+    {
+      "title": "All India Radio News: restriction on chlorpheniramine and phenylephrine combinations for children below 4",
+      "url": "https://newsonair.gov.in/govt-restricts-use-of-chlorpheniramine-and-phenylephrine-combinations-for-children-below-4/"
+    },
+    {
+      "title": "CDSCO: consolidated list of drugs prohibited under Section 26A (status as on 22.11.2021)",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/Updated%20Banned%20Drugs%20List.pdf"
+    },
+    {
+      "title": "CDSCO: list of 156 prohibited FDCs dated 02.08.2024",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/List%20of%20Prohibited%20FDC%20drugs_%20156%20FDCs_%20dated%2002.08.2024.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs Rules, 1945, compiled up to July 2024 (Schedules G and H)",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/drug_rules/Drugs%20Rules%201945_2024%2009.pdf"
+    }
+  ]
+}

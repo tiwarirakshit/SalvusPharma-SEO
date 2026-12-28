@@ -1,0 +1,131 @@
+{
+  "slug": "chlorhexidine",
+  "name": "Chlorhexidine",
+  "therapeuticClass": "Antiseptic (bisbiguanide)",
+  "category": "dermatology",
+  "aliases": [
+    "chlorhexidine gluconate"
+  ],
+  "metaTitle": "Chlorhexidine: Uses, Side Effects, Forms",
+  "metaDescription": "Chlorhexidine antiseptic for skin, hands, wounds and gums: how it works, tooth staining, allergy warning and forms sold in India.",
+  "description": "Chlorhexidine is an antiseptic that kills many bacteria and some fungi and viruses on the skin and in the mouth. It is used for hand and skin antisepsis, preparing skin before procedures, cleaning minor wounds, umbilical cord care in limited settings, and as a mouthwash for gingivitis. It is for external or oral rinse use only.",
+  "schedule": "",
+  "mechanism": "The positively charged molecule sticks to microbial cell membranes and disrupts them. It binds to skin and mouth surfaces and keeps acting for hours. It does not reliably kill bacterial spores.",
+  "uses": [
+    "Gingivitis as a mouth rinse under dental advice",
+    "Hand antisepsis for health workers",
+    "Skin preparation before injections, lines and surgery",
+    "Antiseptic cleaning of minor wounds",
+    "Newborn umbilical cord care only where harmful substances are commonly put on the cord (WHO guidance)"
+  ],
+  "sideEffects": {
+    "common": [
+      "Brown staining of teeth and tongue with mouthwash",
+      "Altered taste",
+      "Increased tartar",
+      "Dry or irritated skin"
+    ],
+    "serious": [
+      "Severe allergic reaction including anaphylaxis",
+      "Eye damage if it enters the eye",
+      "Hearing damage if it reaches the middle ear",
+      "Chemical burns in premature infants"
+    ]
+  },
+  "precautions": [
+    "Stop and seek help for wheeze, swelling or rash after use",
+    "Keep out of eyes, ears and brain or spinal tissue",
+    "Use with care on premature babies and newborn skin",
+    "Do not swallow mouthwash",
+    "Ordinary toothpaste can reduce the rinse effect, so follow dental spacing advice",
+    "Alcohol-based preparations are flammable until dry",
+    "Ask the doctor before use in pregnancy or breastfeeding"
+  ],
+  "forms": "Sold in India as mouthwash (commonly 0.2% or 0.12%), antiseptic solutions, hand rubs, gels and creams, often with cetrimide or alcohol.",
+  "storage": "Keep tightly closed, away from heat and flame for alcoholic solutions, and check the in-use period after opening.",
+  "tradeNote": "Chlorhexidine moves through dental, surgical and hospital hygiene channels, prescribed or advised by dentists and surgeons. Concentration and base differ by use, so label shelves clearly and do not supply one form in place of another.",
+  "faq": [
+    {
+      "q": "Why did my teeth turn brown after chlorhexidine mouthwash?",
+      "a": "Staining is a known effect of regular use. A dentist can polish it off; limiting the duration as advised reduces it."
+    },
+    {
+      "q": "Can chlorhexidine be used daily for life?",
+      "a": "Mouthwash is usually advised for short courses. Long use should be reviewed by a dentist."
+    },
+    {
+      "q": "Can it be put in the ear or eye?",
+      "a": "No. It can injure the eye and, through a damaged eardrum, the inner ear."
+    },
+    {
+      "q": "Is allergy to chlorhexidine possible?",
+      "a": "Yes, rare but serious reactions occur. Tell health staff if you ever reacted to it."
+    },
+    {
+      "q": "Is it the same as povidone iodine?",
+      "a": "Both are antiseptics with different chemistry, staining and cautions. Use the one advised for the purpose."
+    }
+  ],
+  "hi": {
+    "name": "क्लोरहेक्सिडिन",
+    "title": "क्लोरहेक्सिडिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "क्लोरहेक्सिडिन त्वचा, हाथ और मुंह के कीटाणु मारने वाला antiseptic है। इसे बाहर लगाया या कुल्ला किया जाता है, निगला नहीं जाता।",
+    "uses": [
+      "मसूड़ों की सूजन में कुल्ला",
+      "हाथ की सफ़ाई",
+      "operation से पहले त्वचा तैयार करना",
+      "छोटे घाव की सफ़ाई",
+      "नवजात की नाभि की देखभाल, केवल जहां नाभि पर हानिकारक चीजें लगाने का चलन हो (WHO)"
+    ],
+    "howItWorks": "यह कीटाणुओं की झिल्ली को तोड़ता है।",
+    "sideEffects": [
+      "दांत पर भूरे दाग",
+      "स्वाद बदलना",
+      "त्वचा में जलन",
+      "गंभीर: तेज allergy"
+    ],
+    "precautions": [
+      "आंख और कान में न डालें",
+      "निगलें नहीं",
+      "नवजात में सावधानी",
+      "allergy हुई हो तो बताएं",
+      "गर्भावस्था या स्तनपान में लेने से पहले डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "क्या इससे दांत पीले-भूरे होते हैं?",
+        "a": "हां, लंबे इस्तेमाल में दाग हो सकते हैं।"
+      },
+      {
+        "q": "क्या mouthwash निगल सकते हैं?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "कब तक इस्तेमाल करें?",
+        "a": "dentist की बताई अवधि तक।"
+      },
+      {
+        "q": "क्या allergy हो सकती है?",
+        "a": "दुर्लभ पर गंभीर allergy संभव है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Chlorhexidine gluconate 0.12% oral rinse labelling",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3c754532-d9a5-f876-00c4-05a4c9b21efa"
+    },
+    {
+      "title": "MedlinePlus: Chlorhexidine mouth rinse",
+      "url": "https://medlineplus.gov/druginfo/meds/a625015.html"
+    },
+    {
+      "title": "MedlinePlus: Chlorhexidine topical",
+      "url": "https://medlineplus.gov/druginfo/meds/a625016.html"
+    },
+    {
+      "title": "WHO recommendation on umbilical cord care (BIGG-REC record)",
+      "url": "https://bigg-rec.bvsalud.org/en/recommendations/db5366a802d4eedca878138fe9731bd5419c15b9"
+    }
+  ]
+}

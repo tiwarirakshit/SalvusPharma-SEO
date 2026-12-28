@@ -1,0 +1,117 @@
+{
+  "slug": "iguratimod",
+  "name": "Iguratimod",
+  "therapeuticClass": "Disease-modifying antirheumatic drug",
+  "category": "immunology-rheumatology",
+  "aliases": [
+    "T-614"
+  ],
+  "metaTitle": "Iguratimod: Uses in Arthritis, Side Effects",
+  "metaDescription": "Iguratimod is a DMARD for rheumatoid arthritis, first approved in Japan. Warfarin contraindication, liver and blood monitoring and key cautions.",
+  "description": "Iguratimod is an oral disease-modifying medicine for rheumatoid arthritis, approved in Japan in 2012 and also marketed in India. It is not approved by the US FDA or the EMA. It must never be combined with warfarin, and it needs regular blood and liver tests.",
+  "schedule": "",
+  "mechanism": "Iguratimod reduces the production of immunoglobulins and inflammatory cytokines such as TNF, interleukin 6 and interleukin 1, partly by interfering with NF-kappa B signalling. It acts gradually on the disease process and is not a quick pain reliever.",
+  "uses": [
+    "Active rheumatoid arthritis in adults, alone or with methotrexate as a rheumatologist decides"
+  ],
+  "sideEffects": {
+    "common": [
+      "Raised liver enzymes",
+      "Stomach upset and abdominal pain",
+      "Nausea",
+      "Rash or itching",
+      "Headache"
+    ],
+    "serious": [
+      "Serious bleeding with warfarin",
+      "Low blood cell counts including agranulocytosis",
+      "Liver injury",
+      "Interstitial lung disease",
+      "Stomach or duodenal ulcer",
+      "Serious infections"
+    ]
+  },
+  "precautions": [
+    "Contraindicated with warfarin",
+    "Contraindicated in severe liver disease and active peptic ulcer as per Japanese labelling",
+    "Blood counts and liver tests are monitored",
+    "Report cough, breathlessness, fever or unusual bruising",
+    "Contraindicated in pregnancy and in women who may be pregnant; do not breastfeed unless a specialist advises it",
+    "Other immunosuppressants need specialist advice"
+  ],
+  "forms": "Commonly marketed in India as 25 mg tablets.",
+  "storage": "Keep the tablets dry at room temperature and protect the strip from light.",
+  "tradeNote": "A specialist rheumatology product, usually prescribed by rheumatologists and some orthopaedicians and physicians. Demand is narrow and repeat based, so order against known prescribers and supply only on prescription.",
+  "faq": [
+    {
+      "q": "What is iguratimod used for?",
+      "a": "It is used to control rheumatoid arthritis disease activity, usually on its own or with methotrexate as a specialist decides."
+    },
+    {
+      "q": "Is iguratimod FDA approved?",
+      "a": "No. It was approved in Japan and is marketed in some Asian countries including India, but it has no US or EU approval."
+    },
+    {
+      "q": "Why can warfarin not be taken with iguratimod?",
+      "a": "The combination can strongly increase blood thinning. Japanese regulators made it a contraindication after serious bleeding reports, including a death."
+    },
+    {
+      "q": "Does it replace methotrexate?",
+      "a": "Not automatically. A rheumatologist chooses between or combines DMARDs according to response, tests and pregnancy plans."
+    },
+    {
+      "q": "What tests are needed on iguratimod?",
+      "a": "Doctors commonly check blood counts, liver enzymes and kidney function before and during treatment, and investigate any lung symptoms."
+    }
+  ],
+  "hi": {
+    "name": "इगुराटिमोड",
+    "title": "इगुराटिमोड के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "इगुराटिमोड rheumatoid arthritis की एक DMARD दवा है, जो जापान में मंजूर हुई और भारत में भी मिलती है। इसे warfarin के साथ कभी नहीं लेना चाहिए। खून और liver की जांच जरूरी है।",
+    "uses": [
+      "वयस्कों में सक्रिय rheumatoid arthritis, अकेले या methotrexate के साथ, विशेषज्ञ के अनुसार"
+    ],
+    "howItWorks": "यह सूजन पैदा करने वाले cytokines और antibodies का बनना घटाती है।",
+    "sideEffects": [
+      "liver enzyme बढ़ना",
+      "पेट खराब",
+      "चकत्ते",
+      "गंभीर: खून बहना, रक्त कोशिका घटना, फेफड़ों की सूजन"
+    ],
+    "precautions": [
+      "warfarin के साथ न लें",
+      "नियमित blood test कराएं",
+      "खांसी या सांस फूले तो बताएं",
+      "गर्भावस्था में या गर्भवती हो सकने वाली महिला में वर्जित; विशेषज्ञ की सलाह के बिना स्तनपान न कराएं",
+      "गंभीर liver रोग में या पेट के सक्रिय अल्सर में न लें"
+    ],
+    "faq": [
+      {
+        "q": "इगुराटिमोड किसलिए है?",
+        "a": "rheumatoid arthritis को नियंत्रित करने के लिए।"
+      },
+      {
+        "q": "warfarin के साथ क्यों नहीं?",
+        "a": "गंभीर रक्तस्राव हो सकता है।"
+      },
+      {
+        "q": "क्या यह अमेरिका में मंजूर है?",
+        "a": "नहीं, वहां और यूरोप में इसे मंजूरी नहीं है।"
+      },
+      {
+        "q": "कौन सी जांच चाहिए?",
+        "a": "CBC, liver और गुर्दे की जांच।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "PMDA (Japan) safety document on iguratimod",
+      "url": "https://www.pmda.go.jp/files/000153314.pdf"
+    },
+    {
+      "title": "PMC: Safety measures for iguratimod and warfarin interaction in Japan",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8323896"
+    }
+  ]
+}

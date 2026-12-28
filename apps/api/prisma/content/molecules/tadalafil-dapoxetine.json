@@ -1,0 +1,126 @@
+{
+  "slug": "tadalafil-dapoxetine",
+  "name": "Tadalafil + Dapoxetine",
+  "therapeuticClass": "PDE5 inhibitor + short acting SSRI",
+  "category": "urology-nephrology",
+  "aliases": [
+    "Dapoxetine + Tadalafil"
+  ],
+  "metaTitle": "Tadalafil + Dapoxetine: Safety and Status",
+  "metaDescription": "Tadalafil with dapoxetine targets erectile dysfunction with premature ejaculation. Fainting and nitrate risks, and Indian approval status.",
+  "components": [
+    "tadalafil"
+  ],
+  "regulatoryNote": "A CDSCO Subject Expert Committee recommended manufacturing permission in June 2019, for retail sale only on a urologist or psychiatrist prescription, but we did not find the combination in the CDSCO approved-FDC lists checked for 2020 to October 2024 (sildenafil + dapoxetine is listed). Treat approval as unconfirmed and verify with CDSCO. Not found in the Section 26A lists checked.",
+  "description": "Tadalafil with dapoxetine is meant for men who have erectile dysfunction together with premature ejaculation. A CDSCO expert committee recommended one such tablet in 2019, but we did not find it in the CDSCO approval lists we checked. Confirm approval before supply. Fainting and dangerous blood pressure drops are key risks.",
+  "schedule": "",
+  "mechanism": "Tadalafil increases cyclic GMP and improves blood flow needed for an erection. Dapoxetine is a short acting serotonin reuptake inhibitor that delays the ejaculation reflex. They act on different problems, so the pair makes sense only when a man has both.",
+  "uses": [
+    "Coexisting erectile dysfunction and premature ejaculation in adult men, only with an approved product"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Dizziness",
+      "Headache",
+      "Flushing",
+      "Indigestion"
+    ],
+    "serious": [
+      "Fainting",
+      "Severe low blood pressure",
+      "Priapism",
+      "Mood changes or suicidal thoughts",
+      "Sudden vision or hearing loss"
+    ]
+  },
+  "precautions": [
+    "Never with nitrates or riociguat",
+    "Not with MAO inhibitors, thioridazine or many antidepressants",
+    "Not for significant heart disease or history of fainting",
+    "Avoid alcohol, which raises fainting risk",
+    "Not for bipolar disorder or severe liver impairment",
+    "Strong CYP3A4 inhibitors are contraindicated with dapoxetine",
+    "Meant for adult men only; not to be taken by women, including during pregnancy or breastfeeding"
+  ],
+  "forms": "Where seen in India, sold as film coated tablets combining tadalafil and dapoxetine. Strength and approval vary, so verify each product.",
+  "storage": "Store as directed on the pack, usually below 30°C, protected from moisture and light, and out of the reach of children.",
+  "tradeNote": "Treat this as a verify-first product: ask the supplier for the CDSCO permission for the exact strength, because we could not confirm one. Do not sell or suggest it without a prescription.",
+  "faq": [
+    {
+      "q": "Is tadalafil with dapoxetine approved in India?",
+      "a": "We could not confirm it. A committee recommendation from 2019 exists, but the approval lists checked for 2020 to 2024 did not show it. Verify with CDSCO."
+    },
+    {
+      "q": "Why can it cause fainting?",
+      "a": "Both ingredients can lower blood pressure or trigger fainting, especially with alcohol or dehydration."
+    },
+    {
+      "q": "Can I take it with heart medicines?",
+      "a": "Do not without medical clearance. With nitrates it can be life threatening."
+    },
+    {
+      "q": "Is it for premature ejaculation alone?",
+      "a": "No. The combination is for men with both problems."
+    },
+    {
+      "q": "Is it different from sildenafil with dapoxetine?",
+      "a": "Yes. Sildenafil with dapoxetine appears in CDSCO approval records; the tadalafil version is a separate product."
+    }
+  ],
+  "hi": {
+    "name": "टाडालाफिल + डैपॉक्सेटीन",
+    "title": "टाडालाफिल + डैपॉक्सेटीन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह erectile dysfunction के साथ premature ejaculation वाले पुरुषों के लिए है। CDSCO की जांची गई मंज़ूरी सूचियों में यह नहीं मिली, इसलिए पहले पुष्टि करें।",
+    "uses": [
+      "दोनों समस्याएं एक साथ हों तब, मंज़ूर उत्पाद से"
+    ],
+    "howItWorks": "एक दवा खून का बहाव बढ़ाती है, दूसरी वीर्यपात में देरी करती है।",
+    "sideEffects": [
+      "जी मिचलाना",
+      "चक्कर",
+      "सिरदर्द",
+      "गंभीर: बेहोशी",
+      "BP बहुत गिरना"
+    ],
+    "precautions": [
+      "nitrate या riociguat के साथ कभी न लें",
+      "शराब से बचें",
+      "दिल की बीमारी या बेहोशी का इतिहास हो तो न लें",
+      "MAO inhibitor, thioridazine या ज़्यादातर antidepressant के साथ न लें",
+      "सिर्फ वयस्क पुरुषों के लिए; महिलाएं, गर्भावस्था या स्तनपान में भी, न लें"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह मंज़ूर है?",
+        "a": "हम पुष्टि नहीं कर सके, CDSCO से जांचें।"
+      },
+      {
+        "q": "बेहोशी क्यों?",
+        "a": "BP गिर सकता है।"
+      },
+      {
+        "q": "शराब के साथ?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "किसके लिए?",
+        "a": "जिन्हें दोनों समस्याएं हों।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: Subject Expert Committee (Reproductive and Urology) recommendations, 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadCommitteeFiles/42thReproductive.pdf"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved, 1 January to 31 December 2020",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/03.08.2021%20FDCs%20approved%20%20From%2001.01.2020%20to%2031.12.2020.pdf"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Tadalafil",
+      "url": "https://medlineplus.gov/druginfo/meds/a604008.html"
+    }
+  ]
+}

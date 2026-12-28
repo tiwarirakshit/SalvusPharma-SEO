@@ -1,0 +1,113 @@
+{
+  "slug": "calamine",
+  "name": "Calamine",
+  "therapeuticClass": "Topical skin protectant",
+  "category": "dermatology",
+  "aliases": [
+    "Calamine lotion"
+  ],
+  "metaTitle": "Calamine Lotion: Uses, Safety and Forms",
+  "metaDescription": "Calamine lotion soothes itching, prickly heat and weeping rashes. Read how it works, when to see a doctor and common forms.",
+  "description": "Calamine is a mild skin soother made of zinc oxide with a little ferric oxide. It is applied to the skin to relieve itching and dry oozing from minor irritations, such as poison plant rashes, insect bites and prickly heat. It is for external use only and does not treat infection.",
+  "schedule": "",
+  "mechanism": "Calamine acts as a mild astringent and protectant. The lotion cools as its water evaporates, and the mineral powder dries weeping areas and forms a thin barrier over irritated skin.",
+  "uses": [
+    "Relief of itching and minor skin irritation, such as insect bites and prickly heat",
+    "Drying oozing and weeping rashes from poison ivy, oak or sumac"
+  ],
+  "sideEffects": {
+    "common": [
+      "Dry skin",
+      "Mild irritation"
+    ],
+    "serious": [
+      "Allergic contact reaction",
+      "Worsening rash from delayed diagnosis"
+    ]
+  },
+  "precautions": [
+    "External use only; keep away from eyes, mouth and genitals",
+    "Do not apply over deep or infected wounds",
+    "Stop and see a doctor if rash spreads or lasts more than 7 days",
+    "Shake lotion before use",
+    "Fever with rash needs medical assessment",
+    "Pregnancy: ask a doctor before using it, especially over large areas",
+    "Breastfeeding: ask a doctor first, and do not apply on the breast where the baby can swallow it"
+  ],
+  "forms": "Commonly marketed in India as lotion and cream, often combined with other soothing agents.",
+  "storage": "Keep tightly closed at room temperature and do not freeze.",
+  "tradeNote": "Calamine is a high-volume seasonal dermatology line with summer and monsoon peaks. Paediatricians, dermatologists and pharmacists recommend it. Check the label claims and licence category, and watch for leakage and settling in stock.",
+  "faq": [
+    {
+      "q": "What is calamine lotion used for?",
+      "a": "It soothes itching and dries mild weeping rashes, bites and prickly heat. It does not kill germs or fungi."
+    },
+    {
+      "q": "Can calamine be used on babies?",
+      "a": "It is often used on children, but ask a paediatrician for infants or any rash with fever."
+    },
+    {
+      "q": "Does calamine cure chickenpox?",
+      "a": "No. It may ease itch, while the virus runs its course. See a doctor for advice on chickenpox."
+    },
+    {
+      "q": "Can I put calamine on a fungal ringworm?",
+      "a": "It will not treat it and may hide the signs. Ringworm needs an antifungal chosen after examination."
+    },
+    {
+      "q": "Why shake the bottle?",
+      "a": "The powder settles, so shaking gives an even layer."
+    }
+  ],
+  "hi": {
+    "name": "कैलामाइन",
+    "title": "कैलामाइन लोशन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "कैलामाइन zinc oxide वाला त्वचा को ठंडक देने वाला लोशन है, जो खुजली, घमौरी और कीड़े के काटने में लगाया जाता है। केवल बाहरी उपयोग के लिए।",
+    "uses": [
+      "हल्की खुजली और जलन, जैसे कीड़े का काटना या घमौरी",
+      "पौधों से हुए (poison ivy जैसे) पानी वाले दाने सुखाना"
+    ],
+    "howItWorks": "पानी सूखने पर ठंडक मिलती है और खनिज पाउडर त्वचा पर परत बनाता है।",
+    "sideEffects": [
+      "त्वचा सूखना",
+      "हल्की जलन",
+      "गंभीर: एलर्जी"
+    ],
+    "precautions": [
+      "आंख-मुंह से दूर रखें",
+      "गहरे घाव पर न लगाएं",
+      "7 दिन में आराम न हो तो डॉक्टर",
+      "इस्तेमाल से पहले हिलाएं",
+      "गर्भावस्था: लगाने से पहले डॉक्टर से पूछें, खासकर बड़े हिस्से पर",
+      "स्तनपान: पहले डॉक्टर से पूछें; स्तन पर न लगाएं जहां से बच्चा निगल सके"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह फंगल संक्रमण ठीक करती है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "क्या बच्चों पर लगा सकते हैं?",
+        "a": "बहुत छोटे बच्चों में डॉक्टर से पूछें।"
+      },
+      {
+        "q": "क्या चिकनपॉक्स में लगाएं?",
+        "a": "खुजली घट सकती है, डॉक्टर को भी दिखाएं।"
+      },
+      {
+        "q": "चेहरे पर लगा सकते हैं?",
+        "a": "आंखों से बचाकर, जलन हो तो धो लें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Calamine and zinc oxide lotion prescribing information or drug label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fed3026b-3473-26fe-e053-6294a90a8aa2"
+    },
+    {
+      "title": "DailyMed: Calamine lotion prescribing information or drug label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c38c77fd-abbf-4c87-a9c0-a0e21ed3f97d"
+    }
+  ]
+}

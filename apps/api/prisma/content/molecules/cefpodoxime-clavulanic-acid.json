@@ -1,0 +1,132 @@
+{
+  "slug": "cefpodoxime-clavulanic-acid",
+  "name": "Cefpodoxime + Clavulanic Acid",
+  "therapeuticClass": "Cephalosporin with beta-lactamase inhibitor",
+  "category": "antibacterials-antibiotics",
+  "aliases": [
+    "Cefpodoxime potassium clavulanate"
+  ],
+  "metaTitle": "Cefpodoxime + Clavulanic Acid: Uses, Safety",
+  "metaDescription": "Cefpodoxime with clavulanic acid: what the inhibitor adds, CDSCO approval, liver caution, Schedule H1 records and side effects.",
+  "components": [
+    "cefpodoxime"
+  ],
+  "regulatoryNote": "The CDSCO FDC list includes cefpodoxime with clavulanate (30 July 2007 onwards). Azithromycin + cefpodoxime and cefpodoxime + levofloxacin are prohibited and are different products. We did not find this combination in the prohibited lists checked in December 2026.",
+  "description": "Cefpodoxime with clavulanic acid adds a beta-lactamase inhibitor to an oral cephalosporin. CDSCO's FDC list shows approval for respiratory, urinary and uncomplicated skin infections. It is meant for infections where enzyme-producing bacteria are likely, and it is not FDA approved.",
+  "schedule": "Schedule H1 (prescription only, separate sale register)",
+  "mechanism": "Cefpodoxime disrupts cell wall synthesis. Clavulanate traps several beta-lactamase enzymes, so more of the antibiotic reaches its target. It cannot overcome every resistance mechanism, such as altered penicillin-binding proteins.",
+  "uses": [
+    "Upper and lower respiratory tract infections",
+    "Urinary tract infections",
+    "Uncomplicated skin infections"
+  ],
+  "sideEffects": {
+    "common": [
+      "Loose motions",
+      "Nausea and vomiting",
+      "Abdominal pain",
+      "Rash"
+    ],
+    "serious": [
+      "Anaphylaxis",
+      "Liver injury or cholestatic jaundice from clavulanate",
+      "C. difficile colitis",
+      "Severe skin reactions"
+    ]
+  },
+  "precautions": [
+    "Contraindicated with cephalosporin allergy or past clavulanate-linked jaundice",
+    "Penicillin allergy needs careful assessment",
+    "Antacids and acid blockers lower cefpodoxime absorption",
+    "Kidney impairment needs dose interval change",
+    "Liver disease needs monitoring",
+    "Do not use for viral infections",
+    "Ask the doctor before use in pregnancy or breastfeeding"
+  ],
+  "forms": "Commonly marketed in India as cefpodoxime 200 mg with clavulanic acid 125 mg tablets, and lower-strength dispersible tablets and dry syrups.",
+  "storage": "Store tightly sealed away from moisture; use syrup within the labelled days after mixing.",
+  "tradeNote": "A Schedule H1 antibiotic. Record sales in the H1 register, keep moisture-sensitive packs sealed and offer the paediatric strengths separately. Physicians, paediatricians and ENT specialists prescribe it.",
+  "faq": [
+    {
+      "q": "How is this different from plain cefpodoxime?",
+      "a": "Clavulanate protects it from some bacterial enzymes. When those are absent, plain cefpodoxime may be enough."
+    },
+    {
+      "q": "Is it approved in India?",
+      "a": "CDSCO lists cefpodoxime with clavulanate tablets and dispersible forms. Check the current list for the strength you stock."
+    },
+    {
+      "q": "Can it affect the liver?",
+      "a": "Clavulanate can cause cholestatic jaundice, sometimes after the course ends. Report yellow eyes or dark urine."
+    },
+    {
+      "q": "Can children have it?",
+      "a": "Paediatric strengths exist, but only as prescribed according to weight and age."
+    },
+    {
+      "q": "What if diarrhoea is severe?",
+      "a": "Contact a doctor promptly, especially if watery or bloody, even weeks after the course."
+    }
+  ],
+  "hi": {
+    "name": "सेफपोडोक्साइम और क्लावुलेनिक एसिड",
+    "title": "सेफपोडोक्साइम-क्लावुलेनिक एसिड के उपयोग और सावधानियां",
+    "description": "यह cefpodoxime के साथ enzyme रोकने वाली क्लावुलेनिक एसिड का संयोजन है, जो कुछ श्वसन, पेशाब और त्वचा संक्रमणों के लिए मंजूर है।",
+    "uses": [
+      "ऊपरी और निचले श्वसन संक्रमण",
+      "पेशाब संक्रमण",
+      "साधारण त्वचा संक्रमण"
+    ],
+    "howItWorks": "एक दवा बैक्टीरिया की दीवार रोकती और दूसरी उसके विनाशक एंजाइम को।",
+    "sideEffects": [
+      "दस्त",
+      "उल्टी",
+      "पेट दर्द",
+      "गंभीर: पीलिया, एलर्जी"
+    ],
+    "precautions": [
+      "cephalosporin एलर्जी या clavulanate से पहले पीलिया हुआ हो तो न लें; penicillin एलर्जी बताएं",
+      "लिवर रोग बताएं",
+      "antacid से अंतर रखें",
+      "पूरा कोर्स लें",
+      "kidney रोग हो तो बताएं; खुराक का अंतर बदलना पड़ता है",
+      "गर्भावस्था या स्तनपान में लेने से पहले डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "क्या साधारण cefpodoxime से बेहतर है?",
+        "a": "हर संक्रमण में जरूरी नहीं।"
+      },
+      {
+        "q": "पीलिया दिखे तो?",
+        "a": "तुरंत डॉक्टर से मिलें।"
+      },
+      {
+        "q": "क्या बच्चों को दें?",
+        "a": "केवल डॉक्टर के बताए रूप में।"
+      },
+      {
+        "q": "क्या पर्ची जरूरी है?",
+        "a": "हां।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to December 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/01.07.2021%20Approved%20FDC%20list%20till%2031st%20Dec%202019.pdf"
+    },
+    {
+      "title": "DailyMed: Cefpodoxime proxetil film-coated tablets prescribing information or drug label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fb313728-09f1-aff8-e053-6394a90a30a8"
+    },
+    {
+      "title": "DailyMed: Augmentin (amoxicillin and clavulanate) suspension, for clavulanate safety prescribing information or drug label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=04a31a42-d79e-bbb4-e063-6394a90a63ee"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules H and H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

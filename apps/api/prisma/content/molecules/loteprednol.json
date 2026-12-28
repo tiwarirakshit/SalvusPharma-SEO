@@ -1,0 +1,123 @@
+{
+ "slug": "loteprednol",
+ "name": "Loteprednol",
+ "therapeuticClass": "Ophthalmic corticosteroid",
+ "category": "ophthalmology",
+ "aliases": [
+  "loteprednol etabonate eye drops"
+ ],
+ "metaTitle": "Loteprednol Eye Drops: Uses and Cautions",
+ "metaDescription": "Loteprednol is a steroid eye drop for inflammation and allergy. Glaucoma, cataract and infection risks, contraindications and monitoring.",
+ "description": "Loteprednol etabonate is a steroid eye drop or gel for inflammation of the front of the eye, including after eye surgery and in certain allergic conditions. It is designed to break down quickly, yet it can still raise eye pressure, cause cataract and worsen infections.",
+ "schedule": "Schedule H (prescription only)",
+ "mechanism": "Like other corticosteroids, loteprednol reduces the release of inflammatory mediators and the movement of immune cells into eye tissue. Its ester structure is converted to inactive metabolites in the eye, which lowers but does not remove the chance of raised pressure.",
+ "uses": [
+  "Steroid-responsive inflammation of the conjunctiva, cornea and front of the eye",
+  "Inflammation and pain after eye surgery",
+  "Allergic conjunctivitis, including seasonal forms"
+ ],
+ "sideEffects": {
+  "common": [
+   "Burning or stinging",
+   "Blurred vision",
+   "Dry eye",
+   "Foreign body feeling",
+   "Watering"
+  ],
+  "serious": [
+   "Raised eye pressure and glaucoma",
+   "Posterior subcapsular cataract",
+   "Secondary bacterial, viral or fungal infection",
+   "Delayed healing and corneal perforation"
+  ]
+ },
+ "precautions": [
+  "Contraindicated in most viral corneal and conjunctival disease including herpes simplex keratitis, and in mycobacterial or fungal eye infection",
+  "Check eye pressure if used for ten days or longer",
+  "Do not use leftover drops for a new red eye",
+  "Remove contact lenses",
+  "Refills need re-examination",
+  "Shake suspensions before use",
+  "Pregnancy and breastfeeding: use these eye drops only if your doctor advises; animal studies with high oral doses showed fetal harm"
+ ],
+ "forms": "Commonly marketed in India as 0.2% and 0.5% eye drops and gel, alone or combined with antibiotics.",
+ "storage": "Keep the bottle upright at room temperature, do not freeze and follow the discard date after opening.",
+ "tradeNote": "An ophthalmology product prescribed by eye specialists. Because unsupervised steroid drops can harm vision, supply only on a current prescription and discourage repeat sales for red eyes.",
+ "faq": [
+  {
+   "q": "What is loteprednol used for?",
+   "a": "For inflammation of the eye, such as after surgery or with severe allergy, under an eye doctor's supervision."
+  },
+  {
+   "q": "Is loteprednol a steroid?",
+   "a": "Yes. It is a corticosteroid for the eye, with a lower but real tendency to raise pressure."
+  },
+  {
+   "q": "Can I use it for any red eye?",
+   "a": "No. A red eye may be a viral or fungal infection, which steroids can make much worse."
+  },
+  {
+   "q": "Why must my eye pressure be checked?",
+   "a": "Steroid drops can raise pressure without symptoms and damage the optic nerve."
+  },
+  {
+   "q": "Can I wear contact lenses while using it?",
+   "a": "Ask your eye doctor. Lenses are usually removed, and often avoided while the eye is inflamed."
+  }
+ ],
+ "hi": {
+  "name": "लोटेप्रेडनोल",
+  "title": "लोटेप्रेडनोल के उपयोग, साइड इफेक्ट और सावधानियां",
+  "description": "लोटेप्रेडनोल steroid आंख की बूंद है, जो आंख के आगे के हिस्से की सूजन, ऑपरेशन के बाद और कुछ allergy में दी जाती है। इससे eye pressure बढ़ सकता है।",
+  "uses": [
+   "आंख की steroid से ठीक होने वाली सूजन",
+   "ऑपरेशन के बाद सूजन और दर्द",
+   "allergic conjunctivitis"
+  ],
+  "howItWorks": "यह सूजन पैदा करने वाले रसायन घटाती है।",
+  "sideEffects": [
+   "जलन",
+   "धुंधलापन",
+   "गंभीर: glaucoma, मोतियाबिंद, संक्रमण बढ़ना"
+  ],
+  "precautions": [
+   "viral या fungal संक्रमण में न डालें",
+   "eye pressure जांच कराएं",
+   "पुरानी बची बूंद न डालें",
+   "lens निकालें",
+   "गर्भावस्था और स्तनपान: ये आंख की बूंदें केवल डॉक्टर की सलाह पर डालें; जानवरों में मुंह से ज्यादा मात्रा देने पर भ्रूण को नुकसान दिखा"
+  ],
+  "faq": [
+   {
+    "q": "क्या यह steroid है?",
+    "a": "हां।"
+   },
+   {
+    "q": "हर लाल आंख में डाल सकते हैं?",
+    "a": "नहीं।"
+   },
+   {
+    "q": "pressure जांच क्यों?",
+    "a": "बिना लक्षण के बढ़ सकता है।"
+   },
+   {
+    "q": "खुली बोतल कब तक रखें?",
+    "a": "label पर लिखी अवधि तक।"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "title": "DailyMed: Loteprednol etabonate ophthalmic prescribing information",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=08a091a8-748f-acc4-e063-6394a90af4bc"
+  },
+  {
+   "title": "MedlinePlus: Loteprednol ophthalmic",
+   "url": "https://medlineplus.gov/druginfo/meds/a619025.html"
+  },
+  {
+   "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+   "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+  }
+ ]
+}

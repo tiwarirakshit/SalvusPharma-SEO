@@ -1,0 +1,119 @@
+{
+  "slug": "prazosin",
+  "name": "Prazosin",
+  "therapeuticClass": "Alpha-1 blocker",
+  "category": "cardiovascular-hypertension",
+  "aliases": [
+    "Prazosin hydrochloride"
+  ],
+  "metaTitle": "Prazosin: Uses, First-Dose Effect, Safety",
+  "metaDescription": "Prazosin for high blood pressure: how this alpha blocker works, the first-dose fainting risk, interactions, side effects and forms.",
+  "description": "Prazosin is an alpha-1 blocker labelled for high blood pressure, usually added to other medicines. It relaxes blood vessels and lowers pressure. Its most familiar risk is sudden fainting after the first dose or a dose increase, so doctors start low and often advise taking it at bedtime.",
+  "schedule": "",
+  "mechanism": "Prazosin blocks alpha-1 receptors on blood vessel walls, stopping noradrenaline from tightening them. Vessels widen and resistance falls. It also relaxes muscle at the bladder neck, which is why some doctors use it in urinary complaints.",
+  "uses": [
+    "Hypertension, alone or with other antihypertensives"
+  ],
+  "sideEffects": {
+    "common": [
+      "Dizziness",
+      "Headache",
+      "Drowsiness",
+      "Lack of energy",
+      "Weakness",
+      "Palpitations",
+      "Nausea"
+    ],
+    "serious": [
+      "First-dose fainting",
+      "Severe low blood pressure on standing",
+      "Prolonged painful erection",
+      "Allergic reaction"
+    ]
+  },
+  "precautions": [
+    "Contraindicated with sensitivity to prazosin or other quinazolines",
+    "Rise slowly from bed or chair",
+    "Extra care after missed doses; ask before restarting",
+    "Sildenafil-type drugs add to the fall in pressure",
+    "Tell the eye surgeon before cataract surgery",
+    "Avoid driving after the first dose or a dose change",
+    "Pregnancy: take only if your doctor advises. Breastfeeding: small amounts pass into milk, so ask before nursing"
+  ],
+  "forms": "Commonly marketed in India as extended-release tablets of 2.5 mg and 5 mg, and capsules or tablets of lower strengths.",
+  "storage": "Store as the label directs, dry and away from sunlight, where children cannot reach it.",
+  "tradeNote": "A cardiovascular product prescribed by physicians and nephrologists, and in some cases urologists. Do not substitute immediate-release for extended-release packs, and supply on prescription.",
+  "faq": [
+    {
+      "q": "Why does prazosin cause fainting at first?",
+      "a": "Blood vessels widen suddenly before the body adjusts, especially on standing. A low first dose at bedtime reduces the risk."
+    },
+    {
+      "q": "What if I miss several days?",
+      "a": "Ask your doctor before restarting, because the first-dose effect can return."
+    },
+    {
+      "q": "Can I take sildenafil with prazosin?",
+      "a": "Only with medical advice, since blood pressure can drop sharply."
+    },
+    {
+      "q": "Why tell an eye surgeon about it?",
+      "a": "Alpha blockers can make the iris floppy during cataract surgery."
+    },
+    {
+      "q": "Is prazosin used for prostate problems?",
+      "a": "It relaxes the bladder neck, but its US label is for hypertension. Other drugs are usually preferred."
+    }
+  ],
+  "hi": {
+    "name": "प्राज़ोसिन",
+    "title": "प्राज़ोसिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "प्राज़ोसिन हाई ब्लड प्रेशर की alpha-1 blocker दवा है। पहली खुराक या खुराक बढ़ने पर अचानक चक्कर या बेहोशी हो सकती है।",
+    "uses": [
+      "हाई ब्लड प्रेशर, अकेले या दूसरी BP दवाओं के साथ"
+    ],
+    "howItWorks": "यह रक्त नलियों को ढीला करके BP घटाती है।",
+    "sideEffects": [
+      "चक्कर",
+      "सिरदर्द",
+      "सुस्ती",
+      "धड़कन महसूस होना",
+      "गंभीर: बेहोशी"
+    ],
+    "precautions": [
+      "धीरे-धीरे उठें",
+      "खुराक छूटने पर पूछकर दोबारा शुरू करें",
+      "sildenafil के साथ सावधानी",
+      "आंख की सर्जरी से पहले बताएं",
+      "गर्भावस्था: केवल डॉक्टर की सलाह पर लें। स्तनपान: थोड़ी मात्रा दूध में जाती है, इसलिए पहले पूछें"
+    ],
+    "faq": [
+      {
+        "q": "पहली खुराक में सावधानी क्यों?",
+        "a": "अचानक BP गिर सकता है।"
+      },
+      {
+        "q": "रात में लेने को क्यों कहते हैं?",
+        "a": "लेटे रहने से गिरने का खतरा घटता है।"
+      },
+      {
+        "q": "खुराक छूट जाए तो?",
+        "a": "कई दिन छूटें तो डॉक्टर से पूछें।"
+      },
+      {
+        "q": "गाड़ी चलाएं?",
+        "a": "पहली खुराक के बाद नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Prazosin hydrochloride capsules prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fa43e7f9-cab1-99ad-e053-6394a90a732f"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Prazosin",
+      "url": "https://medlineplus.gov/druginfo/meds/a682245.html"
+    }
+  ]
+}

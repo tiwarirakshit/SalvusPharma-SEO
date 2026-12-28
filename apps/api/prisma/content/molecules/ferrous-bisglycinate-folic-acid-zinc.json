@@ -1,0 +1,125 @@
+{
+  "slug": "ferrous-bisglycinate-folic-acid-zinc",
+  "name": "Ferrous Bisglycinate + Folic Acid + Zinc",
+  "therapeuticClass": "Haematinic with zinc",
+  "category": "vitamins-minerals-nutraceuticals",
+  "aliases": [
+    "iron folate zinc supplement"
+  ],
+  "metaTitle": "Ferrous Bisglycinate + Folic Acid + Zinc",
+  "metaDescription": "Iron bisglycinate with folic acid and zinc is used where several nutrients are low. See what each adds, side effects and cautions.",
+  "components": [
+    "ferrous-bisglycinate"
+  ],
+  "regulatoryNote": "This exact three-part mixture is not on the CDSCO prohibited lists we checked in December 2026. Products with further ingredients need their own check.",
+  "description": "This combination supplies iron as ferrous bisglycinate, folic acid and zinc. It is used to prevent or correct nutritional shortfalls, often in pregnancy or poor diets. It supplements the diet and treats deficiency only; it is not a general tonic. A doctor should confirm the need, especially if anaemia is present.",
+  "schedule": "",
+  "mechanism": "Iron restores haemoglobin and iron stores, folic acid supports DNA synthesis in fast dividing cells, and zinc is needed by many enzymes for growth, healing and immunity. Iron and zinc can compete for absorption when taken in large amounts. Each works only where there is room to make up a shortfall.",
+  "uses": [
+    "Prevention and treatment of iron and folate deficiency where zinc intake is also low, including in pregnancy as advised by a doctor"
+  ],
+  "sideEffects": {
+    "common": [
+      "Constipation",
+      "Metallic taste",
+      "Nausea",
+      "Dark stools",
+      "Stomach cramps"
+    ],
+    "serious": [
+      "Accidental iron poisoning in children",
+      "Copper deficiency from prolonged high zinc intake",
+      "Allergy"
+    ]
+  },
+  "precautions": [
+    "Avoid in iron overload conditions",
+    "Long high zinc intake can lower copper",
+    "Folic acid may mask B12 lack",
+    "Quinolones, tetracyclines and levothyroxine need spacing",
+    "Do not stack with other supplements containing iron or zinc without advice",
+    "Keep out of reach of children",
+    "Pregnancy: iron and folic acid are often advised, but take only the product and strength your doctor chooses",
+    "Breastfeeding: take on a doctor's advice and do not add extra iron or zinc"
+  ],
+  "forms": "Commonly marketed in India as capsules and tablets, sometimes as syrup, with varying amounts of each nutrient.",
+  "storage": "Protect capsules from humidity and keep the cap or strip closed.",
+  "tradeNote": "A supplement-type haematinic used by gynaecologists and physicians. Strengths differ widely between products, so verify the label composition and whether it carries a drug or FSSAI licence.",
+  "faq": [
+    {
+      "q": "What does zinc add to an iron and folic acid product?",
+      "a": "It covers a possible zinc shortfall. If zinc status is fine, the extra is of little proven benefit."
+    },
+    {
+      "q": "Do iron and zinc interfere with each other?",
+      "a": "At higher amounts they can compete for absorption. Formulations usually keep zinc modest, and your doctor may separate them."
+    },
+    {
+      "q": "Is it safe in pregnancy?",
+      "a": "Iron and folate are standard antenatal needs, but use the product and strength your doctor advises."
+    },
+    {
+      "q": "Can men take it?",
+      "a": "Only if tests show a need. Men with unexplained iron deficiency should be checked for blood loss."
+    },
+    {
+      "q": "Why do I feel sick after taking it?",
+      "a": "Iron and zinc can upset an empty stomach. Ask if taking it after food is suitable."
+    }
+  ],
+  "hi": {
+    "name": "आयरन बिसग्लाइसिनेट + फोलिक एसिड + ज़िंक",
+    "title": "आयरन बिसग्लाइसिनेट + फोलिक एसिड + ज़िंक के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह iron, folic acid और zinc की कमी पूरी करने के लिए लिया जाने वाला supplement है। जरूरत की पुष्टि डॉक्टर से कराएं।",
+    "uses": [
+      "iron और folate की कमी से बचाव और इलाज, जब zinc भी कम हो; गर्भावस्था में डॉक्टर की सलाह पर"
+    ],
+    "howItWorks": "तीनों पोषक तत्व खून और कोशिकाएं बनाने में काम आते हैं।",
+    "sideEffects": [
+      "कब्ज",
+      "धातु जैसा स्वाद",
+      "मितली",
+      "काला मल"
+    ],
+    "precautions": [
+      "iron overload में न लें",
+      "लंबे समय तक अधिक zinc से copper घट सकता है",
+      "antibiotic से अलग लें",
+      "बच्चों से दूर रखें",
+      "गर्भावस्था: iron और folic acid अक्सर दिए जाते हैं, पर डॉक्टर का बताया उत्पाद और मात्रा ही लें",
+      "स्तनपान: डॉक्टर की सलाह पर लें; अलग से iron या zinc न जोड़ें"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह टॉनिक है?",
+        "a": "नहीं, कमी पूरी करने के लिए है।"
+      },
+      {
+        "q": "क्या गर्भावस्था में लें?",
+        "a": "डॉक्टर की सलाह पर।"
+      },
+      {
+        "q": "खाली पेट लें?",
+        "a": "पेट खराब हो तो डॉक्टर से पूछें।"
+      },
+      {
+        "q": "क्या दो supplement साथ लें?",
+        "a": "पहले पूछें, मात्रा दोहराई जा सकती है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "MedlinePlus: Iron supplements",
+      "url": "https://medlineplus.gov/druginfo/meds/a682778.html"
+    },
+    {
+      "title": "MedlinePlus: Folic acid",
+      "url": "https://medlineplus.gov/druginfo/meds/a682591.html"
+    },
+    {
+      "title": "CDSCO: 156 fixed dose combinations prohibited, August 2024",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/List%20of%20Prohibited%20FDC%20drugs_%20156%20FDCs_%20dated%2002.08.2024.pdf"
+    }
+  ]
+}

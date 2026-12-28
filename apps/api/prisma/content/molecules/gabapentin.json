@@ -1,0 +1,121 @@
+{
+  "slug": "gabapentin",
+  "description": "Gabapentin is an anticonvulsant used with other medicines for certain seizures and for nerve pain, such as pain after shingles. It can cause drowsiness and dizziness, and there are warnings about breathing difficulty and suicidal thoughts. It must be taken only on a doctor's prescription.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Gabapentin binds to a part of calcium channels on nerve cells, which reduces the release of chemical signals from overactive nerves. This calms abnormal electrical activity in seizures and changes how pain signals are felt. It is not an ordinary painkiller.",
+  "uses": [
+    "Add-on treatment for partial seizures",
+    "Nerve pain after shingles (postherpetic neuralgia)",
+    "Other neuropathic pain where the approved label and doctor support it",
+    "Restless legs syndrome, with a specific extended-release form approved in the US"
+  ],
+  "sideEffects": {
+    "common": [
+      "Drowsiness",
+      "Dizziness",
+      "Tiredness or unsteadiness",
+      "Blurred or double vision",
+      "Swelling of legs or feet",
+      "Weight gain"
+    ],
+    "serious": [
+      "Breathing difficulty, extreme sleepiness or bluish lips",
+      "Suicidal thoughts or sudden mood or behaviour changes",
+      "Severe allergic reaction with swelling",
+      "Worsening seizures"
+    ]
+  },
+  "precautions": [
+    "Major warning: serious breathing problems are more likely with opioids, other sedatives, lung disease or older age",
+    "Watch for depression or suicidal thoughts; do not drive until you know the effect, and alcohol adds to drowsiness",
+    "Kidney disease needs dose adjustment by the doctor",
+    "Separate from aluminium or magnesium antacids by at least 2 hours",
+    "Do not stop suddenly; misuse and dependence can occur",
+    "Pregnancy: use only if a doctor decides the benefit outweighs the risk",
+    "Breastfeeding: it passes into breast milk; use only on a doctor's advice"
+  ],
+  "forms": "Commonly seen as 100 mg, 300 mg and 400 mg capsules or tablets and combinations with methylcobalamin or nortriptyline.",
+  "storage": "Store in a cool, dry place away from direct light, in the original pack, as directed on the label and out of reach of children.",
+  "tradeNote": "Gabapentin is a neurology and pain product prescribed by neurologists, orthopaedic doctors, diabetologists and pain specialists. Because misuse is possible, supply only against valid prescriptions. As a Schedule H drug, the pack carries the Rx warning and retail sale needs a registered medical practitioner's prescription; keep purchase and sale records with batch numbers as your drug licence requires.",
+  "faq": [
+    {
+      "q": "What is gabapentin used for?",
+      "a": "It is used for some types of epilepsy and for nerve pain such as after shingles. It is not meant for ordinary aches or headaches."
+    },
+    {
+      "q": "Does gabapentin cause sleepiness?",
+      "a": "Yes, drowsiness and dizziness are common, especially at the start. Avoid driving and alcohol until you know how you respond."
+    },
+    {
+      "q": "Is gabapentin addictive?",
+      "a": "Misuse and dependence have been reported, especially in people with a history of substance misuse. Take only what is prescribed and tell your doctor about any concern."
+    },
+    {
+      "q": "Can I stop gabapentin suddenly?",
+      "a": "No. Sudden stopping can cause withdrawal symptoms or seizures. Your doctor should reduce it gradually."
+    },
+    {
+      "q": "What is the difference between gabapentin and pregabalin?",
+      "a": "They are related medicines with similar uses but are not interchangeable dose for dose. Any switch must be done by a doctor."
+    }
+  ],
+  "hi": {
+    "name": "गाबापेंटिन",
+    "title": "गाबापेंटिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "गाबापेंटिन मिर्गी के कुछ दौरों और नसों के दर्द की दवा है। इससे नींद, चक्कर और कुछ लोगों में सांस की तकलीफ या आत्महत्या के विचार आ सकते हैं। केवल डॉक्टर के पर्चे और सलाह पर ही लें।",
+    "uses": [
+      "कुछ तरह के मिर्गी के दौरे (दूसरी दवाओं के साथ)",
+      "शिंगल्स के बाद नसों का दर्द",
+      "डॉक्टर की राय से दूसरा नसों का दर्द"
+    ],
+    "howItWorks": "यह ज्यादा सक्रिय नसों के संकेत कम करती है, जिससे दौरे और नस के दर्द पर असर होता है।",
+    "sideEffects": [
+      "नींद, चक्कर, थकान",
+      "धुंधला दिखना, पैरों में सूजन",
+      "वजन बढ़ना",
+      "गंभीर: सांस की तकलीफ, बहुत ज्यादा सुस्ती",
+      "गंभीर: मूड बदलना, आत्महत्या के विचार"
+    ],
+    "precautions": [
+      "बड़ी चेतावनी: opioid, दूसरी नींद लाने वाली दवाओं, फेफड़े की बीमारी या बुढ़ापे में सांस की गंभीर दिक्कत का खतरा ज्यादा है",
+      "उदासी या आत्महत्या के विचार पर नजर रखें; असर पता होने तक गाड़ी न चलाएं, शराब से नींद बढ़ती है",
+      "किडनी की बीमारी में डॉक्टर को खुराक बदलनी पड़ती है",
+      "aluminium या magnesium वाले antacid से कम से कम 2 घंटे का अंतर रखें",
+      "अचानक बंद न करें; गलत इस्तेमाल और निर्भरता हो सकती है",
+      "गर्भावस्था: डॉक्टर फायदा खतरे से ज्यादा मानें तभी लें",
+      "स्तनपान: दवा दूध में जाती है; डॉक्टर की सलाह पर ही लें"
+    ],
+    "faq": [
+      {
+        "q": "गाबापेंटिन किस काम आती है?",
+        "a": "मिर्गी के कुछ दौरों और नसों के दर्द में। यह आम दर्द की दवा नहीं है।"
+      },
+      {
+        "q": "क्या इससे नींद आती है?",
+        "a": "हां, खासकर शुरू में। गाड़ी चलाने से बचें।"
+      },
+      {
+        "q": "क्या इसकी लत लग सकती है?",
+        "a": "दुरुपयोग और निर्भरता हो सकती है। पर्चे से ज्यादा न लें।"
+      },
+      {
+        "q": "क्या अचानक बंद कर सकते हैं?",
+        "a": "नहीं। डॉक्टर धीरे-धीरे कम करते हैं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "MedlinePlus Drug Information: Gabapentin",
+      "url": "https://medlineplus.gov/druginfo/meds/a694007.html"
+    },
+    {
+      "title": "NHS medicines guide: Gabapentin",
+      "url": "https://www.nhs.uk/medicines/gabapentin/"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act 1940 and Rules 1945 (Schedules H and H1, Rules 65 and 97)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

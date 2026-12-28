@@ -1,0 +1,125 @@
+{
+  "slug": "faropenem",
+  "name": "Faropenem",
+  "therapeuticClass": "Penem antibiotic",
+  "category": "antibacterials-antibiotics",
+  "aliases": [
+    "faropenem sodium"
+  ],
+  "metaTitle": "Faropenem: Uses, Side Effects, Schedule H1",
+  "metaDescription": "Faropenem is an oral penem antibiotic sold in Japan and India, not approved by the US FDA. It needs a Schedule H1 register in India.",
+  "description": "Faropenem is an oral antibiotic of the penem group, related to penicillins and carbapenems. It is prescribed for certain bacterial infections when a doctor judges it appropriate. It is approved in Japan and India but not by the US FDA or EMA. In India it is a Schedule H1 drug and needs a recorded prescription.",
+  "schedule": "Schedule H1 (prescription only, separate sale register)",
+  "mechanism": "Faropenem binds penicillin-binding proteins and stops bacteria from building their cell wall. Its structure resists many beta-lactamase enzymes, but not all, and resistance can still develop. It has no action against viruses. It is used up quickly in the body, so doses are spread across the day.",
+  "uses": [
+    "Susceptible urinary tract infections",
+    "Susceptible respiratory tract infections",
+    "Skin and soft tissue infections",
+    "Certain gynaecological, dental and ENT infections as per the approved label"
+  ],
+  "sideEffects": {
+    "common": [
+      "Loose stools or diarrhoea",
+      "Abdominal pain",
+      "Nausea",
+      "Rash"
+    ],
+    "serious": [
+      "Severe allergic reaction including anaphylaxis",
+      "Antibiotic-associated colitis",
+      "Liver injury",
+      "Acute kidney injury",
+      "Lung inflammation"
+    ]
+  },
+  "precautions": [
+    "Do not use after anaphylaxis to faropenem, and tell the doctor about any penicillin or cephalosporin allergy",
+    "Can lower valproate levels and risk seizures, as carbapenems do",
+    "Persistent watery or bloody diarrhoea needs medical attention",
+    "Care in kidney disease and in the elderly",
+    "Use in children is the doctor's decision",
+    "Should be chosen with culture results where possible",
+    "Pregnancy: only on a doctor's advice when the benefit is judged to outweigh the risk",
+    "Breastfeeding: only on a doctor's advice"
+  ],
+  "forms": "Commonly marketed in India as 150 mg, 200 mg and 300 mg tablets and dry syrup.",
+  "storage": "Store sealed and dry at room temperature; use reconstituted syrup only within the period on the label.",
+  "tradeNote": "Faropenem is a restricted-use anti-infective. A chemist or wholesaler must record each supply in the Schedule H1 register with patient, prescriber and quantity details and retain it for the required period.",
+  "faq": [
+    {
+      "q": "Is faropenem a carbapenem?",
+      "a": "It is a penem, closely related but not identical to carbapenems such as meropenem. It is taken by mouth."
+    },
+    {
+      "q": "Why is faropenem in Schedule H1?",
+      "a": "To curb misuse of important antibiotics and slow resistance. The seller keeps a register of each prescription supply."
+    },
+    {
+      "q": "Can it be taken for a cold or sore throat?",
+      "a": "Most colds and many sore throats are viral, so an antibiotic does not help. A doctor should decide."
+    },
+    {
+      "q": "Is it safe with penicillin allergy?",
+      "a": "There is a possible cross-reaction. Tell your doctor exactly what happened with earlier antibiotics before taking it."
+    },
+    {
+      "q": "Why is it not approved in the US?",
+      "a": "The US FDA has not granted it approval. It has a long history of use in Japan and is approved in India."
+    }
+  ],
+  "hi": {
+    "name": "फैरोपेनेम",
+    "title": "फैरोपेनेम के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "फैरोपेनेम मुंह से ली जाने वाली penem antibiotic है। भारत में यह Schedule H1 दवा है और डॉक्टर की पर्ची के बिना नहीं दी जाती।",
+    "uses": [
+      "पेशाब का संक्रमण",
+      "सांस का संक्रमण",
+      "त्वचा का संक्रमण",
+      "दांत और ENT के कुछ संक्रमण"
+    ],
+    "howItWorks": "यह बैक्टीरिया की कोशिका दीवार बनने से रोकती है।",
+    "sideEffects": [
+      "दस्त",
+      "पेट दर्द",
+      "मितली",
+      "चकत्ते",
+      "गंभीर: सांस फूलना, सूजन"
+    ],
+    "precautions": [
+      "penicillin एलर्जी बताएं",
+      "valproate लेते हों तो बताएं",
+      "खूनी दस्त पर तुरंत डॉक्टर",
+      "पूरा course डॉक्टर के अनुसार",
+      "गर्भावस्था: डॉक्टर फायदा जोखिम से ज़्यादा समझें तभी",
+      "स्तनपान: केवल डॉक्टर की सलाह पर"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह वायरल बुखार में काम करती है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "Schedule H1 का मतलब?",
+        "a": "दुकानदार को बिक्री का रजिस्टर रखना होता है।"
+      },
+      {
+        "q": "क्या बची गोलियां बाद में लें?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "क्या बच्चों को दे सकते हैं?",
+        "a": "केवल बाल रोग विशेषज्ञ की सलाह पर।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "PMDA Japan: Farom (faropenem) tablets package insert",
+      "url": "https://www.info.pmda.go.jp/downfiles/ph/GUI/730155_6139001F1028_3_00G.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

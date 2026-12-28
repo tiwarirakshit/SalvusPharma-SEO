@@ -3,11 +3,13 @@ import Image from 'next/image';
 import { notFound } from 'next/navigation';
 import { api, formatMrp } from '@/lib/api';
 import { abs, SITE_NAME } from '@/lib/site';
-import { breadcrumbLd, buildMetadata, JsonLd } from '@/lib/seo';
-import { Breadcrumbs, ProductCard, Badge, MoleculeArt, SectionHeader, buttonClass, Arrow } from '@/components/ui';
+import { breadcrumbLd, buildMetadata, faqLd, JsonLd } from '@/lib/seo';
+import { Breadcrumbs, FaqList, ProductCard, Section, Badge, MoleculeArt, SectionHeader, buttonClass, Arrow } from '@/components/ui';
 import { Reveal } from '@/components/motion';
 import { AuroraBackground } from '@/components/ui/AuroraBackground';
 import { InquiryButton } from '@/components/Inquiry';
+import { graph, paths } from '@/lib/graph';
+import { LinkCloud, ProductRail } from '@/components/Links';
 import { waLink } from '@/lib/site';
 import type { CSSProperties } from 'react';
 
@@ -20,7 +22,7 @@ export async function generateStaticParams() {
 }
 
 export async function generateMetadata({ params }: P) {
-  const p = await api.product((await params).slug);
+  const p = (await graph.product((await params).slug))?.product;
   if (!p) return { title: 'Product not found', robots: { index: false } };
   return buildMetadata({
     title: p.metaTitle || `${p.name} (${p.composition}) | ${p.dosageForm.name}`,
@@ -31,24 +33,35 @@ export async function generateMetadata({ params }: P) {
 
 export default async function ProductPage({ params }: P) {
   const { slug } = await params;
-  const p = await api.product(slug);
-  if (!p) notFound();
+  const g = await graph.product(slug);
+  if (!g) notFound();
+  const p = g.product;
   const path = `/products/${p.slug}`;
   const crumbs = [{ name: 'Home', path: '/' }, { name: 'Products', path: '/products' }, { name: p.name, path }];
   const rows: [string, React.ReactNode][] = [
-    ['Composition', p.composition], ['Dosage form', p.dosageForm.name],
+    ['Composition', p.composition], ['Strength', p.strength || '-'], ['Dosage form', p.dosageForm.name],
+    ['Dosage form link', <Link key="f" className="link-u font-medium text-accent" href={paths.form(p.dosageForm.slug)}>All {p.dosageForm.name} products</Link>],
+    ...(p.therapeuticCategory ? ([['Therapeutic category', <Link key="c" className="link-u font-medium text-accent" href={paths.category(p.therapeuticCategory.slug)}>{p.therapeuticCategory.name}</Link>]] as [string, React.ReactNode][]) : []),
     ['Division', <Link key="d" className="link-u font-medium text-accent" href={`/divisions/${p.division.slug}`}>{p.division.name}</Link>],
     ['Packing', p.packing ?? '-'], ['MRP', formatMrp(p.mrp) ?? 'On request'], ['Indications', p.indications ?? '-'], ['Quality', p.whoGmpNotes ?? 'Manufactured in a WHO-GMP certified facility'],
   ];
+  // Answers come only from the product record; admin-entered FAQs replace them.
+  const mrp = formatMrp(p.mrp);
+  const faq = p.faq?.length ? p.faq : [
+    { q: `What is the composition of ${p.name}?`, a: `${p.name} contains ${p.composition}. It is supplied as ${p.dosageForm.name.toLowerCase()}${p.packing ? ` in ${p.packing} packing` : ''}.` },
+    ...(p.indications ? [{ q: `What is ${p.name} used for?`, a: p.indications }] : []),
+    ...(mrp ? [{ q: `What is the MRP of ${p.name}?`, a: `The listed MRP of ${p.name} is ${mrp}${p.packing ? ` for ${p.packing}` : ''}. Ask for the current price list before ordering, because prices can change.` }] : []),
+    { q: `Can I get a PCD franchise for ${p.name}?`, a: `${p.name} is part of the ${p.division.name} division. Send your district and drug licence details to check whether the territory is open.` },
+  ];
   const drug = {
     '@type': ['Product', 'Drug'], name: p.name, url: abs(path), description: p.indications || p.composition,
-    image: p.imageUrl || undefined, brand: { '@type': 'Brand', name: SITE_NAME }, manufacturer: { '@id': `${abs('/')}#org` },
+    image: p.imageUrl || undefined, brand: { '@type': 'Brand', name: SITE_NAME }, manufacturer: { '@id': `${abs('')}/#org` },
     activeIngredient: p.molecules.map((m) => m.name).join(', ') || p.composition, dosageForm: p.dosageForm.name, category: p.division.name,
     ...(p.mrp ? { offers: { '@type': 'Offer', priceCurrency: 'INR', price: String(p.mrp), availability: 'https://schema.org/InStock', url: abs(path) } } : {}),
   };
   return (
     <>
-      <JsonLd data={[breadcrumbLd(crumbs), drug]} />
+      <JsonLd data={[breadcrumbLd(crumbs), drug, faqLd(faq)]} />
       <header className="page-hero theme-dark">
         <AuroraBackground />
         <div className="container-x grid items-center gap-10 pb-16 pt-32 sm:pt-40 lg:grid-cols-[1.3fr_1fr] lg:pb-24">
@@ -112,15 +125,14 @@ export default async function ProductPage({ params }: P) {
           </div>
         </aside>
       </article>
-      {p.related?.length > 0 && (
-        <section className="border-t border-border bg-surface-2/60 py-14 sm:py-20">
-          <div className="container-x">
-            <SectionHeader eyebrow="Keep exploring" title="Related *products*" as="h2" className="mb-10" />
-            
-            <div className="snap-row -mx-4 px-4 sm:-mx-6 sm:px-6">{p.related.slice(0, 8).map((r) => <div key={r.id} className="h-auto"><ProductCard p={r} /></div>)}</div>
-          </div>
-        </section>
-      )}
+      <Section eyebrow="Answers" title={`${p.name}: common *questions*`}><div className="max-w-3xl"><FaqList faq={faq} /></div></Section>
+      <ProductRail eyebrow="Same molecule" title={`More products with *${p.molecules.map((m) => m.name).join(' + ') || 'this molecule'}*`} items={g.sameMolecule} tone="alt" more={p.molecules[0] && { href: paths.molecule(p.molecules[0].slug), label: `All ${p.molecules[0].name} formulations` }} />
+      <ProductRail eyebrow="Other dosage forms" title="Same molecule, *different form*" items={g.otherForms} />
+      <ProductRail eyebrow={p.dosageForm.name} title={`More *${p.dosageForm.name}* products`} items={g.sameDosageForm} tone="alt" more={{ href: paths.form(p.dosageForm.slug), label: `All ${p.dosageForm.name} products` }} />
+      <ProductRail eyebrow={p.division.name} title={`From the *${p.division.name}* division`} items={g.sameDivision} more={{ href: paths.division(p.division.slug), label: `Browse ${p.division.name}` }} />
+      {p.therapeuticCategory && <ProductRail eyebrow="Same usage" title={`Used in *${p.therapeuticCategory.name}*`} items={g.sameCategory} tone="alt" more={{ href: paths.category(p.therapeuticCategory.slug), label: `All ${p.therapeuticCategory.name}` }} />}
+      <ProductRail eyebrow="Featured" title="Featured *products*" items={g.featured} />
+      <LinkCloud tone="alt" eyebrow="PCD franchise" title={`${p.name} PCD franchise by *state*`} items={g.states} href={(s) => paths.scope(paths.product(p.slug), s.slug)} suffix={`${p.name} PCD franchise`} all={{ href: '/pcd-pharma-franchise', label: 'All franchise states' }} />
     </>
   );
 }

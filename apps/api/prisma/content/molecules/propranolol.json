@@ -1,0 +1,133 @@
+{
+  "slug": "propranolol",
+  "name": "Propranolol",
+  "therapeuticClass": "Non-selective beta blocker",
+  "category": "cardiovascular-hypertension",
+  "aliases": [
+    "Propranolol hydrochloride"
+  ],
+  "metaTitle": "Propranolol: Uses, Side Effects, Cautions",
+  "metaDescription": "Propranolol for blood pressure, angina, migraine prevention, rhythm and tremor: asthma warning, stopping safely, side effects, forms.",
+  "description": "Propranolol is a non-selective beta blocker. It is used for high blood pressure, angina, certain heart rhythm problems, essential tremor and to prevent migraine, among other labelled uses. It must not be used in asthma, and stopping it suddenly can trigger chest pain or a heart attack in people with heart disease.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Propranolol blocks beta-1 receptors in the heart, slowing rate and force, and beta-2 receptors in lungs and blood vessels. It crosses into the brain, which may help migraine and tremor. Blocking beta-2 is why it can tighten the airways.",
+  "uses": [
+    "Hypertension",
+    "Angina pectoris",
+    "Prevention of common migraine",
+    "Certain heart rhythm disorders",
+    "Essential tremor",
+    "Secondary prevention after heart attack"
+  ],
+  "sideEffects": {
+    "common": [
+      "Slow pulse",
+      "Tiredness",
+      "Cold hands and feet",
+      "Dizziness",
+      "Sleep disturbance or vivid dreams"
+    ],
+    "serious": [
+      "Bronchospasm",
+      "Heart failure or heart block",
+      "Very low blood pressure",
+      "Hidden low blood sugar in diabetes",
+      "Angina or heart attack on sudden withdrawal",
+      "Severe skin reaction"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in asthma, cardiogenic shock and heart block beyond first degree",
+    "Contraindicated in marked slow pulse",
+    "Taper over weeks; do not stop abruptly",
+    "Masks low sugar and overactive thyroid signs",
+    "Interacts with verapamil, diltiazem and some rhythm drugs",
+    "Tell the anaesthetist before surgery",
+    "Ask the doctor before use in pregnancy or breastfeeding"
+  ],
+  "forms": "Commonly marketed in India as 10 mg, 20 mg and 40 mg tablets, extended-release forms and combinations.",
+  "storage": "Keep in the pack, below the label temperature, away from moisture and out of the reach of children.",
+  "tradeNote": "A multi-purpose product prescribed by physicians, cardiologists, neurologists and psychiatrists. Keep immediate and extended-release strengths apart and supply on prescription, as the reason for use is not obvious from the strength.",
+  "faq": [
+    {
+      "q": "What is propranolol used for?",
+      "a": "Blood pressure, angina, rhythm problems, tremor and migraine prevention, depending on what your doctor is treating."
+    },
+    {
+      "q": "Can asthma patients take propranolol?",
+      "a": "No. It can cause severe airway narrowing."
+    },
+    {
+      "q": "Does propranolol treat anxiety?",
+      "a": "Some doctors use it for physical symptoms such as shaking, but that is not a main labelled indication in the US."
+    },
+    {
+      "q": "Why must it not be stopped suddenly?",
+      "a": "Rebound can worsen angina or cause a heart attack. A doctor reduces it over weeks."
+    },
+    {
+      "q": "Does it help an ongoing migraine?",
+      "a": "No. It is used to reduce how often attacks happen."
+    }
+  ],
+  "hi": {
+    "name": "प्रोप्रानोलोल",
+    "title": "प्रोप्रानोलोल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "प्रोप्रानोलोल beta blocker दवा है, जो BP, angina, धड़कन की कुछ समस्याओं, कंपन और migraine से बचाव में दी जाती है। दमा के मरीज न लें।",
+    "uses": [
+      "हाई BP",
+      "angina",
+      "migraine से बचाव",
+      "धड़कन की कुछ गड़बड़ियां",
+      "essential tremor",
+      "heart attack के बाद दोबारा बचाव"
+    ],
+    "howItWorks": "यह beta receptor रोककर धड़कन धीमी करती है और दिल पर भार घटाती है।",
+    "sideEffects": [
+      "धीमी नाड़ी",
+      "थकान",
+      "ठंडे हाथ-पैर",
+      "गंभीर: सांस फूलना",
+      "heart block"
+    ],
+    "precautions": [
+      "दमा, heart block या बहुत धीमी नाड़ी में न लें",
+      "अचानक बंद न करें",
+      "डायबिटीज में sugar पर नजर रखें",
+      "verapamil के साथ सावधानी",
+      "गर्भावस्था या स्तनपान में लेने से पहले डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "क्या दमा के मरीज ले सकते हैं?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "अचानक बंद करें तो?",
+        "a": "angina या heart attack का खतरा।"
+      },
+      {
+        "q": "क्या migraine का दर्द तुरंत रोकती है?",
+        "a": "नहीं, यह बचाव के लिए है।"
+      },
+      {
+        "q": "sugar के मरीज?",
+        "a": "low sugar के लक्षण छिप सकते हैं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Propranolol hydrochloride extended-release capsules prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=efd11401-802b-4ef1-93b2-f646daf598b3"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Propranolol",
+      "url": "https://medlineplus.gov/druginfo/meds/a682607.html"
+    },
+    {
+      "title": "CDSCO: Drugs Rules, 1945, compiled up to July 2024 (Schedules G and H)",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/drug_rules/Drugs%20Rules%201945_2024%2009.pdf"
+    }
+  ]
+}

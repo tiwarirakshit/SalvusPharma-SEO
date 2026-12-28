@@ -1,0 +1,132 @@
+{
+  "slug": "aceclofenac-cyclobenzaprine",
+  "name": "Aceclofenac + Cyclobenzaprine",
+  "therapeuticClass": "NSAID + centrally acting muscle relaxant",
+  "category": "analgesics-nsaids",
+  "aliases": [
+    "Cyclobenzaprine and aceclofenac"
+  ],
+  "metaTitle": "Aceclofenac + Cyclobenzaprine: Uses, Safety",
+  "metaDescription": "Aceclofenac with cyclobenzaprine is used for short-term painful muscle spasm. Read what each adds, serious cautions and the India position.",
+  "components": [
+    "aceclofenac"
+  ],
+  "regulatoryNote": "CDSCO's public notice of 22 May 2019 on Kokate Committee combinations lists aceclofenac 200 mg + cyclobenzaprine 15 mg sustained release bilayer tablets with a Phase IV study condition. We did not find this pair in the prohibition lists checked in December 2026. Other strengths may have a different status, so check before trading.",
+  "description": "Aceclofenac + cyclobenzaprine is a combination of a pain and inflammation medicine with a muscle relaxant. It is used for a short period in painful muscle spasm, such as acute low back or neck pain. It can cause drowsiness and carries NSAID risks for the stomach, heart and kidneys. It needs a prescription.",
+  "schedule": "",
+  "mechanism": "Aceclofenac blocks cyclo-oxygenase enzymes, reducing the prostaglandins that drive pain and swelling. Cyclobenzaprine does not act on the muscle itself. It works in the brain stem to reduce the excess muscle activity behind spasm, and it is chemically close to tricyclic antidepressants, which explains its sedation and dry mouth.",
+  "uses": [
+    "Short-term relief of acute painful muscle spasm, such as low back or neck pain"
+  ],
+  "sideEffects": {
+    "common": [
+      "Drowsiness",
+      "Dry mouth",
+      "Dizziness",
+      "Constipation",
+      "Indigestion or nausea"
+    ],
+    "serious": [
+      "Stomach bleeding or ulcer",
+      "Heart attack or stroke risk with NSAIDs",
+      "Kidney injury",
+      "Heart rhythm disturbance",
+      "Serotonin syndrome with serotonergic medicines",
+      "Severe skin or allergic reaction"
+    ]
+  },
+  "precautions": [
+    "Not with MAO inhibitors or within 14 days of stopping one",
+    "Not after a recent heart attack, or with heart block, rhythm disorders, heart failure or overactive thyroid",
+    "Not with active stomach ulcer or bleeding, or established heart or vascular disease",
+    "Avoid in significant liver disease and usually in older people",
+    "Use care with glaucoma or urinary retention",
+    "Do not drive if sleepy, and avoid alcohol and other sedatives",
+    "Pregnancy: avoid; it must not be taken in the last three months, and is avoided from around 20 weeks",
+    "Breastfeeding: avoid unless a doctor decides the benefit outweighs the risk"
+  ],
+  "forms": "Commonly marketed in India as sustained release tablets with aceclofenac 200 mg and cyclobenzaprine 15 mg. Check the label for any other strength.",
+  "storage": "Store as directed on the pack, usually at room temperature, away from moisture, heat and direct light, and out of the reach of children.",
+  "tradeNote": "This sits in the pain and muscle relaxant segment, prescribed by orthopaedic surgeons and physicians for short courses. It is a sedating combination, so it should be supplied only against a prescription. Check the approval of each strength before stocking it.",
+  "faq": [
+    {
+      "q": "Why is cyclobenzaprine added to aceclofenac?",
+      "a": "Aceclofenac treats pain and inflammation. Cyclobenzaprine reduces muscle spasm. Together they are used when both are present."
+    },
+    {
+      "q": "How long can this combination be taken?",
+      "a": "It is meant for short courses. Cyclobenzaprine labelling limits use to about two or three weeks. Your doctor decides the duration."
+    },
+    {
+      "q": "Can I drive after taking it?",
+      "a": "It often causes sleepiness and dizziness. Avoid driving or operating machines until you know it does not affect you."
+    },
+    {
+      "q": "Who should not take aceclofenac with cyclobenzaprine?",
+      "a": "People with recent heart attack, rhythm problems, heart failure, active ulcer, or those on MAO inhibitors should not. Older people need particular caution."
+    },
+    {
+      "q": "Is it approved in India?",
+      "a": "CDSCO's 2019 Kokate Committee notice lists aceclofenac 200 mg with cyclobenzaprine 15 mg sustained release tablets, with a Phase IV study condition. Confirm the status of the exact product."
+    }
+  ],
+  "hi": {
+    "name": "एसिक्लोफेनाक + साइक्लोबेंज़ाप्रीन",
+    "title": "एसिक्लोफेनाक + साइक्लोबेंज़ाप्रीन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह दर्द और सूजन की दवा तथा मांसपेशी ढीली करने वाली दवा का combination है। अचानक कमर या गर्दन की अकड़न में थोड़े समय के लिए दिया जाता है। पर्ची जरूरी है।",
+    "uses": [
+      "कमर या गर्दन की अचानक दर्दभरी मांसपेशी जकड़न में थोड़े समय की राहत"
+    ],
+    "howItWorks": "एसिक्लोफेनाक दर्द पैदा करने वाले prostaglandin घटाती है और साइक्लोबेंज़ाप्रीन दिमाग के स्तर पर spasm कम करती है।",
+    "sideEffects": [
+      "नींद आना",
+      "मुंह सूखना",
+      "चक्कर",
+      "गंभीर: पेट से खून, दिल की धड़कन में गड़बड़ी"
+    ],
+    "precautions": [
+      "दिल की बीमारी, धड़कन की गड़बड़ी, heart block, overactive thyroid या अल्सर में न लें",
+      "MAO inhibitor के साथ या उसे बंद करने के 14 दिन के भीतर न लें",
+      "नींद आए तो गाड़ी न चलाएं",
+      "बुज़ुर्ग डॉक्टर से पूछें",
+      "गर्भावस्था: न लें; लगभग 20 हफ्ते के बाद बचें और आखिरी तीन महीनों में बिल्कुल न लें",
+      "स्तनपान: डॉक्टर फायदा ज़्यादा न समझें तो न लें"
+    ],
+    "faq": [
+      {
+        "q": "यह combination कब दिया जाता है?",
+        "a": "दर्द के साथ मांसपेशी जकड़न होने पर, थोड़े समय के लिए।"
+      },
+      {
+        "q": "क्या इससे नींद आती है?",
+        "a": "हां, अक्सर। गाड़ी चलाने से बचें।"
+      },
+      {
+        "q": "कितने दिन ले सकते हैं?",
+        "a": "डॉक्टर के बताए दिन तक। आम तौर पर दो-तीन हफ्ते से ज्यादा नहीं।"
+      },
+      {
+        "q": "पेट में जलन हो तो?",
+        "a": "डॉक्टर को बताएं। काला मल या खून की उल्टी हो तो तुरंत अस्पताल जाएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO public notice, 22 May 2019: FDCs in category d of the Kokate Committee report",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadPublic_NoticesFiles/22.05.2019_Public%20Notice.pdf"
+    },
+    {
+      "title": "DailyMed: Cyclobenzaprine extended-release capsules prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3902123b-1365-ac3c-0934-afff9eeeb1bd"
+    },
+    {
+      "title": "emc: Aceclofenac 100 mg tablets SmPC",
+      "url": "https://www.medicines.org.uk/emc/product/6578/smpc"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Cyclobenzaprine",
+      "url": "https://medlineplus.gov/druginfo/meds/a682514.html"
+    }
+  ]
+}

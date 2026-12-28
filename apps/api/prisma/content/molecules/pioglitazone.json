@@ -1,0 +1,126 @@
+{
+  "slug": "pioglitazone",
+  "name": "Pioglitazone",
+  "therapeuticClass": "Thiazolidinedione antidiabetic",
+  "category": "antidiabetics",
+  "aliases": [
+    "Pioglitazone hydrochloride"
+  ],
+  "metaTitle": "Pioglitazone: Uses, Side Effects, Warnings",
+  "metaDescription": "Pioglitazone for type 2 diabetes: how it improves insulin action, heart failure and bladder cancer warnings, and the Indian position.",
+  "regulatoryNote": "Permitted with conditions. India suspended pioglitazone in June 2013 and revoked the suspension in July 2013 (G.S.R. 520(E), 31 July 2013) on condition that the insert carries a boxed bladder cancer warning and says it should not be used as first-line therapy. Check the current CDSCO position, and verify every fixed-dose combination separately.",
+  "description": "Pioglitazone is a medicine for type 2 diabetes that helps the body respond better to its own insulin. It is used with diet and exercise, but Indian conditions say not as first-line therapy. It can cause or worsen heart failure, and carries bladder cancer and fracture cautions. India suspended it briefly in 2013 and then restored it with warnings.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Pioglitazone activates PPAR-gamma receptors in fat, muscle and liver. This improves insulin sensitivity, increases glucose uptake and reduces liver glucose output. It needs insulin already present, so it is not useful in type 1 diabetes, and its full effect takes weeks.",
+  "uses": [
+    "Type 2 diabetes, with diet and exercise, not as first-line therapy (Indian condition); used alone or with metformin, a sulphonylurea or insulin"
+  ],
+  "sideEffects": {
+    "common": [
+      "Upper respiratory infection",
+      "Headache",
+      "Muscle pain",
+      "Weight gain",
+      "Ankle swelling"
+    ],
+    "serious": [
+      "Heart failure",
+      "Bladder cancer",
+      "Liver failure",
+      "Bone fractures, especially in women",
+      "Macular oedema",
+      "Low sugar with insulin or sulphonylureas"
+    ]
+  },
+  "precautions": [
+    "Do not start in NYHA class III or IV heart failure",
+    "Avoid with active or past bladder cancer and unexplained blood in urine",
+    "Not for type 1 diabetes or ketoacidosis",
+    "Check liver function; stop if injury is confirmed",
+    "Report breathlessness, rapid weight gain or swelling at once",
+    "Gemfibrozil and rifampicin change its levels",
+    "Pregnancy: should not be used without specialist advice; tell the doctor early, as diabetes treatment usually changes",
+    "Breastfeeding: avoid; it is not known whether it passes into human milk"
+  ],
+  "forms": "Commonly marketed in India as 7.5 mg, 15 mg and 30 mg tablets and fixed-dose combinations with other antidiabetics.",
+  "storage": "Store as printed on the pack, protected from moisture and light, out of the reach of children.",
+  "tradeNote": "A diabetes segment product with chronic refills from physicians and diabetologists. Check that each pack and insert carries the required warning, verify any combination against the CDSCO list and supply on prescription.",
+  "faq": [
+    {
+      "q": "Is pioglitazone banned in India?",
+      "a": "No. It was suspended in June 2013 and restored in July 2013 with a boxed warning and use conditions."
+    },
+    {
+      "q": "Why is there a bladder cancer warning?",
+      "a": "Some studies linked longer exposure to a higher risk. People with current or past bladder cancer or unexplained blood in urine should not take it."
+    },
+    {
+      "q": "Why does pioglitazone cause swelling?",
+      "a": "It makes the body retain fluid, which can also worsen heart failure. Report swelling or breathlessness early."
+    },
+    {
+      "q": "Does it cause low blood sugar alone?",
+      "a": "Rarely on its own. The risk rises with insulin or sulphonylureas, whose doses may need reduction."
+    },
+    {
+      "q": "How soon does sugar fall?",
+      "a": "The effect builds over several weeks. Your doctor checks HbA1c after some months."
+    }
+  ],
+  "hi": {
+    "name": "पायोग्लिटाज़ोन",
+    "title": "पायोग्लिटाज़ोन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "पायोग्लिटाज़ोन टाइप 2 डायबिटीज की दवा है जो insulin का असर बेहतर करती है। हृदय विफलता और bladder cancer से जुड़ी चेतावनियां हैं।",
+    "uses": [
+      "टाइप 2 डायबिटीज, भोजन नियंत्रण और व्यायाम के साथ; भारत में पहली पसंद की दवा के रूप में नहीं"
+    ],
+    "howItWorks": "यह PPAR-gamma receptor के जरिए शरीर की insulin संवेदनशीलता बढ़ाती है।",
+    "sideEffects": [
+      "वजन बढ़ना",
+      "सूजन",
+      "सिरदर्द",
+      "गंभीर: हार्ट फेल्योर",
+      "bladder cancer (पेशाब में खून)"
+    ],
+    "precautions": [
+      "हार्ट फेल्योर में न लें",
+      "bladder cancer रहा हो या पेशाब में बिना कारण खून हो तो न लें",
+      "सांस फूलना या अचानक वजन बढ़ना बताएं",
+      "लिवर जांच कराएं",
+      "गर्भावस्था: विशेषज्ञ की सलाह बिना न लें; जल्दी बताएं, इलाज आम तौर पर बदला जाता है",
+      "स्तनपान: न लें; इंसानी दूध में जाती है या नहीं, पता नहीं"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह भारत में प्रतिबंधित है?",
+        "a": "नहीं, 2013 में रोक हटाकर चेतावनी जोड़ी गई।"
+      },
+      {
+        "q": "पैरों में सूजन हो तो?",
+        "a": "तुरंत डॉक्टर को बताएं।"
+      },
+      {
+        "q": "क्या टाइप 1 में काम करती है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "असर कब दिखता है?",
+        "a": "कुछ हफ्तों में।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Actos (pioglitazone) tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d2ddc491-88a9-4063-9150-443b4fa4330c"
+    },
+    {
+      "title": "PMC: review of the pioglitazone suspension and revocation in India",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5819025"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

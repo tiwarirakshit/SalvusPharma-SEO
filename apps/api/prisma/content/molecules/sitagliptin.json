@@ -1,0 +1,118 @@
+{
+  "slug": "sitagliptin",
+  "name": "Sitagliptin",
+  "therapeuticClass": "DPP-4 inhibitor",
+  "category": "antidiabetics",
+  "aliases": [
+    "Sitagliptin phosphate"
+  ],
+  "metaTitle": "Sitagliptin: Uses, Side Effects, Forms",
+  "metaDescription": "Sitagliptin is a DPP-4 inhibitor for type 2 diabetes. How it works, kidney dose needs, pancreatitis and joint pain warnings.",
+  "description": "Sitagliptin is an oral DPP-4 inhibitor used with diet and exercise to improve blood sugar in adults with type 2 diabetes. It can be used alone or with metformin and other medicines. It is not for type 1 diabetes or ketoacidosis, and the strength depends on kidney function.",
+  "schedule": "",
+  "mechanism": "Sitagliptin stops the DPP-4 enzyme from breaking down incretin hormones. The longer lasting GLP-1 and GIP prompt the pancreas to release insulin and hold back glucagon when glucose is high. Because the effect depends on glucose level, low sugar is uncommon when it is used alone.",
+  "uses": [
+    "Type 2 diabetes in adults, with diet and exercise, alone or with other diabetes medicines"
+  ],
+  "sideEffects": {
+    "common": [
+      "Stuffy or runny nose",
+      "Upper respiratory infection",
+      "Headache",
+      "Stomach discomfort",
+      "Low sugar with insulin or sulfonylurea"
+    ],
+    "serious": [
+      "Pancreatitis",
+      "Heart failure signals seen with the class",
+      "Acute kidney injury",
+      "Severe joint pain",
+      "Bullous pemphigoid and serious allergy"
+    ]
+  },
+  "precautions": [
+    "Lower strengths are needed in reduced kidney function",
+    "Stop and seek care for severe persistent abdominal pain",
+    "Ask about heart failure history",
+    "Reduce sulfonylurea or insulin only on medical advice if sugar runs low",
+    "Not for type 1 diabetes or ketoacidosis",
+    "Data in pregnancy are limited; tell the doctor if pregnant or planning, who will decide how to control sugar",
+    "It is not known whether it passes into breast milk, so ask the doctor before breastfeeding on it"
+  ],
+  "forms": "Commonly marketed in India as 25 mg, 50 mg and 100 mg film coated tablets, and in combinations with metformin, dapagliflozin, glimepiride or pioglitazone.",
+  "storage": "Store as directed on the pack, usually below 30°C, protected from moisture and light, and out of the reach of children.",
+  "tradeNote": "Sitagliptin is a high-volume diabetes line with many generic strengths, prescribed by diabetologists, physicians and endocrinologists. Range planning should follow local prescribing of plain tablets versus combinations.",
+  "faq": [
+    {
+      "q": "What is sitagliptin used for?",
+      "a": "It improves blood sugar control in adults with type 2 diabetes, along with diet and exercise."
+    },
+    {
+      "q": "Does sitagliptin cause weight gain?",
+      "a": "It is generally considered weight neutral. Diet and activity still influence your weight."
+    },
+    {
+      "q": "Can kidney patients take it?",
+      "a": "Yes with a lower strength when kidney function is reduced. Your doctor will check creatinine or eGFR."
+    },
+    {
+      "q": "What symptoms suggest pancreatitis?",
+      "a": "Severe, persistent abdominal pain, sometimes reaching the back, with or without vomiting. Seek care immediately."
+    },
+    {
+      "q": "Can it be taken with metformin?",
+      "a": "Yes, that is a common pairing when a doctor finds metformin alone is not enough."
+    }
+  ],
+  "hi": {
+    "name": "सिटाग्लिप्टिन",
+    "title": "सिटाग्लिप्टिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "सिटाग्लिप्टिन DPP-4 inhibitor है, जो type 2 diabetes में शुगर नियंत्रित करने के लिए अकेले या अन्य दवाओं के साथ दी जाती है।",
+    "uses": [
+      "वयस्कों में type 2 diabetes, अकेले या दूसरी शुगर की दवाओं के साथ"
+    ],
+    "howItWorks": "यह incretin हार्मोन को देर तक सक्रिय रखकर insulin बढ़ाती है।",
+    "sideEffects": [
+      "बंद नाक",
+      "सिरदर्द",
+      "पेट की तकलीफ़",
+      "गंभीर: तेज़ पेट दर्द",
+      "जोड़ों में तेज़ दर्द"
+    ],
+    "precautions": [
+      "किडनी रोग में खुराक घटती है",
+      "तेज़ पेट दर्द पर डॉक्टर के पास जाएं",
+      "type 1 diabetes में न लें",
+      "गर्भावस्था में जानकारी सीमित है; गर्भ या उसकी योजना बताएं, शुगर कैसे संभालनी है डॉक्टर तय करेंगे",
+      "यह पता नहीं कि दवा मां के दूध में जाती है या नहीं; स्तनपान से पहले डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "किस काम की है?",
+        "a": "type 2 diabetes की।"
+      },
+      {
+        "q": "क्या वज़न बढ़ता है?",
+        "a": "आम तौर पर नहीं।"
+      },
+      {
+        "q": "किडनी रोगी ले सकते हैं?",
+        "a": "कम खुराक में, डॉक्टर की सलाह पर।"
+      },
+      {
+        "q": "metformin के साथ?",
+        "a": "हां, डॉक्टर के कहने पर।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Januvia (sitagliptin) tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f85a48d0-0407-4c50-b0fa-7673a160bf01"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Sitagliptin",
+      "url": "https://medlineplus.gov/druginfo/meds/a606023.html"
+    }
+  ]
+}

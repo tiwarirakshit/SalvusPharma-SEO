@@ -1,0 +1,120 @@
+{
+  "slug": "coenzyme-q10",
+  "name": "Coenzyme Q10",
+  "therapeuticClass": "Nutraceutical antioxidant (ubiquinone)",
+  "category": "vitamins-minerals-nutraceuticals",
+  "aliases": [
+    "ubidecarenone",
+    "CoQ10",
+    "ubiquinone"
+  ],
+  "metaTitle": "Coenzyme Q10: Uses, Safety and Evidence",
+  "metaDescription": "Coenzyme Q10 (ubidecarenone) supplements: what the evidence shows, side effects, warfarin interaction and banned Indian combinations.",
+  "regulatoryNote": "Sold alone as a supplement. Clomiphene + ubidecarenone (2024), atorvastatin + ubidecarenone (2019) and a clomifene, ubidecarenone, zinc, folic acid, methylcobalamin, pyridoxine, lycopene, selenium, levocarnitine and arginine mix (2018) are prohibited.",
+  "description": "Coenzyme Q10, also called ubidecarenone, is a fat-soluble compound the body makes to produce energy in cells. It is sold as a supplement. It is sometimes used as an adjunct in some conditions, but evidence for most health claims is limited or inconclusive.",
+  "schedule": "",
+  "mechanism": "It carries electrons in the mitochondrial respiratory chain used to make ATP, and its reduced form acts as an antioxidant in cell membranes.",
+  "uses": [
+    "Nutritional supplementation"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Diarrhoea",
+      "Stomach upset",
+      "Insomnia",
+      "Loss of appetite"
+    ],
+    "serious": [
+      "Allergic rash",
+      "Possible reduced warfarin effect"
+    ]
+  },
+  "precautions": [
+    "May make warfarin less effective, so INR needs watching",
+    "Ask before use with blood pressure or diabetes medicines",
+    "Not a replacement for heart, fertility or cancer treatment",
+    "Safety in pregnancy and breastfeeding is not well established",
+    "Tell the oncologist before use during chemotherapy",
+    "Stop and report any allergy"
+  ],
+  "forms": "Sold as softgel capsules and tablets, commonly 30 mg to 300 mg, alone or in multi-ingredient supplements.",
+  "storage": "Keep capsules cool, dry and out of sunlight so that softgels do not stick or oxidise.",
+  "tradeNote": "Mostly a nutraceutical sale through cardiology, gynaecology and general practice. Check the FSSAI or drug licence on the pack, make no disease claims and avoid the combinations India has prohibited.",
+  "faq": [
+    {
+      "q": "What is coenzyme Q10 good for?",
+      "a": "For heart, muscle or fertility use, the evidence is not conclusive."
+    },
+    {
+      "q": "Can I take CoQ10 with warfarin?",
+      "a": "It can weaken warfarin action. Do not start it without your doctor and INR checks."
+    },
+    {
+      "q": "Does it improve fertility?",
+      "a": "Claims exist, but proof is limited. India prohibited the fixed combination of clomiphene with ubidecarenone."
+    },
+    {
+      "q": "Should it be taken with food?",
+      "a": "Taking it with a meal containing some fat helps absorption."
+    },
+    {
+      "q": "Is it a medicine or a supplement?",
+      "a": "Most Indian packs are supplements. Check the label licence."
+    }
+  ],
+  "hi": {
+    "name": "कोएंजाइम Q10",
+    "title": "कोएंजाइम Q10 के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "कोएंजाइम Q10 शरीर में ऊर्जा बनाने वाला तत्व है, जो supplement के रूप में बिकता है। ज़्यादातर दावों के प्रमाण सीमित हैं।",
+    "uses": [
+      "पोषण supplement"
+    ],
+    "howItWorks": "यह mitochondria में ऊर्जा बनने की कड़ी का हिस्सा है।",
+    "sideEffects": [
+      "मतली",
+      "दस्त",
+      "नींद न आना",
+      "गंभीर: allergy"
+    ],
+    "precautions": [
+      "warfarin लेते हों तो पहले पूछें",
+      "दवा की जगह न लें",
+      "गर्भावस्था में पूछें",
+      "कीमोथेरेपी में डॉक्टर को बताएं",
+      "स्तनपान में सुरक्षा पूरी तरह तय नहीं है; डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "क्या इससे दिल की बीमारी ठीक होती है?",
+        "a": "नहीं, यह इलाज का विकल्प नहीं।"
+      },
+      {
+        "q": "कब लें?",
+        "a": "भोजन के साथ।"
+      },
+      {
+        "q": "warfarin के साथ?",
+        "a": "डॉक्टर से पूछे बिना नहीं।"
+      },
+      {
+        "q": "क्या कोई combination banned है?",
+        "a": "हां, जैसे clomiphene के साथ।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "NCCIH: Coenzyme Q10",
+      "url": "https://www.nccih.nih.gov/health/coenzyme-q10"
+    },
+    {
+      "title": "Medical Dialogues: 156 FDCs prohibited in August 2024 (reproduces the notifications)",
+      "url": "https://medicaldialogues.in/news/industry/pharma/156-fdcs-banned-with-immediate-effect-declared-irrational-ministry-of-health-and-family-welfare-133619"
+    },
+    {
+      "title": "CDSCO: updated list of banned drugs",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadConsumer/Updated%20Banned%20Drugs%20List%20(1).pdf"
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "slug": "aceclofenac",
+  "description": "Aceclofenac is a non-steroidal anti-inflammatory drug (NSAID) used to relieve pain and inflammation in osteoarthritis, rheumatoid arthritis and ankylosing spondylitis. Like other NSAIDs, it can cause stomach bleeding and raise the risk of heart attack or stroke, so it is used only on a doctor's advice.",
+  "schedule": "",
+  "mechanism": "Aceclofenac reduces the body's production of prostaglandins, the chemical messengers that cause pain, swelling and fever. The same prostaglandins also protect the stomach lining and support kidney blood flow, which explains several of its important side effects and precautions. The relief lasts only while the medicine acts.",
+  "uses": [
+    "Pain and inflammation in osteoarthritis",
+    "Pain and inflammation in rheumatoid arthritis",
+    "Pain and stiffness in ankylosing spondylitis",
+    "Other painful conditions only where the approved product label and the doctor support it"
+  ],
+  "sideEffects": {
+    "common": [
+      "Indigestion or stomach pain",
+      "Nausea",
+      "Diarrhoea",
+      "Dizziness",
+      "Raised liver enzymes"
+    ],
+    "serious": [
+      "Stomach or intestinal ulcer, bleeding or perforation, which can be fatal",
+      "Heart attack or stroke, with higher risk at high doses or long use",
+      "Kidney injury and fluid retention",
+      "Severe skin reactions such as Stevens-Johnson syndrome",
+      "Serious allergic reactions, including asthma-like attacks"
+    ]
+  },
+  "precautions": [
+    "Major warning: NSAIDs carry cardiovascular and gastrointestinal risks; use the lowest effective amount for the shortest time",
+    "Not for people with active or repeated peptic ulcer, stomach bleeding or bleeding disorders",
+    "Not for people with established heart failure, ischaemic heart disease, peripheral arterial or cerebrovascular disease",
+    "Not for liver failure or kidney failure; caution in milder impairment and in older people",
+    "Pregnancy: contraindicated in the last three months; avoid earlier unless a doctor finds it clearly necessary. Breastfeeding: avoid unless a doctor decides the benefit outweighs the risk",
+    "Do not combine with other NSAIDs; tell the doctor about blood thinners, steroids, SSRIs, diuretics, blood pressure medicines, lithium or methotrexate",
+    "Do not use if aspirin or another painkiller has caused allergy or asthma"
+  ],
+  "forms": "Commonly seen as 100 mg film-coated tablets, controlled-release 200 mg tablets and fixed-dose combinations, for example with paracetamol. Check that any combination is currently permitted.",
+  "storage": "Store in a cool, dry place away from direct light, in the original pack, as directed on the label and out of reach of children.",
+  "tradeNote": "Aceclofenac belongs to the pain and anti-inflammatory segment, prescribed mainly by orthopaedic doctors, rheumatologists and general physicians. It is a prescription medicine in practice, so confirm the schedule warning printed on the pack and sell against a prescription. Check fixed-dose combinations against the current banned FDC list.",
+  "faq": [
+    {
+      "q": "What is aceclofenac used for?",
+      "a": "It is used for pain and inflammation in osteoarthritis, rheumatoid arthritis and ankylosing spondylitis. It relieves symptoms but does not cure the underlying joint disease. A doctor should decide whether it suits you."
+    },
+    {
+      "q": "Can aceclofenac cause stomach problems?",
+      "a": "Yes. It can cause indigestion, ulcers and bleeding, sometimes without warning. Black stools, vomiting blood or severe stomach pain need urgent medical care and the medicine should be stopped."
+    },
+    {
+      "q": "Is aceclofenac safe for heart patients?",
+      "a": "People with established heart failure, ischaemic heart disease or stroke-related disease should not take it. Those with high blood pressure, diabetes, high cholesterol or smoking need careful medical review first."
+    },
+    {
+      "q": "Can I take aceclofenac with paracetamol?",
+      "a": "Doctors do prescribe the two together and fixed-dose combinations are sold. Do not combine them on your own, and never add a second NSAID such as ibuprofen or diclofenac."
+    },
+    {
+      "q": "Can aceclofenac be taken during pregnancy?",
+      "a": "It is contraindicated in the third trimester and can affect the baby's kidneys and heart circulation. Tell your doctor if you are pregnant, planning pregnancy or breastfeeding."
+    }
+  ],
+  "hi": {
+    "name": "एसीक्लोफेनाक",
+    "title": "एसीक्लोफेनाक के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "एसीक्लोफेनाक एक NSAID (दर्द और सूजन कम करने वाली) दवा है, जो जोड़ों के दर्द और सूजन में दी जाती है। इससे पेट में अल्सर या खून आने और दिल के दौरे का खतरा हो सकता है, इसलिए इसे केवल डॉक्टर की सलाह पर ही लें।",
+    "uses": [
+      "ऑस्टियोआर्थराइटिस में दर्द और सूजन",
+      "रूमेटॉइड आर्थराइटिस में दर्द और सूजन",
+      "एंकायलोजिंग स्पॉन्डिलाइटिस में दर्द और अकड़न"
+    ],
+    "howItWorks": "यह शरीर में प्रोस्टाग्लैंडिन नाम के रसायन का बनना कम करती है, जिनसे दर्द और सूजन होती है। यही रसायन पेट की परत की रक्षा भी करते हैं, इसलिए पेट की परेशानी हो सकती है।",
+    "sideEffects": [
+      "पेट दर्द या बदहजमी, मितली, दस्त",
+      "चक्कर आना",
+      "गंभीर: पेट में अल्सर या खून आना, काला मल",
+      "गंभीर: हार्ट अटैक या स्ट्रोक का खतरा",
+      "गंभीर: किडनी पर असर, त्वचा पर गंभीर रिएक्शन"
+    ],
+    "precautions": [
+      "बड़ी चेतावनी: NSAID दवाओं से दिल और पेट-आंत के खतरे होते हैं; कम से कम असरदार मात्रा, कम से कम समय के लिए लें",
+      "पेट के सक्रिय या बार-बार होने वाले अल्सर, पेट में ब्लीडिंग या खून बहने की बीमारी में न लें",
+      "हार्ट फेल्योर, इस्कीमिक दिल की बीमारी, या पैरों अथवा दिमाग की नसों की बीमारी हो तो न लें",
+      "लिवर या किडनी फेल्योर में न लें; हल्की खराबी और बुजुर्गों में सावधानी रखें",
+      "गर्भावस्था: आखिरी तीन महीनों में बिल्कुल न लें; उससे पहले भी तब तक न लें जब तक डॉक्टर बहुत जरूरी न मानें। स्तनपान: जब तक डॉक्टर फायदा खतरे से ज्यादा न मानें, न लें",
+      "दूसरी NSAID दवाएं साथ न लें; खून पतला करने वाली दवा, स्टेरॉयड, SSRI, पेशाब की दवा, BP की दवा, lithium या methotrexate चल रही हो तो डॉक्टर को बताएं",
+      "aspirin या दूसरी दर्द की दवा से एलर्जी या अस्थमा हुआ हो तो न लें"
+    ],
+    "faq": [
+      {
+        "q": "एसीक्लोफेनाक किस काम आती है?",
+        "a": "यह गठिया और रीढ़ की कुछ बीमारियों में दर्द और सूजन कम करने के लिए दी जाती है। यह बीमारी को ठीक नहीं करती, लक्षण कम करती है। डॉक्टर की सलाह पर ही लें।"
+      },
+      {
+        "q": "क्या इससे पेट खराब हो सकता है?",
+        "a": "हां। बदहजमी, अल्सर या पेट से खून आ सकता है। काला मल, खून की उल्टी या तेज पेट दर्द हो तो दवा रोकें और तुरंत डॉक्टर के पास जाएं।"
+      },
+      {
+        "q": "क्या दिल के मरीज इसे ले सकते हैं?",
+        "a": "दिल की गंभीर बीमारी या स्ट्रोक से जुड़ी बीमारी वालों को यह नहीं लेनी चाहिए। BP, शुगर या कोलेस्ट्रॉल हो तो पहले डॉक्टर से पूछें।"
+      },
+      {
+        "q": "क्या प्रेगनेंसी में ले सकते हैं?",
+        "a": "आखिरी तीन महीनों में बिल्कुल नहीं। बाकी समय में भी केवल डॉक्टर के कहने पर ही लें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "emc SmPC: Preservex (aceclofenac) 100 mg film-coated tablets",
+      "url": "https://www.medicines.org.uk/emc/product/6578/smpc"
+    },
+    {
+      "title": "Swedish Medical Products Agency SmPC: aceclofenac 100 mg film-coated tablets",
+      "url": "https://docetp.mpa.se/LMF/Barcan%20film-coated%20tablet%20ENG%20SmPC_09001bee807a07bc.pdf"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "slug": "bethanechol",
+  "name": "Bethanechol",
+  "therapeuticClass": "Cholinergic (parasympathomimetic)",
+  "category": "urology-nephrology",
+  "aliases": [
+    "Bethanechol chloride"
+  ],
+  "metaTitle": "Bethanechol: Uses, Side Effects, Cautions",
+  "metaDescription": "Bethanechol helps the bladder empty in non-obstructive urinary retention. Read contraindications, side effects and available forms.",
+  "description": "Bethanechol is a cholinergic medicine that helps the bladder contract. It is used for urinary retention without any blockage, such as after surgery or childbirth, and for a weak, neurogenic bladder with retention. It must not be used where there is obstruction, asthma or peptic ulcer. Prescription use only.",
+  "schedule": "",
+  "mechanism": "Bethanechol stimulates muscarinic receptors in the parasympathetic nervous system. The bladder muscle contracts more strongly and its capacity to empty improves. It resists breakdown by cholinesterase, so it acts longer than acetylcholine. It also increases gut movement and secretions.",
+  "uses": [
+    "Acute non-obstructive urinary retention after surgery",
+    "Non-obstructive urinary retention after childbirth",
+    "Neurogenic atony of the bladder with retention"
+  ],
+  "sideEffects": {
+    "common": [
+      "Abdominal cramps",
+      "Nausea and belching",
+      "Diarrhoea",
+      "Sweating and flushing",
+      "Urinary urgency",
+      "Headache"
+    ],
+    "serious": [
+      "Fall in blood pressure with fast heart rate",
+      "Asthma attack or bronchial constriction"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in urinary or intestinal obstruction",
+    "Contraindicated in asthma, peptic ulcer and hyperthyroidism",
+    "Contraindicated with slow pulse, low blood pressure or coronary artery disease",
+    "Contraindicated in epilepsy and Parkinson's disease",
+    "Ganglion-blocking medicines with it can cause a severe fall in pressure",
+    "Use in pregnancy only when clearly needed",
+    "Breastfeeding: the doctor must decide whether to stop nursing or the medicine, as it is unknown whether it passes into milk"
+  ],
+  "forms": "Commonly marketed in India as 25 mg tablets; check the current pack for other strengths.",
+  "storage": "Store tightly closed at the temperature printed on the pack, away from children.",
+  "tradeNote": "Bethanechol is a niche urology product with modest but steady demand. Urologists, surgeons and gynaecologists are the main prescribers. Stock small quantities with good expiry and dispense only on prescription.",
+  "faq": [
+    {
+      "q": "What does bethanechol do for the bladder?",
+      "a": "It strengthens bladder contraction so urine can be passed when there is retention without a blockage."
+    },
+    {
+      "q": "Can bethanechol be used for an enlarged prostate?",
+      "a": "Not if the prostate is blocking urine flow. Forcing the bladder against an obstruction can cause harm."
+    },
+    {
+      "q": "Why is asthma a problem with bethanechol?",
+      "a": "It can tighten the airways and provoke an attack, so asthma is a contraindication."
+    },
+    {
+      "q": "What are the common effects of bethanechol?",
+      "a": "Cramps, nausea, diarrhoea, sweating, flushing and urinary urgency can occur, more so at higher amounts."
+    },
+    {
+      "q": "Is urinary retention an emergency?",
+      "a": "Sudden inability to pass urine with pain needs immediate medical care. Do not self-medicate."
+    }
+  ],
+  "hi": {
+    "name": "बेथानेकोल",
+    "title": "बेथानेकोल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "बेथानेकोल मूत्राशय को सिकुड़ने में मदद करने वाली दवा है। रुकावट न होने पर भी पेशाब रुक जाए, जैसे ऑपरेशन या प्रसव के बाद, तब दी जाती है।",
+    "uses": [
+      "ऑपरेशन के बाद पेशाब रुकना",
+      "प्रसव के बाद पेशाब रुकना",
+      "कमजोर neurogenic मूत्राशय"
+    ],
+    "howItWorks": "यह muscarinic रिसेप्टर को उत्तेजित कर मूत्राशय की मांसपेशी को सिकोड़ती है।",
+    "sideEffects": [
+      "पेट में मरोड़",
+      "दस्त",
+      "पसीना और गर्मी लगना",
+      "गंभीर: BP गिरना, दमा का दौरा"
+    ],
+    "precautions": [
+      "रुकावट हो तो न लें",
+      "दमा, अल्सर या थायरॉयड अधिकता में न लें",
+      "दिल की धमनी की बीमारी, धीमी नाड़ी, मिर्गी या Parkinson में न लें",
+      "डॉक्टर की पर्ची पर ही लें",
+      "गर्भावस्था में तभी लें जब साफ तौर पर जरूरी हो",
+      "स्तनपान: दूध में जाता है या नहीं पता नहीं; स्तनपान या दवा में से क्या रोकें, डॉक्टर तय करें"
+    ],
+    "faq": [
+      {
+        "q": "प्रोस्टेट बढ़ा हो तो क्या ले सकते हैं?",
+        "a": "रुकावट होने पर नहीं।"
+      },
+      {
+        "q": "पेशाब अचानक बंद हो तो क्या करें?",
+        "a": "तुरंत अस्पताल जाएं।"
+      },
+      {
+        "q": "क्या पसीना आना सामान्य है?",
+        "a": "हां, यह दवा का असर हो सकता है।"
+      },
+      {
+        "q": "क्या गर्भावस्था में लें?",
+        "a": "केवल डॉक्टर के निर्णय पर।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Bethanechol chloride tablets prescribing information or drug label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=80393410-dd51-4cac-b27c-50ece00cca37"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Bethanechol",
+      "url": "https://medlineplus.gov/druginfo/meds/a682849.html"
+    }
+  ]
+}

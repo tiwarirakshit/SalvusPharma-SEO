@@ -1,0 +1,130 @@
+{
+  "slug": "levofloxacin",
+  "name": "Levofloxacin",
+  "therapeuticClass": "Fluoroquinolone antibacterial",
+  "category": "antibacterials-antibiotics",
+  "aliases": [
+    "L-ofloxacin"
+  ],
+  "metaTitle": "Levofloxacin: Uses, Boxed Warnings, Forms",
+  "metaDescription": "Levofloxacin is a fluoroquinolone antibiotic. Approved infections, tendon, nerve and mood boxed warnings, interactions and Schedule H1 records.",
+  "description": "Levofloxacin is a fluoroquinolone antibiotic for certain bacterial infections of the lungs, sinuses, urinary tract, skin and prostate. It carries boxed warnings for disabling tendon, nerve and brain effects, so it is kept for cases where the benefit justifies the risk. It does not treat viral illness.",
+  "schedule": "Schedule H1 (prescription only, separate sale register)",
+  "mechanism": "Levofloxacin blocks bacterial DNA gyrase and topoisomerase IV, enzymes needed to copy and separate DNA, which kills susceptible bacteria. It is well absorbed by mouth and removed mainly by the kidneys.",
+  "uses": [
+    "Community and hospital acquired pneumonia",
+    "Complicated and uncomplicated skin infections",
+    "Urinary tract infection and pyelonephritis",
+    "Chronic bacterial prostatitis",
+    "Acute sinusitis or bronchitis flare when no suitable alternative exists"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Headache",
+      "Diarrhoea",
+      "Insomnia",
+      "Dizziness"
+    ],
+    "serious": [
+      "Tendon inflammation and rupture",
+      "Peripheral neuropathy",
+      "Seizures, confusion or psychiatric reactions",
+      "Worsening of myasthenia gravis",
+      "Aortic aneurysm or dissection",
+      "Dangerous blood sugar changes"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in quinolone hypersensitivity",
+    "Higher tendon risk over 60, with steroids and after transplant",
+    "Antacids, iron, zinc and sucralfate cut absorption",
+    "Adjust in kidney impairment",
+    "QT-prolonging medicines add risk; stop and contact a doctor at tendon pain or tingling",
+    "Avoid in myasthenia gravis; children need a specialist decision",
+    "Pregnancy and breastfeeding: tablets and infusion are generally avoided unless a specialist decides the benefit outweighs the risk; use eye drops only on a doctor's advice"
+  ],
+  "forms": "Commonly marketed in India as 250 mg, 500 mg and 750 mg tablets, infusion and eye drops.",
+  "storage": "Protect the infusion bottle from light and keep tablets at room temperature.",
+  "tradeNote": "A widely prescribed antibiotic, but listed in Schedule H1: record prescriber, patient and quantity for every retail supply and retain the register. Do not push it for coughs and colds.",
+  "faq": [
+    {
+      "q": "What is levofloxacin used for?",
+      "a": "Specific bacterial infections such as pneumonia, urinary and skin infections, chosen by a doctor, ideally with culture results."
+    },
+    {
+      "q": "Why does levofloxacin have a boxed warning?",
+      "a": "It can cause serious and sometimes permanent damage to tendons, nerves and mental health, even after short use."
+    },
+    {
+      "q": "Can I take it with antacids or iron?",
+      "a": "Not at the same time. Follow the gap your pharmacist advises."
+    },
+    {
+      "q": "Is it good for a cold or sore throat?",
+      "a": "No. Colds are viral, and needless use raises resistance and risk."
+    },
+    {
+      "q": "Why is it Schedule H1?",
+      "a": "India lists it in Schedule H1 to control antibiotic misuse, so pharmacies record each sale."
+    }
+  ],
+  "hi": {
+    "name": "लेवोफ्लॉक्सासिन",
+    "title": "लेवोफ्लॉक्सासिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "लेवोफ्लॉक्सासिन fluoroquinolone antibiotic है, जो कुछ बैक्टीरियल संक्रमणों में दी जाती है। इससे तंत्रिकाओं (nerves), tendon और दिमाग पर गंभीर असर हो सकता है। यह Schedule H1 दवा है।",
+    "uses": [
+      "निमोनिया",
+      "पेशाब का संक्रमण",
+      "त्वचा संक्रमण",
+      "prostate का बैक्टीरियल संक्रमण",
+      "sinusitis या bronchitis का बिगड़ना, जब दूसरी दवा न दी जा सके"
+    ],
+    "howItWorks": "यह बैक्टीरिया का DNA बनना रोकती है।",
+    "sideEffects": [
+      "मतली",
+      "सिरदर्द",
+      "नींद न आना",
+      "गंभीर: tendon टूटना, नसों में झनझनाहट"
+    ],
+    "precautions": [
+      "antacid और iron से अंतर रखें",
+      "गुर्दा रोग बताएं",
+      "tendon में दर्द हो तो तुरंत बताएं",
+      "myasthenia gravis या quinolone एलर्जी में न लें",
+      "गर्भावस्था और स्तनपान: विशेषज्ञ लाभ को जोखिम से ज्यादा न मानें तो गोली और infusion से आम तौर पर बचा जाता है; आंख की बूंद भी डॉक्टर की सलाह पर ही डालें"
+    ],
+    "faq": [
+      {
+        "q": "क्या सर्दी-जुकाम में लें?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "boxed warning क्यों?",
+        "a": "गंभीर और कभी स्थायी नुकसान का खतरा।"
+      },
+      {
+        "q": "antacid के साथ?",
+        "a": "एक साथ नहीं।"
+      },
+      {
+        "q": "क्या पर्ची जरूरी है?",
+        "a": "हां, और बिक्री का रिकॉर्ड रखा जाता है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Levofloxacin tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=05d179f5-b200-8597-e063-6394a90a10cc"
+    },
+    {
+      "title": "MedlinePlus: Levofloxacin",
+      "url": "https://medlineplus.gov/druginfo/meds/a697040.html"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

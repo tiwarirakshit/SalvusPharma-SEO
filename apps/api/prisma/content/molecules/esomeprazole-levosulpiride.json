@@ -1,0 +1,133 @@
+{
+  "slug": "esomeprazole-levosulpiride",
+  "name": "Esomeprazole + Levosulpiride",
+  "therapeuticClass": "PPI with prokinetic",
+  "category": "gastroenterology-antacids",
+  "aliases": [
+    "esomeprazole and levosulpiride capsules"
+  ],
+  "metaTitle": "Esomeprazole + Levosulpiride: Uses and Safety",
+  "metaDescription": "Esomeprazole with levosulpiride: what each part does, when doctors use it, prolactin and movement side effects, and the Indian status.",
+  "components": [
+    "esomeprazole",
+    "levosulpiride"
+  ],
+  "regulatoryNote": "CDSCO's list of approved fixed dose combinations shows esomeprazole 40 mg with levosulpiride 75 mg sustained release (2014) for short-term treatment of GERD in adults not responding to a PPI alone. The pair was not on the prohibited lists we checked in December 2026. Confirm any other strength with CDSCO.",
+  "description": "Esomeprazole with levosulpiride pairs an acid-reducing proton pump inhibitor with a dopamine-blocking prokinetic. Doctors use it for a short time in adults whose reflux disease has not responded to a proton pump inhibitor alone. It is not needed for simple acidity. It should be taken only on a registered medical practitioner's prescription.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Esomeprazole blocks the proton pump in stomach lining cells, so less acid is made. Levosulpiride blocks dopamine D2 receptors in the gut and brain, which helps the stomach empty and reduces nausea. The same brain action explains its effect on prolactin and movement.",
+  "uses": [
+    "Short-term treatment of gastro-oesophageal reflux disease in adults that has not responded to a proton pump inhibitor alone"
+  ],
+  "sideEffects": {
+    "common": [
+      "Headache",
+      "Diarrhoea or constipation",
+      "Drowsiness",
+      "Gas or abdominal pain",
+      "Breast tenderness"
+    ],
+    "serious": [
+      "Milk discharge, missed periods or breast enlargement",
+      "Tremor, stiffness or unusual movements",
+      "Heart rhythm disturbance",
+      "Severe skin reaction",
+      "Low magnesium or fracture with long use"
+    ]
+  },
+  "precautions": [
+    "Avoid in pheochromocytoma, epilepsy, mania and prolactin-dependent breast tumour",
+    "Avoid in pregnancy and breastfeeding unless the doctor decides otherwise",
+    "Stomach bleeding, obstruction or perforation must be ruled out before a prokinetic",
+    "Care with other sedatives, antipsychotics and medicines that prolong QT",
+    "Esomeprazole should not be taken with rilpivirine and can weaken clopidogrel",
+    "Long courses need review"
+  ],
+  "forms": "Commonly marketed in India as capsules containing esomeprazole with sustained-release levosulpiride, often 40 mg with 75 mg.",
+  "storage": "Keep the capsules in the original strip below the temperature printed on the pack, dry and away from children.",
+  "tradeNote": "This is a gastrointestinal combination prescribed mainly by physicians and gastroenterologists. It is a Schedule H medicine, so dispense only on prescription and keep batch-wise purchase and sale records.",
+  "faq": [
+    {
+      "q": "Why add levosulpiride to esomeprazole?",
+      "a": "Esomeprazole lowers acid but does little to move food out of the stomach. Levosulpiride adds that movement and anti-nausea effect for people whose bloating or regurgitation continues."
+    },
+    {
+      "q": "Can it cause periods to stop or breast discharge?",
+      "a": "Yes, levosulpiride can raise prolactin and cause these effects, and breast enlargement in men. They are usually reversible, but tell your doctor promptly."
+    },
+    {
+      "q": "Is this combination approved in the US?",
+      "a": "Levosulpiride is not an approved drug in the United States. It is licensed in some countries including Italy and is marketed in India."
+    },
+    {
+      "q": "Can it be taken for months?",
+      "a": "It is meant for a reviewed course. Longer use raises concerns about hormonal and movement effects from levosulpiride, and bone and magnesium effects from the PPI."
+    },
+    {
+      "q": "Does it make you sleepy?",
+      "a": "It can. Avoid driving until you know how it affects you, and do not mix it with alcohol or sleeping medicines without advice."
+    }
+  ],
+  "hi": {
+    "name": "एसोमेप्राज़ोल + लेवोसल्पिराइड",
+    "title": "एसोमेप्राज़ोल + लेवोसल्पिराइड के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह पेट का एसिड घटाने वाली और पेट को जल्दी खाली करने वाली दो दवाओं का मिश्रण है, जो अकेली PPI से आराम न मिलने वाले reflux में डॉक्टर की पर्ची पर कम समय के लिए दिया जाता है।",
+    "uses": [
+      "वयस्कों में GERD (acid reflux) का कम समय का इलाज, जब अकेली PPI से आराम न मिले"
+    ],
+    "howItWorks": "एसोमेप्राज़ोल एसिड बनना घटाता है और लेवोसल्पिराइड पेट की गति बढ़ाता है।",
+    "sideEffects": [
+      "सिरदर्द",
+      "दस्त या कब्ज",
+      "नींद आना",
+      "स्तन से दूध आना या माहवारी रुकना",
+      "हाथ कांपना"
+    ],
+    "precautions": [
+      "गर्भावस्था और स्तनपान में खुद से न लें",
+      "मिर्गी, mania, pheochromocytoma या prolactin से जुड़े स्तन कैंसर में न लें",
+      "clopidogrel, rilpivirine या दिल की धड़कन पर असर वाली दवा लेते हों तो बताएं",
+      "लंबे समय तक बिना जांच न लें"
+    ],
+    "faq": [
+      {
+        "q": "क्या इससे माहवारी पर असर पड़ता है?",
+        "a": "हां, prolactin बढ़ने से माहवारी रुक सकती है। डॉक्टर को बताएं।"
+      },
+      {
+        "q": "क्या साधारण एसिडिटी में यह जरूरी है?",
+        "a": "आम तौर पर नहीं।"
+      },
+      {
+        "q": "क्या इससे नींद आती है?",
+        "a": "आ सकती है, गाड़ी चलाते समय सावधानी रखें।"
+      },
+      {
+        "q": "कितने दिन लेनी चाहिए?",
+        "a": "जितने दिन डॉक्टर ने लिखा हो।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Esomeprazole magnesium delayed-release capsules",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4a7f3a55-862f-111f-e063-6294a90a6a44"
+    },
+    {
+      "title": "Levosulpiride (Levobren) technical sheet, Italy (reproduced by Torrinomedica)",
+      "url": "https://www.torrinomedica.it/schede-farmaci/Levobren/"
+    },
+    {
+      "title": "CDSCO: Fixed Dose Combinations page",
+      "url": "https://cdsco.gov.in/opencms/opencms/en/Drugs/FDC/"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to June 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalNewDrugs/dciApprovedfdc.pdf"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "slug": "gliclazide-metformin",
+  "name": "Gliclazide + Metformin",
+  "therapeuticClass": "Sulfonylurea with biguanide",
+  "category": "antidiabetics",
+  "aliases": [
+    "metformin and gliclazide"
+  ],
+  "metaTitle": "Gliclazide + Metformin: Uses and Precautions",
+  "metaDescription": "Gliclazide with metformin treats type 2 diabetes. Some strengths are prohibited in India. See side effects and safety cautions.",
+  "components": [
+    "gliclazide",
+    "metformin"
+  ],
+  "regulatoryNote": "Some strengths are banned: gliclazide 80 mg + metformin 325 mg (S.O. 4468(E)) and gliclazide 40 mg + metformin 400 mg (S.O. 4682(E)), 7 September 2018 list, earlier notified in March 2016. Triple mixtures with pioglitazone, voglibose or chromium are also prohibited. Check the exact strength.",
+  "description": "Gliclazide with metformin is used in type 2 diabetes when one medicine does not control sugar enough. Note that two specific strengths are prohibited in India: gliclazide 80 mg with metformin 325 mg, and gliclazide 40 mg with metformin 400 mg. Other products need a doctor's prescription and monitoring.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Gliclazide prompts the pancreas to release insulin, while metformin cuts liver glucose production and improves the body's response to insulin. The pairing suits people who still make insulin but also resist its action. Metformin alone rarely causes low sugar, but gliclazide can.",
+  "uses": [
+    "Type 2 diabetes in adults not controlled by diet and exercise with metformin or a sulfonylurea alone"
+  ],
+  "sideEffects": {
+    "common": [
+      "Low blood sugar",
+      "Diarrhoea",
+      "Nausea",
+      "Metallic taste",
+      "Weight change"
+    ],
+    "serious": [
+      "Severe hypoglycaemia",
+      "Lactic acidosis",
+      "Vitamin B12 deficiency",
+      "Severe skin reaction",
+      "Liver injury"
+    ]
+  },
+  "precautions": [
+    "Avoid in severe kidney disease, severe liver disease, ketoacidosis and type 1 diabetes",
+    "Boxed warning (metformin): lactic acidosis, with risk rising with dehydration, heart failure, alcohol and contrast dyes",
+    "Do not use with miconazole, which can cause dangerous lows",
+    "Ask the doctor promptly about pausing it during vomiting, dehydration or serious illness",
+    "Have kidney function and B12 checked",
+    "Do not use while breastfeeding; pregnancy is usually managed with other treatment",
+    "Care in G6PD deficiency, as gliclazide can cause breakdown of red blood cells"
+  ],
+  "forms": "Commonly marketed in India as tablets such as gliclazide 80 mg with metformin 500 mg, and modified-release gliclazide 30 mg or 60 mg with sustained-release metformin.",
+  "storage": "Keep in the original strip, away from moisture and heat.",
+  "tradeNote": "A common diabetes combination. Before stocking, match the exact strength against CDSCO prohibitions, sell on prescription and keep batch records.",
+  "faq": [
+    {
+      "q": "Which gliclazide and metformin strengths are banned in India?",
+      "a": "Gliclazide 80 mg with metformin 325 mg and gliclazide 40 mg with metformin 400 mg were notified as prohibited."
+    },
+    {
+      "q": "Why combine the two instead of raising one?",
+      "a": "They act in different ways, so adding the second can control sugar better than pushing the first higher."
+    },
+    {
+      "q": "Can this tablet cause lactic acidosis?",
+      "a": "Rarely, through metformin, mainly with kidney trouble or severe illness. Weakness, fast breathing and muscle pain need urgent care."
+    },
+    {
+      "q": "Should it be stopped before a CT scan with dye?",
+      "a": "Tell the radiology team you take metformin. They and your doctor decide whether to hold it."
+    },
+    {
+      "q": "Can I take it while fasting?",
+      "a": "Fasting raises the risk of low sugar. Plan changes with your doctor beforehand."
+    }
+  ],
+  "hi": {
+    "name": "ग्लिक्लाज़ाइड + मेटफॉर्मिन",
+    "title": "ग्लिक्लाज़ाइड + मेटफॉर्मिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "भारत में 80 mg + 325 mg और 40 mg + 400 mg वाली strength प्रतिबंधित हैं। अन्य strength type 2 diabetes में डॉक्टर की पर्ची पर दी जाती हैं।",
+    "uses": [
+      "वयस्कों में type 2 diabetes, जब परहेज, व्यायाम और अकेली metformin या sulfonylurea काफी न हो"
+    ],
+    "howItWorks": "एक insulin बढ़ाती है, दूसरी शुगर बनना घटाती है।",
+    "sideEffects": [
+      "शुगर गिरना",
+      "दस्त",
+      "मितली",
+      "धातु जैसा स्वाद"
+    ],
+    "precautions": [
+      "type 1 diabetes, ketoacidosis, गंभीर गुर्दा या liver रोग में न लें",
+      "CT contrast से पहले बताएं",
+      "शराब से बचें",
+      "नियमित जांच कराएं",
+      "miconazole के साथ न लें, शुगर खतरनाक रूप से गिर सकती है",
+      "स्तनपान में न लें; गर्भावस्था में आम तौर पर दूसरा इलाज दिया जाता है",
+      "G6PD की कमी हो तो डॉक्टर को बताएं"
+    ],
+    "faq": [
+      {
+        "q": "कौन सी strength बंद है?",
+        "a": "80/325 और 40/400 mg।"
+      },
+      {
+        "q": "क्या यह शुगर गिरा सकती है?",
+        "a": "हां।"
+      },
+      {
+        "q": "बीमारी में क्या करें?",
+        "a": "डॉक्टर से तुरंत पूछें।"
+      },
+      {
+        "q": "B12 जांच?",
+        "a": "लंबे समय में कराएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: Drugs prohibited under Section 26A, status as on 22.11.2021",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/Updated%20Banned%20Drugs%20List.pdf"
+    },
+    {
+      "title": "emc: Diamicron MR (gliclazide) tablets, Summary of Product Characteristics",
+      "url": "https://www.medicines.org.uk/emc/product/1321/smpc"
+    },
+    {
+      "title": "DailyMed: Metformin extended-release tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=103080cb-6381-44f6-8a31-1fc81e7c890f"
+    }
+  ]
+}

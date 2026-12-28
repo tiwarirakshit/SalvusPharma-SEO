@@ -1,0 +1,135 @@
+{
+  "slug": "dapagliflozin-vildagliptin-metformin",
+  "name": "Dapagliflozin + Vildagliptin + Metformin",
+  "therapeuticClass": "Triple oral antidiabetic",
+  "category": "antidiabetics",
+  "aliases": [],
+  "metaTitle": "Dapagliflozin + Vildagliptin + Metformin: Uses",
+  "metaDescription": "Triple diabetes tablet with a DPP-4 inhibitor: what vildagliptin adds, liver test advice, lactic acidosis warning and Indian status.",
+  "components": [
+    "dapagliflozin",
+    "vildagliptin",
+    "metformin"
+  ],
+  "regulatoryNote": "CDSCO's 2023 approval list records dapagliflozin 5 mg + sustained-release vildagliptin 100 mg + metformin 500 mg or 1000 mg (February 2023), and dapagliflozin 5 mg + vildagliptin 50 mg + metformin 500 mg (November 2023). Not approved by FDA. Confirm any other strength, including dapagliflozin 10 mg.",
+  "description": "Dapagliflozin + Vildagliptin + Metformin is a three-drug tablet for adults with type 2 diabetes needing more than two medicines. It is approved in India and has no FDA approval, and vildagliptin itself is not US approved. Vildagliptin adds sugar-dependent insulin release with little weight gain or low sugar on its own.",
+  "schedule": "Schedule G (take only under medical supervision)",
+  "mechanism": "Vildagliptin blocks the DPP-4 enzyme so natural incretin hormones last longer, raising insulin and lowering glucagon when sugar is high. Metformin acts on the liver and dapagliflozin on kidney glucose loss.",
+  "uses": [
+    "Type 2 diabetes in adults needing three medicines, with diet and exercise"
+  ],
+  "sideEffects": {
+    "common": [
+      "Diarrhoea and nausea",
+      "Genital yeast infection",
+      "Headache",
+      "Dizziness",
+      "Passing more urine"
+    ],
+    "serious": [
+      "Lactic acidosis",
+      "Ketoacidosis",
+      "Liver injury",
+      "Pancreatitis",
+      "Severe skin reaction, including bullous lesions",
+      "Angioedema with ACE inhibitors"
+    ]
+  },
+  "precautions": [
+    "Liver function tests before and during vildagliptin therapy; avoid in liver impairment",
+    "Contraindicated in severe kidney failure and type 1 diabetes",
+    "Report persistent severe abdominal pain",
+    "Hold around contrast scans, surgery or acute illness",
+    "Caution with heart failure class on vildagliptin, per European labelling",
+    "Avoid in pregnancy and breastfeeding"
+  ],
+  "forms": "Commonly dapagliflozin 5 mg with vildagliptin 100 mg sustained release or 50 mg and metformin 500 mg or 1000 mg. Check the label for release type and strength.",
+  "storage": "Vildagliptin is moisture sensitive, so keep tablets in the foil until use.",
+  "tradeNote": "Prescribed by diabetologists and physicians for long-term use. Ask for proof of approval for the exact release type and strength, and protect stock from damp.",
+  "faq": [
+    {
+      "q": "What does vildagliptin add?",
+      "a": "A gentle, sugar-dependent boost to insulin, with a low chance of hypoglycaemia by itself."
+    },
+    {
+      "q": "Why are liver tests advised?",
+      "a": "Rare liver injury has been seen with vildagliptin, so labelling asks for periodic testing."
+    },
+    {
+      "q": "Is vildagliptin sold in the USA?",
+      "a": "No. It is approved in Europe and India but not by the FDA."
+    },
+    {
+      "q": "Which symptom suggests pancreatitis?",
+      "a": "Severe lasting upper abdominal pain, sometimes spreading to the back."
+    },
+    {
+      "q": "Can it replace insulin?",
+      "a": "No. Some people still need insulin, and it is not for type 1 diabetes."
+    }
+  ],
+  "hi": {
+    "name": "डापाग्लिफ्लोज़िन + विल्डाग्लिप्टिन + मेटफॉर्मिन",
+    "title": "डापाग्लिफ्लोज़िन + विल्डाग्लिप्टिन + मेटफॉर्मिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह तीन दवाओं वाली type 2 diabetes गोली है, जो भारत में स्वीकृत है पर FDA से नहीं। विल्डाग्लिप्टिन के कारण liver जांच की सलाह है।",
+    "uses": [
+      "वयस्कों की type 2 diabetes, जब तीन दवाओं की ज़रूरत हो, आहार और व्यायाम के साथ"
+    ],
+    "howItWorks": "incretin हार्मोन, liver और पेशाब, तीनों रास्तों से असर।",
+    "sideEffects": [
+      "मतली",
+      "दस्त",
+      "जननांग संक्रमण",
+      "गंभीर: पेट में तेज दर्द, पीलिया"
+    ],
+    "precautions": [
+      "liver रोग में न लें",
+      "गंभीर kidney रोग में नहीं",
+      "तेज पेट दर्द पर डॉक्टर",
+      "गर्भावस्था में न लें",
+      "type 1 diabetes में न लें",
+      "contrast scan, operation या बीमारी में डॉक्टर से पूछें",
+      "स्तनपान में न लें"
+    ],
+    "faq": [
+      {
+        "q": "liver जांच क्यों?",
+        "a": "विल्डाग्लिप्टिन से दुर्लभ असर।"
+      },
+      {
+        "q": "क्या insulin की जगह है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "पेट दर्द तेज हो?",
+        "a": "तुरंत दिखाएं।"
+      },
+      {
+        "q": "नमी से बचाएं?",
+        "a": "हां, foil में रखें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "EMA: Galvus (vildagliptin) European public assessment report",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/galvus"
+    },
+    {
+      "title": "MedlinePlus: Dapagliflozin",
+      "url": "https://medlineplus.gov/druginfo/meds/a614015.html"
+    },
+    {
+      "title": "CDSCO: fixed dose combination page",
+      "url": "https://cdsco.gov.in/opencms/opencms/en/Drugs/FDC/"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I) in 2023",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/FIXED%20DOSE%20COMBINATIONS%20APPROVED%20BY%20DCG(I)%20From%20January%202023%20to%20December%202023%20.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs Rules, 1945, compiled up to July 2024 (Schedules G and H)",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/drug_rules/Drugs%20Rules%201945_2024%2009.pdf"
+    }
+  ]
+}

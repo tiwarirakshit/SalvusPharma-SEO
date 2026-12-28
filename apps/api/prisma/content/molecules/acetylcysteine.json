@@ -1,0 +1,123 @@
+{
+  "slug": "acetylcysteine",
+  "name": "Acetylcysteine",
+  "therapeuticClass": "Mucolytic and paracetamol antidote",
+  "category": "respiratory-cold-cough",
+  "aliases": [
+    "N-acetylcysteine",
+    "NAC",
+    "Acetyl cysteine"
+  ],
+  "metaTitle": "Acetylcysteine: Uses, Side Effects and Forms",
+  "metaDescription": "Acetylcysteine thins thick mucus and is the antidote for paracetamol overdose. Read its approved uses, side effects, cautions and common forms.",
+  "description": "Acetylcysteine is a medicine with two main jobs. It thins thick, sticky mucus in lung diseases, and it is the standard antidote for paracetamol overdose, where it protects the liver. Oral, inhaled and injectable forms are used. The route and purpose are decided by a registered medical practitioner.",
+  "schedule": "",
+  "mechanism": "As a mucolytic, the free sulfhydryl group of acetylcysteine breaks disulphide bonds between mucus proteins, so secretions become thinner and easier to cough out. In paracetamol poisoning it restores liver glutathione, the store that neutralises the toxic breakdown product of paracetamol, and so limits liver cell damage.",
+  "uses": [
+    "Thick mucus in chronic bronchitis, emphysema, bronchiectasis and cystic fibrosis",
+    "Thick mucus in acute bronchitis and pneumonia, as add-on",
+    "Antidote for paracetamol (acetaminophen) overdose"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Vomiting",
+      "Mouth soreness",
+      "Runny nose",
+      "Unpleasant smell"
+    ],
+    "serious": [
+      "Bronchospasm, mainly in people with asthma",
+      "Anaphylaxis-like reactions, especially with the injection",
+      "Chest tightness",
+      "Skin rash with swelling"
+    ]
+  },
+  "precautions": [
+    "People with asthma need close watching for bronchospasm",
+    "If cough is weak, loosened secretions may need suction",
+    "Known allergy to acetylcysteine is a contraindication",
+    "Nitroglycerin with acetylcysteine can lower blood pressure",
+    "Suspected paracetamol overdose is an emergency, not for self-treatment at home",
+    "Pregnancy: use only if a doctor judges that the benefit outweighs the risk; human data are limited",
+    "Breastfeeding: only on a doctor's advice; it is not known whether it passes into breast milk"
+  ],
+  "forms": "Commonly marketed in India as 600 mg effervescent or dispersible tablets, sachets, injection and solution for nebulisation.",
+  "storage": "Store as directed on the pack, usually at room temperature, away from moisture, heat and direct light, and out of the reach of children.",
+  "tradeNote": "Acetylcysteine serves both the respiratory segment and hospital emergency stock. Physicians, pulmonologists, paediatricians and critical care units use it. Effervescent tablets need moisture-tight tubes or strips, and injection stock should follow label storage.",
+  "faq": [
+    {
+      "q": "What is acetylcysteine used for?",
+      "a": "It thins mucus in lung diseases and is used as the antidote for paracetamol overdose. The two uses involve different doses and settings."
+    },
+    {
+      "q": "Is acetylcysteine an antibiotic?",
+      "a": "No. It does not kill bacteria. If a chest infection needs an antibiotic, a doctor will prescribe it separately."
+    },
+    {
+      "q": "Why does acetylcysteine smell of rotten eggs?",
+      "a": "It contains sulphur. A sulphur smell on opening is expected with many products. Ask a pharmacist if the colour or appearance has changed."
+    },
+    {
+      "q": "Can asthmatic patients use acetylcysteine?",
+      "a": "Some can, under supervision. It may trigger wheeze in a few people, so stop and seek medical help if breathing worsens."
+    },
+    {
+      "q": "What should be done after a paracetamol overdose?",
+      "a": "Go to a hospital immediately, even if the person feels well. The antidote works best when given early."
+    }
+  ],
+  "hi": {
+    "name": "एसिटाइलसिस्टीन",
+    "title": "एसिटाइलसिस्टीन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "एसिटाइलसिस्टीन गाढ़े बलगम को पतला करती है और पैरासिटामोल की अधिक मात्रा लेने पर लिवर बचाने वाली antidote भी है। उपयोग डॉक्टर तय करते हैं।",
+    "uses": [
+      "पुरानी bronchitis, emphysema, bronchiectasis और cystic fibrosis का गाढ़ा बलगम",
+      "तीव्र bronchitis और pneumonia में सहायक",
+      "पैरासिटामोल overdose का antidote"
+    ],
+    "howItWorks": "यह mucus के बंधन तोड़ती है और लिवर में glutathione का भंडार बढ़ाती है।",
+    "sideEffects": [
+      "जी मिचलाना",
+      "उल्टी",
+      "मुंह में छाले",
+      "गंभीर: सांस में सीटी, एलर्जी"
+    ],
+    "precautions": [
+      "asthma में सावधानी रखें",
+      "कमजोर खांसी हो तो डॉक्टर को बताएं",
+      "nitroglycerin लेते हों तो बताएं",
+      "overdose में घर पर इलाज न करें",
+      "गर्भावस्था: डॉक्टर फायदा-जोखिम तौलकर कहें तभी लें; इंसानों पर जानकारी सीमित है",
+      "स्तनपान: केवल डॉक्टर की सलाह पर; दूध में जाती है या नहीं, पता नहीं"
+    ],
+    "faq": [
+      {
+        "q": "यह किस काम आती है?",
+        "a": "बलगम पतला करने में और पैरासिटामोल overdose के इलाज में।"
+      },
+      {
+        "q": "क्या यह antibiotic है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "दवा से गंधक जैसी गंध क्यों?",
+        "a": "इसमें sulphur होता है।"
+      },
+      {
+        "q": "overdose हो तो क्या करें?",
+        "a": "तुरंत अस्पताल जाएं, चाहे व्यक्ति ठीक लगे।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Acetylcysteine solution prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5558a5f5-e821-473b-7d8a-5d33d09f0586"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Acetylcysteine Oral Inhalation",
+      "url": "https://medlineplus.gov/druginfo/meds/a615021.html"
+    }
+  ]
+}

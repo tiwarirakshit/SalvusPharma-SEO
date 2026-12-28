@@ -1,0 +1,128 @@
+{
+  "slug": "atorvastatin-ezetimibe",
+  "name": "Atorvastatin + Ezetimibe",
+  "therapeuticClass": "Statin + cholesterol absorption inhibitor",
+  "category": "cardiovascular-hypertension",
+  "aliases": [
+    "Ezetimibe and atorvastatin"
+  ],
+  "metaTitle": "Atorvastatin + Ezetimibe: Uses and Safety",
+  "metaDescription": "Atorvastatin with ezetimibe lowers LDL by cutting liver production and gut absorption. Read label uses, muscle and liver cautions and forms.",
+  "components": [
+    "atorvastatin",
+    "ezetimibe"
+  ],
+  "regulatoryNote": "CDSCO's approved fixed dose combination list records atorvastatin 10 mg or 20 mg + ezetimibe 10 mg (November 2004) and atorvastatin 40 mg + ezetimibe 10 mg (July 2007). We did not find it in the Section 26A prohibition lists checked in December 2026.",
+  "description": "Atorvastatin + ezetimibe is a cholesterol-lowering tablet with two actions: the statin reduces cholesterol made in the liver, and ezetimibe reduces cholesterol absorbed from the gut. It is used with diet when a statin alone does not bring LDL low enough, or in inherited high cholesterol.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Atorvastatin inhibits HMG-CoA reductase, so liver cells make less cholesterol and draw more LDL from blood. Ezetimibe blocks the NPC1L1 transporter in the small intestine, which carries dietary and bile cholesterol across the gut wall. Blocking both sources lowers LDL more than raising the statin dose alone usually would.",
+  "uses": [
+    "Primary or mixed hyperlipidaemia, including heterozygous familial hypercholesterolaemia, not controlled with diet and a statin",
+    "Homozygous familial hypercholesterolaemia, with other lipid treatment"
+  ],
+  "sideEffects": {
+    "common": [
+      "Muscle or joint pain",
+      "Raised liver enzymes",
+      "Diarrhoea",
+      "Sore throat or cold symptoms",
+      "Tiredness"
+    ],
+    "serious": [
+      "Myopathy and rhabdomyolysis",
+      "Immune-mediated necrotising myopathy",
+      "Liver injury",
+      "Severe allergic reaction",
+      "Raised blood sugar"
+    ]
+  },
+  "precautions": [
+    "Not in active liver disease or persistently raised transaminases",
+    "Do not take in pregnancy; stop and tell the doctor if pregnancy occurs",
+    "Risk of muscle injury rises with fibrates, ciclosporin and strong CYP3A4 inhibitors",
+    "Tell the doctor about thyroid disease, kidney impairment and age over 65",
+    "Report unexplained muscle pain or weakness",
+    "No extra heart outcome benefit over atorvastatin alone was established in the US label",
+    "Do not breastfeed while on this medicine"
+  ],
+  "forms": "Commonly marketed in India as tablets with atorvastatin 10 mg, 20 mg or 40 mg and ezetimibe 10 mg.",
+  "storage": "Store as directed on the pack, usually at room temperature, away from moisture, heat and direct light, and out of the reach of children.",
+  "tradeNote": "A cardiometabolic combination prescribed by cardiologists, endocrinologists and physicians for long-term use. Lipid-clinic patients refill monthly, so plan stock accordingly. Dispense on prescription.",
+  "faq": [
+    {
+      "q": "Why add ezetimibe to atorvastatin?",
+      "a": "It cuts cholesterol absorption from the gut, lowering LDL further when the statin alone is not enough."
+    },
+    {
+      "q": "Can I stop when my cholesterol is normal?",
+      "a": "No. The level usually rises again after stopping. Your doctor will guide any change."
+    },
+    {
+      "q": "Is muscle pain a serious sign?",
+      "a": "It can be. Report persistent or unexplained pain or weakness, especially with dark urine."
+    },
+    {
+      "q": "Do I still need to diet?",
+      "a": "Yes. Diet, exercise and stopping smoking remain part of treatment."
+    },
+    {
+      "q": "Is it approved in India?",
+      "a": "CDSCO's approved list records atorvastatin with ezetimibe 10 mg tablets from 2004 for primary hypercholesterolaemia."
+    }
+  ],
+  "hi": {
+    "name": "एटोरवास्टेटिन + एज़ेटिमाइब",
+    "title": "एटोरवास्टेटिन + एज़ेटिमाइब के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह cholesterol घटाने की संयुक्त गोली है। एक घटक लिवर में cholesterol बनना घटाता है, दूसरा आंत से सोखना कम करता है।",
+    "uses": [
+      "भोजन और statin से काबू न होने वाला बढ़ा cholesterol या mixed hyperlipidaemia",
+      "homozygous familial (वंशानुगत) hypercholesterolaemia, अन्य इलाज के साथ"
+    ],
+    "howItWorks": "यह cholesterol के दो स्रोत, लिवर और आंत, दोनों पर काम करती है।",
+    "sideEffects": [
+      "मांसपेशी दर्द",
+      "दस्त",
+      "थकान",
+      "गंभीर: मांसपेशी टूटना, लिवर को नुकसान"
+    ],
+    "precautions": [
+      "लिवर रोग में न लें",
+      "गर्भावस्था में न लें; गर्भ ठहरे तो बंद करके डॉक्टर को बताएं",
+      "मांसपेशी कमजोरी बताएं",
+      "fibrate या अन्य दवाएं लेते हों तो बताएं",
+      "इस दवा के दौरान स्तनपान न कराएं"
+    ],
+    "faq": [
+      {
+        "q": "एज़ेटिमाइब क्यों?",
+        "a": "LDL और घटाने के लिए।"
+      },
+      {
+        "q": "cholesterol ठीक हो जाए तो बंद करें?",
+        "a": "नहीं, डॉक्टर से पूछें।"
+      },
+      {
+        "q": "परहेज़ जरूरी है?",
+        "a": "हां।"
+      },
+      {
+        "q": "मांसपेशी दर्द?",
+        "a": "डॉक्टर को बताएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Ezetimibe and atorvastatin tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6375eae7-e159-4fb2-a91c-9aa20ac3c9e1"
+    },
+    {
+      "title": "CDSCO: List of approved fixed dose combinations up to December 2019",
+      "url": "https://www.cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/lApproved%20FD%20list%20till%2031st%20Dec2019.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

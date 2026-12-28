@@ -1,0 +1,113 @@
+{
+  "slug": "amorolfine",
+  "name": "Amorolfine",
+  "therapeuticClass": "Morpholine antifungal (topical)",
+  "category": "antifungals",
+  "aliases": [
+    "Amorolfine hydrochloride"
+  ],
+  "metaTitle": "Amorolfine: Uses, Side Effects and Forms",
+  "metaDescription": "Amorolfine is a topical antifungal used as a nail lacquer and cream. Read what it treats, how long nail treatment takes and cautions.",
+  "description": "Amorolfine is a topical antifungal medicine. Its 5% nail lacquer treats fungal nail infection (onychomycosis) caused by dermatophytes, yeasts and moulds, and its cream is used for fungal skin infections in many countries. Nail treatment takes many months, because the nail has to grow out. It is not FDA approved.",
+  "schedule": "",
+  "mechanism": "Amorolfine blocks two enzymes, delta-14 reductase and delta-7 to delta-8 isomerase, that fungi use to make ergosterol, a key part of their cell membrane. Ergosterol falls and abnormal sterols build up, which stops growth and damages the fungus. As a lacquer it forms a film that keeps releasing the drug into the nail plate.",
+  "uses": [
+    "Fungal nail infection caused by dermatophytes, yeasts and moulds (nail lacquer)",
+    "Fungal skin infections such as ringworm and athlete's foot (cream)"
+  ],
+  "sideEffects": {
+    "common": [
+      "Burning around the nail",
+      "Itching",
+      "Redness of nearby skin",
+      "Nail discolouration or brittleness"
+    ],
+    "serious": [
+      "Allergic contact dermatitis with marked swelling or blisters",
+      "Rare severe allergic reaction"
+    ]
+  },
+  "precautions": [
+    "Not for people allergic to amorolfine or its ingredients",
+    "Do not apply lacquer on the skin around the nail",
+    "Children are not treated with the lacquer because of limited experience",
+    "Pregnancy and breastfeeding: do not use the lacquer or cream unless a doctor finds it clearly necessary",
+    "Keep nail files used on infected nails away from healthy nails",
+    "Severe or widespread nail disease may need oral medicine"
+  ],
+  "forms": "Commonly marketed in India as 5% nail lacquer and 0.25% cream.",
+  "storage": "Store as directed on the pack, usually at room temperature, away from moisture, heat and direct light, and out of the reach of children.",
+  "tradeNote": "A dermatology product prescribed mainly by dermatologists. Nail lacquer is flammable and solvent based, so keep bottles tightly closed and away from flame. Treatment runs for months, which supports repeat demand.",
+  "faq": [
+    {
+      "q": "How long does amorolfine take to clear a nail infection?",
+      "a": "The UK label says about six months for fingernails and nine to twelve months for toenails. Reviews every few months help."
+    },
+    {
+      "q": "How often is the nail lacquer applied?",
+      "a": "The label describes once weekly, sometimes twice, after filing and cleaning the nail. Follow your prescription."
+    },
+    {
+      "q": "Can I use nail polish over amorolfine?",
+      "a": "The UK label allows cosmetic polish at least 10 minutes after the lacquer. Remove it before the next application."
+    },
+    {
+      "q": "Does amorolfine work if many nails are affected?",
+      "a": "Extensive infection or involvement near the nail root often needs tablets as well. See a dermatologist."
+    },
+    {
+      "q": "Should the diagnosis be confirmed first?",
+      "a": "Yes, where possible. Other nail conditions look similar, and a nail test can confirm fungus."
+    }
+  ],
+  "hi": {
+    "name": "एमोरोल्फिन",
+    "title": "एमोरोल्फिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "एमोरोल्फिन लगाने वाली antifungal दवा है। इसका 5% nail lacquer नाखून के फंगस में और cream त्वचा के फंगस में लगाई जाती है। नाखून ठीक होने में महीने लगते हैं।",
+    "uses": [
+      "नाखून का फंगस (nail lacquer)",
+      "दाद और athlete's foot जैसे त्वचा के फंगल संक्रमण (cream)"
+    ],
+    "howItWorks": "यह फंगस की कोशिका झिल्ली के लिए जरूरी ergosterol बनने से रोकती है।",
+    "sideEffects": [
+      "जलन",
+      "खुजली",
+      "लालिमा",
+      "गंभीर: तेज़ एलर्जी, छाले"
+    ],
+    "precautions": [
+      "नाखून के आसपास की त्वचा पर न लगाएं",
+      "गर्भावस्था और स्तनपान: डॉक्टर साफ तौर पर जरूरी न समझें तो lacquer या cream न लगाएं",
+      "बच्चों में lacquer न लगाएं",
+      "संक्रमित नाखून की file अलग रखें"
+    ],
+    "faq": [
+      {
+        "q": "कितना समय लगता है?",
+        "a": "हाथ के नाखून में करीब छह महीने, पैर में नौ से बारह महीने।"
+      },
+      {
+        "q": "हफ्ते में कितनी बार?",
+        "a": "आम तौर पर एक बार, पर्ची के अनुसार।"
+      },
+      {
+        "q": "क्या nail polish लगा सकते हैं?",
+        "a": "lacquer के कम से कम 10 मिनट बाद।"
+      },
+      {
+        "q": "सभी नाखून खराब हों तो?",
+        "a": "dermatologist से मिलें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "emc: Loceryl 5% nail lacquer SmPC",
+      "url": "https://www.medicines.org.uk/emc/product/1411/smpc"
+    },
+    {
+      "title": "emc: Amorolfine 5% nail lacquer SmPC",
+      "url": "https://www.medicines.org.uk/emc/product/7413/smpc"
+    }
+  ]
+}

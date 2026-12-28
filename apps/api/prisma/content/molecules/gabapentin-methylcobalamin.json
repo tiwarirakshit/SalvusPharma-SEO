@@ -1,0 +1,131 @@
+{
+  "slug": "gabapentin-methylcobalamin",
+  "name": "Gabapentin + Methylcobalamin",
+  "therapeuticClass": "Neuropathic pain combination",
+  "category": "neurology-neuropathic-pain",
+  "aliases": [
+    "mecobalamin and gabapentin"
+  ],
+  "metaTitle": "Gabapentin + Methylcobalamin: Uses, Safety",
+  "metaDescription": "Gabapentin with methylcobalamin is used for nerve pain with possible B12 lack. See sedation, breathing and kidney cautions.",
+  "components": [
+    "gabapentin",
+    "methylcobalamin"
+  ],
+  "regulatoryNote": "CDSCO's approved FDC list records the pair in these strengths. The two-ingredient pair is not on the CDSCO prohibited lists we checked. Gabapentin + mecobalamin + pyridoxine + thiamine is prohibited (S.O. 4463(E), 7 September 2018).",
+  "description": "Gabapentin with methylcobalamin combines a nerve pain medicine with the active form of vitamin B12. It is prescribed for neuropathic pain, such as diabetic neuropathy, especially where B12 may be low. Gabapentin can cause drowsiness and, in some people, serious breathing depression. It needs a prescription.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Gabapentin binds the alpha-2-delta part of calcium channels and dampens over-active pain signalling. Methylcobalamin is a B12 form used by nerves to maintain myelin. It helps where B12 is deficient; benefit for pain without deficiency is less certain. The two parts therefore act on different problems.",
+  "uses": [
+    "Neuropathic pain in adults, such as painful diabetic neuropathy, especially where vitamin B12 is also low"
+  ],
+  "sideEffects": {
+    "common": [
+      "Sleepiness",
+      "Dizziness",
+      "Unsteadiness",
+      "Swelling of feet",
+      "Nausea"
+    ],
+    "serious": [
+      "Slow or difficult breathing",
+      "Suicidal thoughts",
+      "Severe multi-organ allergic reaction",
+      "Angioedema",
+      "Withdrawal symptoms or seizures on sudden stopping"
+    ]
+  },
+  "precautions": [
+    "Breathing risk rises with opioids, sedatives, lung disease and old age",
+    "Dose must be adjusted in kidney disease",
+    "Do not stop suddenly",
+    "Watch for mood change",
+    "Antacids with aluminium or magnesium lower gabapentin absorption",
+    "Metformin users should have B12 checked",
+    "Ask the doctor before use in pregnancy or breastfeeding"
+  ],
+  "forms": "CDSCO-approved strengths include gabapentin 100 mg or 300 mg with methylcobalamin 500 micrograms, and a 600 mg sustained release tablet with 1500 micrograms. Check the approval of other strengths.",
+  "storage": "Protect from light and moisture, since methylcobalamin is light sensitive; keep the strip sealed until use.",
+  "tradeNote": "A neuropathy product prescribed by physicians, diabetologists, neurologists and orthopaedicians. Schedule H applies. Keep records and watch for repeated early refills that suggest misuse.",
+  "faq": [
+    {
+      "q": "Why is methylcobalamin added to gabapentin?",
+      "a": "Low B12 can itself damage nerves, common in long-term metformin users. The vitamin addresses that, while gabapentin eases pain."
+    },
+    {
+      "q": "Will it repair damaged nerves?",
+      "a": "Correcting B12 deficiency helps recovery. Gabapentin only controls symptoms, and diabetes control matters most."
+    },
+    {
+      "q": "Why am I sleepy after taking it?",
+      "a": "Drowsiness is a common gabapentin effect, more so at the start. Do not drive until you know your response."
+    },
+    {
+      "q": "Can it be stopped at once?",
+      "a": "Taper with your doctor. Sudden stopping can cause anxiety, insomnia, pain and sometimes seizures."
+    },
+    {
+      "q": "Is the version with vitamins B1 and B6 the same?",
+      "a": "No. Gabapentin with mecobalamin, pyridoxine and thiamine is a prohibited combination in India."
+    }
+  ],
+  "hi": {
+    "name": "गाबापेंटिन + मिथाइलकोबालामिन",
+    "title": "गाबापेंटिन + मिथाइलकोबालामिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह नसों के दर्द की दवा और vitamin B12 का मिश्रण है। इससे नींद और कुछ लोगों में सांस धीमी हो सकती है।",
+    "uses": [
+      "वयस्कों में नसों का दर्द, जैसे diabetic neuropathy, खासकर जब vitamin B12 भी कम हो"
+    ],
+    "howItWorks": "गाबापेंटिन दर्द के संकेत घटाती है और B12 नसों की देखभाल करता है।",
+    "sideEffects": [
+      "नींद",
+      "चक्कर",
+      "लड़खड़ाना",
+      "पैरों में सूजन",
+      "गंभीर: सांस में तकलीफ"
+    ],
+    "precautions": [
+      "गुर्दा रोग बताएं",
+      "नींद की दवा या शराब से बचें",
+      "अचानक बंद न करें",
+      "मन में बुरे विचार आएं तो मदद लें",
+      "गर्भावस्था या स्तनपान में लेने से पहले डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "क्या इससे नस ठीक होती है?",
+        "a": "B12 कमी पूरी होने से मदद मिलती है, दवा दर्द घटाती है।"
+      },
+      {
+        "q": "क्या गाड़ी चला सकते हैं?",
+        "a": "असर जानने तक नहीं।"
+      },
+      {
+        "q": "B1-B6 वाला मिश्रण?",
+        "a": "वह प्रतिबंधित है।"
+      },
+      {
+        "q": "क्या खुद बंद करें?",
+        "a": "नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Gabapentin capsules prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=11645bd6-7cfe-49b2-9292-2e4b0dbb84ae"
+    },
+    {
+      "title": "CDSCO: Drugs prohibited under Section 26A, status as on 22.11.2021",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/Updated%20Banned%20Drugs%20List.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to December 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/01.07.2021%20Approved%20FDC%20list%20till%2031st%20Dec%202019.pdf"
+    }
+  ]
+}

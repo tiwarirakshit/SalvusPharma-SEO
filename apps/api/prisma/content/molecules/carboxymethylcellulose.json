@@ -1,0 +1,113 @@
+{
+  "slug": "carboxymethylcellulose",
+  "name": "Carboxymethylcellulose",
+  "therapeuticClass": "Ocular lubricant",
+  "category": "ophthalmology",
+  "aliases": [
+    "Carmellose",
+    "CMC eye drops"
+  ],
+  "metaTitle": "Carboxymethylcellulose Eye Drops: Uses",
+  "metaDescription": "Carboxymethylcellulose eye drops relieve dry eye irritation. Read how to use them safely, when to see a doctor and common forms.",
+  "description": "Carboxymethylcellulose is a lubricant eye drop, a form of artificial tear, used for temporary relief of burning, irritation and discomfort from dry eye or exposure to wind and sun. It soothes but does not cure the cause of dryness, so persistent symptoms need an eye examination.",
+  "schedule": "",
+  "mechanism": "It is a water-soluble cellulose polymer that thickens the tear film. The thicker film stays on the eye longer than plain water, reducing friction and evaporation from the surface.",
+  "uses": [
+    "Temporary relief of burning and irritation from dry eye or from exposure to wind or sun"
+  ],
+  "sideEffects": {
+    "common": [
+      "Brief blurred vision",
+      "Mild stinging",
+      "Sticky lashes"
+    ],
+    "serious": [
+      "Eye pain or vision change",
+      "Allergic reaction",
+      "Infection from a contaminated bottle"
+    ]
+  },
+  "precautions": [
+    "For use in the eye only",
+    "Do not touch the tip to the eye or any surface",
+    "Do not use if the solution is cloudy or changes colour",
+    "See a doctor for eye pain, vision change or redness that lasts beyond 72 hours",
+    "Check whether the product suits contact lenses",
+    "Leave a gap between different eye drops",
+    "If pregnant or breastfeeding, ask a doctor before using these eye drops"
+  ],
+  "forms": "Commonly marketed in India as 0.5% and 1% eye drops, preservative-free single-dose vials and gels.",
+  "storage": "Keep bottle closed and discard after the opened period on the label; single-use vials are used once.",
+  "tradeNote": "Lubricant drops are a fast-moving ophthalmic line. Ophthalmologists and pharmacists recommend them. Stock preserved and preservative-free versions separately, and check how the product is licensed.",
+  "faq": [
+    {
+      "q": "Are carboxymethylcellulose drops safe to use daily?",
+      "a": "They are commonly used several times a day. If you need them constantly, see an eye specialist to find the cause."
+    },
+    {
+      "q": "Why does vision blur after the drops?",
+      "a": "The thicker film can blur sight for a few minutes. Wait before driving."
+    },
+    {
+      "q": "Can I use them with contact lenses?",
+      "a": "Only if the label says so. Otherwise remove lenses first."
+    },
+    {
+      "q": "What is the difference between preserved and preservative-free drops?",
+      "a": "Preservative-free vials may suit frequent users or sensitive eyes. Discard opened single-use vials."
+    },
+    {
+      "q": "Will they remove redness?",
+      "a": "They ease dryness, but red eyes can have other causes that need diagnosis."
+    }
+  ],
+  "hi": {
+    "name": "कार्बोक्सीमिथाइलसेल्युलोज़",
+    "title": "कार्बोक्सीमिथाइलसेल्युलोज़ आई ड्रॉप के उपयोग और सावधानियां",
+    "description": "यह artificial tear वाली चिकनाई देने वाली आई ड्रॉप है, जो आंख के सूखेपन की जलन में अस्थायी राहत देती है। कारण का इलाज अलग होता है।",
+    "uses": [
+      "सूखी आंख, हवा या धूप से होने वाली जलन में अस्थायी राहत"
+    ],
+    "howItWorks": "यह आंसू की परत को गाढ़ा कर आंख पर देर तक टिकाती है।",
+    "sideEffects": [
+      "कुछ देर धुंधलापन",
+      "हल्की चुभन",
+      "पलकें चिपचिपी"
+    ],
+    "precautions": [
+      "नोक को न छुएं",
+      "रंग बदले तो न डालें",
+      "दर्द या नजर बदले तो डॉक्टर",
+      "दूसरी ड्रॉप से अंतर रखें",
+      "गर्भावस्था या स्तनपान में ये आई ड्रॉप डालने से पहले डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "दिन में कितनी बार डालें?",
+        "a": "पैक या डॉक्टर के निर्देश के अनुसार।"
+      },
+      {
+        "q": "क्या लेंस के साथ?",
+        "a": "लेबल देखें।"
+      },
+      {
+        "q": "क्या धुंधलापन सामान्य है?",
+        "a": "कुछ मिनट हो सकता है।"
+      },
+      {
+        "q": "खुली बोतल कब तक रखें?",
+        "a": "पैक पर लिखी अवधि तक।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Carboxymethylcellulose sodium ophthalmic gel prescribing information or drug label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b4697319-438e-2ec8-e053-2a95a90abb56"
+    },
+    {
+      "title": "DailyMed: Refresh Celluvisc (carboxymethylcellulose sodium) prescribing information or drug label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b32ed9e8-d091-4f16-b416-5a62cdfee49a"
+    }
+  ]
+}

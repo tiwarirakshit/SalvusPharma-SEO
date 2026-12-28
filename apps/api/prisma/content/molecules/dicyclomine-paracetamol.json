@@ -1,0 +1,136 @@
+{
+  "slug": "dicyclomine-paracetamol",
+  "name": "Dicyclomine + Paracetamol",
+  "therapeuticClass": "Antispasmodic and analgesic combination",
+  "category": "gastroenterology-antacids",
+  "aliases": [
+    "Dicycloverine + Paracetamol"
+  ],
+  "metaTitle": "Dicyclomine + Paracetamol: Uses, Safety",
+  "metaDescription": "Dicyclomine with paracetamol for cramping abdominal pain: what each does, age and safety limits, and the Indian bans on larger mixes.",
+  "components": [
+    "paracetamol"
+  ],
+  "regulatoryNote": "Several combinations built on this pair are prohibited in India, including with domperidone (2018), with simethicone (2019), and with clidinium, with or without chlordiazepoxide (June 2026). We found the two-ingredient product neither on the prohibition lists nor on the CDSCO approval list (1961 to 2019) checked in December 2026, so confirm its approval with CDSCO.",
+  "description": "Dicyclomine with paracetamol pairs an antispasmodic with a painkiller for cramping pain in the abdomen or with periods. Many three and four drug versions built around this pair are prohibited in India, so the exact composition matters, and we could not confirm the CDSCO approval of the plain pair. It should be used only as prescribed by a registered medical practitioner, and never for infants under 6 months.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Dicyclomine is an anticholinergic that relaxes smooth muscle of the gut and uterus, easing cramps. Paracetamol acts on pain perception. Together they address both the spasm and the pain, but neither treats the underlying cause of abdominal pain.",
+  "uses": [
+    "Cramping pain from intestinal spasm",
+    "Painful periods with cramps"
+  ],
+  "sideEffects": {
+    "common": [
+      "Dry mouth",
+      "Dizziness",
+      "Blurred vision",
+      "Drowsiness",
+      "Nausea",
+      "Constipation"
+    ],
+    "serious": [
+      "Confusion or hallucinations, more in older people",
+      "Urine retention",
+      "Fast heart rate",
+      "Heat stroke in hot weather",
+      "Liver injury from paracetamol overdose"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in infants under 6 months",
+    "Avoid in glaucoma, myasthenia gravis, obstructive gut or urinary disease and severe ulcerative colitis",
+    "Do not add other paracetamol products",
+    "Care with driving because of drowsiness and blurred vision",
+    "Persistent or severe abdominal pain needs examination",
+    "Pregnancy: use only if a doctor finds it clearly needed",
+    "Breastfeeding: contraindicated in US labelling for dicyclomine; do not take it while breastfeeding"
+  ],
+  "forms": "Commonly marketed as tablets of dicyclomine 20 mg with paracetamol 325 mg or 500 mg, and as liquid or drop products whose age labelling must be read.",
+  "storage": "Store below the labelled temperature, protected from light and moisture, out of reach of children.",
+  "tradeNote": "A familiar gastrointestinal and gynaecology item prescribed by general practitioners. Read each composition line by line before purchase, since banned add-ons hide in similar brand names, and keep batch and sale records.",
+  "faq": [
+    {
+      "q": "Is dicyclomine with paracetamol banned in India?",
+      "a": "Several versions with extra drugs are banned. The plain two-drug product was not found on the lists checked, but we could not confirm its CDSCO approval record either, so verify it."
+    },
+    {
+      "q": "Can it be given to babies for colic?",
+      "a": "No. Dicyclomine is contraindicated below 6 months. Any infant with crying or abdominal pain needs a doctor."
+    },
+    {
+      "q": "Why do I get a dry mouth with it?",
+      "a": "Dicyclomine blocks acetylcholine, which also reduces saliva, sweating and bowel movement."
+    },
+    {
+      "q": "Can it be used for period pain?",
+      "a": "A doctor may prescribe it for cramping period pain. Severe or worsening pain should be investigated."
+    },
+    {
+      "q": "What if the stomach pain does not settle?",
+      "a": "Stop relying on it and see a doctor. Appendicitis, stones or obstruction can be masked."
+    }
+  ],
+  "hi": {
+    "name": "डाइसाइक्लोमीन + पैरासिटामोल",
+    "title": "डाइसाइक्लोमीन + पैरासिटामोल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह पेट की ऐंठन घटाने वाली और दर्द की दवा का संयोजन है। इसके साथ तीसरी-चौथी दवा वाले कई रूप भारत में प्रतिबंधित हैं। सादे संयोजन की CDSCO मंज़ूरी की पुष्टि नहीं हो सकी। डॉक्टर की सलाह पर ही लें, 6 महीने से छोटे शिशु को कभी न दें।",
+    "uses": [
+      "आंतों की ऐंठन का दर्द",
+      "माहवारी की ऐंठन का दर्द"
+    ],
+    "howItWorks": "डाइसाइक्लोमीन smooth muscle को ढीला करती है, पैरासिटामोल दर्द घटाता है।",
+    "sideEffects": [
+      "मुंह सूखना",
+      "चक्कर",
+      "धुंधला दिखना",
+      "गंभीर: भ्रम, पेशाब रुकना"
+    ],
+    "precautions": [
+      "6 महीने से छोटे बच्चे को न दें",
+      "glaucoma, myasthenia gravis, आंत या पेशाब की रुकावट में न लें",
+      "और paracetamol साथ न लें",
+      "गर्भावस्था: डॉक्टर को साफ़ ज़रूरत लगे तभी",
+      "स्तनपान: स्तनपान के दौरान न लें"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह banned है?",
+        "a": "अतिरिक्त दवा वाले कई रूप banned हैं; सादे की स्थिति CDSCO से जांचें।"
+      },
+      {
+        "q": "क्या शिशु के colic में दे सकते हैं?",
+        "a": "6 महीने से कम में बिल्कुल नहीं।"
+      },
+      {
+        "q": "मुंह क्यों सूखता है?",
+        "a": "यह डाइसाइक्लोमीन का असर है।"
+      },
+      {
+        "q": "दर्द न जाए तो?",
+        "a": "डॉक्टर को दिखाएं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Dicyclomine hydrochloride tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=051bfee3-06cf-309a-e063-6394a90a0bb3"
+    },
+    {
+      "title": "EMC: Dicycloverine oral solution SmPC",
+      "url": "https://www.medicines.org.uk/emc/product/8946/smpc"
+    },
+    {
+      "title": "CDSCO: Updated list of banned drugs and prohibited combinations",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/Updated%20Banned%20Drugs%20List.pdf"
+    },
+    {
+      "title": "Notifications prohibiting 16 FDCs, June 2026 (copy on Goa DFDA)",
+      "url": "https://dfda.goa.gov.in/wp-content/uploads/2026/06/16_FDC_banned_11.06.2026.pdf"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to December 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/01.07.2021%20Approved%20FDC%20list%20till%2031st%20Dec%202019.pdf"
+    }
+  ]
+}

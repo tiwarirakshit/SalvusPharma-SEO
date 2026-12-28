@@ -1,0 +1,125 @@
+{
+  "slug": "imipenem-cilastatin",
+  "name": "Imipenem + Cilastatin",
+  "therapeuticClass": "Carbapenem antibacterial combination",
+  "category": "antibacterials-antibiotics",
+  "aliases": [
+    "imipenem cilastatin injection",
+    "imipenem/cilastatin"
+  ],
+  "metaTitle": "Imipenem + Cilastatin: Uses, Risks, Storage",
+  "metaDescription": "Imipenem with cilastatin is a hospital injection for serious bacterial infections. Why cilastatin is added, seizure risk, interactions and H1.",
+  "regulatoryNote": "This is an established injectable pairing and was not found on the CDSCO prohibited lists checked in December 2026. Imipenem is listed in Schedule H1.",
+  "description": "Imipenem with cilastatin is an injectable carbapenem antibiotic used in hospitals for serious infections caused by susceptible bacteria. Cilastatin has no antibacterial action; it stops the kidney from breaking imipenem down. It is a reserve antibiotic that should be used with culture guidance wherever possible.",
+  "schedule": "Schedule H1 (prescription only, separate sale register)",
+  "mechanism": "Imipenem binds penicillin binding proteins and stops bacteria from building their cell wall, with activity against many Gram-positive, Gram-negative and anaerobic organisms. Cilastatin inhibits renal dehydropeptidase I, so more active imipenem stays in the body and reaches the urine.",
+  "uses": [
+    "Serious lower respiratory tract infections",
+    "Complicated urinary tract infections",
+    "Intra-abdominal and gynaecological infections",
+    "Blood stream infection and endocarditis",
+    "Bone, joint and skin infections"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea and vomiting",
+      "Diarrhoea",
+      "Injection site pain or phlebitis",
+      "Rash",
+      "Raised liver enzymes"
+    ],
+    "serious": [
+      "Seizures and confusion",
+      "Anaphylaxis",
+      "C. difficile colitis",
+      "Severe skin reactions",
+      "Blood count changes"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in hypersensitivity to any component and caution with penicillin or cephalosporin allergy",
+    "Lowers valproate levels, so seizures may break through",
+    "Dose is adjusted in kidney impairment",
+    "History of seizures or brain lesions raises seizure risk",
+    "Not indicated for meningitis",
+    "Ganciclovir co-use can trigger seizures",
+    "Pregnancy and breastfeeding: human data are insufficient, so the doctor must weigh the need against the risk"
+  ],
+  "forms": "Commonly marketed in India as vials of powder for intravenous infusion containing imipenem 250 mg or 500 mg with an equal amount of cilastatin.",
+  "storage": "Store dry vials below the labelled temperature and use the reconstituted solution within the stated time.",
+  "tradeNote": "A hospital critical-care item bought by intensive care, surgical and nephrology units. It is a Schedule H1 antibiotic, so record each supply in the H1 register with prescriber and patient details, and keep batch traceability.",
+  "faq": [
+    {
+      "q": "Why is cilastatin combined with imipenem?",
+      "a": "The kidney would otherwise inactivate much of the imipenem. Cilastatin blocks that enzyme. It does not kill bacteria itself."
+    },
+    {
+      "q": "What infections is it used for?",
+      "a": "Serious infections of the lungs, urine, abdomen, blood, bones and skin caused by susceptible bacteria, usually in hospital."
+    },
+    {
+      "q": "Can it cause seizures?",
+      "a": "Yes, particularly with kidney impairment, brain disease or past seizures. The dose must match kidney function."
+    },
+    {
+      "q": "Is it used for viral fever or cold?",
+      "a": "No. It has no action on viruses, and needless use promotes resistant bacteria."
+    },
+    {
+      "q": "Can it be given with sodium valproate?",
+      "a": "This is generally avoided, because valproate levels can drop sharply and seizures can return."
+    }
+  ],
+  "hi": {
+    "name": "इमिपेनेम + सिलास्टेटिन",
+    "title": "इमिपेनेम + सिलास्टेटिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह अस्पताल में गंभीर बैक्टीरियल संक्रमण के लिए दिया जाने वाला injection है। सिलास्टेटिन गुर्दे में imipenem को टूटने से बचाता है। यह Schedule H1 antibiotic है।",
+    "uses": [
+      "गंभीर निमोनिया",
+      "पेट के अंदर का संक्रमण",
+      "पेशाब का जटिल संक्रमण",
+      "खून, हड्डी और त्वचा के संक्रमण"
+    ],
+    "howItWorks": "imipenem बैक्टीरिया की cell wall बनने से रोकता है और cilastatin उसे सक्रिय रखता है।",
+    "sideEffects": [
+      "मतली और दस्त",
+      "नस में सूजन",
+      "गंभीर: दौरे, तेज एलर्जी, गंभीर दस्त"
+    ],
+    "precautions": [
+      "इस दवा से एलर्जी हो तो न लें; penicillin या cephalosporin एलर्जी बताएं",
+      "valproate या ganciclovir लेते हों तो बताएं, दौरे का खतरा बढ़ता है",
+      "गुर्दे की जांच जरूरी",
+      "दौरे का इतिहास बताएं",
+      "गर्भावस्था और स्तनपान: जानकारी पर्याप्त नहीं है, डॉक्टर जरूरत और जोखिम तौलकर तय करें"
+    ],
+    "faq": [
+      {
+        "q": "cilastatin क्यों मिलाई जाती है?",
+        "a": "ताकि गुर्दा imipenem को नष्ट न करे।"
+      },
+      {
+        "q": "क्या यह सर्दी-बुखार में काम आता है?",
+        "a": "नहीं, वायरस पर असर नहीं होता।"
+      },
+      {
+        "q": "क्या इससे दौरे पड़ सकते हैं?",
+        "a": "हां, खासकर गुर्दे या दिमाग की बीमारी में।"
+      },
+      {
+        "q": "यह कहां दिया जाता है?",
+        "a": "आम तौर पर अस्पताल में डॉक्टर की निगरानी में।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Imipenem and cilastatin for injection prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0a1dd9b9-ada1-4bff-9dcb-18961254e9e8"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

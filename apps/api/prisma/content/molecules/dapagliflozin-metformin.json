@@ -1,0 +1,131 @@
+{
+  "slug": "dapagliflozin-metformin",
+  "name": "Dapagliflozin + Metformin",
+  "therapeuticClass": "SGLT2 inhibitor with biguanide",
+  "category": "antidiabetics",
+  "aliases": [],
+  "metaTitle": "Dapagliflozin + Metformin: Uses and Safety",
+  "metaDescription": "Dapagliflozin with metformin for type 2 diabetes: what each adds, lactic acidosis boxed warning, kidney limits and scan precautions.",
+  "components": [
+    "dapagliflozin",
+    "metformin"
+  ],
+  "regulatoryNote": "CDSCO's list of approved fixed dose combinations records dapagliflozin 5 mg or 10 mg with extended-release metformin 500 mg or 1000 mg (2017). Also approved by FDA and EMA. Check the exact strength and release type.",
+  "description": "Dapagliflozin + Metformin is a fixed combination for adults with type 2 diabetes who need both medicines. Metformin lowers liver sugar output and dapagliflozin removes sugar through urine, with added heart and kidney benefits in suitable patients. Its boxed warning concerns lactic acidosis from metformin.",
+  "schedule": "Schedule G (take only under medical supervision)",
+  "mechanism": "Metformin reduces glucose production by the liver and improves insulin sensitivity. Dapagliflozin blocks kidney glucose reabsorption. The two work without raising insulin levels, so low sugar is uncommon unless other diabetes drugs are added.",
+  "uses": [
+    "Type 2 diabetes in adults when both medicines are appropriate, with diet and exercise"
+  ],
+  "sideEffects": {
+    "common": [
+      "Diarrhoea and nausea",
+      "Genital yeast infection",
+      "Urinary tract infection",
+      "Increased urination"
+    ],
+    "serious": [
+      "Lactic acidosis",
+      "Ketoacidosis",
+      "Dehydration and kidney injury",
+      "Fournier gangrene",
+      "Vitamin B12 deficiency over time"
+    ]
+  },
+  "precautions": [
+    "Contraindicated with eGFR below 30 or dialysis",
+    "Hold around iodinated contrast scans as advised",
+    "Avoid heavy alcohol",
+    "Pause before surgery, fasting or acute illness on advice",
+    "Not for type 1 diabetes or ketoacidosis",
+    "Not recommended in late pregnancy or breastfeeding"
+  ],
+  "forms": "Sold mainly as immediate or extended-release tablets of dapagliflozin 5 mg or 10 mg with metformin 500 mg or 1000 mg.",
+  "storage": "Keep in a dry place at room temperature.",
+  "tradeNote": "A fast-moving diabetes combination. Extended and immediate release packs look similar, so check release type and strengths before dispatch, and supply on prescription.",
+  "faq": [
+    {
+      "q": "Why combine them in one tablet?",
+      "a": "Fewer pills and two different actions. It suits people already stable on both."
+    },
+    {
+      "q": "What are signs of lactic acidosis?",
+      "a": "Unusual muscle pain, breathing difficulty, marked sleepiness, stomach pain and feeling very cold. It is an emergency."
+    },
+    {
+      "q": "Do I stop before a CT scan?",
+      "a": "If iodinated contrast is used, the doctor may hold it and recheck kidney function."
+    },
+    {
+      "q": "Can it cause low sugar?",
+      "a": "Rarely on its own; more likely with insulin or sulfonylureas."
+    },
+    {
+      "q": "Should long users check vitamin B12?",
+      "a": "Yes, metformin can lower it, and numbness may follow."
+    }
+  ],
+  "hi": {
+    "name": "डापाग्लिफ्लोज़िन + मेटफॉर्मिन",
+    "title": "डापाग्लिफ्लोज़िन + मेटफॉर्मिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह type 2 diabetes का combination है। metformin liver से sugar बनना घटाती है और dapagliflozin पेशाब से sugar निकालती है।",
+    "uses": [
+      "वयस्कों की type 2 diabetes, जब दोनों दवाएं उपयुक्त हों, आहार और व्यायाम के साथ"
+    ],
+    "howItWorks": "दो अलग रास्तों से खून की sugar घटती है।",
+    "sideEffects": [
+      "दस्त",
+      "मतली",
+      "जननांग संक्रमण",
+      "गंभीर: lactic acidosis, ketoacidosis"
+    ],
+    "precautions": [
+      "eGFR 30 से कम में न लें",
+      "contrast scan से पहले बताएं",
+      "शराब से बचें",
+      "बीमारी या उपवास में पूछें",
+      "type 1 diabetes या ketoacidosis में न लें",
+      "गर्भावस्था के आखिरी महीनों और स्तनपान में इसकी सलाह नहीं है"
+    ],
+    "faq": [
+      {
+        "q": "lactic acidosis के लक्षण?",
+        "a": "तेज थकान, सांस में दिक्कत, मांसपेशी दर्द।"
+      },
+      {
+        "q": "scan से पहले?",
+        "a": "डॉक्टर को बताएं।"
+      },
+      {
+        "q": "B12 जांच?",
+        "a": "लंबे इस्तेमाल में ज़रूरी।"
+      },
+      {
+        "q": "क्या sugar बहुत गिर सकती है?",
+        "a": "दूसरी दवाओं के साथ अधिक।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Dapagliflozin and metformin extended-release tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=54027b70-53e7-3710-e063-6394a90aa04c"
+    },
+    {
+      "title": "MedlinePlus: Dapagliflozin",
+      "url": "https://medlineplus.gov/druginfo/meds/a614015.html"
+    },
+    {
+      "title": "MedlinePlus: Metformin",
+      "url": "https://medlineplus.gov/druginfo/meds/a696005.html"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to December 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/01.07.2021%20Approved%20FDC%20list%20till%2031st%20Dec%202019.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs Rules, 1945, compiled up to July 2024 (Schedules G and H)",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/drug_rules/Drugs%20Rules%201945_2024%2009.pdf"
+    }
+  ]
+}

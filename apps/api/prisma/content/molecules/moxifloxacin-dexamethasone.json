@@ -1,0 +1,129 @@
+{
+  "slug": "moxifloxacin-dexamethasone",
+  "name": "Moxifloxacin + Dexamethasone",
+  "therapeuticClass": "Antibiotic and corticosteroid eye drop",
+  "category": "ophthalmology",
+  "aliases": [
+    "Dexamethasone and moxifloxacin eye drops",
+    "मोक्सीफ्लोक्सासिन डेक्सामेथासोन"
+  ],
+  "metaTitle": "Moxifloxacin + Dexamethasone Eye Drops",
+  "metaDescription": "Moxifloxacin with dexamethasone eye drops: what each ingredient does, when eye doctors use it, steroid risks and approval status.",
+  "components": [
+    "moxifloxacin"
+  ],
+  "regulatoryNote": "Moxifloxacin 0.5% with Dexamethasone Phosphate 0.1% eye drops appears in the CDSCO list of FDCs approved by DCG(I), dated 24 November 2005. No prohibition of this pair was found in the CDSCO lists checked in December 2026.",
+  "description": "Moxifloxacin plus dexamethasone is an eye drop that joins an antibiotic with a steroid. Eye doctors use it when there is inflammation along with bacterial infection or a high risk of it, for example after eye surgery. It should never be self-started for a red eye; it needs a prescription.",
+  "schedule": "Schedule H1 (prescription only, separate sale register)",
+  "mechanism": "Moxifloxacin kills susceptible bacteria by blocking DNA enzymes. Dexamethasone suppresses inflammation, reducing redness, swelling and pain. The steroid also weakens local defences and can raise eye pressure, so an eye specialist supervises it.",
+  "uses": [
+    "Steroid-responsive inflammatory eye conditions with bacterial infection or risk of infection",
+    "Inflammation and infection control after eye surgery, as an ophthalmologist prescribes"
+  ],
+  "sideEffects": {
+    "common": [
+      "Temporary stinging",
+      "Blurred vision just after use",
+      "Eye irritation or dryness",
+      "Unpleasant taste"
+    ],
+    "serious": [
+      "Raised eye pressure and glaucoma",
+      "Cataract with prolonged use",
+      "Secondary fungal or viral infection",
+      "Delayed wound healing or corneal thinning",
+      "Allergic reaction"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in viral eye infections such as herpes keratitis, fungal and mycobacterial infection",
+    "Eye pressure checks if used beyond about 10 days",
+    "Remove contact lenses",
+    "Do not touch the bottle tip to the eye; do not share the bottle",
+    "Complete the course and do not reuse leftovers",
+    "Care in children and in glaucoma",
+    "Pregnancy: preferably avoided because of the steroid; use only if an eye doctor advises",
+    "Breastfeeding: only on a doctor's advice; a risk to the baby from the steroid cannot be excluded"
+  ],
+  "forms": "Marketed in India as eye drops with moxifloxacin 0.5% and dexamethasone phosphate 0.1%.",
+  "storage": "Store as directed on the pack, usually below 25 to 30 degrees C, dry and away from light, out of the reach of children.",
+  "tradeNote": "This is an ophthalmology product prescribed mainly by eye surgeons. Sell only against prescription and, as moxifloxacin is in Schedule H1, keep the required register. Opened bottles have a short in-use period, so note the label.",
+  "faq": [
+    {
+      "q": "What are moxifloxacin dexamethasone eye drops used for?",
+      "a": "Eye inflammation where bacterial infection is present or likely, commonly after eye surgery, under an ophthalmologist’s care."
+    },
+    {
+      "q": "Can I use them for a red itchy eye?",
+      "a": "Not on your own. A red eye may be viral or allergic, and a steroid can make some infections much worse."
+    },
+    {
+      "q": "Why does the doctor check eye pressure?",
+      "a": "Steroid drops can raise pressure silently and damage the optic nerve, especially with longer use."
+    },
+    {
+      "q": "Can I wear contact lenses during treatment?",
+      "a": "Lenses are usually avoided while the eye is infected or inflamed. Ask your eye doctor when to restart."
+    },
+    {
+      "q": "Can I keep the bottle for next time?",
+      "a": "No. Discard it as the label says, because opened drops can become contaminated."
+    }
+  ],
+  "hi": {
+    "name": "मोक्सीफ्लोक्सासिन + डेक्सामेथासोन",
+    "title": "मोक्सीफ्लोक्सासिन + डेक्सामेथासोन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह एंटीबायोटिक और स्टेरॉयड वाली आंख की ड्रॉप है, जो सूजन के साथ संक्रमण या उसके खतरे में, जैसे ऑपरेशन के बाद, आंख के डॉक्टर देते हैं। खुद से न डालें।",
+    "uses": [
+      "संक्रमण के खतरे वाली आंख की सूजन",
+      "आंख के ऑपरेशन के बाद"
+    ],
+    "howItWorks": "एक दवा बैक्टीरिया मारती है और दूसरी सूजन घटाती है।",
+    "sideEffects": [
+      "जलन, धुंधलापन",
+      "आंख का दबाव बढ़ना (गंभीर)",
+      "मोतियाबिंद (लंबे उपयोग में)",
+      "फंगल या वायरल संक्रमण"
+    ],
+    "precautions": [
+      "वायरल या फंगल आंख संक्रमण में न डालें",
+      "बोतल की नोक आंख से न छुएं",
+      "लेंस हटा दें",
+      "लंबे उपयोग में दबाव जांच कराएं",
+      "गर्भावस्था: steroid के कारण आम तौर पर बचें; आंख के डॉक्टर कहें तभी",
+      "स्तनपान: केवल डॉक्टर की सलाह पर; steroid से बच्चे को जोखिम से इनकार नहीं किया जा सकता"
+    ],
+    "faq": [
+      {
+        "q": "लाल आंख में खुद डाल सकते हैं?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "आंख का दबाव क्यों जांचते हैं?",
+        "a": "स्टेरॉयड से दबाव बढ़ सकता है।"
+      },
+      {
+        "q": "बची दवा रखें?",
+        "a": "लेबल के अनुसार फेंक दें।"
+      },
+      {
+        "q": "क्या यह H1 के तहत है?",
+        "a": "मोक्सीफ्लोक्सासिन Schedule H1 में है, इसलिए रिकॉर्ड रखें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to June 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalNewDrugs/dciApprovedfdc.pdf"
+    },
+    {
+      "title": "DailyMed: Moxifloxacin ophthalmic solution prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f9dff08a-edb2-86de-e053-6394a90a1043"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

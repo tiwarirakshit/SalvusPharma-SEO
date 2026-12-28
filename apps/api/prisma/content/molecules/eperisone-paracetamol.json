@@ -1,0 +1,133 @@
+{
+  "slug": "eperisone-paracetamol",
+  "name": "Eperisone + Paracetamol",
+  "therapeuticClass": "Muscle relaxant and analgesic combination",
+  "category": "orthopedics",
+  "aliases": [],
+  "metaTitle": "Eperisone + Paracetamol: Uses and Safety",
+  "metaDescription": "Eperisone with paracetamol for painful muscle spasm: what each adds, liver safety, drowsiness, forms and Indian approval check.",
+  "components": [
+    "eperisone",
+    "paracetamol"
+  ],
+  "regulatoryNote": "CDSCO's list of approved fixed dose combinations records eperisone 50 mg with paracetamol 500 mg tablets for adults (November 2009). Confirm any other strength, including 325 mg paracetamol. Not approved by the US FDA or EMA.",
+  "description": "Eperisone with paracetamol joins a muscle relaxant and a painkiller for short-term painful muscle spasm, such as acute low back or neck pain. Paracetamol handles pain while eperisone eases tightness. Watch total paracetamol intake to protect the liver. It should be used only as prescribed by a registered medical practitioner.",
+  "schedule": "",
+  "mechanism": "Eperisone reduces spinal reflex activity that holds muscles tight. Paracetamol acts mainly centrally to reduce pain and fever. It is not an anti-inflammatory, so this pair differs from NSAID combinations in stomach and kidney risk.",
+  "uses": [
+    "Painful muscle tightness in neck, shoulder and arm syndrome, periarthritis of the shoulder and low back pain, in adults"
+  ],
+  "sideEffects": {
+    "common": [
+      "Drowsiness",
+      "Dizziness",
+      "Nausea",
+      "Stomach upset",
+      "Tiredness"
+    ],
+    "serious": [
+      "Liver injury from paracetamol excess",
+      "Anaphylaxis",
+      "Serious skin reaction",
+      "Marked muscle weakness"
+    ]
+  },
+  "precautions": [
+    "Do not combine with other paracetamol products",
+    "Care in liver disease and alcohol use",
+    "Avoid driving if sleepy",
+    "Care with other sedatives",
+    "Back pain with leg weakness, fever or bladder change needs urgent assessment",
+    "In pregnancy, take it only if a doctor advises",
+    "Ask a doctor before taking it while breastfeeding"
+  ],
+  "forms": "Sold in India as tablets, commonly eperisone 50 mg with paracetamol 325 mg or 500 mg. Check the label and approval for the strength.",
+  "storage": "Store dry at room temperature in the original strip.",
+  "tradeNote": "Used in orthopaedic and general practice for short courses. Confirm approval and exact strengths with the manufacturer's licence documents before stocking.",
+  "faq": [
+    {
+      "q": "What is the advantage of adding paracetamol?",
+      "a": "It treats pain directly while eperisone works on spasm, without the stomach risk of an NSAID."
+    },
+    {
+      "q": "Can I take another fever tablet with it?",
+      "a": "Check first. Many fever and cold products also contain paracetamol."
+    },
+    {
+      "q": "Is this suitable for chronic back pain?",
+      "a": "It is generally a short-term option. Long-lasting back pain needs diagnosis and physiotherapy."
+    },
+    {
+      "q": "Does it contain an anti-inflammatory?",
+      "a": "No. Neither ingredient is an NSAID."
+    },
+    {
+      "q": "What should make me see a doctor urgently?",
+      "a": "Numbness, leg weakness, loss of bladder or bowel control, or fever with back pain."
+    }
+  ],
+  "hi": {
+    "name": "एपेरिसोन + पैरासिटामोल",
+    "title": "एपेरिसोन + पैरासिटामोल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह मांसपेशी की जकड़न और दर्द के लिए दो दवाओं का संयोजन है, थोड़े समय के लिए। कुल paracetamol मात्रा पर ध्यान दें। डॉक्टर की सलाह पर ही लें।",
+    "uses": [
+      "वयस्कों में गर्दन-कंधे-बांह की जकड़न, कंधे की periarthritis और कमर दर्द"
+    ],
+    "howItWorks": "एपेरिसोन जकड़न घटाती है, पैरासिटामोल दर्द घटाता है।",
+    "sideEffects": [
+      "नींद",
+      "चक्कर",
+      "मितली",
+      "गंभीर: liver को नुकसान",
+      "तेज allergy"
+    ],
+    "precautions": [
+      "दूसरी paracetamol दवा न लें",
+      "liver रोग या शराब हो तो बताएं",
+      "सुस्ती में वाहन न चलाएं",
+      "पैर कमजोर हों तो तुरंत दिखाएं",
+      "गर्भावस्था में डॉक्टर की सलाह पर ही लें",
+      "स्तनपान के दौरान लेने से पहले डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "paracetamol क्यों?",
+        "a": "दर्द कम करने के लिए।"
+      },
+      {
+        "q": "क्या बुखार की दूसरी गोली लें?",
+        "a": "पहले पूछें।"
+      },
+      {
+        "q": "पुराने कमर दर्द में?",
+        "a": "जांच जरूरी है।"
+      },
+      {
+        "q": "क्या इसमें NSAID है?",
+        "a": "नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "NDF Singapore: Myonal (eperisone) 50 mg product information",
+      "url": "https://www.ndf.gov.sg/about-drugs/product-information/SIN06292P/"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Acetaminophen",
+      "url": "https://medlineplus.gov/druginfo/meds/a681004.html"
+    },
+    {
+      "title": "CDSCO: Updated list of banned drugs and prohibited combinations",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/Updated%20Banned%20Drugs%20List.pdf"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations page",
+      "url": "https://cdsco.gov.in/opencms/opencms/en/Drugs/FDC/"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), 1961 to December 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/01.07.2021%20Approved%20FDC%20list%20till%2031st%20Dec%202019.pdf"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "slug": "itopride",
+  "name": "Itopride",
+  "therapeuticClass": "Prokinetic",
+  "category": "gastroenterology-antacids",
+  "aliases": [
+    "itopride hydrochloride"
+  ],
+  "metaTitle": "Itopride: Uses, Side Effects and Forms",
+  "metaDescription": "Itopride is a prokinetic for functional dyspepsia symptoms such as fullness and bloating. How it works, side effects, cautions and forms.",
+  "description": "Itopride is a prokinetic medicine that improves stomach and intestinal movement. It is used for symptoms of functional dyspepsia such as early fullness, bloating and nausea. It is approved in India, Japan and some European countries, but not by the US FDA.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Itopride blocks dopamine D2 receptors and also inhibits acetylcholinesterase, the enzyme that breaks down acetylcholine. Both actions increase gut muscle contraction and speed stomach emptying. It passes little into the brain compared with some older prokinetics.",
+  "uses": [
+    "Symptoms of functional dyspepsia, such as bloating, early fullness, upper abdominal discomfort and nausea"
+  ],
+  "sideEffects": {
+    "common": [
+      "Diarrhoea",
+      "Abdominal pain",
+      "Headache",
+      "Dizziness",
+      "Increased salivation"
+    ],
+    "serious": [
+      "Severe allergic reaction",
+      "Liver test abnormalities",
+      "Raised prolactin with breast symptoms",
+      "Low white cell or platelet counts"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in hypersensitivity",
+    "Avoid where faster gut movement is harmful, such as bleeding, obstruction or perforation",
+    "Anticholinergic medicines can reduce its effect",
+    "Caution in elderly people and with liver or kidney disease",
+    "Pregnancy: only if the benefit clearly outweighs the risk. Breastfeeding: the doctor decides whether to stop feeding or the medicine",
+    "Persistent symptoms need investigation"
+  ],
+  "forms": "Commonly marketed in India as 50 mg tablets, 150 mg sustained-release tablets or capsules, and combinations with proton pump inhibitors.",
+  "storage": "Keep the pack dry at ordinary room temperature, out of children's reach.",
+  "tradeNote": "A gastroenterology prokinetic often co-prescribed with acid suppressants by physicians and gastroenterologists. Keep plain and combination packs distinct to avoid substitution errors, and supply on prescription.",
+  "faq": [
+    {
+      "q": "What is itopride used for?",
+      "a": "For bloating, early fullness and nausea from functional dyspepsia, where slow stomach movement plays a part."
+    },
+    {
+      "q": "Is itopride an antacid?",
+      "a": "No. It does not neutralise or reduce acid. It helps the stomach move food along."
+    },
+    {
+      "q": "How is itopride different from domperidone?",
+      "a": "Both block dopamine receptors, and itopride also raises acetylcholine. Heart rhythm concern is mainly associated with domperidone, but tell your doctor about heart disease with either."
+    },
+    {
+      "q": "Can it cause loose motions?",
+      "a": "Yes, diarrhoea and abdominal cramps can occur because gut movement increases."
+    },
+    {
+      "q": "Is it approved in the US?",
+      "a": "No. It is used in India, Japan and parts of Europe and Asia."
+    }
+  ],
+  "hi": {
+    "name": "इटोप्राइड",
+    "title": "इटोप्राइड के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "इटोप्राइड पेट और आंत की गति बढ़ाने वाली दवा है। अपच, पेट फूलना और जल्दी पेट भरने जैसे लक्षणों में डॉक्टर इसे देते हैं।",
+    "uses": [
+      "functional dyspepsia के लक्षण, जैसे पेट फूलना, जल्दी पेट भरना, ऊपरी पेट की तकलीफ और मितली"
+    ],
+    "howItWorks": "यह acetylcholine बढ़ाकर पेट की मांसपेशी की गति तेज करती है।",
+    "sideEffects": [
+      "दस्त",
+      "पेट दर्द",
+      "सिरदर्द",
+      "गंभीर: तेज एलर्जी, स्तन से स्राव"
+    ],
+    "precautions": [
+      "आंत में रुकावट, रक्तस्राव या छेद में न लें",
+      "गर्भावस्था: फायदा जोखिम से साफ तौर पर ज्यादा हो तभी लें",
+      "बुजुर्ग सावधानी रखें",
+      "लक्षण बने रहें तो जांच कराएं",
+      "स्तनपान: डॉक्टर तय करेंगे कि दूध पिलाना रोकें या दवा"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह antacid है?",
+        "a": "नहीं, यह पेट की गति बढ़ाती है।"
+      },
+      {
+        "q": "domperidone से फर्क?",
+        "a": "दोनों prokinetic हैं, पर काम का तरीका कुछ अलग है।"
+      },
+      {
+        "q": "क्या दस्त हो सकते हैं?",
+        "a": "हां।"
+      },
+      {
+        "q": "क्या PPI के साथ ली जाती है?",
+        "a": "कई बार, डॉक्टर के निर्देश पर।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "HPRA (Ireland): Itopride product licence and prescribing information",
+      "url": "https://assets.hpra.ie/products/Human/36924/Licence_PA2179-003-001_08052026111322.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

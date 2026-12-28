@@ -1,0 +1,130 @@
+{
+  "slug": "etodolac",
+  "name": "Etodolac",
+  "therapeuticClass": "NSAID",
+  "category": "analgesics-nsaids",
+  "aliases": [],
+  "metaTitle": "Etodolac: Uses, Side Effects, Forms",
+  "metaDescription": "Etodolac is an NSAID for osteoarthritis, rheumatoid arthritis and acute pain. Know its stomach, heart and kidney warnings and Indian status.",
+  "regulatoryNote": "Etodolac on its own is not on the CDSCO prohibited lists we checked. Some combinations are: S(+) etodolac with paracetamol (S.O. 3284(E), 12 August 2024) and etodolac with paracetamol and serratiopeptidase (August 2024 list).",
+  "description": "Etodolac is a non-steroidal anti-inflammatory drug (NSAID) used for pain and stiffness of osteoarthritis and rheumatoid arthritis and for short-term acute pain. Like other NSAIDs it carries serious risks to the stomach, heart and kidneys, so it should be used as prescribed by a registered medical practitioner.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Etodolac blocks cyclooxygenase enzymes that make prostaglandins, with some preference for the COX-2 form. Fewer prostaglandins means less swelling and pain. Prostaglandins also protect the stomach and kidneys, which explains much of the harm it can cause. Relief of stiffness may take longer to appear than relief of pain.",
+  "uses": [
+    "Osteoarthritis",
+    "Rheumatoid arthritis",
+    "Short-term management of acute pain",
+    "Juvenile rheumatoid arthritis with extended-release forms, under specialist care"
+  ],
+  "sideEffects": {
+    "common": [
+      "Indigestion and abdominal pain",
+      "Nausea",
+      "Diarrhoea",
+      "Dizziness",
+      "Weakness"
+    ],
+    "serious": [
+      "Stomach bleeding, ulcer or perforation",
+      "Heart attack or stroke",
+      "Kidney injury",
+      "Severe skin reaction",
+      "Liver injury"
+    ]
+  },
+  "precautions": [
+    "Boxed warning: NSAIDs raise the risk of heart attack, stroke and serious gastrointestinal bleeding",
+    "Do not use for pain around heart bypass surgery",
+    "Pregnancy: avoid from about 20 weeks unless a doctor specifically advises, and not at all from about 30 weeks; ask before use earlier. Breastfeeding: the doctor decides whether to stop feeding or the medicine",
+    "Do not use with a history of asthma or allergy triggered by aspirin or NSAIDs",
+    "Care with blood thinners, steroids, ACE inhibitors, diuretics, lithium and methotrexate",
+    "Older people and those with kidney or heart disease need extra caution"
+  ],
+  "forms": "Commonly marketed in India as 200 mg, 300 mg and 400 mg tablets, extended-release tablets, and with thiocolchicoside.",
+  "storage": "Store strips dry at room temperature, out of sunlight and out of the reach of children.",
+  "tradeNote": "Etodolac is part of the pain and orthopaedic segment, with orthopaedicians and physicians as the usual prescribers. As a Schedule H medicine it needs a prescription for sale. Check any combination pack against the prohibited list before stocking.",
+  "faq": [
+    {
+      "q": "What is etodolac used for?",
+      "a": "Arthritis pain and stiffness, and short spells of acute pain. It relieves symptoms and does not reverse joint damage."
+    },
+    {
+      "q": "Can etodolac be taken with paracetamol?",
+      "a": "A doctor may prescribe them separately. A fixed combination of S(+) etodolac with paracetamol is prohibited in India, so do not buy such a pack."
+    },
+    {
+      "q": "Is it safe for the stomach?",
+      "a": "Its COX-2 preference does not make it safe. Ulcers and bleeding can occur without warning, especially in older people or with blood thinners."
+    },
+    {
+      "q": "Can I take another painkiller along with it?",
+      "a": "Avoid other NSAIDs, including over-the-counter ibuprofen or diclofenac. Ask your pharmacist to check cold and pain medicines."
+    },
+    {
+      "q": "Can it be used in pregnancy?",
+      "a": "Avoid it in later pregnancy because it can affect the baby's heart and kidneys. Speak to your doctor first at any stage."
+    }
+  ],
+  "hi": {
+    "name": "एटोडोलैक",
+    "title": "एटोडोलैक के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "एटोडोलैक गठिया और अचानक दर्द में दी जाने वाली NSAID दर्द निवारक दवा है। पेट, दिल और गुर्दे के खतरे के कारण डॉक्टर की सलाह से ही लें।",
+    "uses": [
+      "osteoarthritis",
+      "rheumatoid arthritis",
+      "थोड़े समय का तेज दर्द",
+      "बच्चों के rheumatoid arthritis में extended-release रूप, विशेषज्ञ की देखरेख में"
+    ],
+    "howItWorks": "यह सूजन और दर्द पैदा करने वाले prostaglandin कम करता है।",
+    "sideEffects": [
+      "पेट दर्द",
+      "मितली",
+      "चक्कर",
+      "दस्त",
+      "गंभीर: काला मल, सीने में दर्द"
+    ],
+    "precautions": [
+      "पेट के अल्सर में बचें",
+      "गर्भावस्था के लगभग 20 हफ्ते बाद न लें जब तक डॉक्टर न कहें, और लगभग 30 हफ्ते से बिल्कुल नहीं; पहले भी पूछकर लें",
+      "दूसरी दर्द की दवा साथ न लें; aspirin या NSAID से दमा या एलर्जी हुई हो तो न लें",
+      "गुर्दे या दिल की बीमारी बताएं",
+      "स्तनपान: डॉक्टर तय करेंगे कि दूध पिलाना रोकें या दवा"
+    ],
+    "faq": [
+      {
+        "q": "क्या इसे खाली पेट ले सकते हैं?",
+        "a": "खाने के साथ लेना पेट के लिए बेहतर रह सकता है, डॉक्टर से पूछें।"
+      },
+      {
+        "q": "S(+) etodolac और paracetamol का combination मिलता है?",
+        "a": "यह भारत में प्रतिबंधित है।"
+      },
+      {
+        "q": "काला मल हो तो?",
+        "a": "दवा रोककर तुरंत डॉक्टर के पास जाएं।"
+      },
+      {
+        "q": "क्या रोज लंबे समय तक ले सकते हैं?",
+        "a": "केवल डॉक्टर की निगरानी में।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Etodolac tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=60cb4de0-ed88-a46b-e053-2a91aa0a8b6d"
+    },
+    {
+      "title": "CDSCO: S(+) Etodolac + Paracetamol prohibited, August 2024",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/List%20of%20Prohibited%20FDC_%20S(+)%20Etodolac%20+%20Paracetamol_%2012.08.2024.pdf"
+    },
+    {
+      "title": "CDSCO: 156 fixed dose combinations prohibited, August 2024",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/List%20of%20Prohibited%20FDC%20drugs_%20156%20FDCs_%20dated%2002.08.2024.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

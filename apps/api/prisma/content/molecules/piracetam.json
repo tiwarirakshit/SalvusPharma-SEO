@@ -1,0 +1,122 @@
+{
+  "slug": "piracetam",
+  "name": "Piracetam",
+  "therapeuticClass": "Nootropic (cerebral agent)",
+  "category": "neurology-neuropathic-pain",
+  "aliases": [
+    "2-oxo-pyrrolidine acetamide"
+  ],
+  "metaTitle": "Piracetam: Uses, Side Effects, Precautions",
+  "metaDescription": "Piracetam for cortical myoclonus: what it is approved for, limits of memory claims, bleeding and kidney precautions, and forms.",
+  "description": "Piracetam is a nervous system medicine whose clearest approved use, in the UK and Europe, is cortical myoclonus (sudden jerks arising from the brain), added to other anti-myoclonic treatment. Indian labelling and prescribing also cover some cognitive and dizziness complaints. It is not FDA approved, and evidence for memory boosting is weak.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "The exact action is not established. Piracetam appears to affect nerve cell membranes and signalling, and it improves red cell flexibility and reduces platelet clumping. It is removed almost entirely by the kidneys, which is why kidney function matters.",
+  "uses": [
+    "Cortical myoclonus, with other anti-myoclonic drugs"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nervousness",
+      "Weight gain",
+      "Excess movement",
+      "Sleepiness or sleeplessness",
+      "Low mood or weakness"
+    ],
+    "serious": [
+      "Bleeding tendency",
+      "Seizure worsening",
+      "Severe allergic reaction",
+      "Agitation or confusion"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in cerebral haemorrhage",
+    "Contraindicated in severe kidney impairment and Huntington's chorea",
+    "Care with blood thinners, bleeding disorders or surgery",
+    "Do not stop suddenly in myoclonus, as jerks may return",
+    "Adjust in older people with reduced kidney function",
+    "Avoid in pregnancy unless clearly necessary, as it crosses the placenta",
+    "Do not use while breastfeeding, or the doctor may advise stopping breastfeeding"
+  ],
+  "forms": "Commonly marketed in India as 400 mg, 800 mg and 1200 mg tablets or capsules, syrup and injection.",
+  "storage": "Store as printed on the pack, protected from moisture and light, out of the reach of children.",
+  "tradeNote": "A neurology line prescribed by neurologists and physicians. Do not promote it as a memory or study enhancer. Note that the multi-ingredient mix of betahistine, ginkgo, vinpocetine and piracetam is prohibited.",
+  "faq": [
+    {
+      "q": "What is piracetam approved for?",
+      "a": "In the UK it is licensed for cortical myoclonus along with other treatment. Uses listed in India can be wider; check the product label."
+    },
+    {
+      "q": "Does piracetam improve memory?",
+      "a": "Reliable evidence that it boosts memory in healthy people or students is lacking."
+    },
+    {
+      "q": "Why does kidney function matter?",
+      "a": "The drug leaves the body through urine, so it builds up when kidneys work poorly."
+    },
+    {
+      "q": "Can it cause bleeding?",
+      "a": "It affects platelets, so care is needed with blood thinners, ulcers, surgery or a bleeding disorder."
+    },
+    {
+      "q": "Are piracetam combinations allowed?",
+      "a": "Some are prohibited, including one with betahistine, ginkgo biloba and vinpocetine. Check the composition."
+    }
+  ],
+  "hi": {
+    "name": "पिरासिटाम",
+    "title": "पिरासिटाम के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "पिरासिटाम दिमाग से उठने वाले झटकों (cortical myoclonus) में दूसरी दवाओं के साथ दी जाती है। याददाश्त बढ़ाने के दावों का पक्का प्रमाण नहीं है।",
+    "uses": [
+      "cortical myoclonus, दूसरी दवाओं के साथ"
+    ],
+    "howItWorks": "इसकी सटीक क्रिया स्पष्ट नहीं है; यह nerve membrane और platelet पर असर करती है।",
+    "sideEffects": [
+      "घबराहट",
+      "वजन बढ़ना",
+      "नींद में बदलाव",
+      "गंभीर: खून बहने की प्रवृत्ति",
+      "एलर्जी"
+    ],
+    "precautions": [
+      "दिमाग में रक्तस्राव में न लें",
+      "गंभीर किडनी रोग या Huntington's chorea में न लें",
+      "blood thinner लेते हों तो बताएं",
+      "अचानक बंद न करें",
+      "गर्भावस्था में बहुत जरूरी न हो तो न लें, क्योंकि यह placenta पार करती है",
+      "स्तनपान के दौरान न लें, या डॉक्टर स्तनपान रोकने को कह सकते हैं"
+    ],
+    "faq": [
+      {
+        "q": "पिरासिटाम किस काम आती है?",
+        "a": "मुख्य रूप से cortical myoclonus में।"
+      },
+      {
+        "q": "क्या इससे पढ़ाई में याददाश्त बढ़ती है?",
+        "a": "इसका भरोसेमंद प्रमाण नहीं है।"
+      },
+      {
+        "q": "किडनी के मरीज ले सकते हैं?",
+        "a": "डॉक्टर से पूछकर; गंभीर रोग में नहीं।"
+      },
+      {
+        "q": "क्या अचानक बंद करें?",
+        "a": "नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "EMC: piracetam summary of product characteristics",
+      "url": "https://www.medicines.org.uk/emc/product/101131/smpc"
+    },
+    {
+      "title": "CDSCO: consolidated list of drugs prohibited under Section 26A (status as on 22.11.2021)",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/Updated%20Banned%20Drugs%20List.pdf"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

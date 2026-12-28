@@ -1,0 +1,133 @@
+{
+  "slug": "ceftriaxone",
+  "name": "Ceftriaxone",
+  "therapeuticClass": "Third-generation cephalosporin",
+  "category": "antibacterials-antibiotics",
+  "aliases": [],
+  "metaTitle": "Ceftriaxone: Uses, Side Effects, Injection",
+  "metaDescription": "Ceftriaxone injection: approved infections, side effects, newborn and calcium warnings, common strengths and Schedule H1 record duties in India.",
+  "description": "Ceftriaxone is an injectable third-generation cephalosporin antibiotic. Doctors use it for serious bacterial infections such as pneumonia, meningitis, blood infection, complicated urinary and abdominal infections, bone and joint infections and gonorrhoea, and to prevent infection around surgery. It does not work against viruses.",
+  "schedule": "Schedule H1 (prescription only, separate register)",
+  "mechanism": "Ceftriaxone binds to penicillin-binding proteins and stops bacteria from building their cell wall, so susceptible bacteria burst and die. It has a long duration of action, reaches the cerebrospinal fluid when the meninges are inflamed, and leaves the body through both urine and bile.",
+  "uses": [
+    "Lower respiratory tract infections",
+    "Bacterial meningitis",
+    "Bacterial septicaemia",
+    "Complicated urinary tract and intra-abdominal infections",
+    "Skin, bone and joint infections",
+    "Uncomplicated gonorrhoea",
+    "Prevention of infection around surgery"
+  ],
+  "sideEffects": {
+    "common": [
+      "Pain or hardness at the injection site",
+      "Diarrhoea",
+      "Rash",
+      "Raised liver enzymes",
+      "Changes in blood counts"
+    ],
+    "serious": [
+      "Anaphylaxis",
+      "C. difficile colitis",
+      "Biliary sludge or gallstone-like deposits",
+      "Haemolytic anaemia",
+      "Kidney stones or urinary precipitates",
+      "Severe skin reactions"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in known cephalosporin allergy; past penicillin allergy needs caution",
+    "Must not be used in newborns with high bilirubin or in premature babies as labelled",
+    "Newborns must not receive it together with intravenous calcium",
+    "Do not mix or run with calcium-containing solutions in the same line",
+    "Report severe or watery diarrhoea even weeks after the course",
+    "Liver and kidney disease together need a doctor to watch the dose",
+    "Pregnancy: use only when clearly needed. Breastfeeding: low amounts pass into milk, so tell the doctor"
+  ],
+  "forms": "Commonly marketed in India as powder for injection in vials of 250 mg, 500 mg, 1 g and 2 g.",
+  "storage": "Keep dry vials at the temperature printed on the label, protected from light; use the reconstituted solution within the stated time.",
+  "tradeNote": "Ceftriaxone is a high-volume hospital antibiotic used by physicians, paediatricians and surgeons. As a Schedule H1 drug, each supply must be entered in the H1 register with prescriber, patient and quantity, and the register kept for three years.",
+  "faq": [
+    {
+      "q": "Is ceftriaxone available as a tablet?",
+      "a": "No. Ceftriaxone is poorly absorbed from the gut and is given only by injection into a vein or muscle, by trained staff."
+    },
+    {
+      "q": "Why is ceftriaxone restricted in newborns?",
+      "a": "It can displace bilirubin in jaundiced or premature babies, and it can form solid deposits with calcium in the lungs and kidneys of newborns. Fatal cases have been reported."
+    },
+    {
+      "q": "Does ceftriaxone treat cold or flu?",
+      "a": "No. It acts only on bacteria. Using it for viral illness gives no benefit and encourages antibiotic resistance."
+    },
+    {
+      "q": "What record does a chemist keep for ceftriaxone?",
+      "a": "It is in Schedule H1. The seller records the prescriber, patient, drug name and quantity in a separate register and preserves it for three years."
+    },
+    {
+      "q": "Can ceftriaxone cause gallbladder problems?",
+      "a": "Deposits of ceftriaxone calcium salt can appear in the gallbladder and mimic stones. Doctors usually stop the drug if symptoms develop."
+    }
+  ],
+  "hi": {
+    "name": "सेफ्ट्रियाक्सोन",
+    "title": "सेफ्ट्रियाक्सोन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "सेफ्ट्रियाक्सोन तीसरी पीढ़ी का cephalosporin antibiotic injection है, जो गंभीर bacterial संक्रमणों में डॉक्टर की देखरेख में लगाया जाता है।",
+    "uses": [
+      "निमोनिया",
+      "meningitis",
+      "खून का संक्रमण",
+      "पेशाब और पेट के जटिल संक्रमण",
+      "त्वचा, हड्डी और जोड़ के संक्रमण",
+      "gonorrhoea",
+      "सर्जरी के समय संक्रमण से बचाव"
+    ],
+    "howItWorks": "यह bacteria की बाहरी दीवार बनने से रोकता है, जिससे bacteria मर जाते हैं।",
+    "sideEffects": [
+      "injection वाली जगह पर दर्द",
+      "दस्त",
+      "दाने",
+      "गंभीर: सांस फूलना, तेज allergy, लगातार पानी जैसा दस्त"
+    ],
+    "precautions": [
+      "penicillin या cephalosporin से allergy हो तो बताएं",
+      "नवजात शिशु को calcium वाली drip के साथ नहीं",
+      "पीलिया वाले नवजात या समय से पहले जन्मे बच्चे को न दें",
+      "खुद से injection न लगवाएं",
+      "गर्भावस्था: साफ तौर पर जरूरत हो तभी",
+      "स्तनपान: थोड़ी मात्रा दूध में जाती है, डॉक्टर को बताएं"
+    ],
+    "faq": [
+      {
+        "q": "क्या सेफ्ट्रियाक्सोन की गोली आती है?",
+        "a": "नहीं, यह केवल injection के रूप में दी जाती है।"
+      },
+      {
+        "q": "क्या यह वायरल बुखार में काम करती है?",
+        "a": "नहीं। यह सिर्फ bacteria पर असर करती है।"
+      },
+      {
+        "q": "यह किस schedule की दवा है?",
+        "a": "Schedule H1। बेचने वाले को अलग register में entry रखनी होती है।"
+      },
+      {
+        "q": "नवजात में खतरा क्यों है?",
+        "a": "calcium के साथ जमाव बन सकता है और पीलिया बढ़ सकता है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Ceftriaxone for injection prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=36c07ebf-b091-483e-b2c4-f0fc0c2b4186"
+    },
+    {
+      "title": "MedlinePlus: Ceftriaxone Injection",
+      "url": "https://medlineplus.gov/druginfo/meds/a685032.html"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Rules, 1945 (Schedules H and H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

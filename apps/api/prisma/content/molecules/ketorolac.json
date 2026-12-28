@@ -1,0 +1,122 @@
+{
+  "slug": "ketorolac",
+  "description": "Ketorolac is a potent NSAID used only for short-term treatment of moderately severe acute pain, usually after surgery. It must not be used for longer than 5 days, for minor pain or for long-term conditions, because of the risk of bleeding and kidney damage. It is given only under a registered medical practitioner's prescription.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Ketorolac blocks cyclo-oxygenase enzymes and so reduces the production of prostaglandins, the chemicals that sensitise nerves to pain and cause inflammation. It has strong pain-relieving action. The same blocking effect reduces stomach protection, platelet function and kidney blood flow, which drives its serious risks.",
+  "uses": [
+    "Short-term relief of moderately severe acute pain",
+    "Pain after surgery",
+    "Injection as initial treatment in hospital or clinic",
+    "Tablets only as continuation after ketorolac injection"
+  ],
+  "sideEffects": {
+    "common": [
+      "Headache",
+      "Dizziness or drowsiness",
+      "Nausea, indigestion or stomach pain",
+      "Diarrhoea or constipation",
+      "Sweating",
+      "Sores in the mouth"
+    ],
+    "serious": [
+      "Stomach or intestinal ulcer, bleeding or perforation",
+      "Acute kidney failure",
+      "Heart attack or stroke",
+      "Increased bleeding, including after surgery",
+      "Severe allergic reaction or bronchospasm",
+      "Liver injury"
+    ]
+  },
+  "precautions": [
+    "Boxed warning: total use of injection and tablets together must not exceed 5 days",
+    "Not for minor or chronic pain and not indicated for children",
+    "Contraindicated with active or past peptic ulcer or gastrointestinal bleeding, and in significant kidney disease",
+    "Contraindicated with high bleeding risk, before major surgery, and around heart bypass surgery",
+    "Do not use with aspirin, other NSAIDs or probenecid",
+    "Avoid in labour, from around 20 weeks of pregnancy and while breastfeeding",
+    "Extra care in people over 65, dehydration, liver disease and heart failure"
+  ],
+  "forms": "Commonly marketed in India as 10 mg tablets, injection and eye drops; the warnings here relate to oral and injectable use.",
+  "storage": "Store as directed on the pack, usually at room temperature, away from moisture, heat and direct light, and out of the reach of children.",
+  "tradeNote": "Ketorolac is an acute pain product with a large hospital and surgical use. Usual prescribers include surgeons, anaesthetists, orthopaedicians, dentists and emergency physicians. It is a Schedule H medicine, so supply only against a valid prescription and keep the purchase and sale records that your drug licence requires.",
+  "faq": [
+    {
+      "q": "What is ketorolac used for?",
+      "a": "Ketorolac is used for short-term relief of moderately severe pain, mainly after surgery. It is not meant for headache, mild aches or long-standing joint pain. A doctor decides whether it is needed."
+    },
+    {
+      "q": "Why is ketorolac limited to 5 days?",
+      "a": "Longer use sharply raises the risk of stomach bleeding, ulcer and kidney failure. The 5-day limit includes injection and tablets together. Do not restart it on your own for new pain."
+    },
+    {
+      "q": "Can ketorolac be taken with other painkillers?",
+      "a": "Do not combine it with aspirin, ibuprofen, diclofenac or other NSAIDs, because bleeding and kidney risks add up. Ask your doctor before taking any other pain medicine with it."
+    },
+    {
+      "q": "Who should not take ketorolac?",
+      "a": "People with a past or present stomach ulcer or bleeding, kidney disease, bleeding disorders, or NSAID allergy should not take it. It is also avoided in late pregnancy, labour and breastfeeding."
+    },
+    {
+      "q": "Is ketorolac an opioid or habit forming?",
+      "a": "Ketorolac is not an opioid. It is an NSAID. Its main dangers are bleeding, ulcer and kidney injury, not dependence, which is why strict short-term use matters."
+    }
+  ],
+  "hi": {
+    "name": "कीटोरोलैक",
+    "title": "कीटोरोलैक के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "कीटोरोलैक एक तेज असर वाली NSAID दर्द की दवा है, जो थोड़े समय के तेज दर्द में दी जाती है। 5 दिन से ज्यादा इस्तेमाल नहीं करना चाहिए। इसे केवल डॉक्टर की सलाह पर लें।",
+    "uses": [
+      "थोड़े समय का मध्यम से तेज दर्द",
+      "ऑपरेशन के बाद का दर्द",
+      "अस्पताल या क्लिनिक में injection के रूप में",
+      "injection के बाद जरूरत हो तो tablet"
+    ],
+    "howItWorks": "यह दर्द और सूजन पैदा करने वाले prostaglandins का बनना कम करती है।",
+    "sideEffects": [
+      "सिरदर्द",
+      "चक्कर या नींद",
+      "पेट दर्द या मतली",
+      "गंभीर: काला मल या खून की उल्टी",
+      "गंभीर: पेशाब कम होना"
+    ],
+    "precautions": [
+      "कुल मिलाकर 5 दिन से ज्यादा न लें",
+      "पेट का अल्सर, ब्लीडिंग या किडनी रोग हो तो न लें",
+      "दूसरी दर्द की दवाओं के साथ न लें",
+      "गर्भावस्था के आखिरी महीनों और स्तनपान में न लें",
+      "65 साल से ऊपर के लोग खास सावधानी रखें"
+    ],
+    "faq": [
+      {
+        "q": "कीटोरोलैक किस काम आती है?",
+        "a": "यह थोड़े समय के तेज दर्द में काम आती है, खासकर ऑपरेशन के बाद। डॉक्टर की सलाह पर ही लें।"
+      },
+      {
+        "q": "इसे 5 दिन से ज्यादा क्यों नहीं लेते?",
+        "a": "ज्यादा दिन लेने से पेट में ब्लीडिंग और किडनी खराब होने का खतरा बढ़ता है।"
+      },
+      {
+        "q": "क्या इसे दूसरी painkiller के साथ ले सकते हैं?",
+        "a": "नहीं, डॉक्टर के बिना aspirin, ibuprofen या diclofenac के साथ न लें।"
+      },
+      {
+        "q": "क्या हल्के सिरदर्द में ले सकते हैं?",
+        "a": "नहीं, यह हल्के या पुराने दर्द के लिए नहीं है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Ketorolac tromethamine prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=004588ba-e109-4a53-9c9d-a42dea9bb848"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Ketorolac",
+      "url": "https://medlineplus.gov/druginfo/meds/a693001.html"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "slug": "solifenacin",
+  "name": "Solifenacin",
+  "therapeuticClass": "Antimuscarinic for overactive bladder",
+  "category": "urology-nephrology",
+  "aliases": [
+    "Solifenacin succinate"
+  ],
+  "metaTitle": "Solifenacin: Uses, Side Effects, Cautions",
+  "metaDescription": "Solifenacin treats overactive bladder with urgency, frequency and urge leakage. Dry mouth, constipation, retention and glaucoma cautions.",
+  "description": "Solifenacin is an antimuscarinic medicine for overactive bladder, which causes sudden urgency, frequent urination and urge leakage. It relaxes the bladder muscle. It is not for urinary retention, certain types of glaucoma or slow stomach emptying, and infection should be excluded first.",
+  "schedule": "",
+  "mechanism": "Bladder contraction is driven largely by acetylcholine acting on muscarinic M3 receptors. Solifenacin blocks these receptors, so the bladder holds more urine and contracts less suddenly. The same blockade elsewhere explains dry mouth and constipation. It does not treat infection, stones or an obstructed outlet.",
+  "uses": [
+    "Overactive bladder with urgency, frequency and urge urinary incontinence in adults"
+  ],
+  "sideEffects": {
+    "common": [
+      "Dry mouth",
+      "Constipation",
+      "Blurred vision",
+      "Indigestion",
+      "Tiredness"
+    ],
+    "serious": [
+      "Urinary retention",
+      "Severe constipation or bowel obstruction",
+      "Angioedema",
+      "QT prolongation and rhythm problems",
+      "Confusion or hallucinations in older people"
+    ]
+  },
+  "precautions": [
+    "Contraindicated in urinary retention, gastric retention and uncontrolled narrow-angle glaucoma",
+    "Strong CYP3A4 inhibitors need a lower strength",
+    "Caution in QT prolongation and low potassium",
+    "Moderate liver or severe kidney impairment limits the strength; not advised in severe liver impairment",
+    "Heat exhaustion can occur because sweating falls",
+    "Check for urinary infection or obstruction first",
+    "Pregnancy: take only if your doctor judges the benefit greater than the risk. Do not take it while breastfeeding"
+  ],
+  "forms": "Commonly marketed in India as 5 mg and 10 mg film coated tablets, and in combinations with tamsulosin or mirabegron.",
+  "storage": "Store as directed on the pack, usually below 30°C, protected from moisture and light, and out of the reach of children.",
+  "tradeNote": "Solifenacin is prescribed by urologists, gynaecologists and physicians, mostly to older adults on long courses. It is a smaller-volume urology line, so stock to prescriber demand.",
+  "faq": [
+    {
+      "q": "What is overactive bladder?",
+      "a": "A strong, sudden need to pass urine, often with frequency and sometimes leakage, without infection."
+    },
+    {
+      "q": "How do I manage dry mouth?",
+      "a": "Sip water and use sugar-free gum. Tell your doctor if it becomes troublesome."
+    },
+    {
+      "q": "Can older people take it?",
+      "a": "Yes with care. Anticholinergic effects can cause confusion or constipation, so review all medicines."
+    },
+    {
+      "q": "Who should avoid it?",
+      "a": "People with urinary retention, stomach emptying failure or uncontrolled narrow-angle glaucoma."
+    },
+    {
+      "q": "How soon does it help?",
+      "a": "Some relief may come within weeks. Fuller benefit can take about a month or more."
+    }
+  ],
+  "hi": {
+    "name": "सोलिफेनासिन",
+    "title": "सोलिफेनासिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "सोलिफेनासिन overactive bladder की दवा है, जो अचानक पेशाब लगना, बार-बार जाना और रिसाव घटाती है।",
+    "uses": [
+      "वयस्कों में overactive bladder: अचानक तलब, बार-बार पेशाब और रिसाव"
+    ],
+    "howItWorks": "यह मूत्राशय की मांसपेशी को शांत करती है।",
+    "sideEffects": [
+      "मुंह सूखना",
+      "कब्ज",
+      "धुंधला दिखना",
+      "गंभीर: पेशाब रुकना"
+    ],
+    "precautions": [
+      "पेशाब रुकता हो तो न लें",
+      "glaucoma हो तो बताएं",
+      "धड़कन की बीमारी बताएं",
+      "गर्मी में सावधानी",
+      "गर्भावस्था: तभी लें जब डॉक्टर लाभ को जोखिम से ज्यादा मानें। स्तनपान के दौरान न लें"
+    ],
+    "faq": [
+      {
+        "q": "किस काम की है?",
+        "a": "बार-बार और अचानक पेशाब की समस्या में।"
+      },
+      {
+        "q": "मुंह सूखे तो?",
+        "a": "पानी के घूंट लें, डॉक्टर को बताएं।"
+      },
+      {
+        "q": "बुज़ुर्ग ले सकते हैं?",
+        "a": "निगरानी में।"
+      },
+      {
+        "q": "कब न लें?",
+        "a": "पेशाब रुकने या अनियंत्रित glaucoma में।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Solifenacin succinate tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b0a0651e-1488-36b7-e053-2995a90a3f14"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Solifenacin",
+      "url": "https://medlineplus.gov/druginfo/meds/a605019.html"
+    }
+  ]
+}

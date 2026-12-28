@@ -1,0 +1,116 @@
+{
+  "slug": "cilnidipine",
+  "name": "Cilnidipine",
+  "therapeuticClass": "Dihydropyridine calcium channel blocker (L and N type)",
+  "category": "cardiovascular-hypertension",
+  "aliases": [],
+  "metaTitle": "Cilnidipine: Uses, Side Effects, Precautions",
+  "metaDescription": "Cilnidipine blood pressure tablet: how it differs from amlodipine, side effects, pregnancy warning, strengths and the Indian combination position.",
+  "regulatoryNote": "Single-ingredient cilnidipine is marketed in India. Cilnidipine + metoprolol succinate + metoprolol tartrate is prohibited under Section 26A. Check the CDSCO list for any other combination.",
+  "description": "Cilnidipine is a calcium channel blocker used to treat high blood pressure. It blocks L-type calcium channels in blood vessels and also N-type channels on sympathetic nerves. It was developed and approved in Japan and is widely used in India, but it is not approved by the US FDA or the European Medicines Agency.",
+  "schedule": "",
+  "mechanism": "Blocking L-type channels relaxes artery walls and lowers pressure. Blocking N-type channels reduces noradrenaline release from nerve endings, which may limit reflex rise in heart rate and may cause less ankle swelling than some older drugs of the same class.",
+  "uses": [
+    "Essential hypertension (high blood pressure)"
+  ],
+  "sideEffects": {
+    "common": [
+      "Headache",
+      "Flushing",
+      "Dizziness",
+      "Palpitations",
+      "Ankle swelling"
+    ],
+    "serious": [
+      "Very low blood pressure",
+      "Worsening chest pain",
+      "Liver injury",
+      "Severe skin rash",
+      "Low platelet count"
+    ]
+  },
+  "precautions": [
+    "Do not stop suddenly without advice",
+    "Grapefruit juice can raise drug levels",
+    "Care with other blood pressure drugs and CYP3A4 inhibitors",
+    "Liver disease and elderly patients need gradual titration",
+    "Avoid driving if dizzy",
+    "Do not take in pregnancy or if pregnancy is suspected (Japanese label contraindication)",
+    "While breastfeeding, the doctor should decide whether to continue feeding; animal data show it passes into milk"
+  ],
+  "forms": "Commonly marketed in India as 5 mg, 10 mg and 20 mg tablets, and in combinations with telmisartan and other antihypertensives.",
+  "storage": "Protect tablets from light and moisture and store at room temperature.",
+  "tradeNote": "A growing antihypertensive segment with many combinations, prescribed by physicians, cardiologists, nephrologists and diabetologists. Chronic therapy means steady refill demand; check that each combination is approved before stocking.",
+  "faq": [
+    {
+      "q": "How is cilnidipine different from amlodipine?",
+      "a": "Cilnidipine also blocks N-type channels on nerves. Some studies show less ankle swelling, but the choice depends on the patient."
+    },
+    {
+      "q": "Is cilnidipine approved in the USA?",
+      "a": "No. It is approved in Japan and India, among others, but not by the FDA or EMA."
+    },
+    {
+      "q": "Can cilnidipine be taken in pregnancy?",
+      "a": "No. Labelling in Japan lists pregnancy as a contraindication. Tell your doctor if you may be pregnant."
+    },
+    {
+      "q": "When is it usually taken?",
+      "a": "Many prescriptions are once daily after breakfast. Follow your own prescription."
+    },
+    {
+      "q": "Are all cilnidipine combinations allowed?",
+      "a": "No. The triple mix with metoprolol succinate and metoprolol tartrate is prohibited in India."
+    }
+  ],
+  "hi": {
+    "name": "सिल्निडिपिन",
+    "title": "सिल्निडिपिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "सिल्निडिपिन high blood pressure की calcium channel blocker दवा है, जो जापान और भारत में प्रचलित है पर FDA या EMA से मंज़ूर नहीं।",
+    "uses": [
+      "high blood pressure (essential hypertension)"
+    ],
+    "howItWorks": "यह नसों की दीवार को ढीला करती है और तंत्रिकाओं का असर भी घटाती है।",
+    "sideEffects": [
+      "सिरदर्द",
+      "चेहरे पर गर्मी",
+      "चक्कर",
+      "टखने में सूजन"
+    ],
+    "precautions": [
+      "अचानक बंद न करें",
+      "grapefruit juice से बचें",
+      "liver रोग बताएं",
+      "गर्भावस्था या उसकी आशंका में न लें (जापानी label में मना है)",
+      "स्तनपान जारी रखना है या नहीं, डॉक्टर तय करें; पशु अध्ययन में दवा दूध में पाई गई है"
+    ],
+    "faq": [
+      {
+        "q": "amlodipine से क्या फर्क है?",
+        "a": "यह N-type channel भी रोकती है।"
+      },
+      {
+        "q": "गर्भावस्था में ले सकते हैं?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "क्या FDA से मंज़ूर है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "क्या खुद बंद कर सकते हैं?",
+        "a": "नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "PMDA: Japanese package insert search entry for cilnidipine (Atelec)",
+      "url": "https://www.pmda.go.jp/PmdaSearch/bookSearch/01/04987123557313"
+    },
+    {
+      "title": "CDSCO: updated list of banned drugs",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadConsumer/Updated%20Banned%20Drugs%20List%20(1).pdf"
+    }
+  ]
+}

@@ -11,10 +11,16 @@ export interface Paged<T> { items: T[]; total: number; page: number; limit: numb
 export interface MoleculeSummary { id: string; slug: string; name: string; letter: string; productCount: number }
 export interface Faq { q: string; a: string }
 export type PostType = 'ARTICLE' | 'MOLECULE_GUIDE' | 'REGULATORY_FAQ';
-export interface PostSummary { id: string; slug: string; title: string; excerpt: string; type: PostType; publishedAt: string; readingMinutes: number }
+export interface PostSummary { id: string; slug: string; title: string; excerpt: string; type: PostType; topic: string; lang: string; publishedAt: string; readingMinutes: number }
+export interface Source { title: string; url: string }
+export interface Monograph {
+  schedule: string; mechanism: string; uses: string[]; sideEffects: { common: string[]; serious: string[] }; precautions: string[];
+  forms: string; storage: string; tradeNote: string; sources: Source[]; regulatoryNote?: string; components?: string[];
+  hi: { name: string; title: string; description: string; uses: string[]; howItWorks: string; sideEffects: string[]; precautions: string[]; faq: Faq[] };
+}
 export interface Molecule {
   id: string; slug: string; name: string; letter: string; description: string; therapeuticClass?: string | null;
-  faq: Faq[]; products: Product[]; relatedPosts: PostSummary[];
+  faq: Faq[]; products: Product[]; relatedPosts: PostSummary[]; monograph?: Monograph | null; updatedAt: string;
 }
 export interface StateSummary { id: string; slug: string; name: string; districtCount: number }
 export interface StateDetail { id: string; slug: string; name: string; intro: string; districts: { id: string; slug: string; name: string }[] }
@@ -27,7 +33,7 @@ export interface DistrictDetail {
 export interface Post extends PostSummary {
   answerSummary: string; bodyMarkdown: string; bodyHtml: string; toc: { id: string; text: string; level: number }[]; faq: Faq[];
   metaTitle?: string | null; metaDescription?: string | null; canonicalUrl?: string | null; ogImage?: string | null;
-  jsonLd: Record<string, unknown>[]; updatedAt: string;
+  jsonLd: Record<string, unknown>[]; updatedAt: string; sources: Source[]; related: PostSummary[]; translations: { slug: string; lang: string; title: string }[];
 }
 export type LeadType = 'FRANCHISE' | 'PRICE_LIST' | 'WHATSAPP' | 'CONTACT';
 export interface LeadInput {

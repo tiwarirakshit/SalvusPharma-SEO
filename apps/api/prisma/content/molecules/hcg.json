@@ -1,0 +1,124 @@
+{
+  "slug": "hcg",
+  "name": "Human Chorionic Gonadotropin (hCG)",
+  "therapeuticClass": "Gonadotropin hormone",
+  "category": "gynaecology",
+  "aliases": [
+    "chorionic gonadotropin",
+    "HCG injection"
+  ],
+  "metaTitle": "hCG Injection: Uses, Side Effects, Storage",
+  "metaDescription": "hCG injection triggers ovulation and is used in some male hormone problems. It is not for weight loss. See risks and storage.",
+  "description": "Human chorionic gonadotropin (hCG) is a pregnancy hormone given as an injection. Doctors use it to trigger ovulation in fertility treatment, for undescended testes in selected boys and for male hypogonadism due to pituitary causes. It has not been shown to help weight loss and should not be used for it.",
+  "schedule": "",
+  "mechanism": "hCG binds the same receptor as luteinising hormone. In women it completes egg maturation and release after follicles have grown. In men it prompts Leydig cells to make testosterone. It acts for longer than natural LH, which also explains the risk of overstimulating the ovaries.",
+  "uses": [
+    "Triggering ovulation in anovulatory women after follicle stimulation",
+    "Final follicle maturation in assisted reproduction",
+    "Prepubertal undescended testes not due to blockage, in selected cases",
+    "Hypogonadotropic hypogonadism in males"
+  ],
+  "sideEffects": {
+    "common": [
+      "Headache",
+      "Irritability or tiredness",
+      "Injection site pain",
+      "Breast enlargement",
+      "Fluid retention"
+    ],
+    "serious": [
+      "Ovarian hyperstimulation syndrome",
+      "Blood clots",
+      "Early puberty signs in boys",
+      "Multiple pregnancy",
+      "Anaphylaxis"
+    ]
+  },
+  "precautions": [
+    "Do not use for obesity or weight loss",
+    "Avoid in precocious puberty and androgen dependent tumours such as prostate cancer",
+    "Caution in heart or kidney disease, asthma, migraine and epilepsy because of fluid retention",
+    "A pregnancy test soon after injection can be falsely positive",
+    "Use only with specialist monitoring",
+    "Use in pregnancy or breastfeeding only if the specialist specifically advises"
+  ],
+  "forms": "Available in India as freeze-dried powder for injection in strengths such as 2000, 5000 and 10000 IU, and as recombinant prefilled preparations.",
+  "storage": "Store as labelled, often refrigerated; after mixing use within the stated time.",
+  "tradeNote": "Supply goes to fertility and endocrine prescribers. Maintain temperature records, check the label for storage and schedule warnings, and refuse slimming-centre demand.",
+  "faq": [
+    {
+      "q": "Can hCG injection be used to lose weight?",
+      "a": "No. Approved labelling states it has not been shown to increase weight loss or change fat distribution."
+    },
+    {
+      "q": "Why is my pregnancy test positive after the shot?",
+      "a": "The test detects hCG, including the injected hormone. Wait for the date your clinic gives."
+    },
+    {
+      "q": "Is hCG used in men?",
+      "a": "Yes, for some forms of low testosterone and infertility caused by low pituitary hormones."
+    },
+    {
+      "q": "What side effect needs urgent care?",
+      "a": "Severe abdominal pain, swelling, breathlessness or a painful swollen leg."
+    },
+    {
+      "q": "How is it different from hMG?",
+      "a": "hMG grows follicles. hCG is given to mature and release the egg."
+    }
+  ],
+  "hi": {
+    "name": "ह्यूमन कोरियोनिक गोनाडोट्रोपिन (hCG)",
+    "title": "hCG इंजेक्शन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "hCG हार्मोन injection ovulation कराने और कुछ पुरुष हार्मोन समस्याओं में दिया जाता है। वजन घटाने के लिए यह काम नहीं करता।",
+    "uses": [
+      "ovulation कराना",
+      "IVF में अंडा पकाना",
+      "चुने बच्चों में नीचे न उतरे testes",
+      "पुरुषों में हार्मोन कमी"
+    ],
+    "howItWorks": "यह LH की तरह काम करता है।",
+    "sideEffects": [
+      "सिरदर्द",
+      "चिड़चिड़ापन",
+      "स्तन बढ़ना",
+      "सूजन",
+      "गंभीर: पेट फूलना, थक्का"
+    ],
+    "precautions": [
+      "वजन घटाने के लिए न लें",
+      "prostate कैंसर में नहीं",
+      "जांच का false positive याद रखें",
+      "विशेषज्ञ की निगरानी",
+      "गर्भावस्था या स्तनपान में केवल विशेषज्ञ की सलाह पर"
+    ],
+    "faq": [
+      {
+        "q": "क्या इससे वजन घटता है?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "test गलत positive आ सकता है?",
+        "a": "हां।"
+      },
+      {
+        "q": "पुरुष ले सकते हैं?",
+        "a": "डॉक्टर के कारण बताने पर।"
+      },
+      {
+        "q": "रखरखाव?",
+        "a": "label के अनुसार, अक्सर फ्रिज में।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "DailyMed: Chorionic gonadotropin for injection prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f93b2baa-03ac-4650-b35a-20b818d712d6"
+    },
+    {
+      "title": "CDSCO: Drugs Rules, 1945",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}

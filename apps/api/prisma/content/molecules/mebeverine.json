@@ -1,0 +1,110 @@
+{
+  "slug": "mebeverine",
+  "name": "Mebeverine",
+  "therapeuticClass": "Musculotropic antispasmodic",
+  "category": "gastroenterology-antacids",
+  "aliases": [
+    "Mebeverine hydrochloride",
+    "मेबेवेरिन"
+  ],
+  "metaTitle": "Mebeverine: Uses in IBS, Side Effects, Forms",
+  "metaDescription": "Mebeverine is an antispasmodic used for irritable bowel syndrome cramps. Read its approved uses, side effects, precautions and dosage forms.",
+  "description": "Mebeverine is an antispasmodic that relaxes the smooth muscle of the gut. It is used to relieve cramping pain and discomfort in irritable bowel syndrome and similar functional bowel problems. It acts mainly on the bowel and should be taken as advised by a registered medical practitioner.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Mebeverine acts directly on the smooth muscle of the digestive tract and calms spasm without stopping normal bowel movement. Unlike many other antispasmodics, it does not work mainly through anticholinergic action, so dry mouth and blurred vision are not typical.",
+  "uses": [
+    "Symptomatic relief of irritable bowel syndrome",
+    "Gut spasm secondary to organic bowel disease, under medical care"
+  ],
+  "sideEffects": {
+    "common": [
+      "Usually well tolerated",
+      "Occasional skin rash"
+    ],
+    "serious": [
+      "Allergic reactions",
+      "Swelling of face, lips or throat",
+      "Urticaria"
+    ]
+  },
+  "precautions": [
+    "Not for people allergic to mebeverine or product excipients",
+    "Check lactose or other excipients on the pack",
+    "Not recommended below 18 years in the UK product information",
+    "Pregnancy and breastfeeding need a doctor’s decision; UK labelling advises against use while breastfeeding",
+    "New bowel symptoms, bleeding or weight loss need investigation before treatment"
+  ],
+  "forms": "Commonly marketed in India as 135 mg tablets and 200 mg sustained-release capsules, also in combinations.",
+  "storage": "Store as directed on the pack, usually below 25 to 30 degrees C, dry and away from light, out of the reach of children.",
+  "tradeNote": "Mebeverine sits in the functional bowel disorder segment, with gastroenterologists and general physicians as usual prescribers. It is usually bought on repeat prescriptions for chronic symptoms. Store away from moisture and supply against a prescription.",
+  "faq": [
+    {
+      "q": "What is mebeverine used for?",
+      "a": "It eases cramps and spasm linked to irritable bowel syndrome and related bowel conditions. It treats symptoms and does not cure the underlying condition."
+    },
+    {
+      "q": "Does mebeverine cause constipation?",
+      "a": "It is designed to relax spasm without halting normal gut movement, and product information does not list constipation as a typical effect. Report any persistent change in bowel habit."
+    },
+    {
+      "q": "When should mebeverine be taken?",
+      "a": "Product information usually links it to meal times. Follow your prescriber’s instruction and the leaflet of your product."
+    },
+    {
+      "q": "Is mebeverine the same as dicyclomine?",
+      "a": "No. Dicyclomine has stronger anticholinergic effects and different precautions. Do not substitute one for the other without advice."
+    },
+    {
+      "q": "Can mebeverine be used for period pain?",
+      "a": "It is labelled for bowel spasm, not menstrual pain. Ask a doctor about suitable options."
+    }
+  ],
+  "hi": {
+    "name": "मेबेवेरिन",
+    "title": "मेबेवेरिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "मेबेवेरिन आंतों की मांसपेशी की ऐंठन घटाने वाली दवा है, जो IBS के पेट दर्द और मरोड़ में दी जाती है। डॉक्टर की सलाह पर लें।",
+    "uses": [
+      "IBS के लक्षण",
+      "आंत की दूसरी बीमारी से होने वाली ऐंठन (डॉक्टर की देखरेख में)"
+    ],
+    "howItWorks": "यह सीधे आंत की चिकनी मांसपेशी को ढीला करती है।",
+    "sideEffects": [
+      "आम तौर पर ठीक सहन होती है",
+      "कभी चकत्ते",
+      "चेहरे या गले में सूजन (तुरंत इलाज लें)"
+    ],
+    "precautions": [
+      "एलर्जी हो तो न लें",
+      "गर्भावस्था और स्तनपान में डॉक्टर से पूछें",
+      "मल में खून या वजन घटे तो जांच कराएं"
+    ],
+    "faq": [
+      {
+        "q": "मेबेवेरिन किस काम आती है?",
+        "a": "IBS और आंतों की ऐंठन में होने वाले दर्द के लिए।"
+      },
+      {
+        "q": "क्या यह IBS को ठीक कर देती है?",
+        "a": "नहीं, यह लक्षणों में राहत देती है।"
+      },
+      {
+        "q": "कब लें?",
+        "a": "डॉक्टर और पर्चे के अनुसार, अक्सर भोजन से जुड़े समय पर।"
+      },
+      {
+        "q": "क्या बच्चों को दे सकते हैं?",
+        "a": "डॉक्टर ही तय करें; ब्रिटिश लेबल 18 से कम उम्र में सलाह नहीं देता।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "emc: Mebeverine 135 mg film-coated tablets SmPC",
+      "url": "https://www.medicines.org.uk/emc/product/2315/smpc"
+    },
+    {
+      "title": "CDSCO: Drugs and Cosmetics Act, 1940 and Rules, 1945 (Schedules G, H, H1)",
+      "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+    }
+  ]
+}
