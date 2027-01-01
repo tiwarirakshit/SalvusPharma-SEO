@@ -3,7 +3,9 @@ import type { NextConfig } from 'next';
 const nextConfig: NextConfig = {
   output: 'standalone',
   poweredByHeader: false,
-  experimental: { cpus: 2, workerThreads: true },
+  // Pages rendered on demand (thousands of entity x place URLs) stay in the in-memory cache.
+  // Writing each to disk filled the hosting account's file (inode) quota.
+  experimental: { cpus: 2, workerThreads: true, isrFlushToDisk: false },
   images: { remotePatterns: [{ protocol: 'https', hostname: '**' }, { protocol: 'http', hostname: 'localhost' }] },
   async rewrites() {
     return {
