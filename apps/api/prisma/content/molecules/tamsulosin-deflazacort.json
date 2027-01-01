@@ -1,0 +1,123 @@
+{
+  "slug": "tamsulosin-deflazacort",
+  "name": "Tamsulosin + Deflazacort",
+  "therapeuticClass": "Alpha blocker with corticosteroid",
+  "category": "urology-nephrology",
+  "aliases": [
+    "deflazacort tamsulosin"
+  ],
+  "metaTitle": "Tamsulosin + Deflazacort: Uses, Side Effects",
+  "metaDescription": "Tamsulosin with deflazacort in urology: steroid and blood pressure cautions, side effects and why the Indian status needs checking.",
+  "components": [
+    "tamsulosin",
+    "deflazacort"
+  ],
+  "regulatoryNote": "GSR 255(E) of 7 April 2021 carves out tamsulosin 0.4 mg (modified release) + deflazacort 30 mg hard gelatin capsules in the corticosteroid combination entry of the Drugs Rules, as reproduced in CDSCO material. That entry is not by itself an approval. Check CDSCO approval for the exact product before trading.",
+  "description": "Tamsulosin + Deflazacort joins an alpha blocker that relaxes the ureter with a corticosteroid that reduces inflammation. It is prescribed by some urologists for passing ureteric stones. The Indian rules name one strength of this pair, and approval for each product should be checked. Use it only as prescribed by a registered medical practitioner.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Tamsulosin relaxes smooth muscle in the lower ureter and prostate. Deflazacort is a corticosteroid that reduces swelling around the stone.",
+  "uses": [
+    "Short-term help in passing ureteric stones, where a urologist considers both medicines suitable"
+  ],
+  "sideEffects": {
+    "common": [
+      "Dizziness",
+      "Weight gain",
+      "Abnormal ejaculation",
+      "Increased appetite",
+      "Runny nose",
+      "Acne"
+    ],
+    "serious": [
+      "Fainting from low blood pressure",
+      "Serious infection",
+      "Painful lasting erection",
+      "High blood sugar or blood pressure",
+      "Floppy iris problem during cataract surgery",
+      "Adrenal suppression"
+    ]
+  },
+  "precautions": [
+    "Tell the eye surgeon before cataract surgery",
+    "Do not stop suddenly after longer use",
+    "Care with other blood pressure medicines and strong CYP3A4 inhibitors",
+    "Tell the doctor about infection, diabetes, ulcer or glaucoma"
+  ],
+  "forms": "Drugs Rules entries refer to a capsule with tamsulosin 0.4 mg modified release and deflazacort 30 mg. Check other strengths separately.",
+  "storage": "Store as directed on the pack, protected from heat and moisture, and keep out of reach of children.",
+  "tradeNote": "Urology segment product. Supply strictly against prescription, and confirm the licence and approval for the strength offered.",
+  "faq": [
+    {
+      "q": "Why is a steroid included?",
+      "a": "It is meant to reduce swelling around a stone. It also brings steroid side effects, so the course is decided by the doctor."
+    },
+    {
+      "q": "Can women take it?",
+      "a": "Tamsulosin is mainly used for male prostate problems. Use for stones in women is a urologist's decision."
+    },
+    {
+      "q": "Can it cause dizziness?",
+      "a": "Yes, especially on standing up. Rise slowly and tell your doctor if you faint."
+    },
+    {
+      "q": "Who needs extra care?",
+      "a": "People with diabetes, active infection, ulcer, glaucoma or low blood pressure should tell the doctor first."
+    },
+    {
+      "q": "When is a stone an emergency?",
+      "a": "Fever, uncontrolled pain, vomiting or not passing urine need urgent care."
+    }
+  ],
+  "hi": {
+    "name": "टैम्सुलोसिन + डिफ्लाज़ाकोर्ट",
+    "title": "टैम्सुलोसिन + डिफ्लाज़ाकोर्ट के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "इसमें ureter को ढीला करने वाली और सूजन घटाने वाली steroid दवा होती है। इसे urologist की सलाह पर ही लें।",
+    "uses": [
+      "ureter की पथरी निकलने में मदद, डॉक्टर के निर्णय से"
+    ],
+    "howItWorks": "टैम्सुलोसिन मांसपेशी ढीली करता है और डिफ्लाज़ाकोर्ट सूजन घटाता है।",
+    "sideEffects": [
+      "चक्कर",
+      "वजन बढ़ना",
+      "वीर्य स्खलन में बदलाव",
+      "भूख बढ़ना"
+    ],
+    "precautions": [
+      "cataract surgery से पहले बताएं",
+      "अचानक बंद न करें",
+      "diabetes या infection बताएं"
+    ],
+    "faq": [
+      {
+        "q": "steroid क्यों?",
+        "a": "पथरी के आसपास की सूजन घटाने के लिए।"
+      },
+      {
+        "q": "चक्कर आ सकते हैं?",
+        "a": "हां, धीरे उठें।"
+      },
+      {
+        "q": "किसे सावधानी?",
+        "a": "diabetes, infection या ulcer वाले।"
+      },
+      {
+        "q": "कब emergency?",
+        "a": "बुखार, तेज दर्द या पेशाब रुकने पर।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: Updated list of banned drugs, with the corticosteroid FDC entry amended by GSR 255(E)",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadConsumer/Updated%20Banned%20Drugs%20List%20(1).pdf"
+    },
+    {
+      "title": "DailyMed: Tamsulosin hydrochloride capsules prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7ab14f88-414a-448f-b7bf-de8c9e1b1eb3"
+    },
+    {
+      "title": "DailyMed: Deflazacort oral suspension prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=14569f71-573e-49fd-b80e-b3b52531b1c8"
+    }
+  ]
+}

@@ -88,7 +88,7 @@ async function main() {
 
   // Divisions & forms
   for (const [i, d] of DIVISIONS.entries()) {
-    await prisma.division.upsert({ where: { slug: d.slug }, update: { ...d, sortOrder: i }, create: { ...d, sortOrder: i } });
+    await prisma.division.upsert({ where: { slug: d.slug }, update: {}, create: { ...d, sortOrder: i } });
   }
   for (const f of DOSAGE_FORMS) await prisma.dosageForm.upsert({ where: { slug: f.slug }, update: f, create: f });
 

@@ -1,0 +1,116 @@
+{
+  "slug": "ferrous-bisglycinate-folic-acid-zinc-methylcobalamin",
+  "name": "Ferrous Bisglycinate + Folic Acid + Zinc + Methylcobalamin",
+  "therapeuticClass": "Haematinic with zinc and vitamin B12",
+  "category": "vitamins-minerals-nutraceuticals",
+  "aliases": [
+    "iron folic acid zinc B12 tablet"
+  ],
+  "metaTitle": "Ferrous Bisglycinate + Folic Acid + Zinc + Methylcobalamin",
+  "metaDescription": "Iron bisglycinate, folic acid, zinc and methylcobalamin: what each does, side effects, child safety and CDSCO listing.",
+  "components": [
+    "ferrous-bisglycinate",
+    "methylcobalamin"
+  ],
+  "regulatoryNote": "This combination appears in a CDSCO approved fixed dose combination list (14 October 2008). We did not find it in the Section 26A prohibition lists we opened. Check the current CDSCO and gazette lists for the exact strength before trading. Products with further ingredients or other strengths need their own check.",
+  "description": "This combination supplies iron as ferrous bisglycinate with folic acid, zinc and methylcobalamin, a form of vitamin B12. CDSCO lists a film coated tablet for vitamin deficiency states in adults. It corrects shortfalls and is not a general tonic, so the cause of anaemia should be checked by a registered medical practitioner.",
+  "schedule": "",
+  "mechanism": "Iron is needed for haemoglobin. Folic acid and methylcobalamin are needed to make DNA in new blood cells. Zinc supports many enzymes. Each helps only where there is a shortfall.",
+  "uses": [
+    "Nutritional deficiency states in adults needing iron, folic acid, zinc and vitamin B12"
+  ],
+  "sideEffects": {
+    "common": [
+      "Constipation",
+      "Loss of appetite",
+      "Dark stools",
+      "Nausea"
+    ],
+    "serious": [
+      "Accidental iron poisoning in children",
+      "Allergic reaction"
+    ]
+  },
+  "precautions": [
+    "Keep out of reach of children",
+    "Folic acid and mecobalamin should not delay testing for the cause of anaemia or nerve symptoms",
+    "Not for iron overload or anaemia not due to iron or folate lack",
+    "Tell the doctor about other medicines, as iron reduces absorption of some"
+  ],
+  "forms": "The CDSCO list includes a film coated tablet with ferrous bisglycinate 60 mg, folic acid 1 mg, zinc bisglycinate 15 mg and methylcobalamin 500 mcg.",
+  "storage": "Store as directed on the pack, protected from heat and moisture, and keep out of reach of children.",
+  "tradeNote": "Nutrition and gynaecology segment, prescribed by physicians and obstetricians. Check whether the product is licensed as a drug or a food supplement and keep records accordingly.",
+  "faq": [
+    {
+      "q": "Who needs this combination?",
+      "a": "Adults with a lack of these nutrients, as judged by a doctor, usually after blood tests."
+    },
+    {
+      "q": "Why do stools turn dark?",
+      "a": "Unabsorbed iron darkens stools. Black, tarry stools with pain or weakness still need a doctor."
+    },
+    {
+      "q": "Can I take it with antibiotics or thyroid tablets?",
+      "a": "Iron and zinc reduce absorption of some of these. Ask your doctor how to space them."
+    },
+    {
+      "q": "Is it safe around children?",
+      "a": "Keep it locked away. Accidental iron overdose can be fatal to a child."
+    },
+    {
+      "q": "Does it treat every anaemia?",
+      "a": "No. Anaemia has many causes, and some are harmed or missed by taking iron or folic acid without tests."
+    }
+  ],
+  "hi": {
+    "name": "फेरस बिसग्लाइसिनेट + फोलिक एसिड + ज़िंक + मिथाइलकोबालामिन",
+    "title": "फेरस बिसग्लाइसिनेट + फोलिक एसिड + ज़िंक + मिथाइलकोबालामिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह iron, folic acid, zinc और vitamin B12 की कमी में दी जाने वाली combination दवा है।",
+    "uses": [
+      "वयस्कों में पोषण की कमी"
+    ],
+    "howItWorks": "हर तत्व उस कमी को पूरा करता है: खून बनाना, DNA बनाना और enzyme का काम।",
+    "sideEffects": [
+      "कब्ज",
+      "भूख कम होना",
+      "काला मल"
+    ],
+    "precautions": [
+      "बच्चों से दूर रखें",
+      "anaemia के कारण की जांच कराएं",
+      "iron overload में नहीं"
+    ],
+    "faq": [
+      {
+        "q": "किसे चाहिए?",
+        "a": "जिसमें जांच से कमी दिखे।"
+      },
+      {
+        "q": "मल काला क्यों?",
+        "a": "बचे हुए iron से।"
+      },
+      {
+        "q": "दूसरी दवाओं के साथ?",
+        "a": "डॉक्टर से अंतर पूछें।"
+      },
+      {
+        "q": "बच्चों के लिए खतरा?",
+        "a": "हां, iron की overdose खतरनाक है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: List of fixed dose combinations approved till 31 December 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/01.07.2021%20Approved%20FDC%20list%20till%2031st%20Dec%202019.pdf"
+    },
+    {
+      "title": "MedlinePlus: Iron supplements",
+      "url": "https://medlineplus.gov/druginfo/meds/a682778.html"
+    },
+    {
+      "title": "Eisai: Methycobal (mecobalamin) tablets package insert, English",
+      "url": "https://cdn.medpath.com/drug/instruction/20240511/24410a9e9f18cd3e775eb75d02429a5f.pdf"
+    }
+  ]
+}

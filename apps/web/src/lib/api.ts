@@ -1,7 +1,7 @@
 import { API_URL } from './site';
 import type {
   Division, DosageForm, Molecule, MoleculeSummary, Paged, Post, PostSummary, Product, ProductDetail,
-  StateDetail, StateSummary, DistrictDetail,
+  StateDetail, StateSummary, DistrictDetail, DivisionDetail, GalleryImage, JobOpening, SearchResult,
 } from './types';
 
 const REVALIDATE = 300;
@@ -45,6 +45,20 @@ const qs = (o: Record<string, string | number | undefined>) => {
 
 export const api = {
   divisions: async () => (await apiGet<Division[]>('/divisions')) ?? [],
+  division: (slug: string) => apiGet<DivisionDetail>(`/divisions/${encodeURIComponent(slug)}`),
+  gallery: async () => (await apiGet<GalleryImage[]>('/gallery')) ?? [],
+  careers: async () => (await apiGet<JobOpening[]>('/careers')) ?? [],
+  search: (q: string) => apiGet<SearchResult>(`/search${qs({ q })}`, 60),
+  /** Every published product, for the price list (the API caps a page at 100). */
+  allProducts: async () => {
+    const out: Product[] = [];
+    for (let page = 1; page <= 200; page++) {
+      const r = await apiGet<Paged<Product>>(`/products${qs({ page, limit: 100 })}`);
+      out.push(...(r?.items ?? []));
+      if (!r || out.length >= r.total || !r.items.length) break;
+    }
+    return out;
+  },
   dosageForms: async () => (await apiGet<DosageForm[]>('/dosage-forms')) ?? [],
   products: (q: { division?: string; form?: string; q?: string; page?: number; limit?: number } = {}) =>
     apiGet<Paged<Product>>(`/products${qs({ limit: 24, ...q })}`),

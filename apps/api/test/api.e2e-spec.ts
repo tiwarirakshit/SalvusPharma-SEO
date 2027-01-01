@@ -75,7 +75,7 @@ describe('geo', () => {
   it('serves states, state, district', async () => {
     const s = await http().get(`${P}/locations/states`).expect(200);
     expect(s.body.length).toBeGreaterThanOrEqual(10);
-    expect(s.body[0].districtCount).toBeGreaterThanOrEqual(3);
+    expect(s.body.find((x: { slug: string }) => x.slug === 'uttar-pradesh').districtCount).toBeGreaterThanOrEqual(3); // small UTs have one district
     const st = await http().get(`${P}/locations/states/uttar-pradesh`).expect(200);
     expect(st.body.districts.length).toBeGreaterThanOrEqual(3);
     const d = await http().get(`${P}/locations/uttar-pradesh/lucknow`).expect(200);

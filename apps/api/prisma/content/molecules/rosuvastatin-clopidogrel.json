@@ -1,0 +1,124 @@
+{
+  "slug": "rosuvastatin-clopidogrel",
+  "name": "Rosuvastatin + Clopidogrel",
+  "therapeuticClass": "Lipid-lowering and antiplatelet combination",
+  "category": "cardiovascular-hypertension",
+  "aliases": [
+    "clopidogrel rosuvastatin"
+  ],
+  "metaTitle": "Rosuvastatin + Clopidogrel: Uses, Side Effects",
+  "metaDescription": "Rosuvastatin + Clopidogrel capsules or tablets after coronary procedures: what each part does, bleeding and muscle risks, and CDSCO status.",
+  "components": [
+    "rosuvastatin",
+    "clopidogrel"
+  ],
+  "regulatoryNote": "This combination appears in a CDSCO approved fixed dose combination list (27 November 2020). We did not find it in the Section 26A prohibition lists we opened. Check the current CDSCO and gazette lists for the exact strength before trading.",
+  "description": "Rosuvastatin + Clopidogrel combines a cholesterol-lowering statin with clopidogrel, an antiplatelet medicine. CDSCO lists it for use after a coronary procedure and in acute coronary syndrome. It raises bleeding risk and can affect muscles and the liver, so it is used only when a registered medical practitioner has decided both medicines are needed.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Rosuvastatin blocks HMG-CoA reductase in the liver, lowering LDL cholesterol. Clopidogrel is converted to an active form that stops platelets clumping. Together they act on cholesterol build-up and on clot formation.",
+  "uses": [
+    "After percutaneous coronary intervention (such as stenting), where both medicines are required",
+    "Acute coronary syndrome, where both medicines are required"
+  ],
+  "sideEffects": {
+    "common": [
+      "Headache",
+      "Easy bruising",
+      "Muscle pain",
+      "Nosebleed",
+      "Nausea"
+    ],
+    "serious": [
+      "Muscle breakdown",
+      "Serious bleeding",
+      "Liver injury",
+      "Thrombotic thrombocytopenic purpura, a rare blood disorder"
+    ]
+  },
+  "precautions": [
+    "Dose limits may apply in Asian patients and in kidney disease",
+    "Do not use with active bleeding such as a bleeding ulcer",
+    "Not for active liver disease or, usually, pregnancy and breastfeeding",
+    "Omeprazole and esomeprazole can reduce its effect",
+    "Do not stop it on your own, especially after a stent"
+  ],
+  "forms": "The CDSCO list of 2020 includes film coated tablets of rosuvastatin 20 mg with clopidogrel 75 mg. Other marketed strengths need their own check.",
+  "storage": "Store as directed on the pack, protected from heat and moisture, and keep out of reach of children.",
+  "tradeNote": "Cardiac segment product, prescribed mainly by cardiologists and physicians. Supply only against prescription and keep batch-wise records; protect from moisture as the label directs.",
+  "faq": [
+    {
+      "q": "Why are these two given together?",
+      "a": "People with coronary disease often need both a statin and an antiplatelet. One dose form cuts the number of pills."
+    },
+    {
+      "q": "Can I stop it if I feel well?",
+      "a": "No. Stopping an antiplatelet early after a stent can be dangerous. Any change must come from your cardiologist."
+    },
+    {
+      "q": "What warning signs need urgent care?",
+      "a": "Black stools, vomiting blood, severe headache, or unexplained muscle pain with dark urine need immediate medical attention."
+    },
+    {
+      "q": "Can I take painkillers with it?",
+      "a": "Many painkillers such as NSAIDs raise bleeding risk. Ask your doctor or pharmacist before taking any."
+    },
+    {
+      "q": "Is it a replacement for aspirin?",
+      "a": "No. Whether aspirin is also needed is a decision for your doctor."
+    }
+  ],
+  "hi": {
+    "name": "रोसुवास्टेटिन + क्लोपिडोग्रेल",
+    "title": "रोसुवास्टेटिन + क्लोपिडोग्रेल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "रोसुवास्टेटिन + क्लोपिडोग्रेल में cholesterol घटाने वाली statin और खून का थक्का रोकने वाली clopidogrel होती है। इसे डॉक्टर की सलाह पर ही लें।",
+    "uses": [
+      "stent जैसे coronary procedure के बाद",
+      "acute coronary syndrome में"
+    ],
+    "howItWorks": "statin LDL cholesterol घटाती है और clopidogrel platelets को जमने से रोकती है।",
+    "sideEffects": [
+      "सिरदर्द",
+      "आसानी से नील पड़ना",
+      "मांसपेशियों में दर्द",
+      "गंभीर: खून बहना"
+    ],
+    "precautions": [
+      "kidney या liver रोग बताएं",
+      "खून बहने की बीमारी बताएं",
+      "गर्भावस्था में डॉक्टर से पूछें",
+      "अपने आप बंद न करें"
+    ],
+    "faq": [
+      {
+        "q": "दोनों साथ क्यों?",
+        "a": "दिल के कई मरीजों को दोनों की जरूरत होती है।"
+      },
+      {
+        "q": "क्या ठीक लगने पर बंद करें?",
+        "a": "नहीं। डॉक्टर से पूछे बिना बंद न करें।"
+      },
+      {
+        "q": "कब तुरंत डॉक्टर के पास जाएं?",
+        "a": "काला मल, खून की उल्टी या मांसपेशियों में तेज दर्द होने पर।"
+      },
+      {
+        "q": "दर्द की दवा ले सकते हैं?",
+        "a": "पहले डॉक्टर से पूछें, खून बहने का खतरा बढ़ सकता है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: FDCs approved from 1 January 2020 to 31 December 2020",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/03.08.2021%20FDCs%20approved%20%20From%2001.01.2020%20to%2031.12.2020.pdf"
+    },
+    {
+      "title": "DailyMed: Rosuvastatin calcium tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1c97c9da-687b-47c1-9b9e-61f9a37bb9c4"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Clopidogrel",
+      "url": "https://medlineplus.gov/druginfo/meds/a601040.html"
+    }
+  ]
+}

@@ -124,7 +124,7 @@ export class GraphController {
   // ---------- Division ----------
   @Get('graph/division/:slug')
   async division(@Param('slug') slug: string) {
-    const d = await this.prisma.division.findUnique({ where: { slug } });
+    const d = await this.prisma.division.findFirst({ where: { slug, published: true } });
     if (!d) throw new NotFoundException('Division not found');
     const where = { division: { slug } };
     const [facets, products, featured, states] = await Promise.all([this.facets(where), this.cards(where, 60, [{ name: 'asc' }]), this.cards(where, 6), this.allStates()]);

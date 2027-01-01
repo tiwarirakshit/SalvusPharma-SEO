@@ -72,6 +72,12 @@ model Division {
   description String    @default("")
   icon        String    @default("pill")
   sortOrder   Int       @default(0)
+  tagline     String    @default("")
+  overview    String    @default("")
+  color       String    @default("")
+  highlights  String[]  @default([])
+  categorySlugs String[] @default([])
+  published   Boolean   @default(true)
   aliases     String[]  @default([])
   metaTitle   String    @default("")
   metaDescription String @default("")
@@ -326,4 +332,27 @@ model CrawlerHit {
 
   @@index([bot])
   @@index([createdAt])
+}
+
+model GalleryImage {
+  id        String   @id @default(cuid())
+  title     String
+  imageUrl  String
+  alt       String   @default("")
+  category  String   @default("")
+  sortOrder Int      @default(0)
+  published Boolean  @default(true)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model JobOpening {
+  id             String   @id @default(cuid())
+  title          String
+  location       String   @default("")
+  employmentType String   @default("Full time")
+  description    String   @default("")
+  published      Boolean  @default(true)
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
 }

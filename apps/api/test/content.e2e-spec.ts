@@ -88,3 +88,60 @@ describe('AI content engine (mocked Anthropic)', () => {
     expect(bad.error).toContain('rate limit');
   });
 });
+
+describe('divisions and site features', () => {
+  const P = '/api/v1';
+  let a: Awaited<ReturnType<typeof import('./helpers').createApp>>;
+  let token: string;
+  const h = () => require('supertest')(a.getHttpServer());
+
+  beforeAll(async () => {
+    const helpers = require('./helpers');
+    a = await helpers.createApp();
+    token = await helpers.login(a);
+  });
+  afterAll(async () => { await a.close(); });
+
+  const auth = () => ({ Authorization: `Bearer ${token}` });
+
+  it('returns a full division with products and reference medicines', async () => {
+    const r = await h().get(`${P}/divisions/cardio-diabetic`).expect(200);
+    expect(r.body.products.length).toBe(r.body.productCount);
+    expect(r.body.productCount).toBeGreaterThan(0);
+    expect(r.body.molecules.length).toBeGreaterThan(0);
+    expect(r.body.faq.length).toBeGreaterThanOrEqual(4);
+    await h().get(`${P}/divisions/nope`).expect(404);
+  });
+
+  it('hides an unpublished division everywhere public', async () => {
+    const d = await h().post(`${P}/admin/divisions`).set(auth()).send({ name: 'E2E Hidden', published: false, categorySlugs: 'dermatology, psychiatry' }).expect(201);
+    try {
+      expect(d.body.categorySlugs).toEqual(['dermatology', 'psychiatry']);
+      await h().get(`${P}/divisions/${d.body.slug}`).expect(404);
+      await h().get(`${P}/graph/division/${d.body.slug}`).expect(404);
+      const list = await h().get(`${P}/divisions`).expect(200);
+      expect(list.body.map((x: { slug: string }) => x.slug)).not.toContain(d.body.slug);
+    } finally {
+      await h().delete(`${P}/admin/divisions/${d.body.id}`).set(auth()).expect(200);
+    }
+  });
+
+  it('publishes gallery images and job openings from admin', async () => {
+    const g = await h().post(`${P}/admin/gallery`).set(auth()).send({ title: 'E2E photo', imageUrl: 'https://example.com/a.jpg' }).expect(201);
+    const j = await h().post(`${P}/admin/careers`).set(auth()).send({ title: 'E2E role' }).expect(201);
+    try {
+      expect((await h().get(`${P}/gallery`).expect(200)).body.map((x: { id: string }) => x.id)).toContain(g.body.id);
+      expect((await h().get(`${P}/careers`).expect(200)).body.map((x: { id: string }) => x.id)).toContain(j.body.id);
+    } finally {
+      await h().delete(`${P}/admin/gallery/${g.body.id}`).set(auth()).expect(200);
+      await h().delete(`${P}/admin/careers/${j.body.id}`).set(auth()).expect(200);
+    }
+  });
+
+  it('searches, and ignores short or malformed queries', async () => {
+    const r = await h().get(`${P}/search?q=pantoprazole`).expect(200);
+    expect(r.body.molecules.length).toBeGreaterThan(0);
+    expect((await h().get(`${P}/search?q=a`).expect(200)).body.products).toEqual([]);
+    await h().get(`${P}/search?q=a&q=b`).expect(200);
+  });
+});

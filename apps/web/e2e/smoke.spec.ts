@@ -85,3 +85,42 @@ test('admin redirects when logged out', async ({ page }) => {
   await page.goto('/admin/dashboard');
   await expect(page).toHaveURL(/\/admin\/login/);
 });
+
+test('division page, product list and CSV', async ({ page, request }) => {
+  await page.goto('/divisions/cardio-diabetic');
+  await expect(page.locator('h1')).toBeVisible();
+  await expect(page.locator('#products table').first()).toBeVisible();
+  await expect(page.locator('#enquire form')).toBeVisible();
+  await assertJsonLd(page);
+  await page.goto('/divisions/cardio-diabetic/product-list');
+  await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', /noindex/);
+  await expect(page.locator('table')).toBeVisible();
+  const csv = await request.get('/divisions-csv/cardio-diabetic');
+  expect(csv.status()).toBe(200);
+  expect(csv.headers()['content-type']).toContain('text/csv');
+  expect((await csv.text()).split('\r\n').length).toBeGreaterThan(1);
+  expect((await request.get('/divisions-csv/nope')).status()).toBe(404);
+});
+
+test('division without products still renders', async ({ page }) => {
+  const res = await page.goto('/divisions/ayurvedic-herbal');
+  expect(res?.status()).toBe(200);
+  await expect(page.locator('#enquire form')).toBeVisible();
+});
+
+for (const path of ['/divisions', '/price-list', '/promotional-material', '/gallery', '/careers']) {
+  test(`page ${path}`, async ({ page }) => {
+    const res = await page.goto(path);
+    expect(res?.status()).toBe(200);
+    await expect(page.locator('h1')).toBeVisible();
+    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', new RegExp(`${path}$`));
+    await assertJsonLd(page);
+  });
+}
+
+test('search finds a medicine', async ({ page }) => {
+  await page.goto('/search');
+  await page.fill('#site-q', 'pantoprazole');
+  await page.click('form[role="search"] button');
+  await expect(page.locator('a[href="/molecules/pantoprazole"]')).toBeVisible();
+});

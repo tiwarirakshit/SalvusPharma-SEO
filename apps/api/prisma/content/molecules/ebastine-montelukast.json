@@ -1,0 +1,118 @@
+{
+  "slug": "ebastine-montelukast",
+  "name": "Ebastine + Montelukast",
+  "therapeuticClass": "Anti-allergic combination",
+  "category": "antihistamines-anti-allergics",
+  "aliases": [
+    "montelukast ebastine"
+  ],
+  "metaTitle": "Ebastine + Montelukast: Uses, Side Effects",
+  "metaDescription": "Ebastine + Montelukast for allergy symptoms: what it treats, mood or heart cautions where relevant, side effects and Indian status.",
+  "components": [
+    "ebastine",
+    "montelukast"
+  ],
+  "regulatoryNote": "This combination appears in a CDSCO approved fixed dose combination list (14 October 2019, 10 mg + 10 mg, adults only). We did not find it in the Section 26A prohibition lists we opened. Check the current CDSCO and gazette lists for the exact strength before trading.",
+  "description": "Ebastine + Montelukast is a fixed dose combination used for allergic rhinitis in adults. It joins two medicines that work in different ways. It does not treat a sudden severe allergic reaction or an acute asthma attack. Use it only as prescribed by a registered medical practitioner.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Ebastine blocks H1 histamine receptors. Montelukast blocks leukotriene receptors, reducing nasal swelling and congestion. Together they cover two chemical drivers of allergy.",
+  "uses": [
+    "Allergic rhinitis in adults"
+  ],
+  "sideEffects": {
+    "common": [
+      "Headache",
+      "Dry mouth",
+      "Stomach pain",
+      "Sleepiness"
+    ],
+    "serious": [
+      "QT prolongation in susceptible people",
+      "Mood or behaviour changes, including suicidal thoughts",
+      "Serious allergic reaction"
+    ]
+  },
+  "precautions": [
+    "Care in long QT syndrome or low potassium",
+    "Watch for sleep, mood or behaviour changes and report them",
+    "Ketoconazole and erythromycin raise ebastine levels",
+    "Not a reliever for a sudden asthma attack"
+  ],
+  "forms": "The CDSCO list includes film coated tablets of ebastine 10 mg + montelukast 10 mg for adults.",
+  "storage": "Store as directed on the pack, protected from heat and moisture, and keep out of reach of children.",
+  "tradeNote": "Anti-allergy and respiratory segment, prescribed by physicians, ENT specialists and chest physicians. Demand rises with seasons; watch expiry and supply against prescription.",
+  "faq": [
+    {
+      "q": "What is this combination used for?",
+      "a": "It is used for allergic rhinitis in adults. Your doctor decides whether you need both ingredients."
+    },
+    {
+      "q": "Will it make me sleepy?",
+      "a": "Some people feel drowsy. Check how it affects you before driving or using machines."
+    },
+    {
+      "q": "Can children take it?",
+      "a": "Only on a doctor's advice and in a strength made for children. The adult strength is not for them."
+    },
+    {
+      "q": "Can it stop an asthma attack?",
+      "a": "No. A sudden attack needs the reliever inhaler prescribed for it and urgent care if it does not settle."
+    },
+    {
+      "q": "Can I add another cold or allergy medicine?",
+      "a": "Check with your doctor or pharmacist first, as many products repeat the same kind of ingredient."
+    }
+  ],
+  "hi": {
+    "name": "एबास्टीन + मोंटेलुकास्ट",
+    "title": "एबास्टीन + मोंटेलुकास्ट के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह वयस्कों में allergic rhinitis के लिए दी जाने वाली combination दवा है।",
+    "uses": [
+      "allergy से जुड़े लक्षण, डॉक्टर की सलाह पर"
+    ],
+    "howItWorks": "एबास्टीन histamine और मोंटेलुकास्ट leukotriene के असर को रोकता है।",
+    "sideEffects": [
+      "सिरदर्द",
+      "मुंह सूखना",
+      "पेट दर्द"
+    ],
+    "precautions": [
+      "धड़कन की बीमारी बताएं",
+      "मूड या नींद में बदलाव तुरंत बताएं",
+      "antifungal या erythromycin बताएं",
+      "अचानक asthma attack की दवा नहीं"
+    ],
+    "faq": [
+      {
+        "q": "क्या नींद आती है?",
+        "a": "कुछ लोगों को आ सकती है।"
+      },
+      {
+        "q": "बच्चों को दे सकते हैं?",
+        "a": "सिर्फ डॉक्टर की सलाह पर, बच्चों वाली strength में।"
+      },
+      {
+        "q": "क्या asthma attack रोकती है?",
+        "a": "नहीं, अचानक attack में तुरंत डॉक्टर की बताई reliever दवा लें।"
+      },
+      {
+        "q": "दूसरी सर्दी की दवा साथ लें?",
+        "a": "पहले डॉक्टर या pharmacist से पूछें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: List of fixed dose combinations approved till 31 December 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/01.07.2021%20Approved%20FDC%20list%20till%2031st%20Dec%202019.pdf"
+    },
+    {
+      "title": "HPRA: Ebastine (Kestine) SmPC",
+      "url": "https://assets.hpra.ie/products/Human/23386/LicenseSPC_PA0968-002-001_01022008020033.pdf"
+    },
+    {
+      "title": "DailyMed: Montelukast sodium tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=04b3faff-1ea1-4d2a-aa31-9d6e742e1759"
+    }
+  ]
+}

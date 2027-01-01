@@ -1,4 +1,14 @@
-export interface Division { id: string; slug: string; name: string; description: string; icon?: string | null; productCount: number }
+export interface Division { id: string; slug: string; name: string; description: string; icon?: string | null; tagline?: string; color?: string; productCount: number }
+export interface DivisionDetail extends Division {
+  overview: string; highlights: string[]; faq: Faq[]; metaTitle: string; metaDescription: string; updatedAt: string;
+  products: Product[]; molecules: { slug: string; name: string; category: { slug: string; name: string } | null }[];
+}
+export interface GalleryImage { id: string; title: string; imageUrl: string; alt: string; category: string }
+export interface JobOpening { id: string; title: string; location: string; employmentType: string; description: string; createdAt: string }
+export interface SearchResult {
+  q: string; products: { slug: string; name: string; composition: string }[]; molecules: { slug: string; name: string }[];
+  posts: { slug: string; title: string; excerpt: string }[]; divisions: { slug: string; name: string }[];
+}
 export interface DosageForm { id: string; slug: string; name: string }
 export interface Product {
   id: string; slug: string; name: string; composition: string; packing?: string | null; mrp?: number | string | null;

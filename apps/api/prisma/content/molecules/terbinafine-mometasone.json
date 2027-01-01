@@ -1,0 +1,117 @@
+{
+  "slug": "terbinafine-mometasone",
+  "name": "Terbinafine + Mometasone",
+  "therapeuticClass": "Topical antifungal with corticosteroid",
+  "category": "antifungals",
+  "aliases": [
+    "mometasone terbinafine cream"
+  ],
+  "metaTitle": "Terbinafine + Mometasone: Uses, Side Effects",
+  "metaDescription": "Terbinafine with mometasone cream for inflamed fungal infection: why misuse matters, side effects and CDSCO status in India.",
+  "components": [
+    "terbinafine",
+    "mometasone"
+  ],
+  "regulatoryNote": "This combination appears in a CDSCO approved fixed dose combination list (16 January 2002, cream). We did not find it in the Section 26A prohibition lists we opened. Check the current CDSCO and gazette lists for the exact strength before trading.",
+  "description": "Terbinafine + Mometasone is a cream joining an antifungal with a corticosteroid, listed by CDSCO for fungal infection with inflammation and itching. Steroid creams used too long or on the wrong rash can hide and spread ringworm and thin the skin. Use it only as prescribed by a registered medical practitioner.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Terbinafine blocks squalene epoxidase, an enzyme fungi need for their cell membrane. Mometasone is a corticosteroid that calms redness and itch but weakens local defence against infection.",
+  "uses": [
+    "Topical fungal infection associated with inflammation and itching"
+  ],
+  "sideEffects": {
+    "common": [
+      "Burning or stinging",
+      "Itching",
+      "Dryness or redness"
+    ],
+    "serious": [
+      "Skin thinning and stretch marks",
+      "Spread or masking of infection",
+      "Steroid absorption affecting hormones on extensive use"
+    ]
+  },
+  "precautions": [
+    "For external use only",
+    "Do not use on viral infections, acne, rosacea or broken skin unless advised",
+    "Avoid the eyes and mouth",
+    "Do not cover tightly or use over large areas without advice",
+    "Care in children, pregnancy and breastfeeding"
+  ],
+  "forms": "The CDSCO list includes a cream with mometasone furoate 0.1% and terbinafine hydrochloride 1%.",
+  "storage": "Store as directed on the pack, protected from heat and moisture, and keep out of reach of children.",
+  "tradeNote": "Dermatology segment. It is a prescription product: supply only on prescription and do not recommend it over the counter for itching or ringworm.",
+  "faq": [
+    {
+      "q": "Can I use it for any itching?",
+      "a": "No. A steroid can make many infections worse. Get the rash examined first."
+    },
+    {
+      "q": "Why is steroid misuse a concern with ringworm?",
+      "a": "It reduces redness and itch while the fungus keeps spreading, and the infection can become harder to treat."
+    },
+    {
+      "q": "Can I use it on the face or groin?",
+      "a": "Only if a doctor advises, as thin skin absorbs more steroid and damages easily."
+    },
+    {
+      "q": "How long should it be applied?",
+      "a": "For the period your doctor prescribes. Do not continue or restart it on your own."
+    },
+    {
+      "q": "Is it safe for children?",
+      "a": "Children absorb more through the skin. Use only on a doctor's advice."
+    }
+  ],
+  "hi": {
+    "name": "टर्बिनाफिन + मोमेटासोन",
+    "title": "टर्बिनाफिन + मोमेटासोन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह सूजन और खुजली वाले fungal infection की cream है। बिना डॉक्टर के steroid cream न लगाएं।",
+    "uses": [
+      "सूजन और खुजली वाला त्वचा का fungal infection"
+    ],
+    "howItWorks": "टर्बिनाफिन fungus को मारता है और मोमेटासोन सूजन व खुजली घटाता है।",
+    "sideEffects": [
+      "जलन",
+      "खुजली",
+      "गंभीर: त्वचा पतली होना या infection फैलना"
+    ],
+    "precautions": [
+      "सिर्फ बाहर लगाएं",
+      "लंबे समय तक न लगाएं",
+      "बच्चों और गर्भावस्था में डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "हर खुजली पर लगाएं?",
+        "a": "नहीं, पहले जांच कराएं।"
+      },
+      {
+        "q": "गलत उपयोग से क्या?",
+        "a": "infection फैल सकता है और त्वचा पतली होती है।"
+      },
+      {
+        "q": "चेहरे पर?",
+        "a": "सिर्फ डॉक्टर की सलाह पर।"
+      },
+      {
+        "q": "बच्चों को?",
+        "a": "सिर्फ डॉक्टर की सलाह पर।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: List of fixed dose combinations approved till 31 December 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/01.07.2021%20Approved%20FDC%20list%20till%2031st%20Dec%202019.pdf"
+    },
+    {
+      "title": "DailyMed: Terbinafine hydrochloride cream label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0a9e890c-1eed-4fde-a484-852a4dd135c2"
+    },
+    {
+      "title": "DailyMed: Mometasone furoate prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=831f7694-8153-4a79-a453-48020b26f035"
+    }
+  ]
+}

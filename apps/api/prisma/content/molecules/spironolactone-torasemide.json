@@ -1,0 +1,121 @@
+{
+  "slug": "spironolactone-torasemide",
+  "name": "Spironolactone + Torasemide",
+  "therapeuticClass": "Diuretic combination",
+  "category": "cardiovascular-hypertension",
+  "aliases": [
+    "torsemide spironolactone",
+    "torasemide spironolactone"
+  ],
+  "metaTitle": "Spironolactone + Torasemide: Uses, Side Effects",
+  "metaDescription": "Spironolactone with torasemide for fluid overload: potassium and kidney monitoring, side effects and the CDSCO position in India.",
+  "components": [
+    "spironolactone",
+    "torsemide"
+  ],
+  "regulatoryNote": "CDSCO includes selected torasemide and spironolactone strengths (for example 10 mg + 25 mg, and 5, 10 or 20 mg + 50 mg) in its list of FDCs considered for continued manufacture and marketing under the 18 month policy decision. Check the exact strength.",
+  "description": "Spironolactone + Torasemide is a two-diuretic combination used for fluid retention, usually linked with heart or liver disease, when both medicines are needed. It can disturb potassium, sodium and kidney function, so blood tests matter. CDSCO lists certain strengths for continued marketing. Use it only as prescribed by a registered medical practitioner.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Torasemide acts on the loop of Henle to remove salt and water. Spironolactone blocks aldosterone further along the kidney tubule, which removes sodium while holding on to potassium.",
+  "uses": [
+    "Fluid retention (oedema) where both a loop diuretic and an aldosterone antagonist are needed"
+  ],
+  "sideEffects": {
+    "common": [
+      "Dizziness",
+      "More urination",
+      "Breast enlargement in men"
+    ],
+    "serious": [
+      "High potassium",
+      "Low blood pressure and dehydration",
+      "Kidney function worsening",
+      "Disturbance of salts",
+      "Hearing problems"
+    ]
+  },
+  "precautions": [
+    "Not for high potassium or Addison disease",
+    "Not for a patient making no urine or in hepatic coma",
+    "Avoid potassium supplements unless prescribed",
+    "Care with lithium, aminoglycosides and NSAIDs",
+    "Potassium and kidney tests are needed"
+  ],
+  "forms": "The CDSCO list includes torasemide 5, 10 or 20 mg with spironolactone 25 or 50 mg in selected pairs.",
+  "storage": "Store as directed on the pack, protected from heat and moisture, and keep out of reach of children.",
+  "tradeNote": "Cardiac, nephrology and liver segment product. Supply against prescription and do not substitute one strength for another.",
+  "faq": [
+    {
+      "q": "Why combine two diuretics?",
+      "a": "They work at different places in the kidney. One can add to the water removal while the other limits potassium loss."
+    },
+    {
+      "q": "Which tests are needed?",
+      "a": "Potassium, sodium and kidney function, at intervals set by your doctor."
+    },
+    {
+      "q": "Should I take potassium supplements?",
+      "a": "Not unless your doctor says so, as potassium can rise to dangerous levels."
+    },
+    {
+      "q": "What if I feel faint or very thirsty?",
+      "a": "This can mean too much fluid loss. Contact your doctor promptly."
+    },
+    {
+      "q": "Is torsemide the same as torasemide?",
+      "a": "Yes. They are two spellings of the same medicine."
+    }
+  ],
+  "hi": {
+    "name": "स्पाइरोनोलैक्टोन + टोरासेमाइड",
+    "title": "स्पाइरोनोलैक्टोन + टोरासेमाइड के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह शरीर में पानी भरने (सूजन) में दी जाने वाली दो diuretic दवाओं का combination है।",
+    "uses": [
+      "दिल या liver रोग से जुड़ी सूजन"
+    ],
+    "howItWorks": "टोरासेमाइड पानी और नमक निकालता है, स्पाइरोनोलैक्टोन potassium बचाता है।",
+    "sideEffects": [
+      "चक्कर",
+      "बार-बार पेशाब",
+      "पुरुषों में breast बढ़ना",
+      "dehydration"
+    ],
+    "precautions": [
+      "potassium supplement अपने आप न लें",
+      "पेशाब बंद हो तो नहीं",
+      "खून की जांच कराएं"
+    ],
+    "faq": [
+      {
+        "q": "दो diuretic क्यों?",
+        "a": "दोनों kidney में अलग जगह काम करते हैं।"
+      },
+      {
+        "q": "कौन सी जांच?",
+        "a": "potassium, sodium और kidney।"
+      },
+      {
+        "q": "potassium supplement लें?",
+        "a": "बिना सलाह नहीं।"
+      },
+      {
+        "q": "चक्कर या ज्यादा प्यास?",
+        "a": "तुरंत डॉक्टर से बात करें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: FDCs considered for continued manufacture and marketing under the 18 month policy decision",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadPublic_NoticesFiles/fdcfinalclist28jan20.pdf"
+    },
+    {
+      "title": "DailyMed: Spironolactone tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0347c155-4164-46bb-a554-2d5b96489b6f"
+    },
+    {
+      "title": "DailyMed: Torsemide tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a3d68763-95e0-4ad6-89c2-c4b1c0b43948"
+    }
+  ]
+}

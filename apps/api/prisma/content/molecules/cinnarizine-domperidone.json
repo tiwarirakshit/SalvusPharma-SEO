@@ -1,0 +1,118 @@
+{
+  "slug": "cinnarizine-domperidone",
+  "name": "Cinnarizine + Domperidone",
+  "therapeuticClass": "Anti-vertigo with antiemetic",
+  "category": "neurology-neuropathic-pain",
+  "aliases": [
+    "domperidone cinnarizine"
+  ],
+  "metaTitle": "Cinnarizine + Domperidone: Uses, Side Effects",
+  "metaDescription": "Cinnarizine with domperidone for dizziness with nausea: heart rhythm and Parkinson cautions, side effects and status in India.",
+  "components": [
+    "cinnarizine",
+    "domperidone"
+  ],
+  "regulatoryNote": "CDSCO includes cinnarizine 20 mg + domperidone 10 mg tablets in its list of FDCs considered for continued manufacture and marketing under the 18 month policy decision. Confirm the current licence status of the exact product.",
+  "description": "Cinnarizine + Domperidone is a combination used for giddiness with nausea or vomiting. Its Indian position should be checked: CDSCO listed the 20 mg + 10 mg tablet for continued manufacture under a policy decision on older combinations, not as a fresh new drug approval. It needs care in heart and Parkinson disease and a prescription.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Cinnarizine has antihistamine and calcium channel blocking actions that calm the balance system. Domperidone blocks dopamine receptors in the gut and vomiting trigger zone.",
+  "uses": [
+    "Dizziness or vertigo with nausea or vomiting"
+  ],
+  "sideEffects": {
+    "common": [
+      "Sleepiness",
+      "Dry mouth",
+      "Weight gain",
+      "Headache",
+      "Stomach upset"
+    ],
+    "serious": [
+      "Parkinson-like stiffness or tremor",
+      "Irregular heart rhythm",
+      "Breast changes"
+    ]
+  },
+  "precautions": [
+    "Care in Parkinson disease",
+    "Not for people with QT prolongation, significant heart disease or moderate to severe liver impairment",
+    "Adds to the sedation of alcohol and sleeping medicines",
+    "Avoid with ketoconazole, erythromycin and other medicines that affect heart rhythm"
+  ],
+  "forms": "The CDSCO list includes cinnarizine 20 mg + domperidone 10 mg tablets.",
+  "storage": "Store as directed on the pack, protected from heat and moisture, and keep out of reach of children.",
+  "tradeNote": "Used in the neurology and ENT segments. Supply against prescription and confirm the product licence for this strength.",
+  "faq": [
+    {
+      "q": "What is it used for?",
+      "a": "Giddiness or vertigo that comes with nausea or vomiting. The cause of the giddiness should be checked by a doctor."
+    },
+    {
+      "q": "Will it make me sleepy?",
+      "a": "Cinnarizine often causes drowsiness. Avoid driving until you know its effect on you."
+    },
+    {
+      "q": "Who should not take it?",
+      "a": "People with certain heart rhythm problems or significant liver disease should not take domperidone. Tell your doctor your full history."
+    },
+    {
+      "q": "Can older people take it?",
+      "a": "With care, as cinnarizine can cause or worsen Parkinson-like symptoms with longer use."
+    },
+    {
+      "q": "Is it a long-term medicine?",
+      "a": "Usually not. Continuing it needs a doctor to review the diagnosis."
+    }
+  ],
+  "hi": {
+    "name": "सिन्नारिज़ीन + डोमपेरिडोन",
+    "title": "सिन्नारिज़ीन + डोमपेरिडोन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह चक्कर के साथ जी मिचलाने या उल्टी में दी जाने वाली combination दवा है।",
+    "uses": [
+      "चक्कर के साथ उल्टी या मतली"
+    ],
+    "howItWorks": "सिन्नारिज़ीन balance system को शांत करता है और डोमपेरिडोन उल्टी रोकता है।",
+    "sideEffects": [
+      "नींद आना",
+      "मुंह सूखना",
+      "वजन बढ़ना",
+      "गंभीर: धड़कन गड़बड़"
+    ],
+    "precautions": [
+      "Parkinson रोग बताएं",
+      "दिल या liver रोग बताएं"
+    ],
+    "faq": [
+      {
+        "q": "किसमें ली जाती है?",
+        "a": "चक्कर के साथ मतली में।"
+      },
+      {
+        "q": "क्या नींद आती है?",
+        "a": "हां, आ सकती है।"
+      },
+      {
+        "q": "कौन न ले?",
+        "a": "धड़कन या liver की गंभीर बीमारी वाले।"
+      },
+      {
+        "q": "क्या लंबे समय तक लें?",
+        "a": "बिना डॉक्टर की जांच के नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: FDCs considered for continued manufacture and marketing under the 18 month policy decision",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadPublic_NoticesFiles/fdcfinalclist28jan20.pdf"
+    },
+    {
+      "title": "emc: Stugeron (cinnarizine) SmPC",
+      "url": "https://www.medicines.org.uk/emc/product/371/smpc"
+    },
+    {
+      "title": "NHS medicines guide: Domperidone",
+      "url": "https://www.nhs.uk/medicines/domperidone/"
+    }
+  ]
+}

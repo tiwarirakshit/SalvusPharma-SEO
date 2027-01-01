@@ -1,0 +1,123 @@
+{
+  "slug": "empagliflozin-sitagliptin",
+  "name": "Empagliflozin + Sitagliptin",
+  "therapeuticClass": "Oral antidiabetic combination",
+  "category": "antidiabetics",
+  "aliases": [
+    "sitagliptin empagliflozin"
+  ],
+  "metaTitle": "Empagliflozin + Sitagliptin: Uses, Side Effects",
+  "metaDescription": "Empagliflozin + Sitagliptin is a combination for type 2 diabetes in adults. How it works, side effects, kidney cautions and approval status.",
+  "components": [
+    "empagliflozin",
+    "sitagliptin"
+  ],
+  "regulatoryNote": "This combination appears in a CDSCO approved fixed dose combination list (18 September 2024). We did not find it in the Section 26A prohibition lists we opened. Check the current CDSCO and gazette lists for the exact strength before trading.",
+  "description": "Empagliflozin + Sitagliptin is a fixed dose combination for adults with type 2 diabetes, used with diet and exercise when the doctor wants these medicines together. It does not replace insulin, is not meant for type 1 diabetes and needs kidney function checks. Use only as prescribed by a registered medical practitioner.",
+  "schedule": "",
+  "mechanism": "Empagliflozin makes the kidneys pass extra glucose in urine. Sitagliptin keeps incretin hormones active, which raises insulin release when blood sugar is high.",
+  "uses": [
+    "Type 2 diabetes in adults not adequately controlled on metformin alone, as set out in the CDSCO listing"
+  ],
+  "sideEffects": {
+    "common": [
+      "Genital fungal infection",
+      "Cold-like symptoms",
+      "Urinary infection",
+      "Headache",
+      "More frequent urination"
+    ],
+    "serious": [
+      "Ketoacidosis",
+      "Pancreatitis",
+      "Dehydration",
+      "Severe joint pain",
+      "Serious infection of the genital area",
+      "Serious allergic or skin reaction"
+    ]
+  },
+  "precautions": [
+    "Not for type 1 diabetes or diabetic ketoacidosis",
+    "Tell the doctor about past pancreatitis or heart failure",
+    "Tell the doctor before surgery, fasting or acute illness",
+    "Kidney function decides the dose"
+  ],
+  "forms": "A CDSCO listing of September 2024 includes empagliflozin with sitagliptin 100 mg in a film coated tablet. Confirm the strength on the label.",
+  "storage": "Store as directed on the pack, protected from heat and moisture, and keep out of reach of children.",
+  "tradeNote": "Belongs to the diabetes segment, prescribed by physicians, diabetologists and endocrinologists. Supply is against prescription; keep purchase and sale records with batch and expiry.",
+  "faq": [
+    {
+      "q": "Is this combination for type 1 diabetes?",
+      "a": "No. It is used for type 2 diabetes in adults. A person with type 1 diabetes needs insulin."
+    },
+    {
+      "q": "Why are these medicines put in one tablet?",
+      "a": "Each lowers blood sugar in a different way. One tablet reduces pill count for people who already need all the ingredients."
+    },
+    {
+      "q": "Do I need blood tests while on it?",
+      "a": "Yes. Doctors usually check kidney function and HbA1c at intervals they decide."
+    },
+    {
+      "q": "Can it cause low blood sugar?",
+      "a": "The risk rises when it is taken with insulin or a sulfonylurea, or when meals are missed. Ask your doctor how to recognise and treat it."
+    },
+    {
+      "q": "Can I use it during pregnancy?",
+      "a": "Tell your doctor at once if you are pregnant or planning to be. Insulin is often preferred, and the doctor will decide."
+    }
+  ],
+  "hi": {
+    "name": "एम्पाग्लिफ्लोज़िन + सिटाग्लिप्टिन",
+    "title": "एम्पाग्लिफ्लोज़िन + सिटाग्लिप्टिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "एम्पाग्लिफ्लोज़िन + सिटाग्लिप्टिन type 2 diabetes वाले वयस्कों के लिए एक combination दवा है, जो खान-पान और व्यायाम के साथ डॉक्टर की सलाह पर ली जाती है।",
+    "uses": [
+      "वयस्कों में type 2 diabetes में blood sugar काबू करना"
+    ],
+    "howItWorks": "एम्पाग्लिफ्लोज़िन पेशाब से glucose निकालता है और सिटाग्लिप्टिन insulin निकलने में मदद करता है।",
+    "sideEffects": [
+      "बार-बार पेशाब",
+      "सिरदर्द",
+      "जननांग में fungal infection",
+      "गंभीर: pancreas में सूजन"
+    ],
+    "precautions": [
+      "type 1 diabetes में नहीं",
+      "pancreatitis रहा हो तो बताएं",
+      "surgery या उपवास से पहले बताएं",
+      "kidney जांच कराएं"
+    ],
+    "faq": [
+      {
+        "q": "क्या type 1 diabetes में ली जाती है?",
+        "a": "नहीं। यह type 2 diabetes के लिए है।"
+      },
+      {
+        "q": "क्या जांच जरूरी है?",
+        "a": "हां, डॉक्टर kidney और HbA1c की जांच कराते हैं।"
+      },
+      {
+        "q": "क्या sugar कम हो सकती है?",
+        "a": "insulin या sulfonylurea के साथ खतरा बढ़ता है।"
+      },
+      {
+        "q": "गर्भावस्था में ले सकते हैं?",
+        "a": "पहले डॉक्टर को बताएं। फैसला डॉक्टर करेंगे।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), January to October 2024",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/FIXED%20DOSE%20COMBINATIONS%20APPROVED%20BY%20DCG(I)%20From%20January%202024%20to%20Oct2024.pdf"
+    },
+    {
+      "title": "DailyMed: Jardiance (empagliflozin) prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5777b8a8-ada6-4950-8548-43a1de11f075"
+    },
+    {
+      "title": "DailyMed: Januvia (sitagliptin) tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f85a48d0-0407-4c50-b0fa-7673a160bf01"
+    }
+  ]
+}

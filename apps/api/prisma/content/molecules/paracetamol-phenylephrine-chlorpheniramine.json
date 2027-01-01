@@ -1,0 +1,124 @@
+{
+  "slug": "paracetamol-phenylephrine-chlorpheniramine",
+  "name": "Paracetamol + Phenylephrine + Chlorpheniramine",
+  "therapeuticClass": "Cold and fever combination",
+  "category": "respiratory-cold-cough",
+  "aliases": [
+    "PCM PE CPM"
+  ],
+  "metaTitle": "Paracetamol + Phenylephrine + Chlorpheniramine",
+  "metaDescription": "Paracetamol, phenylephrine and chlorpheniramine for colds: ban for children under four, cautions and what to check in India.",
+  "components": [
+    "paracetamol",
+    "phenylephrine-chlorpheniramine"
+  ],
+  "regulatoryNote": "Restricted. S.O. 4595(E) dated 18 August 2026 (Section 26A) bars use of chlorpheniramine maleate and phenylephrine combinations with other drugs in children below four years, with a label warning. Several versions with additional ingredients such as caffeine are prohibited. We could not confirm approval of every strength of this three-drug product; check the current CDSCO list and gazette.",
+  "description": "Products containing chlorpheniramine maleate and phenylephrine must not be used in children below four years in India, and labels must say so. This three-ingredient combination eases fever, blocked nose and sneezing of the common cold in older patients. It does not cure the infection. Check the exact product approval and use it as a registered medical practitioner advises.",
+  "schedule": "",
+  "mechanism": "Paracetamol lowers fever and pain. Phenylephrine narrows swollen blood vessels in the nose. Chlorpheniramine blocks histamine and reduces sneezing and runny nose.",
+  "uses": [
+    "Short-term relief of fever, body ache, blocked nose and sneezing with the common cold, not below four years"
+  ],
+  "sideEffects": {
+    "common": [
+      "Nausea",
+      "Sleepiness",
+      "Dry mouth",
+      "Restlessness"
+    ],
+    "serious": [
+      "Liver damage with overdose",
+      "Marked rise in blood pressure",
+      "Serious skin reactions",
+      "Urinary retention"
+    ]
+  },
+  "precautions": [
+    "Do not take another paracetamol product at the same time",
+    "Not for children below four years",
+    "Liver disease or regular alcohol use needs caution",
+    "Care in high blood pressure, heart disease, thyroid disease, glaucoma or enlarged prostate",
+    "Not with MAO inhibitors"
+  ],
+  "forms": "Marketed as tablets and syrups in various strengths. Only licensed strengths carrying the under-four warning should be sold.",
+  "storage": "Store as directed on the pack, protected from heat and moisture, and keep out of reach of children.",
+  "tradeNote": "Cough and cold segment, prescribed by physicians and paediatricians for older children and adults. Check that every pack carries the under-four warning and remove non-compliant stock.",
+  "faq": [
+    {
+      "q": "Can a two-year-old take it?",
+      "a": "No. In India these combinations are not to be used in children below four years."
+    },
+    {
+      "q": "Does it cure a cold?",
+      "a": "No. It only eases symptoms while the body clears the infection."
+    },
+    {
+      "q": "Can I take paracetamol separately with it?",
+      "a": "Not without medical advice, because the total paracetamol can become unsafe."
+    },
+    {
+      "q": "Can people with high blood pressure take it?",
+      "a": "Phenylephrine can raise blood pressure. Ask your doctor first."
+    },
+    {
+      "q": "Will it make me drowsy?",
+      "a": "Chlorpheniramine often does. Avoid driving if you feel sleepy."
+    }
+  ],
+  "hi": {
+    "name": "पैरासिटामोल + फिनाइलेफ्रिन + क्लोरफेनिरामिन",
+    "title": "पैरासिटामोल + फिनाइलेफ्रिन + क्लोरफेनिरामिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "भारत में chlorpheniramine और phenylephrine वाली दवाएं चार साल से कम बच्चों को नहीं दी जानी चाहिए। बड़े मरीजों में यह सर्दी-बुखार के लक्षण घटाती है।",
+    "uses": [
+      "सर्दी में बुखार, बंद नाक और छींक, चार साल से कम में नहीं"
+    ],
+    "howItWorks": "पैरासिटामोल बुखार घटाता है, फिनाइलेफ्रिन बंद नाक खोलता है और क्लोरफेनिरामिन छींक रोकता है।",
+    "sideEffects": [
+      "गंभीर: ज्यादा मात्रा से liver को नुकसान",
+      "नींद आना",
+      "मुंह सूखना"
+    ],
+    "precautions": [
+      "paracetamol वाली दूसरी दवा साथ न लें",
+      "चार साल से कम बच्चों को न दें",
+      "liver रोग बताएं",
+      "BP या glaucoma बताएं"
+    ],
+    "faq": [
+      {
+        "q": "दो साल के बच्चे को दें?",
+        "a": "नहीं।"
+      },
+      {
+        "q": "क्या सर्दी ठीक होती है?",
+        "a": "नहीं, सिर्फ लक्षण घटते हैं।"
+      },
+      {
+        "q": "अलग से पैरासिटामोल लें?",
+        "a": "बिना सलाह नहीं।"
+      },
+      {
+        "q": "BP वाले ले सकते हैं?",
+        "a": "पहले डॉक्टर से पूछें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Medical Dialogues: S.O. 4595(E) restricting chlorpheniramine and phenylephrine FDCs below four years",
+      "url": "https://medicaldialogues.in/news/industry/pharma/health-ministry-restricts-chlorpheniramine-phenylephrine-fdcs-for-children-below-4-mandates-warning-labels-177776"
+    },
+    {
+      "title": "CDSCO: List of fixed dose combinations approved till 31 December 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/01.07.2021%20Approved%20FDC%20list%20till%2031st%20Dec%202019.pdf"
+    },
+    {
+      "title": "CDSCO: List of 156 prohibited FDC drugs dated 2 August 2024",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/List%20of%20Prohibited%20FDC%20drugs_%20156%20FDCs_%20dated%2002.08.2024.pdf"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Acetaminophen (paracetamol)",
+      "url": "https://medlineplus.gov/druginfo/meds/a681004.html"
+    }
+  ]
+}

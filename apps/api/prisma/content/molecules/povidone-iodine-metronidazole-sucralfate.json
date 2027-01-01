@@ -1,0 +1,122 @@
+{
+  "slug": "povidone-iodine-metronidazole-sucralfate",
+  "name": "Povidone Iodine + Metronidazole + Sucralfate",
+  "therapeuticClass": "Topical antiseptic wound combination",
+  "category": "dermatology",
+  "aliases": [
+    "sucralfate metronidazole povidone iodine ointment"
+  ],
+  "metaTitle": "Povidone Iodine + Metronidazole + Sucralfate",
+  "metaDescription": "Povidone iodine, metronidazole and sucralfate ointment for infected wounds and ulcers: cautions, side effects and CDSCO status.",
+  "components": [
+    "povidone-iodine",
+    "metronidazole",
+    "sucralfate"
+  ],
+  "regulatoryNote": "This combination appears in a CDSCO approved fixed dose combination list (9 October 2007, ointment). We did not find it in the Section 26A prohibition lists we opened. Check the current CDSCO and gazette lists for the exact strength before trading.",
+  "description": "Povidone Iodine + Metronidazole + Sucralfate is an ointment for external use on infected wounds and ulcers. It joins an antiseptic, an antimicrobial active against anaerobic bacteria, and a protective agent. It is not for swallowing, and deep, spreading or non-healing wounds need a doctor. Use it as advised by a registered medical practitioner.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Povidone iodine releases iodine that kills many microbes. Metronidazole acts against anaerobic bacteria. Sucralfate forms a protective layer over the raw surface.",
+  "uses": [
+    "Infected wounds and ulcers, applied to the skin"
+  ],
+  "sideEffects": {
+    "common": [
+      "Mild burning or stinging",
+      "Brown staining of skin",
+      "Local itching"
+    ],
+    "serious": [
+      "Allergic reaction",
+      "Severe local irritation",
+      "Thyroid disturbance from iodine absorbed over large areas"
+    ]
+  },
+  "precautions": [
+    "For external use only",
+    "Do not use with known allergy to iodine, povidone or metronidazole",
+    "Care in thyroid or kidney disease, newborns, pregnancy and breastfeeding",
+    "Avoid long use over large or deep raw areas",
+    "Stop and see a doctor if the wound spreads, smells or does not heal"
+  ],
+  "forms": "The CDSCO list includes an ointment with povidone iodine 50 mg, metronidazole 10 mg and sucralfate 70 mg per gram.",
+  "storage": "Store as directed on the pack, protected from heat and moisture, and keep out of reach of children.",
+  "tradeNote": "Surgical and dermatology segment, used by surgeons and physicians for wound care. Supply against prescription and store closed as labelled.",
+  "faq": [
+    {
+      "q": "Can it be used on any wound?",
+      "a": "No. Deep, large, burnt or spreading wounds need medical examination first."
+    },
+    {
+      "q": "Will it stain?",
+      "a": "Povidone iodine colours skin and fabric brown. The stain on skin usually washes off."
+    },
+    {
+      "q": "Who should avoid it?",
+      "a": "People allergic to iodine or metronidazole, and those with thyroid disease unless a doctor agrees."
+    },
+    {
+      "q": "Can diabetics use it on a foot ulcer?",
+      "a": "Only under medical care. Diabetic foot ulcers can worsen quickly."
+    },
+    {
+      "q": "Can it be used in the mouth or eyes?",
+      "a": "No. It is for skin use only."
+    }
+  ],
+  "hi": {
+    "name": "पोविडोन आयोडीन + मेट्रोनिडाज़ोल + सुक्रालफेट",
+    "title": "पोविडोन आयोडीन + मेट्रोनिडाज़ोल + सुक्रालफेट के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह infected घाव और ulcer पर लगाने वाली ointment है।",
+    "uses": [
+      "infected घाव और ulcer पर लगाना"
+    ],
+    "howItWorks": "आयोडीन कीटाणु मारता है, मेट्रोनिडाज़ोल anaerobic bacteria रोकता है और सुक्रालफेट घाव पर परत बनाता है।",
+    "sideEffects": [
+      "हल्की जलन",
+      "त्वचा पर भूरा दाग",
+      "गंभीर: allergy"
+    ],
+    "precautions": [
+      "सिर्फ बाहर लगाने के लिए",
+      "thyroid रोग बताएं",
+      "गर्भावस्था में डॉक्टर से पूछें"
+    ],
+    "faq": [
+      {
+        "q": "हर घाव पर लगाएं?",
+        "a": "नहीं, गहरे घाव डॉक्टर को दिखाएं।"
+      },
+      {
+        "q": "दाग पड़ता है?",
+        "a": "भूरा दाग पड़ सकता है।"
+      },
+      {
+        "q": "कौन न लगाए?",
+        "a": "iodine या metronidazole से allergy वाले।"
+      },
+      {
+        "q": "diabetic foot ulcer?",
+        "a": "डॉक्टर की निगरानी में।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: List of fixed dose combinations approved till 31 December 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/01.07.2021%20Approved%20FDC%20list%20till%2031st%20Dec%202019.pdf"
+    },
+    {
+      "title": "DailyMed: Betadine (povidone-iodine) solution swabsticks prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0707b259-52a4-4ae6-b176-d093865906e7"
+    },
+    {
+      "title": "DailyMed: Metronidazole prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=60689b96-cb58-925a-e053-2a91aa0a32a3"
+    },
+    {
+      "title": "DailyMed: Sucralfate suspension prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c76c7bcb-d481-43ff-809b-da8e0e88f096"
+    }
+  ]
+}

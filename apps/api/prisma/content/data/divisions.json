@@ -1,0 +1,715 @@
+[
+ {
+  "slug": "general-medicines",
+  "name": "General Medicines",
+  "icon": "pill",
+  "color": "#0f766e",
+  "sortOrder": 0,
+  "categorySlugs": [
+   "analgesics-nsaids",
+   "vitamins-minerals-nutraceuticals"
+  ],
+  "tagline": "Range for everyday fever, pain and general therapy",
+  "description": "The General Medicines division of Salvus Pharma covers everyday fever, pain and general therapy. It is offered to licensed distributors for PCD franchise by district.",
+  "overview": "This division groups products for everyday fever, pain and general therapy. The usual prescribers are general practitioners and family physicians.\n\nMost items are routine room-temperature stock, so the focus is on rotation and expiry control.\n\nBefore you take up the division, ask in writing for the current product list with composition, pack size, MRP and net rate, the manufacturing site of each item, and the district that will be reserved for you.",
+  "highlights": [
+   "Segment: everyday fever, pain and general therapy",
+   "Prescribers: general practitioners and family physicians",
+   "Division-wise product list you can print or download",
+   "District allotment to be confirmed in writing"
+  ],
+  "aliases": [],
+  "metaTitle": "General Medicines PCD Pharma Franchise",
+  "metaDescription": "General Medicines PCD pharma franchise division: product list, related medicines, prescribers, handling notes and how to ask for your district.",
+  "faq": [
+   {
+    "q": "What does the General Medicines division cover?",
+    "a": "It covers everyday fever, pain and general therapy. The product list on this page shows the items currently published, with composition and pack size where available."
+   },
+   {
+    "q": "Who prescribes general medicines products?",
+    "a": "Mainly general practitioners and family physicians. Map these doctors in your district before placing a first order, so stock matches real demand."
+   },
+   {
+    "q": "Which licences are needed to distribute this general medicines range?",
+    "a": "A wholesale drug licence (Form 20B and 21B for drugs outside Schedules C, C1 and X, and Schedules C and C1) and GST registration where it applies. Confirm the exact forms with your State Drugs Control office."
+   },
+   {
+    "q": "How do I apply for a general medicines PCD franchise?",
+    "a": "Send an enquiry with your name, phone number, district and drug licence status. Ask for the product list, rates, minimum order, expiry return terms and district rights in writing."
+   },
+   {
+    "q": "What should I check about handling and records?",
+    "a": "Most items are routine room-temperature stock, so the focus is on rotation and expiry control."
+   }
+  ]
+ },
+ {
+  "slug": "antibiotics-anti-infectives",
+  "name": "Antibiotics & Anti-infectives",
+  "icon": "shield",
+  "color": "#b45309",
+  "sortOrder": 1,
+  "categorySlugs": [
+   "antibacterials-antibiotics",
+   "antifungals",
+   "anthelmintics",
+   "antivirals-antimalarials"
+  ],
+  "tagline": "Range for bacterial, fungal, viral and parasitic infections",
+  "description": "The Antibiotics & Anti-infectives division of Salvus Pharma covers bacterial, fungal, viral and parasitic infections. It is offered to licensed distributors for PCD franchise by district.",
+  "overview": "This division groups products for bacterial, fungal, viral and parasitic infections. The usual prescribers are general practitioners, physicians, paediatricians and surgeons.\n\nMany antibiotics fall under Schedule H or H1, which bring prescription and register duties.\n\nBefore you take up the division, ask in writing for the current product list with composition, pack size, MRP and net rate, the manufacturing site of each item, and the district that will be reserved for you.",
+  "highlights": [
+   "Segment: bacterial, fungal, viral and parasitic infections",
+   "Prescribers: general practitioners, physicians, paediatricians and surgeons",
+   "Division-wise product list you can print or download",
+   "District allotment to be confirmed in writing"
+  ],
+  "aliases": [],
+  "metaTitle": "Antibiotics & Anti-infectives PCD Pharma Franchise",
+  "metaDescription": "Antibiotics & Anti-infectives PCD pharma franchise division: product list, related medicines, prescribers, handling notes and how to ask for your district.",
+  "faq": [
+   {
+    "q": "What does the Antibiotics & Anti-infectives division cover?",
+    "a": "It covers bacterial, fungal, viral and parasitic infections. The product list on this page shows the items currently published, with composition and pack size where available."
+   },
+   {
+    "q": "Who prescribes antibiotics & anti-infectives products?",
+    "a": "Mainly general practitioners, physicians, paediatricians and surgeons. Map these doctors in your district before placing a first order, so stock matches real demand."
+   },
+   {
+    "q": "Which licences are needed to distribute this antibiotics & anti-infectives range?",
+    "a": "A wholesale drug licence (Form 20B and 21B for drugs outside Schedules C, C1 and X, and Schedules C and C1) and GST registration where it applies. Confirm the exact forms with your State Drugs Control office."
+   },
+   {
+    "q": "How do I apply for a antibiotics & anti-infectives PCD franchise?",
+    "a": "Send an enquiry with your name, phone number, district and drug licence status. Ask for the product list, rates, minimum order, expiry return terms and district rights in writing."
+   },
+   {
+    "q": "What should I check about handling and records?",
+    "a": "Many antibiotics fall under Schedule H or H1, which bring prescription and register duties."
+   }
+  ]
+ },
+ {
+  "slug": "cardio-diabetic",
+  "name": "Cardio-Diabetic",
+  "icon": "heart",
+  "color": "#be123c",
+  "sortOrder": 2,
+  "categorySlugs": [
+   "cardiovascular-hypertension",
+   "antidiabetics"
+  ],
+  "tagline": "Range for blood pressure, lipid and blood sugar management",
+  "description": "The Cardio-Diabetic division of Salvus Pharma covers blood pressure, lipid and blood sugar management. It is offered to licensed distributors for PCD franchise by district.",
+  "overview": "This division groups products for blood pressure, lipid and blood sugar management. The usual prescribers are physicians, cardiologists, diabetologists and endocrinologists.\n\nThese are long-term therapies, so steady supply matters more than one-off orders.\n\nBefore you take up the division, ask in writing for the current product list with composition, pack size, MRP and net rate, the manufacturing site of each item, and the district that will be reserved for you.",
+  "highlights": [
+   "Segment: blood pressure, lipid and blood sugar management",
+   "Prescribers: physicians, cardiologists, diabetologists and endocrinologists",
+   "Division-wise product list you can print or download",
+   "District allotment to be confirmed in writing"
+  ],
+  "aliases": [],
+  "metaTitle": "Cardio-Diabetic PCD Pharma Franchise",
+  "metaDescription": "Cardio-Diabetic PCD pharma franchise division: product list, related medicines, prescribers, handling notes and how to ask for your district.",
+  "faq": [
+   {
+    "q": "What does the Cardio-Diabetic division cover?",
+    "a": "It covers blood pressure, lipid and blood sugar management. The product list on this page shows the items currently published, with composition and pack size where available."
+   },
+   {
+    "q": "Who prescribes cardio-diabetic products?",
+    "a": "Mainly physicians, cardiologists, diabetologists and endocrinologists. Map these doctors in your district before placing a first order, so stock matches real demand."
+   },
+   {
+    "q": "Which licences are needed to distribute this cardio-diabetic range?",
+    "a": "A wholesale drug licence (Form 20B and 21B for drugs outside Schedules C, C1 and X, and Schedules C and C1) and GST registration where it applies. Confirm the exact forms with your State Drugs Control office."
+   },
+   {
+    "q": "How do I apply for a cardio-diabetic PCD franchise?",
+    "a": "Send an enquiry with your name, phone number, district and drug licence status. Ask for the product list, rates, minimum order, expiry return terms and district rights in writing."
+   },
+   {
+    "q": "What should I check about handling and records?",
+    "a": "These are long-term therapies, so steady supply matters more than one-off orders."
+   }
+  ]
+ },
+ {
+  "slug": "gastro-hepatology",
+  "name": "Gastro & Hepatology",
+  "icon": "stomach",
+  "color": "#a16207",
+  "sortOrder": 3,
+  "categorySlugs": [
+   "gastroenterology-antacids"
+  ],
+  "tagline": "Range for acidity, nausea, bowel and liver related care",
+  "description": "The Gastro & Hepatology division of Salvus Pharma covers acidity, nausea, bowel and liver related care. It is offered to licensed distributors for PCD franchise by district.",
+  "overview": "This division groups products for acidity, nausea, bowel and liver related care. The usual prescribers are gastroenterologists, physicians and general practitioners.\n\nCheck storage conditions on the label, especially for liquids and probiotics.\n\nBefore you take up the division, ask in writing for the current product list with composition, pack size, MRP and net rate, the manufacturing site of each item, and the district that will be reserved for you.",
+  "highlights": [
+   "Segment: acidity, nausea, bowel and liver related care",
+   "Prescribers: gastroenterologists, physicians and general practitioners",
+   "Division-wise product list you can print or download",
+   "District allotment to be confirmed in writing"
+  ],
+  "aliases": [],
+  "metaTitle": "Gastro & Hepatology PCD Pharma Franchise",
+  "metaDescription": "Gastro & Hepatology PCD pharma franchise division: product list, related medicines, prescribers, handling notes and how to ask for your district.",
+  "faq": [
+   {
+    "q": "What does the Gastro & Hepatology division cover?",
+    "a": "It covers acidity, nausea, bowel and liver related care. The product list on this page shows the items currently published, with composition and pack size where available."
+   },
+   {
+    "q": "Who prescribes gastro & hepatology products?",
+    "a": "Mainly gastroenterologists, physicians and general practitioners. Map these doctors in your district before placing a first order, so stock matches real demand."
+   },
+   {
+    "q": "Which licences are needed to distribute this gastro & hepatology range?",
+    "a": "A wholesale drug licence (Form 20B and 21B for drugs outside Schedules C, C1 and X, and Schedules C and C1) and GST registration where it applies. Confirm the exact forms with your State Drugs Control office."
+   },
+   {
+    "q": "How do I apply for a gastro & hepatology PCD franchise?",
+    "a": "Send an enquiry with your name, phone number, district and drug licence status. Ask for the product list, rates, minimum order, expiry return terms and district rights in writing."
+   },
+   {
+    "q": "What should I check about handling and records?",
+    "a": "Check storage conditions on the label, especially for liquids and probiotics."
+   }
+  ]
+ },
+ {
+  "slug": "pain-inflammation",
+  "name": "Pain & Inflammation",
+  "icon": "bolt",
+  "color": "#c2410c",
+  "sortOrder": 4,
+  "categorySlugs": [
+   "analgesics-nsaids",
+   "neurology-neuropathic-pain"
+  ],
+  "tagline": "Range for pain, inflammation and muscle spasm",
+  "description": "The Pain & Inflammation division of Salvus Pharma covers pain, inflammation and muscle spasm. It is offered to licensed distributors for PCD franchise by district.",
+  "overview": "This division groups products for pain, inflammation and muscle spasm. The usual prescribers are general practitioners, orthopaedic surgeons and physicians.\n\nSeveral analgesic combinations have been restricted in India, so verify each one against the current CDSCO list.\n\nBefore you take up the division, ask in writing for the current product list with composition, pack size, MRP and net rate, the manufacturing site of each item, and the district that will be reserved for you.",
+  "highlights": [
+   "Segment: pain, inflammation and muscle spasm",
+   "Prescribers: general practitioners, orthopaedic surgeons and physicians",
+   "Division-wise product list you can print or download",
+   "District allotment to be confirmed in writing"
+  ],
+  "aliases": [],
+  "metaTitle": "Pain & Inflammation PCD Pharma Franchise",
+  "metaDescription": "Pain & Inflammation PCD pharma franchise division: product list, related medicines, prescribers, handling notes and how to ask for your district.",
+  "faq": [
+   {
+    "q": "What does the Pain & Inflammation division cover?",
+    "a": "It covers pain, inflammation and muscle spasm. The product list on this page shows the items currently published, with composition and pack size where available."
+   },
+   {
+    "q": "Who prescribes pain & inflammation products?",
+    "a": "Mainly general practitioners, orthopaedic surgeons and physicians. Map these doctors in your district before placing a first order, so stock matches real demand."
+   },
+   {
+    "q": "Which licences are needed to distribute this pain & inflammation range?",
+    "a": "A wholesale drug licence (Form 20B and 21B for drugs outside Schedules C, C1 and X, and Schedules C and C1) and GST registration where it applies. Confirm the exact forms with your State Drugs Control office."
+   },
+   {
+    "q": "How do I apply for a pain & inflammation PCD franchise?",
+    "a": "Send an enquiry with your name, phone number, district and drug licence status. Ask for the product list, rates, minimum order, expiry return terms and district rights in writing."
+   },
+   {
+    "q": "What should I check about handling and records?",
+    "a": "Several analgesic combinations have been restricted in India, so verify each one against the current CDSCO list."
+   }
+  ]
+ },
+ {
+  "slug": "derma-cosmetology",
+  "name": "Derma & Cosmetology",
+  "icon": "sparkles",
+  "color": "#9d174d",
+  "sortOrder": 5,
+  "categorySlugs": [
+   "dermatology",
+   "antifungals"
+  ],
+  "tagline": "Range for skin, hair and fungal conditions",
+  "description": "The Derma & Cosmetology division of Salvus Pharma covers skin, hair and fungal conditions. It is offered to licensed distributors for PCD franchise by district.",
+  "overview": "This division groups products for skin, hair and fungal conditions. The usual prescribers are dermatologists, cosmetologists and general practitioners.\n\nCreams and lotions are heat sensitive, so transport and shelf storage need care in summer.\n\nBefore you take up the division, ask in writing for the current product list with composition, pack size, MRP and net rate, the manufacturing site of each item, and the district that will be reserved for you.",
+  "highlights": [
+   "Segment: skin, hair and fungal conditions",
+   "Prescribers: dermatologists, cosmetologists and general practitioners",
+   "Division-wise product list you can print or download",
+   "District allotment to be confirmed in writing"
+  ],
+  "aliases": [],
+  "metaTitle": "Derma & Cosmetology PCD Pharma Franchise",
+  "metaDescription": "Derma & Cosmetology PCD pharma franchise division: product list, related medicines, prescribers, handling notes and how to ask for your district.",
+  "faq": [
+   {
+    "q": "What does the Derma & Cosmetology division cover?",
+    "a": "It covers skin, hair and fungal conditions. The product list on this page shows the items currently published, with composition and pack size where available."
+   },
+   {
+    "q": "Who prescribes derma & cosmetology products?",
+    "a": "Mainly dermatologists, cosmetologists and general practitioners. Map these doctors in your district before placing a first order, so stock matches real demand."
+   },
+   {
+    "q": "Which licences are needed to distribute this derma & cosmetology range?",
+    "a": "A wholesale drug licence (Form 20B and 21B for drugs outside Schedules C, C1 and X, and Schedules C and C1) and GST registration where it applies. Confirm the exact forms with your State Drugs Control office."
+   },
+   {
+    "q": "How do I apply for a derma & cosmetology PCD franchise?",
+    "a": "Send an enquiry with your name, phone number, district and drug licence status. Ask for the product list, rates, minimum order, expiry return terms and district rights in writing."
+   },
+   {
+    "q": "What should I check about handling and records?",
+    "a": "Creams and lotions are heat sensitive, so transport and shelf storage need care in summer."
+   }
+  ]
+ },
+ {
+  "slug": "nutraceuticals-vitamins",
+  "name": "Nutraceuticals & Vitamins",
+  "icon": "leaf",
+  "color": "#15803d",
+  "sortOrder": 6,
+  "categorySlugs": [
+   "vitamins-minerals-nutraceuticals"
+  ],
+  "tagline": "Range for vitamin, mineral and nutritional support",
+  "description": "The Nutraceuticals & Vitamins division of Salvus Pharma covers vitamin, mineral and nutritional support. It is offered to licensed distributors for PCD franchise by district.",
+  "overview": "This division groups products for vitamin, mineral and nutritional support. The usual prescribers are physicians, gynaecologists, orthopaedic surgeons and paediatricians.\n\nFood supplements are regulated by FSSAI and drugs by the Drugs Rules, so check which licence each item needs.\n\nBefore you take up the division, ask in writing for the current product list with composition, pack size, MRP and net rate, the manufacturing site of each item, and the district that will be reserved for you.",
+  "highlights": [
+   "Segment: vitamin, mineral and nutritional support",
+   "Prescribers: physicians, gynaecologists, orthopaedic surgeons and paediatricians",
+   "Division-wise product list you can print or download",
+   "District allotment to be confirmed in writing"
+  ],
+  "aliases": [],
+  "metaTitle": "Nutraceuticals & Vitamins PCD Pharma Franchise",
+  "metaDescription": "Nutraceuticals & Vitamins PCD pharma franchise division: product list, related medicines, prescribers, handling notes and how to ask for your district.",
+  "faq": [
+   {
+    "q": "What does the Nutraceuticals & Vitamins division cover?",
+    "a": "It covers vitamin, mineral and nutritional support. The product list on this page shows the items currently published, with composition and pack size where available."
+   },
+   {
+    "q": "Who prescribes nutraceuticals & vitamins products?",
+    "a": "Mainly physicians, gynaecologists, orthopaedic surgeons and paediatricians. Map these doctors in your district before placing a first order, so stock matches real demand."
+   },
+   {
+    "q": "Which licences are needed to distribute this nutraceuticals & vitamins range?",
+    "a": "A wholesale drug licence (Form 20B and 21B for drugs outside Schedules C, C1 and X, and Schedules C and C1) and GST registration where it applies. Confirm the exact forms with your State Drugs Control office."
+   },
+   {
+    "q": "How do I apply for a nutraceuticals & vitamins PCD franchise?",
+    "a": "Send an enquiry with your name, phone number, district and drug licence status. Ask for the product list, rates, minimum order, expiry return terms and district rights in writing."
+   },
+   {
+    "q": "What should I check about handling and records?",
+    "a": "Food supplements are regulated by FSSAI and drugs by the Drugs Rules, so check which licence each item needs."
+   }
+  ]
+ },
+ {
+  "slug": "respiratory-pediatric",
+  "name": "Respiratory & Cold Care",
+  "icon": "wind",
+  "color": "#0369a1",
+  "sortOrder": 7,
+  "categorySlugs": [
+   "respiratory-cold-cough",
+   "antihistamines-anti-allergics"
+  ],
+  "tagline": "Range for cough, cold, allergy and airway conditions",
+  "description": "The Respiratory & Cold Care division of Salvus Pharma covers cough, cold, allergy and airway conditions. It is offered to licensed distributors for PCD franchise by district.",
+  "overview": "This division groups products for cough, cold, allergy and airway conditions. The usual prescribers are chest physicians, ENT specialists and general practitioners.\n\nSome cold preparations carry age warnings for young children, so read current label warnings.\n\nBefore you take up the division, ask in writing for the current product list with composition, pack size, MRP and net rate, the manufacturing site of each item, and the district that will be reserved for you.",
+  "highlights": [
+   "Segment: cough, cold, allergy and airway conditions",
+   "Prescribers: chest physicians, ENT specialists and general practitioners",
+   "Division-wise product list you can print or download",
+   "District allotment to be confirmed in writing"
+  ],
+  "aliases": [],
+  "metaTitle": "Respiratory & Cold Care PCD Pharma Franchise",
+  "metaDescription": "Respiratory & Cold Care PCD pharma franchise division: product list, related medicines, prescribers, handling notes and how to ask for your district.",
+  "faq": [
+   {
+    "q": "What does the Respiratory & Cold Care division cover?",
+    "a": "It covers cough, cold, allergy and airway conditions. The product list on this page shows the items currently published, with composition and pack size where available."
+   },
+   {
+    "q": "Who prescribes respiratory & cold care products?",
+    "a": "Mainly chest physicians, ENT specialists and general practitioners. Map these doctors in your district before placing a first order, so stock matches real demand."
+   },
+   {
+    "q": "Which licences are needed to distribute this respiratory & cold care range?",
+    "a": "A wholesale drug licence (Form 20B and 21B for drugs outside Schedules C, C1 and X, and Schedules C and C1) and GST registration where it applies. Confirm the exact forms with your State Drugs Control office."
+   },
+   {
+    "q": "How do I apply for a respiratory & cold care PCD franchise?",
+    "a": "Send an enquiry with your name, phone number, district and drug licence status. Ask for the product list, rates, minimum order, expiry return terms and district rights in writing."
+   },
+   {
+    "q": "What should I check about handling and records?",
+    "a": "Some cold preparations carry age warnings for young children, so read current label warnings."
+   }
+  ]
+ },
+ {
+  "slug": "gynaecology",
+  "name": "Gynaecology & Obstetrics",
+  "icon": "heart",
+  "color": "#a21caf",
+  "sortOrder": 8,
+  "categorySlugs": [
+   "gynaecology"
+  ],
+  "tagline": "Range for menstrual, hormonal, fertility and pregnancy related care",
+  "description": "The Gynaecology & Obstetrics division of Salvus Pharma covers menstrual, hormonal, fertility and pregnancy related care. It is offered to licensed distributors for PCD franchise by district.",
+  "overview": "This division groups products for menstrual, hormonal, fertility and pregnancy related care. The usual prescribers are gynaecologists and obstetricians.\n\nHormonal products are prescription medicines and several need cool storage.\n\nBefore you take up the division, ask in writing for the current product list with composition, pack size, MRP and net rate, the manufacturing site of each item, and the district that will be reserved for you.",
+  "highlights": [
+   "Segment: menstrual, hormonal, fertility and pregnancy related care",
+   "Prescribers: gynaecologists and obstetricians",
+   "Division-wise product list you can print or download",
+   "District allotment to be confirmed in writing"
+  ],
+  "aliases": [],
+  "metaTitle": "Gynaecology & Obstetrics PCD Pharma Franchise",
+  "metaDescription": "Gynaecology & Obstetrics PCD pharma franchise division: product list, related medicines, prescribers, handling notes and how to ask for your district.",
+  "faq": [
+   {
+    "q": "What does the Gynaecology & Obstetrics division cover?",
+    "a": "It covers menstrual, hormonal, fertility and pregnancy related care. The product list on this page shows the items currently published, with composition and pack size where available."
+   },
+   {
+    "q": "Who prescribes gynaecology & obstetrics products?",
+    "a": "Mainly gynaecologists and obstetricians. Map these doctors in your district before placing a first order, so stock matches real demand."
+   },
+   {
+    "q": "Which licences are needed to distribute this gynaecology & obstetrics range?",
+    "a": "A wholesale drug licence (Form 20B and 21B for drugs outside Schedules C, C1 and X, and Schedules C and C1) and GST registration where it applies. Confirm the exact forms with your State Drugs Control office."
+   },
+   {
+    "q": "How do I apply for a gynaecology & obstetrics PCD franchise?",
+    "a": "Send an enquiry with your name, phone number, district and drug licence status. Ask for the product list, rates, minimum order, expiry return terms and district rights in writing."
+   },
+   {
+    "q": "What should I check about handling and records?",
+    "a": "Hormonal products are prescription medicines and several need cool storage."
+   }
+  ]
+ },
+ {
+  "slug": "paediatric",
+  "name": "Paediatric",
+  "icon": "sparkles",
+  "color": "#ea580c",
+  "sortOrder": 9,
+  "categorySlugs": [
+   "pediatrics"
+  ],
+  "tagline": "Range for child health, mainly syrups, drops and dry syrups",
+  "description": "The Paediatric division of Salvus Pharma covers child health, mainly syrups, drops and dry syrups. It is offered to licensed distributors for PCD franchise by district.",
+  "overview": "This division groups products for child health, mainly syrups, drops and dry syrups. The usual prescribers are paediatricians and general practitioners.\n\nDry syrups have a short life after reconstitution, and measuring aids should go with the pack.\n\nBefore you take up the division, ask in writing for the current product list with composition, pack size, MRP and net rate, the manufacturing site of each item, and the district that will be reserved for you.",
+  "highlights": [
+   "Segment: child health, mainly syrups, drops and dry syrups",
+   "Prescribers: paediatricians and general practitioners",
+   "Division-wise product list you can print or download",
+   "District allotment to be confirmed in writing"
+  ],
+  "aliases": [],
+  "metaTitle": "Paediatric PCD Pharma Franchise",
+  "metaDescription": "Paediatric PCD pharma franchise division: product list, related medicines, prescribers, handling notes and how to ask for your district.",
+  "faq": [
+   {
+    "q": "What does the Paediatric division cover?",
+    "a": "It covers child health, mainly syrups, drops and dry syrups. The product list on this page shows the items currently published, with composition and pack size where available."
+   },
+   {
+    "q": "Who prescribes paediatric products?",
+    "a": "Mainly paediatricians and general practitioners. Map these doctors in your district before placing a first order, so stock matches real demand."
+   },
+   {
+    "q": "Which licences are needed to distribute this paediatric range?",
+    "a": "A wholesale drug licence (Form 20B and 21B for drugs outside Schedules C, C1 and X, and Schedules C and C1) and GST registration where it applies. Confirm the exact forms with your State Drugs Control office."
+   },
+   {
+    "q": "How do I apply for a paediatric PCD franchise?",
+    "a": "Send an enquiry with your name, phone number, district and drug licence status. Ask for the product list, rates, minimum order, expiry return terms and district rights in writing."
+   },
+   {
+    "q": "What should I check about handling and records?",
+    "a": "Dry syrups have a short life after reconstitution, and measuring aids should go with the pack."
+   }
+  ]
+ },
+ {
+  "slug": "orthopaedic",
+  "name": "Orthopaedic",
+  "icon": "bolt",
+  "color": "#4d7c0f",
+  "sortOrder": 10,
+  "categorySlugs": [
+   "orthopedics"
+  ],
+  "tagline": "Range for bone, joint and muscle care",
+  "description": "The Orthopaedic division of Salvus Pharma covers bone, joint and muscle care. It is offered to licensed distributors for PCD franchise by district.",
+  "overview": "This division groups products for bone, joint and muscle care. The usual prescribers are orthopaedic surgeons, rheumatologists and physiotherapy linked clinics.\n\nThe range usually mixes prescription analgesics with bone health supplements, which follow different rules.\n\nBefore you take up the division, ask in writing for the current product list with composition, pack size, MRP and net rate, the manufacturing site of each item, and the district that will be reserved for you.",
+  "highlights": [
+   "Segment: bone, joint and muscle care",
+   "Prescribers: orthopaedic surgeons, rheumatologists and physiotherapy linked clinics",
+   "Division-wise product list you can print or download",
+   "District allotment to be confirmed in writing"
+  ],
+  "aliases": [],
+  "metaTitle": "Orthopaedic PCD Pharma Franchise",
+  "metaDescription": "Orthopaedic PCD pharma franchise division: product list, related medicines, prescribers, handling notes and how to ask for your district.",
+  "faq": [
+   {
+    "q": "What does the Orthopaedic division cover?",
+    "a": "It covers bone, joint and muscle care. The product list on this page shows the items currently published, with composition and pack size where available."
+   },
+   {
+    "q": "Who prescribes orthopaedic products?",
+    "a": "Mainly orthopaedic surgeons, rheumatologists and physiotherapy linked clinics. Map these doctors in your district before placing a first order, so stock matches real demand."
+   },
+   {
+    "q": "Which licences are needed to distribute this orthopaedic range?",
+    "a": "A wholesale drug licence (Form 20B and 21B for drugs outside Schedules C, C1 and X, and Schedules C and C1) and GST registration where it applies. Confirm the exact forms with your State Drugs Control office."
+   },
+   {
+    "q": "How do I apply for a orthopaedic PCD franchise?",
+    "a": "Send an enquiry with your name, phone number, district and drug licence status. Ask for the product list, rates, minimum order, expiry return terms and district rights in writing."
+   },
+   {
+    "q": "What should I check about handling and records?",
+    "a": "The range usually mixes prescription analgesics with bone health supplements, which follow different rules."
+   }
+  ]
+ },
+ {
+  "slug": "ophthalmic",
+  "name": "Ophthalmic & ENT Drops",
+  "icon": "sparkles",
+  "color": "#0e7490",
+  "sortOrder": 11,
+  "categorySlugs": [
+   "ophthalmology"
+  ],
+  "tagline": "Range for eye conditions, mainly sterile drops and ointments",
+  "description": "The Ophthalmic & ENT Drops division of Salvus Pharma covers eye conditions, mainly sterile drops and ointments. It is offered to licensed distributors for PCD franchise by district.",
+  "overview": "This division groups products for eye conditions, mainly sterile drops and ointments. The usual prescribers are ophthalmologists and general practitioners.\n\nSterile drops have a short in-use period after opening and must be stored as labelled.\n\nBefore you take up the division, ask in writing for the current product list with composition, pack size, MRP and net rate, the manufacturing site of each item, and the district that will be reserved for you.",
+  "highlights": [
+   "Segment: eye conditions, mainly sterile drops and ointments",
+   "Prescribers: ophthalmologists and general practitioners",
+   "Division-wise product list you can print or download",
+   "District allotment to be confirmed in writing"
+  ],
+  "aliases": [],
+  "metaTitle": "Ophthalmic & ENT Drops PCD Pharma Franchise",
+  "metaDescription": "Ophthalmic & ENT Drops PCD pharma franchise division: product list, related medicines, prescribers, handling notes and how to ask for your district.",
+  "faq": [
+   {
+    "q": "What does the Ophthalmic & ENT Drops division cover?",
+    "a": "It covers eye conditions, mainly sterile drops and ointments. The product list on this page shows the items currently published, with composition and pack size where available."
+   },
+   {
+    "q": "Who prescribes ophthalmic & ENT drops products?",
+    "a": "Mainly ophthalmologists and general practitioners. Map these doctors in your district before placing a first order, so stock matches real demand."
+   },
+   {
+    "q": "Which licences are needed to distribute this ophthalmic & ENT drops range?",
+    "a": "A wholesale drug licence (Form 20B and 21B for drugs outside Schedules C, C1 and X, and Schedules C and C1) and GST registration where it applies. Confirm the exact forms with your State Drugs Control office."
+   },
+   {
+    "q": "How do I apply for a ophthalmic & ENT drops PCD franchise?",
+    "a": "Send an enquiry with your name, phone number, district and drug licence status. Ask for the product list, rates, minimum order, expiry return terms and district rights in writing."
+   },
+   {
+    "q": "What should I check about handling and records?",
+    "a": "Sterile drops have a short in-use period after opening and must be stored as labelled."
+   }
+  ]
+ },
+ {
+  "slug": "ayurvedic-herbal",
+  "name": "Ayurvedic & Herbal",
+  "icon": "leaf",
+  "color": "#166534",
+  "sortOrder": 12,
+  "categorySlugs": [],
+  "tagline": "Range for Ayurveda based formulations",
+  "description": "The Ayurvedic & Herbal division of Salvus Pharma covers Ayurveda based formulations. It is offered to licensed distributors for PCD franchise by district.",
+  "overview": "This division groups products for Ayurveda based formulations. The usual prescribers are Ayurveda practitioners and general practitioners.\n\nAyurvedic medicines are licensed separately from allopathic drugs and have their own labelling rules.\n\nBefore you take up the division, ask in writing for the current product list with composition, pack size, MRP and net rate, the manufacturing site of each item, and the district that will be reserved for you.",
+  "highlights": [
+   "Segment: Ayurveda based formulations",
+   "Prescribers: Ayurveda practitioners and general practitioners",
+   "Division-wise product list you can print or download",
+   "District allotment to be confirmed in writing"
+  ],
+  "aliases": [],
+  "metaTitle": "Ayurvedic & Herbal PCD Pharma Franchise",
+  "metaDescription": "Ayurvedic & Herbal PCD pharma franchise division: product list, related medicines, prescribers, handling notes and how to ask for your district.",
+  "faq": [
+   {
+    "q": "What does the Ayurvedic & Herbal division cover?",
+    "a": "It covers Ayurveda based formulations. The product list on this page shows the items currently published, with composition and pack size where available."
+   },
+   {
+    "q": "Who prescribes Ayurvedic & Herbal products?",
+    "a": "Mainly Ayurveda practitioners and general practitioners. Map these doctors in your district before placing a first order, so stock matches real demand."
+   },
+   {
+    "q": "Which licences are needed to distribute this Ayurvedic & Herbal range?",
+    "a": "A wholesale drug licence (Form 20B and 21B for drugs outside Schedules C, C1 and X, and Schedules C and C1) and GST registration where it applies. Confirm the exact forms with your State Drugs Control office."
+   },
+   {
+    "q": "How do I apply for a Ayurvedic & Herbal PCD franchise?",
+    "a": "Send an enquiry with your name, phone number, district and drug licence status. Ask for the product list, rates, minimum order, expiry return terms and district rights in writing."
+   },
+   {
+    "q": "What should I check about handling and records?",
+    "a": "Ayurvedic medicines are licensed separately from allopathic drugs and have their own labelling rules."
+   }
+  ]
+ },
+ {
+  "slug": "neuro-psychiatry",
+  "name": "Neuro-Psychiatry",
+  "icon": "shield",
+  "color": "#5b21b6",
+  "sortOrder": 13,
+  "categorySlugs": [
+   "neurology-neuropathic-pain",
+   "psychiatry"
+  ],
+  "tagline": "Range for neurological and mental health conditions",
+  "description": "The Neuro-Psychiatry division of Salvus Pharma covers neurological and mental health conditions. It is offered to licensed distributors for PCD franchise by district.",
+  "overview": "This division groups products for neurological and mental health conditions. The usual prescribers are neurologists and psychiatrists.\n\nMany items are Schedule H1 or otherwise controlled, so sales registers and prescription checks are essential.\n\nBefore you take up the division, ask in writing for the current product list with composition, pack size, MRP and net rate, the manufacturing site of each item, and the district that will be reserved for you.",
+  "highlights": [
+   "Segment: neurological and mental health conditions",
+   "Prescribers: neurologists and psychiatrists",
+   "Division-wise product list you can print or download",
+   "District allotment to be confirmed in writing"
+  ],
+  "aliases": [],
+  "metaTitle": "Neuro-Psychiatry PCD Pharma Franchise",
+  "metaDescription": "Neuro-Psychiatry PCD pharma franchise division: product list, related medicines, prescribers, handling notes and how to ask for your district.",
+  "faq": [
+   {
+    "q": "What does the Neuro-Psychiatry division cover?",
+    "a": "It covers neurological and mental health conditions. The product list on this page shows the items currently published, with composition and pack size where available."
+   },
+   {
+    "q": "Who prescribes neuro-psychiatry products?",
+    "a": "Mainly neurologists and psychiatrists. Map these doctors in your district before placing a first order, so stock matches real demand."
+   },
+   {
+    "q": "Which licences are needed to distribute this neuro-psychiatry range?",
+    "a": "A wholesale drug licence (Form 20B and 21B for drugs outside Schedules C, C1 and X, and Schedules C and C1) and GST registration where it applies. Confirm the exact forms with your State Drugs Control office."
+   },
+   {
+    "q": "How do I apply for a neuro-psychiatry PCD franchise?",
+    "a": "Send an enquiry with your name, phone number, district and drug licence status. Ask for the product list, rates, minimum order, expiry return terms and district rights in writing."
+   },
+   {
+    "q": "What should I check about handling and records?",
+    "a": "Many items are Schedule H1 or otherwise controlled, so sales registers and prescription checks are essential."
+   }
+  ]
+ },
+ {
+  "slug": "urology-nephrology",
+  "name": "Urology & Nephrology",
+  "icon": "shield",
+  "color": "#1d4ed8",
+  "sortOrder": 14,
+  "categorySlugs": [
+   "urology-nephrology"
+  ],
+  "tagline": "Range for urinary tract, prostate and kidney related care",
+  "description": "The Urology & Nephrology division of Salvus Pharma covers urinary tract, prostate and kidney related care. It is offered to licensed distributors for PCD franchise by district.",
+  "overview": "This division groups products for urinary tract, prostate and kidney related care. The usual prescribers are urologists and nephrologists.\n\nThis is a specialist segment with a smaller prescriber base, so plan stock against named clinics.\n\nBefore you take up the division, ask in writing for the current product list with composition, pack size, MRP and net rate, the manufacturing site of each item, and the district that will be reserved for you.",
+  "highlights": [
+   "Segment: urinary tract, prostate and kidney related care",
+   "Prescribers: urologists and nephrologists",
+   "Division-wise product list you can print or download",
+   "District allotment to be confirmed in writing"
+  ],
+  "aliases": [],
+  "metaTitle": "Urology & Nephrology PCD Pharma Franchise",
+  "metaDescription": "Urology & Nephrology PCD pharma franchise division: product list, related medicines, prescribers, handling notes and how to ask for your district.",
+  "faq": [
+   {
+    "q": "What does the Urology & Nephrology division cover?",
+    "a": "It covers urinary tract, prostate and kidney related care. The product list on this page shows the items currently published, with composition and pack size where available."
+   },
+   {
+    "q": "Who prescribes urology & nephrology products?",
+    "a": "Mainly urologists and nephrologists. Map these doctors in your district before placing a first order, so stock matches real demand."
+   },
+   {
+    "q": "Which licences are needed to distribute this urology & nephrology range?",
+    "a": "A wholesale drug licence (Form 20B and 21B for drugs outside Schedules C, C1 and X, and Schedules C and C1) and GST registration where it applies. Confirm the exact forms with your State Drugs Control office."
+   },
+   {
+    "q": "How do I apply for a urology & nephrology PCD franchise?",
+    "a": "Send an enquiry with your name, phone number, district and drug licence status. Ask for the product list, rates, minimum order, expiry return terms and district rights in writing."
+   },
+   {
+    "q": "What should I check about handling and records?",
+    "a": "This is a specialist segment with a smaller prescriber base, so plan stock against named clinics."
+   }
+  ]
+ },
+ {
+  "slug": "critical-care-injectables",
+  "name": "Critical Care & Injectables",
+  "icon": "bolt",
+  "color": "#991b1b",
+  "sortOrder": 15,
+  "categorySlugs": [
+   "oncology",
+   "immunology-rheumatology",
+   "endocrinology-hormones"
+  ],
+  "tagline": "Range for hospital injectables and specialist therapies",
+  "description": "The Critical Care & Injectables division of Salvus Pharma covers hospital injectables and specialist therapies. It is offered to licensed distributors for PCD franchise by district.",
+  "overview": "This division groups products for hospital injectables and specialist therapies. The usual prescribers are hospital physicians, intensivists and specialists.\n\nInjectables often need cold chain and batch traceability, and supply is mainly to hospitals.\n\nBefore you take up the division, ask in writing for the current product list with composition, pack size, MRP and net rate, the manufacturing site of each item, and the district that will be reserved for you.",
+  "highlights": [
+   "Segment: hospital injectables and specialist therapies",
+   "Prescribers: hospital physicians, intensivists and specialists",
+   "Division-wise product list you can print or download",
+   "District allotment to be confirmed in writing"
+  ],
+  "aliases": [],
+  "metaTitle": "Critical Care & Injectables PCD Pharma Franchise",
+  "metaDescription": "Critical Care & Injectables PCD pharma franchise division: product list, related medicines, prescribers, handling notes and how to ask for your district.",
+  "faq": [
+   {
+    "q": "What does the Critical Care & Injectables division cover?",
+    "a": "It covers hospital injectables and specialist therapies. The product list on this page shows the items currently published, with composition and pack size where available."
+   },
+   {
+    "q": "Who prescribes critical care & injectables products?",
+    "a": "Mainly hospital physicians, intensivists and specialists. Map these doctors in your district before placing a first order, so stock matches real demand."
+   },
+   {
+    "q": "Which licences are needed to distribute this critical care & injectables range?",
+    "a": "A wholesale drug licence (Form 20B and 21B for drugs outside Schedules C, C1 and X, and Schedules C and C1) and GST registration where it applies. Confirm the exact forms with your State Drugs Control office."
+   },
+   {
+    "q": "How do I apply for a critical care & injectables PCD franchise?",
+    "a": "Send an enquiry with your name, phone number, district and drug licence status. Ask for the product list, rates, minimum order, expiry return terms and district rights in writing."
+   },
+   {
+    "q": "What should I check about handling and records?",
+    "a": "Injectables often need cold chain and batch traceability, and supply is mainly to hospitals."
+   }
+  ]
+ }
+]

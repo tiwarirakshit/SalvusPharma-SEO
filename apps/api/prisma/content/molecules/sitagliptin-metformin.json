@@ -1,0 +1,123 @@
+{
+  "slug": "sitagliptin-metformin",
+  "name": "Sitagliptin + Metformin",
+  "therapeuticClass": "Oral antidiabetic combination",
+  "category": "antidiabetics",
+  "aliases": [
+    "metformin sitagliptin"
+  ],
+  "metaTitle": "Sitagliptin + Metformin: Uses, Side Effects",
+  "metaDescription": "Sitagliptin + Metformin is a combination for type 2 diabetes in adults. How it works, side effects, kidney cautions and approval status.",
+  "components": [
+    "sitagliptin",
+    "metformin"
+  ],
+  "regulatoryNote": "This combination appears in a CDSCO approved fixed dose combination list (2008 onwards). We did not find it in the Section 26A prohibition lists we opened. Check the current CDSCO and gazette lists for the exact strength before trading.",
+  "description": "Sitagliptin + Metformin is a fixed dose combination for adults with type 2 diabetes, used with diet and exercise when the doctor wants these medicines together. It does not replace insulin, is not meant for type 1 diabetes and needs kidney function checks. Use only as prescribed by a registered medical practitioner.",
+  "schedule": "",
+  "mechanism": "Sitagliptin blocks the DPP-4 enzyme, so the body's incretin hormones last longer and raise insulin release when sugar is high. Metformin lowers glucose output from the liver and improves the body's response to insulin.",
+  "uses": [
+    "Type 2 diabetes in adults where treatment with both sitagliptin and metformin is appropriate"
+  ],
+  "sideEffects": {
+    "common": [
+      "Cold-like symptoms",
+      "Diarrhoea",
+      "Headache",
+      "Nausea",
+      "Stomach upset"
+    ],
+    "serious": [
+      "Pancreatitis",
+      "Lactic acidosis",
+      "Severe joint pain",
+      "Vitamin B12 deficiency on long use",
+      "Serious allergic or skin reaction"
+    ]
+  },
+  "precautions": [
+    "Tell the doctor about past pancreatitis or heart failure",
+    "Do not use in severe kidney impairment or acute metabolic acidosis",
+    "Kidney function decides the dose",
+    "May need to be paused for iodine contrast scans, surgery or severe illness",
+    "Heavy alcohol use raises risk"
+  ],
+  "forms": "Approved strengths include sitagliptin 50 mg with metformin 500 mg or 1000 mg, and extended release metformin versions.",
+  "storage": "Store as directed on the pack, protected from heat and moisture, and keep out of reach of children.",
+  "tradeNote": "Belongs to the diabetes segment, prescribed by physicians, diabetologists and endocrinologists. Supply is against prescription; keep purchase and sale records with batch and expiry.",
+  "faq": [
+    {
+      "q": "Is this combination for type 1 diabetes?",
+      "a": "No. It is used for type 2 diabetes in adults. A person with type 1 diabetes needs insulin."
+    },
+    {
+      "q": "Why are these medicines put in one tablet?",
+      "a": "Each lowers blood sugar in a different way. One tablet reduces pill count for people who already need all the ingredients."
+    },
+    {
+      "q": "Do I need blood tests while on it?",
+      "a": "Yes. Doctors usually check kidney function and HbA1c, and may check vitamin B12 where metformin is included."
+    },
+    {
+      "q": "Can it cause low blood sugar?",
+      "a": "The risk rises when it is taken with insulin or a sulfonylurea, or when meals are missed. Ask your doctor how to recognise and treat it."
+    },
+    {
+      "q": "Can I use it during pregnancy?",
+      "a": "Tell your doctor at once if you are pregnant or planning to be. Insulin is often preferred, and the doctor will decide."
+    }
+  ],
+  "hi": {
+    "name": "सिटाग्लिप्टिन + मेटफॉर्मिन",
+    "title": "सिटाग्लिप्टिन + मेटफॉर्मिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "सिटाग्लिप्टिन + मेटफॉर्मिन type 2 diabetes वाले वयस्कों के लिए एक combination दवा है, जो खान-पान और व्यायाम के साथ डॉक्टर की सलाह पर ली जाती है।",
+    "uses": [
+      "वयस्कों में type 2 diabetes में blood sugar काबू करना"
+    ],
+    "howItWorks": "सिटाग्लिप्टिन insulin निकलने में मदद करता है और मेटफॉर्मिन liver से glucose बनना घटाता है।",
+    "sideEffects": [
+      "सिरदर्द",
+      "दस्त",
+      "गंभीर: pancreas में सूजन",
+      "जी मिचलाना"
+    ],
+    "precautions": [
+      "pancreatitis रहा हो तो बताएं",
+      "गंभीर kidney रोग में नहीं",
+      "kidney जांच कराएं",
+      "scan या operation से पहले बताएं"
+    ],
+    "faq": [
+      {
+        "q": "क्या type 1 diabetes में ली जाती है?",
+        "a": "नहीं। यह type 2 diabetes के लिए है।"
+      },
+      {
+        "q": "क्या जांच जरूरी है?",
+        "a": "हां, डॉक्टर kidney और HbA1c की जांच कराते हैं।"
+      },
+      {
+        "q": "क्या sugar कम हो सकती है?",
+        "a": "insulin या sulfonylurea के साथ खतरा बढ़ता है।"
+      },
+      {
+        "q": "गर्भावस्था में ले सकते हैं?",
+        "a": "पहले डॉक्टर को बताएं। फैसला डॉक्टर करेंगे।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: List of fixed dose combinations approved till 31 December 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/01.07.2021%20Approved%20FDC%20list%20till%2031st%20Dec%202019.pdf"
+    },
+    {
+      "title": "DailyMed: Januvia (sitagliptin) tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f85a48d0-0407-4c50-b0fa-7673a160bf01"
+    },
+    {
+      "title": "DailyMed: Metformin hydrochloride tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=011de1a5-1ac0-4831-9e8d-26ec79ba2205"
+    }
+  ]
+}

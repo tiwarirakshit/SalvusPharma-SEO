@@ -1,0 +1,126 @@
+{
+  "slug": "aceclofenac-paracetamol",
+  "name": "Aceclofenac + Paracetamol",
+  "therapeuticClass": "Pain medicine",
+  "category": "analgesics-nsaids",
+  "aliases": [
+    "paracetamol aceclofenac"
+  ],
+  "metaTitle": "Aceclofenac + Paracetamol: Uses, Side Effects",
+  "metaDescription": "Aceclofenac with paracetamol for short-term pain in adults. Banned paediatric strengths, risks, cautions and approval status explained.",
+  "components": [
+    "aceclofenac",
+    "paracetamol"
+  ],
+  "regulatoryNote": "Banned strengths: aceclofenac 50 mg + paracetamol 125 mg as tablet (S.O. 3409(E)) and oral liquid (S.O. 3408(E)), 2 August 2024. Aceclofenac 100 mg + paracetamol 500 mg appears in the CDSCO approved list (8 July 2004, adults only). Check the current CDSCO and gazette lists for the exact strength before trading.",
+  "description": "Aceclofenac 50 mg + paracetamol 125 mg tablets and oral liquid were prohibited in India on 2 August 2024. The adult 100 mg + 500 mg tablet is listed by CDSCO for acute painful conditions. It combines an anti-inflammatory painkiller with paracetamol and should be used only as prescribed by a registered medical practitioner.",
+  "schedule": "",
+  "mechanism": "Aceclofenac reduces prostaglandins that drive pain and swelling. Paracetamol eases pain and fever mainly through action in the central nervous system. The two act by different routes.",
+  "uses": [
+    "Acute painful conditions in adults"
+  ],
+  "sideEffects": {
+    "common": [
+      "Indigestion",
+      "Nausea",
+      "Stomach pain",
+      "Dizziness"
+    ],
+    "serious": [
+      "Stomach or intestinal bleeding",
+      "Liver damage with overdose",
+      "Heart attack or stroke",
+      "Serious skin reactions",
+      "Kidney injury"
+    ]
+  },
+  "precautions": [
+    "Do not use with active ulcer or bleeding, serious heart failure or after heart bypass surgery",
+    "Do not take another paracetamol product at the same time",
+    "Care in kidney, liver or heart disease and in the elderly",
+    "Liver disease or regular alcohol use needs caution",
+    "Avoid in late pregnancy"
+  ],
+  "forms": "The CDSCO list includes aceclofenac 100 mg + paracetamol 500 mg tablets for adults. Other marketed strengths need their own check.",
+  "storage": "Store as directed on the pack, protected from heat and moisture, and keep out of reach of children.",
+  "tradeNote": "Pain management segment, prescribed by orthopaedicians, physicians and surgeons. Do not stock the prohibited strengths, and check each batch label against the current banned list.",
+  "faq": [
+    {
+      "q": "Is aceclofenac with paracetamol banned?",
+      "a": "Only certain strengths. The 50 mg + 125 mg tablet and oral liquid were prohibited in August 2024. The adult 100 mg + 500 mg tablet is in the CDSCO approved list."
+    },
+    {
+      "q": "Can children take it?",
+      "a": "The approved listing is for adults only. The low strength versions meant for younger patients were prohibited."
+    },
+    {
+      "q": "Can I add another paracetamol tablet?",
+      "a": "No, not without medical advice. Extra paracetamol can damage the liver."
+    },
+    {
+      "q": "Is it safe for the stomach?",
+      "a": "It can cause ulcers and bleeding, especially in older people or with blood thinners or steroids. Tell your doctor your history."
+    },
+    {
+      "q": "Can it be taken for long periods?",
+      "a": "It is listed for acute pain. Longer use needs a doctor to review stomach, kidney and heart risks."
+    }
+  ],
+  "hi": {
+    "name": "एसिक्लोफेनाक + पैरासिटामोल",
+    "title": "एसिक्लोफेनाक + पैरासिटामोल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "एसिक्लोफेनाक 50 mg + पैरासिटामोल 125 mg की tablet और oral liquid अगस्त 2024 से प्रतिबंधित हैं। 100 mg + 500 mg tablet वयस्कों के लिए CDSCO सूची में है।",
+    "uses": [
+      "वयस्कों में तेज दर्द की स्थिति"
+    ],
+    "howItWorks": "एसिक्लोफेनाक सूजन घटाता है और पैरासिटामोल दर्द व बुखार में राहत देता है।",
+    "sideEffects": [
+      "पेट दर्द या अपच",
+      "गंभीर: ज्यादा मात्रा से liver को नुकसान",
+      "जी मिचलाना",
+      "गंभीर: पेट से खून आना"
+    ],
+    "precautions": [
+      "ulcer, दिल या किडनी रोग बताएं",
+      "paracetamol वाली दूसरी दवा साथ न लें",
+      "गर्भावस्था के आखिरी महीनों में न लें",
+      "liver रोग बताएं"
+    ],
+    "faq": [
+      {
+        "q": "क्या यह ban है?",
+        "a": "सिर्फ 50 mg + 125 mg वाली strength पर रोक है।"
+      },
+      {
+        "q": "बच्चों को दे सकते हैं?",
+        "a": "सूची में यह सिर्फ वयस्कों के लिए है।"
+      },
+      {
+        "q": "साथ में पैरासिटामोल लें?",
+        "a": "नहीं, डॉक्टर से पूछे बिना न लें।"
+      },
+      {
+        "q": "पेट पर असर?",
+        "a": "ulcer और खून का खतरा हो सकता है।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: List of fixed dose combinations approved till 31 December 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/01.07.2021%20Approved%20FDC%20list%20till%2031st%20Dec%202019.pdf"
+    },
+    {
+      "title": "CDSCO: List of 156 prohibited FDC drugs dated 2 August 2024",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/List%20of%20Prohibited%20FDC%20drugs_%20156%20FDCs_%20dated%2002.08.2024.pdf"
+    },
+    {
+      "title": "emc SmPC: Preservex (aceclofenac) 100 mg film-coated tablets",
+      "url": "https://www.medicines.org.uk/emc/product/6578/smpc"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Acetaminophen (paracetamol)",
+      "url": "https://medlineplus.gov/druginfo/meds/a681004.html"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "slug": "etoricoxib-paracetamol",
+  "name": "Etoricoxib + Paracetamol",
+  "therapeuticClass": "Pain medicine",
+  "category": "analgesics-nsaids",
+  "aliases": [
+    "paracetamol etoricoxib"
+  ],
+  "metaTitle": "Etoricoxib + Paracetamol: Uses, Side Effects",
+  "metaDescription": "Etoricoxib with paracetamol for short-term pain and inflammation. Heart, stomach and liver cautions and CDSCO approval status.",
+  "components": [
+    "etoricoxib",
+    "paracetamol"
+  ],
+  "regulatoryNote": "This combination appears in a CDSCO approved fixed dose combination list (30 September 2008, etoricoxib 60 mg + paracetamol 500 mg). We did not find it in the Section 26A prohibition lists we opened. Check the current CDSCO and gazette lists for the exact strength before trading.",
+  "description": "Etoricoxib + Paracetamol is a painkiller combination listed by CDSCO for short-term use in acute painful and inflammatory conditions. It joins a COX-2 selective anti-inflammatory with paracetamol. It is not suitable for many people with heart disease or high blood pressure, so use it only as prescribed by a registered medical practitioner.",
+  "schedule": "",
+  "mechanism": "Etoricoxib selectively blocks COX-2, lowering the prostaglandins that cause pain and swelling. Paracetamol adds pain and fever relief mainly through the central nervous system.",
+  "uses": [
+    "Short-term use in acute painful and inflammatory conditions"
+  ],
+  "sideEffects": {
+    "common": [
+      "Swelling of feet",
+      "Nausea",
+      "Rise in blood pressure",
+      "Stomach discomfort"
+    ],
+    "serious": [
+      "Heart attack or stroke",
+      "Liver damage with overdose",
+      "Stomach bleeding",
+      "Serious skin reactions",
+      "Serious skin reaction"
+    ]
+  },
+  "precautions": [
+    "Not for heart disease, stroke, poorly controlled blood pressure, active ulcer or severe kidney or liver disease",
+    "Do not take another paracetamol product at the same time",
+    "Not for pregnancy, breastfeeding or children under 16",
+    "Liver disease or regular alcohol use needs caution"
+  ],
+  "forms": "The CDSCO list includes etoricoxib 60 mg + paracetamol 500 mg tablets. Other marketed strengths need their own check.",
+  "storage": "Store as directed on the pack, protected from heat and moisture, and keep out of reach of children.",
+  "tradeNote": "Pain segment product with orthopaedic, dental and physician prescribers. Supply against prescription and keep to the listed strength.",
+  "faq": [
+    {
+      "q": "How long can it be taken?",
+      "a": "The CDSCO listing is for short-term use. Your doctor decides the duration."
+    },
+    {
+      "q": "Can people with high blood pressure take it?",
+      "a": "Etoricoxib can raise blood pressure and is not for poorly controlled hypertension. Tell your doctor first."
+    },
+    {
+      "q": "Can I take other painkillers with it?",
+      "a": "Avoid other NSAIDs and extra paracetamol unless your doctor advises it."
+    },
+    {
+      "q": "Is it safe in pregnancy?",
+      "a": "Etoricoxib is not used in pregnancy. Tell your doctor if you may be pregnant."
+    },
+    {
+      "q": "Does it harm the liver?",
+      "a": "Paracetamol can damage the liver in excess, and the risk is higher with liver disease or regular alcohol use."
+    }
+  ],
+  "hi": {
+    "name": "एटोरिकॉक्सिब + पैरासिटामोल",
+    "title": "एटोरिकॉक्सिब + पैरासिटामोल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह दर्द और सूजन में थोड़े समय के लिए दी जाने वाली combination दवा है।",
+    "uses": [
+      "तेज दर्द और सूजन में थोड़े समय के लिए"
+    ],
+    "howItWorks": "एटोरिकॉक्सिब सूजन बनाने वाले COX-2 को रोकता है और पैरासिटामोल दर्द घटाता है।",
+    "sideEffects": [
+      "पैरों में सूजन",
+      "गंभीर: ज्यादा मात्रा से liver को नुकसान",
+      "BP बढ़ना"
+    ],
+    "precautions": [
+      "दिल की बीमारी या बेकाबू BP में नहीं",
+      "paracetamol वाली दूसरी दवा साथ न लें",
+      "गर्भावस्था में नहीं",
+      "liver रोग बताएं"
+    ],
+    "faq": [
+      {
+        "q": "कितने दिन लें?",
+        "a": "थोड़े समय के लिए, डॉक्टर की सलाह से।"
+      },
+      {
+        "q": "BP वाले ले सकते हैं?",
+        "a": "पहले डॉक्टर से पूछें।"
+      },
+      {
+        "q": "दूसरी दर्द की दवा साथ लें?",
+        "a": "बिना सलाह न लें।"
+      },
+      {
+        "q": "गर्भावस्था में?",
+        "a": "नहीं लेनी चाहिए।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: List of fixed dose combinations approved till 31 December 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/01.07.2021%20Approved%20FDC%20list%20till%2031st%20Dec%202019.pdf"
+    },
+    {
+      "title": "emc: Etoricoxib film-coated tablets, Summary of Product Characteristics",
+      "url": "https://www.medicines.org.uk/emc/product/100657/smpc"
+    },
+    {
+      "title": "MedlinePlus Drug Information: Acetaminophen (paracetamol)",
+      "url": "https://medlineplus.gov/druginfo/meds/a681004.html"
+    }
+  ]
+}

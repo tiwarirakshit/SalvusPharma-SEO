@@ -1,0 +1,124 @@
+{
+  "slug": "empagliflozin-metformin",
+  "name": "Empagliflozin + Metformin",
+  "therapeuticClass": "Oral antidiabetic combination",
+  "category": "antidiabetics",
+  "aliases": [
+    "metformin empagliflozin"
+  ],
+  "metaTitle": "Empagliflozin + Metformin: Uses, Side Effects",
+  "metaDescription": "Empagliflozin + Metformin is a combination for type 2 diabetes in adults. How it works, side effects, kidney cautions and approval status.",
+  "components": [
+    "empagliflozin",
+    "metformin"
+  ],
+  "regulatoryNote": "This combination appears in a CDSCO approved fixed dose combination list (2017 onwards). We did not find it in the Section 26A prohibition lists we opened. Check the current CDSCO and gazette lists for the exact strength before trading.",
+  "description": "Empagliflozin + Metformin is a fixed dose combination for adults with type 2 diabetes, used with diet and exercise when the doctor wants these medicines together. It does not replace insulin, is not meant for type 1 diabetes and needs kidney function checks. Use only as prescribed by a registered medical practitioner.",
+  "schedule": "",
+  "mechanism": "Empagliflozin blocks SGLT2 in the kidney so extra glucose leaves in the urine. Metformin lowers glucose output from the liver and improves insulin sensitivity.",
+  "uses": [
+    "Type 2 diabetes in adults not adequately controlled on one component, or already taking both"
+  ],
+  "sideEffects": {
+    "common": [
+      "Genital fungal infection",
+      "Diarrhoea",
+      "Urinary infection",
+      "Nausea",
+      "More frequent urination",
+      "Stomach upset"
+    ],
+    "serious": [
+      "Ketoacidosis",
+      "Lactic acidosis",
+      "Dehydration",
+      "Vitamin B12 deficiency on long use",
+      "Serious infection of the genital area"
+    ]
+  },
+  "precautions": [
+    "Not for type 1 diabetes or diabetic ketoacidosis",
+    "Do not use in severe kidney impairment or acute metabolic acidosis",
+    "Tell the doctor before surgery, fasting or acute illness",
+    "May need to be paused for iodine contrast scans, surgery or severe illness",
+    "Heavy alcohol use raises risk"
+  ],
+  "forms": "Approved strengths include empagliflozin 5 mg or 12.5 mg with metformin 500 mg, 850 mg or 1000 mg, and extended release versions.",
+  "storage": "Store as directed on the pack, protected from heat and moisture, and keep out of reach of children.",
+  "tradeNote": "Belongs to the diabetes segment, prescribed by physicians, diabetologists and endocrinologists. Supply is against prescription; keep purchase and sale records with batch and expiry.",
+  "faq": [
+    {
+      "q": "Is this combination for type 1 diabetes?",
+      "a": "No. It is used for type 2 diabetes in adults. A person with type 1 diabetes needs insulin."
+    },
+    {
+      "q": "Why are these medicines put in one tablet?",
+      "a": "Each lowers blood sugar in a different way. One tablet reduces pill count for people who already need all the ingredients."
+    },
+    {
+      "q": "Do I need blood tests while on it?",
+      "a": "Yes. Doctors usually check kidney function and HbA1c, and may check vitamin B12 where metformin is included."
+    },
+    {
+      "q": "Can it cause low blood sugar?",
+      "a": "The risk rises when it is taken with insulin or a sulfonylurea, or when meals are missed. Ask your doctor how to recognise and treat it."
+    },
+    {
+      "q": "Can I use it during pregnancy?",
+      "a": "Tell your doctor at once if you are pregnant or planning to be. Insulin is often preferred, and the doctor will decide."
+    }
+  ],
+  "hi": {
+    "name": "एम्पाग्लिफ्लोज़िन + मेटफॉर्मिन",
+    "title": "एम्पाग्लिफ्लोज़िन + मेटफॉर्मिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "एम्पाग्लिफ्लोज़िन + मेटफॉर्मिन type 2 diabetes वाले वयस्कों के लिए एक combination दवा है, जो खान-पान और व्यायाम के साथ डॉक्टर की सलाह पर ली जाती है।",
+    "uses": [
+      "वयस्कों में type 2 diabetes में blood sugar काबू करना"
+    ],
+    "howItWorks": "एम्पाग्लिफ्लोज़िन पेशाब के रास्ते ज्यादा glucose निकालता है और मेटफॉर्मिन liver से glucose बनना घटाता है।",
+    "sideEffects": [
+      "बार-बार पेशाब",
+      "दस्त",
+      "जननांग में fungal infection",
+      "जी मिचलाना"
+    ],
+    "precautions": [
+      "type 1 diabetes में नहीं",
+      "गंभीर kidney रोग में नहीं",
+      "surgery या उपवास से पहले बताएं",
+      "scan या operation से पहले बताएं"
+    ],
+    "faq": [
+      {
+        "q": "क्या type 1 diabetes में ली जाती है?",
+        "a": "नहीं। यह type 2 diabetes के लिए है।"
+      },
+      {
+        "q": "क्या जांच जरूरी है?",
+        "a": "हां, डॉक्टर kidney और HbA1c की जांच कराते हैं।"
+      },
+      {
+        "q": "क्या sugar कम हो सकती है?",
+        "a": "insulin या sulfonylurea के साथ खतरा बढ़ता है।"
+      },
+      {
+        "q": "गर्भावस्था में ले सकते हैं?",
+        "a": "पहले डॉक्टर को बताएं। फैसला डॉक्टर करेंगे।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: List of fixed dose combinations approved till 31 December 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/01.07.2021%20Approved%20FDC%20list%20till%2031st%20Dec%202019.pdf"
+    },
+    {
+      "title": "DailyMed: Jardiance (empagliflozin) prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5777b8a8-ada6-4950-8548-43a1de11f075"
+    },
+    {
+      "title": "DailyMed: Metformin hydrochloride tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=011de1a5-1ac0-4831-9e8d-26ec79ba2205"
+    }
+  ]
+}

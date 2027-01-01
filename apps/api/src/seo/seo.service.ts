@@ -13,6 +13,9 @@ export const STATIC_PAGES = [
   '/products',
   '/molecules',
   '/divisions',
+  '/price-list',
+  '/promotional-material',
+  '/careers',
   '/therapeutics',
   '/dosage-forms',
   '/pcd-pharma-franchise',
@@ -55,7 +58,7 @@ export class SeoService {
     switch (name) {
       case 'products': {
         const [divs, prods, cats, forms] = await Promise.all([
-          this.prisma.division.findMany({ select: { slug: true, updatedAt: true } }),
+          this.prisma.division.findMany({ where: { published: true }, select: { slug: true, updatedAt: true } }),
           this.prisma.product.findMany({ where: { published: true }, select: { slug: true, updatedAt: true } }),
           this.prisma.therapeuticCategory.findMany({ select: { slug: true, updatedAt: true } }),
           this.prisma.dosageForm.findMany({ select: { slug: true, updatedAt: true } }),
@@ -163,7 +166,7 @@ export class SeoService {
   private async buildLlms(full: boolean): Promise<string> {
     const [cats, forms] = await Promise.all([this.prisma.therapeuticCategory.findMany({ orderBy: { sortOrder: 'asc' } }), this.prisma.dosageForm.findMany({ orderBy: { name: 'asc' } })]);
     const [divisions, products, molecules, states, posts] = await Promise.all([
-      this.prisma.division.findMany({ orderBy: { sortOrder: 'asc' } }),
+      this.prisma.division.findMany({ where: { published: true }, orderBy: { sortOrder: 'asc' } }),
       this.prisma.product.findMany({ where: { published: true }, include: { division: true, dosageForm: true }, orderBy: { name: 'asc' } }),
       this.prisma.molecule.findMany({ orderBy: { name: 'asc' }, include: { therapeuticCategory: true } }),
       this.prisma.state.findMany({ include: { districts: { orderBy: { name: 'asc' }, include: { cities: { orderBy: { name: 'asc' } } } } }, orderBy: { name: 'asc' } }),
@@ -174,7 +177,7 @@ export class SeoService {
     L.push('> Salvus Pharma is an Indian WHO-GMP certified pharmaceutical manufacturer offering PCD pharma franchise, third-party manufacturing and a wide generic medicine catalogue (tablets, capsules, syrups, injections, topicals).', '');
     L.push(`Website: ${env.siteUrl}`, '');
     L.push('## Core pages');
-    for (const [t, p] of [['Products', '/products'], ['Molecules A-Z', '/molecules'], ['PCD Pharma Franchise', '/pcd-pharma-franchise'], ['Third-party manufacturing', '/third-party-manufacturing'], ['Regulatory', '/regulatory'], ['Pharma glossary', '/glossary'], ['PTR and PTS calculator', '/tools/ptr-pts-calculator'], ['Hindi guides and medicine information', '/hi'], ['Contact', '/contact']]) {
+    for (const [t, p] of [['Products', '/products'], ['Molecules A-Z', '/molecules'], ['PCD Pharma Franchise', '/pcd-pharma-franchise'], ['Third-party manufacturing', '/third-party-manufacturing'], ['Divisions', '/divisions'], ['Price list (MRP)', '/price-list'], ['Promotional material', '/promotional-material'], ['Careers', '/careers'], ['Regulatory', '/regulatory'], ['Pharma glossary', '/glossary'], ['PTR and PTS calculator', '/tools/ptr-pts-calculator'], ['Hindi guides and medicine information', '/hi'], ['Contact', '/contact']]) {
       L.push(`- [${t}](${this.abs(p)})`);
     }
     L.push('', '## Divisions');

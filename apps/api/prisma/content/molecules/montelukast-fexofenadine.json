@@ -1,0 +1,119 @@
+{
+  "slug": "montelukast-fexofenadine",
+  "name": "Montelukast + Fexofenadine",
+  "therapeuticClass": "Anti-allergic combination",
+  "category": "antihistamines-anti-allergics",
+  "aliases": [
+    "fexofenadine montelukast"
+  ],
+  "metaTitle": "Montelukast + Fexofenadine: Uses, Side Effects",
+  "metaDescription": "Montelukast + Fexofenadine for allergy symptoms: what it treats, mood or heart cautions where relevant, side effects and Indian status.",
+  "components": [
+    "montelukast",
+    "fexofenadine"
+  ],
+  "regulatoryNote": "This combination appears in a CDSCO approved fixed dose combination list (31 August 2010, with later listings in 2023 and 2024). We did not find it in the Section 26A prohibition lists we opened. Check the current CDSCO and gazette lists for the exact strength before trading.",
+  "description": "Montelukast + Fexofenadine is a fixed dose combination used for allergic rhinitis. It joins two medicines that work in different ways. It does not treat a sudden severe allergic reaction or an acute asthma attack. Use it only as prescribed by a registered medical practitioner.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Fexofenadine blocks H1 histamine receptors with little drowsiness. Montelukast blocks leukotriene receptors, which helps with nasal stuffiness. The two act on separate allergy pathways.",
+  "uses": [
+    "Allergic rhinitis"
+  ],
+  "sideEffects": {
+    "common": [
+      "Headache",
+      "Stomach pain",
+      "Nausea"
+    ],
+    "serious": [
+      "Mood or behaviour changes, including suicidal thoughts",
+      "Serious allergic reaction"
+    ]
+  },
+  "precautions": [
+    "Watch for sleep, mood or behaviour changes and report them",
+    "Fruit juices and antacids with aluminium or magnesium can reduce fexofenadine absorption",
+    "Not a reliever for a sudden asthma attack",
+    "Tell the doctor about kidney disease"
+  ],
+  "forms": "CDSCO lists include montelukast 10 mg + fexofenadine 120 mg tablets for adults, and a montelukast 4 mg + fexofenadine 60 mg suspension (August 2023).",
+  "storage": "Store as directed on the pack, protected from heat and moisture, and keep out of reach of children.",
+  "tradeNote": "Anti-allergy and respiratory segment, prescribed by physicians, ENT specialists and chest physicians. Demand rises with seasons; watch expiry and supply against prescription.",
+  "faq": [
+    {
+      "q": "What is this combination used for?",
+      "a": "It is used for allergic rhinitis. Your doctor decides whether you need both ingredients."
+    },
+    {
+      "q": "Will it make me sleepy?",
+      "a": "Some people feel drowsy. Check how it affects you before driving or using machines."
+    },
+    {
+      "q": "Can children take it?",
+      "a": "Only on a doctor's advice and in a strength made for children. The adult strength is not for them."
+    },
+    {
+      "q": "Can it stop an asthma attack?",
+      "a": "No. A sudden attack needs the reliever inhaler prescribed for it and urgent care if it does not settle."
+    },
+    {
+      "q": "Can I add another cold or allergy medicine?",
+      "a": "Check with your doctor or pharmacist first, as many products repeat the same kind of ingredient."
+    }
+  ],
+  "hi": {
+    "name": "मोंटेलुकास्ट + फेक्सोफेनाडीन",
+    "title": "मोंटेलुकास्ट + फेक्सोफेनाडीन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह allergic rhinitis में दी जाने वाली combination दवा है।",
+    "uses": [
+      "allergy से जुड़े लक्षण, डॉक्टर की सलाह पर"
+    ],
+    "howItWorks": "फेक्सोफेनाडीन histamine और मोंटेलुकास्ट leukotriene के असर को रोकता है।",
+    "sideEffects": [
+      "सिरदर्द",
+      "पेट दर्द",
+      "जी मिचलाना"
+    ],
+    "precautions": [
+      "मूड या नींद में बदलाव तुरंत बताएं",
+      "fruit juice या antacid के साथ न लें",
+      "अचानक asthma attack की दवा नहीं"
+    ],
+    "faq": [
+      {
+        "q": "क्या नींद आती है?",
+        "a": "कुछ लोगों को आ सकती है।"
+      },
+      {
+        "q": "बच्चों को दे सकते हैं?",
+        "a": "सिर्फ डॉक्टर की सलाह पर, बच्चों वाली strength में।"
+      },
+      {
+        "q": "क्या asthma attack रोकती है?",
+        "a": "नहीं, अचानक attack में तुरंत डॉक्टर की बताई reliever दवा लें।"
+      },
+      {
+        "q": "दूसरी सर्दी की दवा साथ लें?",
+        "a": "पहले डॉक्टर या pharmacist से पूछें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: List of fixed dose combinations approved till 31 December 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/01.07.2021%20Approved%20FDC%20list%20till%2031st%20Dec%202019.pdf"
+    },
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), January to December 2023",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/FIXED%20DOSE%20COMBINATIONS%20APPROVED%20BY%20DCG(I)%20From%20January%202023%20to%20December%202023%20.pdf"
+    },
+    {
+      "title": "DailyMed: Montelukast sodium tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=04b3faff-1ea1-4d2a-aa31-9d6e742e1759"
+    },
+    {
+      "title": "DailyMed: Fexofenadine hydrochloride tablets label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=313fe786-bdf1-4179-9682-eefacb057f91"
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "slug": "dapagliflozin-sitagliptin-metformin",
+  "name": "Dapagliflozin + Sitagliptin + Metformin",
+  "therapeuticClass": "Oral antidiabetic combination",
+  "category": "antidiabetics",
+  "aliases": [
+    "triple oral antidiabetic"
+  ],
+  "metaTitle": "Dapagliflozin + Sitagliptin + Metformin: Uses, Side Effects",
+  "metaDescription": "Dapagliflozin + Sitagliptin + Metformin is a combination for type 2 diabetes in adults. How it works, side effects, kidney cautions and approval status.",
+  "components": [
+    "dapagliflozin",
+    "sitagliptin",
+    "metformin"
+  ],
+  "regulatoryNote": "This combination appears in a CDSCO approved fixed dose combination list (13 March 2023). We did not find it in the Section 26A prohibition lists we opened. Check the current CDSCO and gazette lists for the exact strength before trading.",
+  "description": "Dapagliflozin + Sitagliptin + Metformin is a fixed dose combination for adults with type 2 diabetes, used with diet and exercise when the doctor wants these medicines together. It does not replace insulin, is not meant for type 1 diabetes and needs kidney function checks. Use only as prescribed by a registered medical practitioner.",
+  "schedule": "",
+  "mechanism": "Dapagliflozin removes glucose through the urine, sitagliptin supports meal-time insulin release through incretins, and metformin lowers glucose production by the liver.",
+  "uses": [
+    "Adjunct to diet and exercise to improve blood sugar control in adults with type 2 diabetes"
+  ],
+  "sideEffects": {
+    "common": [
+      "Genital fungal infection",
+      "Cold-like symptoms",
+      "Diarrhoea",
+      "Urinary infection",
+      "Headache",
+      "Nausea"
+    ],
+    "serious": [
+      "Ketoacidosis",
+      "Pancreatitis",
+      "Lactic acidosis",
+      "Dehydration and low blood pressure",
+      "Severe joint pain",
+      "Vitamin B12 deficiency on long use"
+    ]
+  },
+  "precautions": [
+    "Not for type 1 diabetes or diabetic ketoacidosis",
+    "Tell the doctor about past pancreatitis or heart failure",
+    "Do not use in severe kidney impairment or acute metabolic acidosis",
+    "Tell the doctor before surgery, fasting or acute illness",
+    "Kidney function decides the dose",
+    "May need to be paused for iodine contrast scans, surgery or severe illness",
+    "Heavy alcohol use raises risk"
+  ],
+  "forms": "The 2023 CDSCO list includes dapagliflozin 5 mg with sitagliptin 50 mg and metformin 500 mg or 1000 mg tablets.",
+  "storage": "Store as directed on the pack, protected from heat and moisture, and keep out of reach of children.",
+  "tradeNote": "Belongs to the diabetes segment, prescribed by physicians, diabetologists and endocrinologists. Supply is against prescription; keep purchase and sale records with batch and expiry.",
+  "faq": [
+    {
+      "q": "Is this combination for type 1 diabetes?",
+      "a": "No. It is used for type 2 diabetes in adults. A person with type 1 diabetes needs insulin."
+    },
+    {
+      "q": "Why are these medicines put in one tablet?",
+      "a": "Each lowers blood sugar in a different way. One tablet reduces pill count for people who already need all the ingredients."
+    },
+    {
+      "q": "Do I need blood tests while on it?",
+      "a": "Yes. Doctors usually check kidney function and HbA1c, and may check vitamin B12 where metformin is included."
+    },
+    {
+      "q": "Can it cause low blood sugar?",
+      "a": "The risk rises when it is taken with insulin or a sulfonylurea, or when meals are missed. Ask your doctor how to recognise and treat it."
+    },
+    {
+      "q": "Can I use it during pregnancy?",
+      "a": "Tell your doctor at once if you are pregnant or planning to be. Insulin is often preferred, and the doctor will decide."
+    }
+  ],
+  "hi": {
+    "name": "डैपाग्लिफ्लोज़िन + सिटाग्लिप्टिन + मेटफॉर्मिन",
+    "title": "डैपाग्लिफ्लोज़िन + सिटाग्लिप्टिन + मेटफॉर्मिन के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "डैपाग्लिफ्लोज़िन + सिटाग्लिप्टिन + मेटफॉर्मिन type 2 diabetes वाले वयस्कों के लिए एक combination दवा है, जो खान-पान और व्यायाम के साथ डॉक्टर की सलाह पर ली जाती है।",
+    "uses": [
+      "वयस्कों में type 2 diabetes में blood sugar काबू करना"
+    ],
+    "howItWorks": "तीनों अलग तरीकों से blood sugar घटाते हैं: पेशाब से glucose निकालना, insulin बढ़ाना और liver से glucose घटाना।",
+    "sideEffects": [
+      "बार-बार पेशाब",
+      "सिरदर्द",
+      "दस्त",
+      "जननांग में fungal infection",
+      "गंभीर: pancreas में सूजन"
+    ],
+    "precautions": [
+      "type 1 diabetes में नहीं",
+      "pancreatitis रहा हो तो बताएं",
+      "गंभीर kidney रोग में नहीं",
+      "surgery या उपवास से पहले बताएं",
+      "kidney जांच कराएं",
+      "scan या operation से पहले बताएं"
+    ],
+    "faq": [
+      {
+        "q": "क्या type 1 diabetes में ली जाती है?",
+        "a": "नहीं। यह type 2 diabetes के लिए है।"
+      },
+      {
+        "q": "क्या जांच जरूरी है?",
+        "a": "हां, डॉक्टर kidney और HbA1c की जांच कराते हैं।"
+      },
+      {
+        "q": "क्या sugar कम हो सकती है?",
+        "a": "insulin या sulfonylurea के साथ खतरा बढ़ता है।"
+      },
+      {
+        "q": "गर्भावस्था में ले सकते हैं?",
+        "a": "पहले डॉक्टर को बताएं। फैसला डॉक्टर करेंगे।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: Fixed dose combinations approved by DCG(I), January to December 2023",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/FIXED%20DOSE%20COMBINATIONS%20APPROVED%20BY%20DCG(I)%20From%20January%202023%20to%20December%202023%20.pdf"
+    },
+    {
+      "title": "DailyMed: Dapagliflozin tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5901de5c-fce4-4813-a8a5-141d1dba6b42"
+    },
+    {
+      "title": "DailyMed: Januvia (sitagliptin) tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f85a48d0-0407-4c50-b0fa-7673a160bf01"
+    },
+    {
+      "title": "DailyMed: Metformin hydrochloride tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=011de1a5-1ac0-4831-9e8d-26ec79ba2205"
+    }
+  ]
+}

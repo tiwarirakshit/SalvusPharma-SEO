@@ -1,0 +1,124 @@
+{
+  "slug": "levocetirizine-ambroxol",
+  "name": "Levocetirizine + Ambroxol",
+  "therapeuticClass": "Antihistamine with mucolytic",
+  "category": "respiratory-cold-cough",
+  "aliases": [
+    "ambroxol levocetirizine"
+  ],
+  "metaTitle": "Levocetirizine + Ambroxol: Uses, Side Effects",
+  "metaDescription": "Levocetirizine + Ambroxol for allergy symptoms: what it treats, mood or heart cautions where relevant, side effects and Indian status.",
+  "components": [
+    "levocetirizine",
+    "ambroxol"
+  ],
+  "regulatoryNote": "This combination appears in a CDSCO approved fixed dose combination list (29 July 2005, levocetirizine 5 mg + ambroxol 75 mg sustained release capsule). We did not find it in the Section 26A prohibition lists we opened. Check the current CDSCO and gazette lists for the exact strength before trading. Three and four ingredient products that add phenylephrine, guaiphenesin or paracetamol to these have been prohibited; they are different formulations.",
+  "description": "Levocetirizine + Ambroxol is a fixed dose combination used for cough with thick mucus linked with allergy. It joins two medicines that work in different ways. It does not treat a sudden severe allergic reaction or an acute asthma attack. Use it only as prescribed by a registered medical practitioner.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Levocetirizine blocks H1 histamine receptors and eases sneezing and runny nose. Ambroxol is an expectorant that helps clear mucus from the airways.",
+  "uses": [
+    "Cough with thick mucus linked with allergy"
+  ],
+  "sideEffects": {
+    "common": [
+      "Sleepiness",
+      "Nausea",
+      "Dry mouth",
+      "Stomach upset",
+      "Fatigue"
+    ],
+    "serious": [
+      "Urinary retention",
+      "Severe allergic reaction",
+      "Severe itching after stopping long use",
+      "Severe skin reactions such as Stevens-Johnson syndrome"
+    ]
+  },
+  "precautions": [
+    "Not for end stage kidney disease",
+    "Stop and seek care if a rash or skin blisters appear",
+    "Care when driving and with alcohol",
+    "Do not use if allergic to ambroxol or bromhexine"
+  ],
+  "forms": "The CDSCO list includes a levocetirizine 5 mg + ambroxol 75 mg sustained release capsule. Syrups and other strengths need their own check.",
+  "storage": "Store as directed on the pack, protected from heat and moisture, and keep out of reach of children.",
+  "tradeNote": "Anti-allergy and respiratory segment, prescribed by physicians, ENT specialists and chest physicians. Demand rises with seasons; watch expiry and supply against prescription.",
+  "faq": [
+    {
+      "q": "What is this combination used for?",
+      "a": "It is used for cough with thick mucus linked with allergy. Your doctor decides whether you need both ingredients."
+    },
+    {
+      "q": "Will it make me sleepy?",
+      "a": "Some people feel drowsy. Check how it affects you before driving or using machines."
+    },
+    {
+      "q": "Can children take it?",
+      "a": "Only on a doctor's advice and in a strength made for children. The adult strength is not for them."
+    },
+    {
+      "q": "Can it stop an asthma attack?",
+      "a": "No. A sudden attack needs the reliever inhaler prescribed for it and urgent care if it does not settle."
+    },
+    {
+      "q": "Can I add another cold or allergy medicine?",
+      "a": "Check with your doctor or pharmacist first, as many products repeat the same kind of ingredient."
+    }
+  ],
+  "hi": {
+    "name": "लेवोसेटिरिज़ीन + एम्ब्रोक्सोल",
+    "title": "लेवोसेटिरिज़ीन + एम्ब्रोक्सोल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह allergy के साथ गाढ़े बलगम वाली खांसी में दी जाने वाली combination दवा है।",
+    "uses": [
+      "allergy से जुड़े लक्षण, डॉक्टर की सलाह पर"
+    ],
+    "howItWorks": "लेवोसेटिरिज़ीन allergy के लक्षण घटाता है और एम्ब्रोक्सोल बलगम निकालने में मदद करता है।",
+    "sideEffects": [
+      "नींद आना",
+      "पेट खराब",
+      "मुंह सूखना",
+      "गंभीर: त्वचा पर गंभीर rash"
+    ],
+    "precautions": [
+      "गंभीर kidney रोग में नहीं",
+      "rash हो तो दवा रोककर डॉक्टर को दिखाएं",
+      "नींद आए तो गाड़ी न चलाएं"
+    ],
+    "faq": [
+      {
+        "q": "क्या नींद आती है?",
+        "a": "कुछ लोगों को आ सकती है।"
+      },
+      {
+        "q": "बच्चों को दे सकते हैं?",
+        "a": "सिर्फ डॉक्टर की सलाह पर, बच्चों वाली strength में।"
+      },
+      {
+        "q": "क्या asthma attack रोकती है?",
+        "a": "नहीं, अचानक attack में तुरंत डॉक्टर की बताई reliever दवा लें।"
+      },
+      {
+        "q": "दूसरी सर्दी की दवा साथ लें?",
+        "a": "पहले डॉक्टर या pharmacist से पूछें।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: List of fixed dose combinations approved till 31 December 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/01.07.2021%20Approved%20FDC%20list%20till%2031st%20Dec%202019.pdf"
+    },
+    {
+      "title": "CDSCO: List of 156 prohibited FDC drugs dated 2 August 2024",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadNewsFiles/List%20of%20Prohibited%20FDC%20drugs_%20156%20FDCs_%20dated%2002.08.2024.pdf"
+    },
+    {
+      "title": "DailyMed: Levocetirizine tablets prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=163dcce7-4535-a596-e063-6394a90a634f"
+    },
+    {
+      "title": "EMA: Ambroxol and bromhexine expectorants, safety information to be updated (2015)",
+      "url": "https://www.ema.europa.eu/en/documents/press-release/ambroxol-and-bromhexine-expectorants-safety-information-be-updated-risk-allergy-and-skin-reactions-be-included-product-information_en.pdf"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "slug": "moxifloxacin-loteprednol",
+  "name": "Moxifloxacin + Loteprednol",
+  "therapeuticClass": "Ophthalmic antibiotic with corticosteroid",
+  "category": "ophthalmology",
+  "aliases": [
+    "loteprednol moxifloxacin eye drops"
+  ],
+  "metaTitle": "Moxifloxacin + Loteprednol: Uses, Side Effects",
+  "metaDescription": "Moxifloxacin with loteprednol eye drops after eye surgery: eye pressure and infection cautions, side effects and CDSCO status.",
+  "components": [
+    "moxifloxacin",
+    "loteprednol"
+  ],
+  "regulatoryNote": "This combination appears in a CDSCO approved fixed dose combination list (1 December 2009). We did not find it in the Section 26A prohibition lists we opened. Check the current CDSCO and gazette lists for the exact strength before trading.",
+  "description": "Moxifloxacin + Loteprednol is an eye drop that joins an antibiotic with a corticosteroid. CDSCO lists it for post-operative inflammation of the eye where bacterial infection exists or is a risk. It can raise eye pressure and worsen viral or fungal infection, so use it only under an eye specialist as prescribed.",
+  "schedule": "Schedule H1 (prescription only, separate sale register)",
+  "mechanism": "Moxifloxacin is a fluoroquinolone that stops bacteria copying their DNA. Loteprednol is a corticosteroid that reduces inflammation in the eye.",
+  "uses": [
+    "Post-operative steroid-responsive eye inflammation with bacterial infection or risk of it"
+  ],
+  "sideEffects": {
+    "common": [
+      "Brief stinging or irritation",
+      "Blurred vision",
+      "Dry eye"
+    ],
+    "serious": [
+      "Raised eye pressure or glaucoma",
+      "Cataract with long use",
+      "Delayed healing or new fungal infection",
+      "Serious allergic reaction"
+    ]
+  },
+  "precautions": [
+    "Not for viral eye infections such as herpes simplex, or fungal or mycobacterial eye disease",
+    "Eye pressure should be checked with longer use",
+    "Do not wear contact lenses during infection",
+    "Stop and seek care for allergy, pain or falling vision",
+    "Care in pregnancy and breastfeeding"
+  ],
+  "forms": "The CDSCO list includes a suspension with loteprednol etabonate 0.5% and moxifloxacin 0.5%.",
+  "storage": "Store as directed on the pack, keep the bottle tip clean and closed, and discard after the period printed on the label.",
+  "tradeNote": "Ophthalmology segment. Supply against prescription only. Schedule H1 applies to moxifloxacin: record each sale in the H1 register and keep it for three years.",
+  "faq": [
+    {
+      "q": "Why is an antibiotic mixed with a steroid?",
+      "a": "After eye surgery the doctor may want to control inflammation while guarding against bacteria."
+    },
+    {
+      "q": "Can I use it for a red eye?",
+      "a": "No. Viral and fungal infections can get much worse with steroid drops. Get the eye examined."
+    },
+    {
+      "q": "Can I wear contact lenses?",
+      "a": "Avoid lenses while the eye is inflamed or infected unless your eye doctor says otherwise."
+    },
+    {
+      "q": "Why is eye pressure checked?",
+      "a": "Steroid drops can raise pressure and harm the optic nerve, especially with longer use."
+    },
+    {
+      "q": "Can I share the bottle?",
+      "a": "No. Sharing spreads infection. Do not touch the tip to the eye or skin."
+    }
+  ],
+  "hi": {
+    "name": "मोक्सीफ्लोक्सासिन + लोटेप्रेडनोल",
+    "title": "मोक्सीफ्लोक्सासिन + लोटेप्रेडनोल के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "यह antibiotic और steroid वाली eye drop है, जो eye surgery के बाद डॉक्टर की सलाह पर दी जाती है।",
+    "uses": [
+      "operation के बाद आंख की सूजन, जहां bacterial infection का खतरा हो"
+    ],
+    "howItWorks": "मोक्सीफ्लोक्सासिन bacteria रोकता है और लोटेप्रेडनोल सूजन घटाता है।",
+    "sideEffects": [
+      "हल्की जलन",
+      "धुंधलापन",
+      "गंभीर: आंख का pressure बढ़ना"
+    ],
+    "precautions": [
+      "viral या fungal infection में नहीं",
+      "लंबे उपयोग में pressure जांच",
+      "lens न पहनें"
+    ],
+    "faq": [
+      {
+        "q": "लाल आंख में डालें?",
+        "a": "नहीं, पहले जांच कराएं।"
+      },
+      {
+        "q": "lens पहनें?",
+        "a": "डॉक्टर के कहे बिना नहीं।"
+      },
+      {
+        "q": "pressure जांच क्यों?",
+        "a": "steroid से आंख का pressure बढ़ सकता है।"
+      },
+      {
+        "q": "bottle साझा करें?",
+        "a": "नहीं।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: List of fixed dose combinations approved till 31 December 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/01.07.2021%20Approved%20FDC%20list%20till%2031st%20Dec%202019.pdf"
+    },
+    {
+      "title": "DailyMed: Vigamox (moxifloxacin ophthalmic solution) prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ad783689-2b59-448c-b0d6-e8b70cf8b062"
+    },
+    {
+      "title": "DailyMed: Loteprednol etabonate ophthalmic prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=08a091a8-748f-acc4-e063-6394a90af4bc"
+    }
+  ]
+}

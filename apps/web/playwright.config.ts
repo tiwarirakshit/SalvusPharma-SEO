@@ -7,7 +7,7 @@ export default defineConfig({
   testDir: './e2e',
   timeout: 30_000,
   use: { baseURL: BASE },
-  projects: [{ name: 'chromium', use: { browserName: 'chromium' } }],
+  projects: [{ name: 'chromium', use: { browserName: 'chromium', channel: process.env.PW_CHANNEL } }],
   webServer: {
     command: `npx next start -p ${PORT}`,
     url: BASE,

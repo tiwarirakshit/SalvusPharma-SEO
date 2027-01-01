@@ -8,11 +8,13 @@ import { buildPostJsonLd } from '../src/core/jsonld.util';
 import { readingMinutes } from '../src/core/markdown.util';
 import { env } from '../src/core/env';
 import { CATEGORIES } from './seed-taxonomy';
+import { seedDivisions } from './seed-divisions';
 import { loadMolecules, loadPosts, loadTaxonomy } from './content';
 
 const json = (v: unknown) => v as Prisma.InputJsonValue;
 
 export async function seedContent(prisma: PrismaClient, force = false) {
+  await seedDivisions(prisma, force);
   const n = { posts: 0, molecules: 0, taxonomy: 0, kept: 0 };
 
   // Categories added after the first seed (no-op when they exist)

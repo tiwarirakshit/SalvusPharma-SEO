@@ -39,8 +39,8 @@ export async function Header() {
   const letters = [...new Set(molecules.map((m) => (m.letter || m.name[0] || '').toUpperCase()).filter(Boolean))].sort();
   const mobile: NavGroup[] = [
     { title: 'Products', links: [{ href: '/products', label: 'All products' }, ...divisions.slice(0, 4).map((d) => ({ href: `/divisions/${d.slug}`, label: d.name }))] },
-    { title: 'Explore', links: [{ href: '/molecules', label: 'Molecules A-Z' }, { href: '/pcd-pharma-franchise', label: 'PCD Franchise' }, { href: '/third-party-manufacturing', label: 'Third-Party Manufacturing' }] },
-    { title: 'Resources', links: [{ href: '/blog', label: 'Guides' }, { href: '/regulatory', label: 'Regulatory Hub' }, { href: '/tools/ptr-pts-calculator', label: 'PTR and PTS calculator' }, { href: '/glossary', label: 'Glossary' }, { href: '/hi', label: 'हिंदी' }, { href: '/certifications', label: 'Certifications' }, { href: '/about', label: 'About' }, { href: '/contact', label: 'Contact' }] },
+    { title: 'Explore', links: [{ href: '/divisions', label: 'Divisions' }, { href: '/molecules', label: 'Molecules A-Z' }, { href: '/search', label: 'Search' }, { href: '/price-list', label: 'Price list' }, { href: '/pcd-pharma-franchise', label: 'PCD Franchise' }, { href: '/third-party-manufacturing', label: 'Third-Party Manufacturing' }] },
+    { title: 'Resources', links: [{ href: '/blog', label: 'Guides' }, { href: '/regulatory', label: 'Regulatory Hub' }, { href: '/tools/ptr-pts-calculator', label: 'PTR and PTS calculator' }, { href: '/glossary', label: 'Glossary' }, { href: '/hi', label: 'हिंदी' }, { href: '/promotional-material', label: 'Promotional material' }, { href: '/gallery', label: 'Gallery' }, { href: '/careers', label: 'Careers' }, { href: '/certifications', label: 'Certifications' }, { href: '/about', label: 'About' }, { href: '/contact', label: 'Contact' }] },
   ];
   return (
     <header className="site-header pt-3">
@@ -64,6 +64,19 @@ export async function Header() {
                   <span className="text-sm font-semibold text-ink">Full catalog</span>
                   <span className="text-xs text-ink-2">Search by name, division or form</span>
                 </Link>
+              </div></div>
+            </div>
+            <div className="mega">
+              <Link href="/divisions" className="nav-link">Divisions</Link>
+              <div className="mega-panel"><div className="mega-panel-inner">
+                <ul className="grid gap-0.5 sm:grid-cols-2">
+                  {divisions.map((d) => (
+                    <li key={d.id}><Link href={`/divisions/${d.slug}`} className="mega-item">
+                      <span aria-hidden className="h-2.5 w-2.5 shrink-0 rounded-full" style={{ background: d.color || 'var(--primary)' }} />
+                      <span className="block text-sm font-semibold text-ink">{d.name}</span>
+                    </Link></li>
+                  ))}
+                </ul>
               </div></div>
             </div>
             <div className="mega">
@@ -97,7 +110,7 @@ export async function Header() {
               <Link href="/blog" className="nav-link">Resources</Link>
               <div className="mega-panel"><div className="mega-panel-inner">
                 <ul className="grid gap-0.5 sm:grid-cols-2">
-                  {[['/blog', 'Guides', 'Sourcing, licences and molecule explainers'], ['/regulatory', 'Regulatory Hub', 'WHO-GMP, Schedule M, licences'], ['/tools/ptr-pts-calculator', 'PTR and PTS calculator', 'Work out trade prices'], ['/glossary', 'Glossary', 'Pharma full forms and terms'], ['/hi', 'हिंदी', 'Guides and medicines in Hindi'], ['/certifications', 'Certifications', 'Plants, audits, approvals'], ['/about', 'About', 'Who we are'], ['/contact', 'Contact', 'Talk to the team'], ['/sitemap', 'Sitemap', 'Every page']].map(([h, t, d]) => (
+                  {[['/blog', 'Guides', 'Sourcing, licences and molecule explainers'], ['/regulatory', 'Regulatory Hub', 'WHO-GMP, Schedule M, licences'], ['/tools/ptr-pts-calculator', 'PTR and PTS calculator', 'Work out trade prices'], ['/glossary', 'Glossary', 'Pharma full forms and terms'], ['/hi', 'हिंदी', 'Guides and medicines in Hindi'], ['/promotional-material', 'Promotional material', 'Visual aids and field kit'], ['/gallery', 'Gallery', 'Products and events'], ['/careers', 'Careers', 'Open roles'], ['/certifications', 'Certifications', 'Plants, audits, approvals'], ['/about', 'About', 'Who we are'], ['/contact', 'Contact', 'Talk to the team'], ['/sitemap', 'Sitemap', 'Every page']].map(([h, t, d]) => (
                     <li key={h}><Link href={h} className="mega-item"><span><span className="block text-sm font-semibold text-ink">{t}</span><span className="text-xs text-muted">{d}</span></span></Link></li>
                   ))}
                 </ul>
@@ -105,6 +118,9 @@ export async function Header() {
             </div>
           </nav>
           <div className="flex items-center gap-2">
+            <Link href="/search" aria-label="Search the site" className="grid h-9 w-9 place-items-center rounded-full border border-[var(--hair)] text-ink">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
+            </Link>
             <ThemeToggle className="hidden sm:inline-flex" />
             <InquiryButton type="FRANCHISE" className={buttonClass('primary', 'sm', 'hidden sm:inline-flex')}>Request franchise kit</InquiryButton>
             <MobileMenu groups={mobile} wa={waLink()} />
@@ -119,10 +135,10 @@ export async function Footer() {
   const divisions = await api.divisions();
   const cols = [
     { h: 'Products', l: [['/products', 'Product catalog'], ...divisions.slice(0, 5).map((d) => [`/divisions/${d.slug}`, d.name])] },
-    { h: 'Business', l: [['/pcd-pharma-franchise', 'PCD Pharma Franchise'], ['/third-party-manufacturing', 'Third-Party Manufacturing'], ['/contact', 'Contact']] },
+    { h: 'Business', l: [['/pcd-pharma-franchise', 'PCD Pharma Franchise'], ['/third-party-manufacturing', 'Third-Party Manufacturing'], ['/price-list', 'Price list'], ['/promotional-material', 'Promotional material'], ['/contact', 'Contact']] },
     { h: 'Learn', l: [['/blog', 'Guides'], ['/molecules', 'Molecules A-Z'], ['/regulatory', 'Regulatory Hub'], ['/glossary', 'Pharma glossary'], ['/tools/ptr-pts-calculator', 'PTR and PTS calculator'], ['/hi', 'हिंदी'], ['/llms.txt', 'llms.txt']] },
     { h: 'Guides', l: TOPICS.map((t) => [`/blog/topic/${t.slug}`, t.name]) },
-    { h: 'Company', l: [['/about', 'About'], ['/certifications', 'Certifications'], ['/sitemap', 'Sitemap']] },
+    { h: 'Company', l: [['/about', 'About'], ['/gallery', 'Gallery'], ['/careers', 'Careers'], ['/certifications', 'Certifications'], ['/sitemap', 'Sitemap']] },
   ];
   return (
     <footer className="theme-dark noise relative overflow-hidden bg-bg pb-6 pt-20 text-ink">

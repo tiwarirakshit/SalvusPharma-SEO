@@ -1,0 +1,120 @@
+{
+  "slug": "pantoprazole-cinitapride",
+  "name": "Pantoprazole + Cinitapride",
+  "therapeuticClass": "Acid suppressant with prokinetic",
+  "category": "gastroenterology-antacids",
+  "aliases": [
+    "cinitapride pantoprazole"
+  ],
+  "metaTitle": "Pantoprazole + Cinitapride: Uses, Side Effects",
+  "metaDescription": "Pantoprazole + Cinitapride for reflux: how the two parts work, who should avoid it, side effects and the CDSCO approval status in India.",
+  "components": [
+    "pantoprazole",
+    "cinitapride"
+  ],
+  "regulatoryNote": "This combination appears in a CDSCO approved fixed dose combination list (17 March 2010). We did not find it in the Section 26A prohibition lists we opened. Check the current CDSCO and gazette lists for the exact strength before trading.",
+  "description": "Pantoprazole + Cinitapride is a combination of an acid-lowering proton pump inhibitor and a prokinetic that helps the stomach empty. It is used for acid reflux when symptoms need both actions. It is not for bleeding or blockage in the gut. Use it only as prescribed by a registered medical practitioner.",
+  "schedule": "Schedule H (prescription only)",
+  "mechanism": "Pantoprazole blocks the acid pump in stomach lining cells. Cinitapride acts on serotonin and dopamine receptors in the gut to speed emptying.",
+  "uses": [
+    "Gastro-oesophageal reflux disease (GERD)",
+    "Non-ulcer dyspepsia"
+  ],
+  "sideEffects": {
+    "common": [
+      "Headache",
+      "Sleepiness",
+      "Diarrhoea",
+      "Nausea"
+    ],
+    "serious": [
+      "Low magnesium",
+      "Abnormal muscle movements",
+      "Kidney inflammation",
+      "Severe Clostridioides difficile diarrhoea"
+    ]
+  },
+  "precautions": [
+    "Long use needs review for bone fracture, vitamin B12 and magnesium risk",
+    "Do not use where faster gut movement is dangerous, such as bleeding, blockage or perforation",
+    "Weight loss, vomiting blood or black stools need examination first",
+    "Avoid with a history of tardive dyskinesia"
+  ],
+  "forms": "The CDSCO list includes pantoprazole 40 mg + cinitapride 3 mg extended release capsules.",
+  "storage": "Store as directed on the pack, protected from heat and moisture, and keep out of reach of children.",
+  "tradeNote": "Gastro segment product prescribed by physicians, gastroenterologists and surgeons. Supply against prescription and keep capsules protected from moisture.",
+  "faq": [
+    {
+      "q": "When is this combination used?",
+      "a": "When reflux or indigestion symptoms need both acid control and better stomach emptying, as judged by a doctor."
+    },
+    {
+      "q": "How is it different from plain pantoprazole?",
+      "a": "It adds cinitapride, which improves gut movement. Not everyone with acidity needs that second medicine."
+    },
+    {
+      "q": "Can I take it for months?",
+      "a": "Long use needs medical review, as acid suppressants carry risks such as low magnesium, low vitamin B12 and fractures."
+    },
+    {
+      "q": "Which symptoms need a doctor first?",
+      "a": "Weight loss, trouble swallowing, repeated vomiting, black stools or blood in vomit need examination."
+    },
+    {
+      "q": "Can I use it in pregnancy?",
+      "a": "Only if your doctor advises it. Tell the doctor if you are pregnant or breastfeeding."
+    }
+  ],
+  "hi": {
+    "name": "पैंटोप्राज़ोल + सिनिटाप्राइड",
+    "title": "पैंटोप्राज़ोल + सिनिटाप्राइड के उपयोग, साइड इफेक्ट और सावधानियां",
+    "description": "पैंटोप्राज़ोल + सिनिटाप्राइड acid घटाने वाली और पेट खाली करने में मदद करने वाली दवाओं का combination है।",
+    "uses": [
+      "acid reflux (GERD) के लक्षण"
+    ],
+    "howItWorks": "पैंटोप्राज़ोल acid घटाता है और सिनिटाप्राइड पेट की गति बढ़ाता है।",
+    "sideEffects": [
+      "सिरदर्द",
+      "नींद आना",
+      "दस्त",
+      "गंभीर: अनचाही हरकतें"
+    ],
+    "precautions": [
+      "लंबे समय तक बिना सलाह न लें",
+      "आंत में रुकावट या खून में नहीं",
+      "काला मल हो तो तुरंत जांच"
+    ],
+    "faq": [
+      {
+        "q": "कब दी जाती है?",
+        "a": "जब acid control और पेट की गति दोनों की जरूरत हो।"
+      },
+      {
+        "q": "क्या लंबे समय तक ले सकते हैं?",
+        "a": "बिना डॉक्टर की जांच के नहीं।"
+      },
+      {
+        "q": "कब डॉक्टर को दिखाएं?",
+        "a": "वजन घटना, निगलने में दिक्कत या काला मल होने पर।"
+      },
+      {
+        "q": "गर्भावस्था में?",
+        "a": "सिर्फ डॉक्टर की सलाह पर।"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "CDSCO: List of fixed dose combinations approved till 31 December 2019",
+      "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadApprovalMarketingFDC/01.07.2021%20Approved%20FDC%20list%20till%2031st%20Dec%202019.pdf"
+    },
+    {
+      "title": "DailyMed: Pantoprazole sodium prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=014f9762-6948-46b7-8659-5c89f35ad8bf"
+    },
+    {
+      "title": "AEMPS CIMA: Cidine (cinitapride) ficha tecnica",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/58459/FT_58459.html"
+    }
+  ]
+}

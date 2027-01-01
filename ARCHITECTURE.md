@@ -89,3 +89,10 @@ Entities: product, molecule, division, therapeutic category (usage), dosage form
 - New routes: `/blog/topic/{topic}`, `/hi`, `/hi/molecules/{slug}`, `/glossary`, `/tools/ptr-pts-calculator`, `/third-party-manufacturing/{form}`, `/feed.xml`, `/og/{post-slug}.png`, `/og/default.png`, `/logo.png`. All pages are in the sitemaps and llms.txt.
 - Topic slugs live in `apps/api/src/core/topics.ts` and `apps/web/src/lib/topics.ts`; manufacturing slugs in `apps/api/src/core/manufacturing-forms.ts`. Keep each pair in sync.
 - Competitor topic inventory: `docs/content-plan/competitor-topics.csv` (rebuild with `node docs/content-plan/build-gap.cjs`).
+
+### Divisions and site features (added 2027-01-01)
+- `Division` gained `tagline, overview, color, highlights, categorySlugs, published`. Copy lives in `apps/api/prisma/content/data/divisions.json`; `seed:content` adds missing divisions and fills empty fields (`--force` overwrites).
+- `GET /divisions/:slug` returns the division with its products and the reference medicines of its therapeutic categories. Web: `/divisions/[slug]`, `/divisions/[slug]/product-list` (print, noindex), `/divisions-csv/[slug]`.
+- New: `/price-list`, `/search` (`GET /search?q=`, noindex), `/promotional-material`, `/gallery` (noindex until it has images), `/careers`. Gallery images and job openings are admin resources `gallery` and `careers`.
+- The web server needs `INTERNAL_API_KEY` equal to the API's, or templated pages fail with 429 under crawler load.
+- Browser tests can use installed Chrome: `PW_CHANNEL=chrome`.
